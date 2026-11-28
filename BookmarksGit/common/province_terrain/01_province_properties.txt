@@ -19732,3 +19732,678 @@
 15166 ={ winter_severity_bias = 0.3 } #ILLUECA
 15167 ={ winter_severity_bias = 0.2 } #LLUCANES
 15168 ={ winter_severity_bias = 0.9 } #IBERIAN IMPASSIBLE TERRAIN 9
+
+14110 ={ winter_severity_bias = 0.7 } #BELLUNO
+14111 ={ winter_severity_bias = 0.9 } #PIEVE DI CADORE
+14112 ={ winter_severity_bias = 0.9 } #BORMIO
+15840 ={ winter_severity_bias = 0.45 } #BROEKBURG # Yusseter: 15169
+15841 ={ winter_severity_bias = 0.4 } #POISSY # Yusseter: 15170
+15842 ={ winter_severity_bias = 0.4 } #CHEVREUSE # Yusseter: 15171
+15843 ={ winter_severity_bias = 0.5 } #Y FENNI # Yusseter: 15172
+15844 ={ winter_severity_bias = 0.45 } #BURSTWICK # Yusseter: 15173
+15845 ={ winter_severity_bias = 0.55 } #INVERURIE # Yusseter: 15174
+15846 ={ winter_severity_bias = 0.55 } #HADERSLEV # Yusseter: 15175
+15847 ={ winter_severity_bias = 0.55 } #TRNING # Yusseter: 15176
+15848 ={ winter_severity_bias = 0.55 } #GRAM # Yusseter: 15177
+15849 ={ winter_severity_bias = 0.55 } #BALLUM # Yusseter: 15178
+15850 ={ winter_severity_bias = 0.55 } #LGUMKLOSTER # Yusseter: 15179
+15851 ={ winter_severity_bias = 0.55 } #SNDERBORG # Yusseter: 15180
+15852 ={ winter_severity_bias = 0.55 } #FLENSBORG # Yusseter: 15181
+15853 ={ winter_severity_bias = 0.55 } #SVANS # Yusseter: 15182
+15854 ={ winter_severity_bias = 0.55 } #RENDSBORG # Yusseter: 15183
+15855 ={ winter_severity_bias = 0.55 } #EJDERSTED # Yusseter: 15184
+15856 ={ winter_severity_bias = 0.55 } #STRAND # Yusseter: 15185
+15857 ={ winter_severity_bias = 0.55 } #FR # Yusseter: 15186
+15858 ={ winter_severity_bias = 0.55 } #SILD # Yusseter: 15187
+15859 ={ winter_severity_bias = 0.55 } #GALTEN # Yusseter: 15188
+15860 ={ winter_severity_bias = 0.55 } #EBELTOFT # Yusseter: 15189
+15861 ={ winter_severity_bias = 0.55 } #SKANDERBORG # Yusseter: 15190
+15862 ={ winter_severity_bias = 0.55 } #HORSENS # Yusseter: 15191
+15863 ={ winter_severity_bias = 0.55 } #LEMVIG # Yusseter: 15192
+15864 ={ winter_severity_bias = 0.55 } #VEJLE # Yusseter: 15193
+15865 ={ winter_severity_bias = 0.55 } #ANDST # Yusseter: 15194
+15866 ={ winter_severity_bias = 0.6 } #HJRRING # Yusseter: 15195
+15867 ={ winter_severity_bias = 0.6 } #BRGLUM # Yusseter: 15196
+15868 ={ winter_severity_bias = 0.6 } #SKAGEN # Yusseter: 15197
+15869 ={ winter_severity_bias = 0.6 } #SBY # Yusseter: 15198
+15870 ={ winter_severity_bias = 0.6 } #HUNDSLUND # Yusseter: 15199
+15871 ={ winter_severity_bias = 0.6 } #AGGERSBORG # Yusseter: 15200
+15872 ={ winter_severity_bias = 0.6 } #SJRRING # Yusseter: 15201
+15873 ={ winter_severity_bias = 0.6 } #VESTERVIG # Yusseter: 15202
+15874 ={ winter_severity_bias = 0.6 } #NYKBING # Yusseter: 15203
+15875 ={ winter_severity_bias = 0.6 } #SKIVE # Yusseter: 15204
+15876 ={ winter_severity_bias = 0.6 } #HALD # Yusseter: 15205
+15877 ={ winter_severity_bias = 0.6 } #HOBRO # Yusseter: 15206
+15878 ={ winter_severity_bias = 0.6 } #VITSKL # Yusseter: 15207
+15879 ={ winter_severity_bias = 0.6 } #ARS # Yusseter: 15208
+15880 ={ winter_severity_bias = 0.6 } #HINDSTED # Yusseter: 15209
+15881 ={ winter_severity_bias = 0.6 } #HOLBK # Yusseter: 15210
+15882 ={ winter_severity_bias = 0.6 } #DRAGSHOLM # Yusseter: 15211
+15883 ={ winter_severity_bias = 0.6 } #KGE # Yusseter: 15212
+15884 ={ winter_severity_bias = 0.6 } #SBORG # Yusseter: 15213
+15885 ={ winter_severity_bias = 0.6 } #KALUNDBORG # Yusseter: 15214
+15886 ={ winter_severity_bias = 0.6 } #SKLSKR # Yusseter: 15215
+15887 ={ winter_severity_bias = 0.6 } #RINGSTED # Yusseter: 15216
+15888 ={ winter_severity_bias = 0.6 } #SOR # Yusseter: 15217
+15889 ={ winter_severity_bias = 0.6 } #VORDINGBORG # Yusseter: 15218
+15890 ={ winter_severity_bias = 0.6 } #STEVNS # Yusseter: 15219
+15891 ={ winter_severity_bias = 0.6 } #STEGE # Yusseter: 15220
+15892 ={ winter_severity_bias = 0.6 } #NYBORG # Yusseter: 15221
+15893 ={ winter_severity_bias = 0.6 } #BOGENSE # Yusseter: 15222
+15894 ={ winter_severity_bias = 0.6 } #ASSENS # Yusseter: 15223
+15895 ={ winter_severity_bias = 0.6 } #FAABORG # Yusseter: 15224
+15896 ={ winter_severity_bias = 0.6 } #LANGELAND # Yusseter: 15225
+15897 ={ winter_severity_bias = 0.5 } #SAKSKBING # Yusseter: 15226
+15898 ={ winter_severity_bias = 0.5 } #ALHOLM # Yusseter: 15227
+15899 ={ winter_severity_bias = 0.6 } #DALBY # Yusseter: 15228
+15900 ={ winter_severity_bias = 0.6 } #BOSJO # Yusseter: 15229
+15901 ={ winter_severity_bias = 0.6 } #BJARE # Yusseter: 15230
+15902 ={ winter_severity_bias = 0.6 } #LUNTERTUN # Yusseter: 15231
+15903 ={ winter_severity_bias = 0.6 } #HERREVAD # Yusseter: 15232
+15904 ={ winter_severity_bias = 0.6 } #SKANOR # Yusseter: 15233
+15905 ={ winter_severity_bias = 0.6 } #MALMO # Yusseter: 15234
+15906 ={ winter_severity_bias = 0.6 } #YSTAD # Yusseter: 15235
+15907 ={ winter_severity_bias = 0.6 } #OVED # Yusseter: 15236
+15908 ={ winter_severity_bias = 0.6 } #SKEINGEBORG # Yusseter: 15237
+15909 ={ winter_severity_bias = 0.6 } #VA # Yusseter: 15238
+15910 ={ winter_severity_bias = 0.6 } #AHUS # Yusseter: 15239
+15911 ={ winter_severity_bias = 0.6 } #FALKENBERG # Yusseter: 15240
+15912 ={ winter_severity_bias = 0.6 } #VARBERG # Yusseter: 15241
+15913 ={ winter_severity_bias = 0.6 } #SJONEVAD # Yusseter: 15242
+15914 ={ winter_severity_bias = 0.6 } #HAMMERSHUS # Yusseter: 15243
+15915 ={ winter_severity_bias = 0.6 } #FJENNESLEV # Yusseter: 15244
+15916 ={ winter_severity_bias = 0.6 } #DALUM # Yusseter: 15245
+15917 ={ winter_severity_bias = 0.6 } #AS # Yusseter: 15246
+15918 ={ winter_severity_bias = 0.6 } #AROS # Yusseter: 15247
+15919 ={ winter_severity_bias = 0.6 } #BALINGE # Yusseter: 15248
+15920 ={ winter_severity_bias = 0.6 } #VENDEL # Yusseter: 15249
+15921 ={ winter_severity_bias = 0.6 } #TIERP # Yusseter: 15250
+15922 ={ winter_severity_bias = 0.6 } #ALUNDA # Yusseter: 15251
+15923 ={ winter_severity_bias = 0.6 } #VALLENTUNA # Yusseter: 15252
+15924 ={ winter_severity_bias = 0.6 } #RIMBO # Yusseter: 15253
+15925 ={ winter_severity_bias = 0.6 } #ALSNO # Yusseter: 15254
+15926 ={ winter_severity_bias = 0.6 } #VADDO # Yusseter: 15255
+15927 ={ winter_severity_bias = 0.6 } #BRO # Yusseter: 15256
+15928 ={ winter_severity_bias = 0.6 } #FJARDHUNDRA # Yusseter: 15257
+15929 ={ winter_severity_bias = 0.6 } #STOCKHOLM # Yusseter: 15258
+15930 ={ winter_severity_bias = 0.6 } #BOTKYRKA # Yusseter: 15259
+15931 ={ winter_severity_bias = 0.6 } #SELAON # Yusseter: 15260
+15932 ={ winter_severity_bias = 0.6 } #TROSA # Yusseter: 15261
+15933 ={ winter_severity_bias = 0.6 } #KUNGSOR # Yusseter: 15262
+15934 ={ winter_severity_bias = 0.6 } #HUSBY # Yusseter: 15263
+15935 ={ winter_severity_bias = 0.6 } #DAGA # Yusseter: 15264
+15936 ={ winter_severity_bias = 0.7 } #TILLBERGA # Yusseter: 15265
+15937 ={ winter_severity_bias = 0.7 } #SKULTUNA # Yusseter: 15266
+15938 ={ winter_severity_bias = 0.7 } #KOLBACK # Yusseter: 15267
+15939 ={ winter_severity_bias = 0.7 } #ARBOGA # Yusseter: 15268
+15940 ={ winter_severity_bias = 0.7 } #SALA # Yusseter: 15269
+15941 ={ winter_severity_bias = 0.7 } #NORBERG # Yusseter: 15270
+15942 ={ winter_severity_bias = 0.6 } #GLANSHAMMAR # Yusseter: 15271
+15943 ={ winter_severity_bias = 0.6 } #ASKER # Yusseter: 15272
+15944 ={ winter_severity_bias = 0.6 } #KUMLA # Yusseter: 15273
+15945 ={ winter_severity_bias = 0.6 } #ASKERSUND # Yusseter: 15274
+15946 ={ winter_severity_bias = 0.7 } #RATTVIK # Yusseter: 15275
+15947 ={ winter_severity_bias = 0.7 } #ALVDALEN # Yusseter: 15276
+15948 ={ winter_severity_bias = 0.7 } #NAS # Yusseter: 15277
+15949 ={ winter_severity_bias = 0.7 } #TUNA # Yusseter: 15278
+15950 ={ winter_severity_bias = 0.7 } #SVARDSJO # Yusseter: 15279
+15951 ={ winter_severity_bias = 0.7 } #HUSBY # Yusseter: 15280
+15952 ={ winter_severity_bias = 0.7 } #SATER # Yusseter: 15281
+15953 ={ winter_severity_bias = 0.7 } #FOLKARNA # Yusseter: 15282
+15954 ={ winter_severity_bias = 0.7 } #TORSAKER # Yusseter: 15283
+15955 ={ winter_severity_bias = 0.7 } #OVANSJO # Yusseter: 15284
+15956 ={ winter_severity_bias = 0.7 } #KIL # Yusseter: 15285
+15957 ={ winter_severity_bias = 0.7 } #NAS # Yusseter: 15286
+15958 ={ winter_severity_bias = 0.7 } #FRYKSANDE # Yusseter: 15287
+15959 ={ winter_severity_bias = 0.7 } #EKSHARAD # Yusseter: 15288
+15960 ={ winter_severity_bias = 0.7 } #DALBY # Yusseter: 15289
+15961 ={ winter_severity_bias = 0.7 } #OLME # Yusseter: 15290
+15962 ={ winter_severity_bias = 0.7 } #VISNUM # Yusseter: 15291
+15963 ={ winter_severity_bias = 0.7 } #NYED # Yusseter: 15292
+15964 ={ winter_severity_bias = 0.6 } #NORDAL # Yusseter: 15293
+15965 ={ winter_severity_bias = 0.6 } #TOSSBO # Yusseter: 15294
+15966 ={ winter_severity_bias = 0.6 } #VALBO # Yusseter: 15295
+15967 ={ winter_severity_bias = 0.6 } #AXEVALLA # Yusseter: 15296
+15968 ={ winter_severity_bias = 0.6 } #HUSABY # Yusseter: 15297
+15969 ={ winter_severity_bias = 0.6 } #VISTE # Yusseter: 15298
+15970 ={ winter_severity_bias = 0.6 } #HOVA # Yusseter: 15299
+15971 ={ winter_severity_bias = 0.6 } #TIBRO # Yusseter: 15300
+15972 ={ winter_severity_bias = 0.6 } #LENA # Yusseter: 15301
+15973 ={ winter_severity_bias = 0.6 } #GUDHEM # Yusseter: 15302
+15974 ={ winter_severity_bias = 0.6 } #SKOVDE # Yusseter: 15303
+15975 ={ winter_severity_bias = 0.6 } #VANE # Yusseter: 15304
+15976 ={ winter_severity_bias = 0.6 } #ALINGSAS # Yusseter: 15305
+15977 ={ winter_severity_bias = 0.6 } #MARK # Yusseter: 15306
+15978 ={ winter_severity_bias = 0.6 } #KIND # Yusseter: 15307
+15979 ={ winter_severity_bias = 0.6 } #VRETA # Yusseter: 15308
+15980 ={ winter_severity_bias = 0.6 } #BJALBO # Yusseter: 15309
+15981 ={ winter_severity_bias = 0.6 } #ALVASTRA # Yusseter: 15310
+15982 ={ winter_severity_bias = 0.6 } #ASKA # Yusseter: 15311
+15983 ={ winter_severity_bias = 0.6 } #STEGEBORG # Yusseter: 15312
+15984 ={ winter_severity_bias = 0.6 } #KINDA # Yusseter: 15313
+15985 ={ winter_severity_bias = 0.6 } #YDRE # Yusseter: 15314
+15986 ={ winter_severity_bias = 0.6 } #KONGA # Yusseter: 15315
+15987 ={ winter_severity_bias = 0.7 } #VETLANDA # Yusseter: 15316
+15988 ={ winter_severity_bias = 0.7 } #NYDALA # Yusseter: 15317
+15989 ={ winter_severity_bias = 0.6 } #VASTBO # Yusseter: 15318
+15990 ={ winter_severity_bias = 0.6 } #BOLMSO # Yusseter: 15319
+15991 ={ winter_severity_bias = 0.7 } #MO # Yusseter: 15320
+15992 ={ winter_severity_bias = 0.7 } #RADA # Yusseter: 15321
+15993 ={ winter_severity_bias = 0.7 } #GLAVA # Yusseter: 15322
+15994 ={ winter_severity_bias = 0.7 } #SILBODAL # Yusseter: 15323
+15995 ={ winter_severity_bias = 0.6 } #ARTEMARK # Yusseter: 15324
+15996 ={ winter_severity_bias = 0.6 } #ED # Yusseter: 15325
+15997 ={ winter_severity_bias = 0.6 } #STENBROHULT # Yusseter: 15326
+15998 ={ winter_severity_bias = 0.6 } #MARKARYD # Yusseter: 15327
+15999 ={ winter_severity_bias = 0.7 } #BARNARP # Yusseter: 15328
+16000 ={ winter_severity_bias = 0.6 } #MADESJO # Yusseter: 15329
+16001 ={ winter_severity_bias = 0.6 } #LANGASJO # Yusseter: 15330
+16002 ={ winter_severity_bias = 0.6 } #MONSTERAS # Yusseter: 15331
+16003 ={ winter_severity_bias = 0.6 } #DODERHULT # Yusseter: 15332
+16004 ={ winter_severity_bias = 0.6 } #VIRSERUM # Yusseter: 15333
+16005 ={ winter_severity_bias = 0.6 } #TUNA # Yusseter: 15334
+16006 ={ winter_severity_bias = 0.6 } #LOFTA # Yusseter: 15335
+16007 ={ winter_severity_bias = 0.6 } #AKERBO # Yusseter: 15336
+16008 ={ winter_severity_bias = 0.6 } #ALGUTSRUM # Yusseter: 15337
+16009 ={ winter_severity_bias = 0.6 } #TINGSTADE # Yusseter: 15338
+16010 ={ winter_severity_bias = 0.6 } #BRO # Yusseter: 15339
+16011 ={ winter_severity_bias = 0.6 } #ROMA # Yusseter: 15340
+16012 ={ winter_severity_bias = 0.6 } #HOBURG # Yusseter: 15341
+16013 ={ winter_severity_bias = 0.7 } #SODERALA # Yusseter: 15342
+16014 ={ winter_severity_bias = 0.7 } #JARVSO # Yusseter: 15343
+16015 ={ winter_severity_bias = 0.7 } #HALSINGTUNA # Yusseter: 15344
+16016 ={ winter_severity_bias = 0.7 } #LJUSDAL # Yusseter: 15345
+16017 ={ winter_severity_bias = 0.7 } #JATTENDAL # Yusseter: 15346
+16018 ={ winter_severity_bias = 0.7 } #BERGSJO # Yusseter: 15347
+16019 ={ winter_severity_bias = 0.7 } #NJURUNDA # Yusseter: 15348
+16020 ={ winter_severity_bias = 0.7 } #STODE # Yusseter: 15349
+16021 ={ winter_severity_bias = 0.7 } #NORDINGRA # Yusseter: 15350
+16022 ={ winter_severity_bias = 0.7 } #ANUNDSJO # Yusseter: 15351
+16023 ={ winter_severity_bias = 0.7 } #NORDMALING # Yusseter: 15352
+16024 ={ winter_severity_bias = 0.7 } #BYGDEA # Yusseter: 15353
+16025 ={ winter_severity_bias = 0.9 } #SKELLEFTEA # Yusseter: 15354
+16026 ={ winter_severity_bias = 0.6 } #SKO # Yusseter: 15355
+16027 ={ winter_severity_bias = 0.6 } #AKR # Yusseter: 15356
+16028 ={ winter_severity_bias = 0.6 } #ASKAR # Yusseter: 15357
+16029 ={ winter_severity_bias = 0.6 } #EIKJAR # Yusseter: 15358
+16030 ={ winter_severity_bias = 0.6 } #HVALIR # Yusseter: 15359
+16031 ={ winter_severity_bias = 0.6 } #HEGGIN # Yusseter: 15360
+16032 ={ winter_severity_bias = 0.6 } #SKAUN # Yusseter: 15361
+16033 ={ winter_severity_bias = 0.6 } #MARKIR # Yusseter: 15362
+16034 ={ winter_severity_bias = 0.6 } #MARSTRAND # Yusseter: 15363
+16035 ={ winter_severity_bias = 0.6 } #ORKN # Yusseter: 15364
+16036 ={ winter_severity_bias = 0.6 } #SVARTEBORG # Yusseter: 15365
+16037 ={ winter_severity_bias = 0.6 } #BORRO # Yusseter: 15366
+16038 ={ winter_severity_bias = 0.6 } #HRAFNNES # Yusseter: 15367
+16039 ={ winter_severity_bias = 0.6 } #SANDSVAER # Yusseter: 15368
+16040 ={ winter_severity_bias = 0.6 } #HEDRUM # Yusseter: 15369
+16041 ={ winter_severity_bias = 0.6 } #SKIDA # Yusseter: 15370
+16042 ={ winter_severity_bias = 0.6 } #EIDANGR # Yusseter: 15371
+16043 ={ winter_severity_bias = 0.6 } #DRANGEDAL # Yusseter: 15372
+16044 ={ winter_severity_bias = 0.8 } #BOER # Yusseter: 15373
+16045 ={ winter_severity_bias = 0.8 } #HOLLA # Yusseter: 15374
+16046 ={ winter_severity_bias = 0.8 } #TINN # Yusseter: 15375
+16047 ={ winter_severity_bias = 0.8 } #HVITISEID # Yusseter: 15376
+16048 ={ winter_severity_bias = 0.8 } #SELJUJORD # Yusseter: 15377
+16049 ={ winter_severity_bias = 0.8 } #VINJAR # Yusseter: 15378
+16050 ={ winter_severity_bias = 0.8 } #FYRISDALR # Yusseter: 15379
+16051 ={ winter_severity_bias = 0.8 } #UVDAL # Yusseter: 15380
+16052 ={ winter_severity_bias = 0.7 } #SETESDALSHEIENE # Yusseter: 15381
+16053 ={ winter_severity_bias = 0.6 } #HOLAND # Yusseter: 15382
+16054 ={ winter_severity_bias = 0.6 } #EIDSVELLIR # Yusseter: 15383
+16055 ={ winter_severity_bias = 0.6 } #ULLINSHOF # Yusseter: 15384
+16056 ={ winter_severity_bias = 0.8 } #HURDARDALR # Yusseter: 15385
+16057 ={ winter_severity_bias = 0.6 } #ODALR # Yusseter: 15386
+16058 ={ winter_severity_bias = 0.8 } #RINGISAKR # Yusseter: 15387
+16059 ={ winter_severity_bias = 0.7 } #SOLEYJAR # Yusseter: 15388
+16060 ={ winter_severity_bias = 0.6 } #VINGR # Yusseter: 15389
+16061 ={ winter_severity_bias = 0.8 } #GRAN # Yusseter: 15390
+16062 ={ winter_severity_bias = 0.8 } #JAFNAKR # Yusseter: 15391
+16063 ={ winter_severity_bias = 0.8 } #THOTN # Yusseter: 15392
+16064 ={ winter_severity_bias = 0.8 } #LAND # Yusseter: 15393
+16065 ={ winter_severity_bias = 0.8 } #ADALR # Yusseter: 15394
+16066 ={ winter_severity_bias = 0.8 } #MODHEIMAR # Yusseter: 15395
+16067 ={ winter_severity_bias = 0.8 } #SIGDALR # Yusseter: 15396
+16068 ={ winter_severity_bias = 0.8 } #BAGN # Yusseter: 15397
+16069 ={ winter_severity_bias = 0.8 } #SLIDR # Yusseter: 15398
+16070 ={ winter_severity_bias = 0.8 } #VANGR # Yusseter: 15399
+16071 ={ winter_severity_bias = 0.8 } #NES # Yusseter: 15400
+16072 ={ winter_severity_bias = 0.8 } #GOL # Yusseter: 15401
+16073 ={ winter_severity_bias = 0.8 } #AL # Yusseter: 15402
+16074 ={ winter_severity_bias = 0.7 } #JOTUNHEIMEN # Yusseter: 15403
+16075 ={ winter_severity_bias = 1 } #FABERG # Yusseter: 15404
+16076 ={ winter_severity_bias = 1 } #GAUSDALR # Yusseter: 15405
+16077 ={ winter_severity_bias = 1 } #FRON # Yusseter: 15406
+16078 ={ winter_severity_bias = 1 } #FOLLDALR # Yusseter: 15407
+16079 ={ winter_severity_bias = 1 } #VAGAR # Yusseter: 15408
+16080 ={ winter_severity_bias = 1 } #LOAR # Yusseter: 15409
+16081 ={ winter_severity_bias = 1 } #AMOT # Yusseter: 15410
+16082 ={ winter_severity_bias = 1 } #TRYSIL # Yusseter: 15411
+16083 ={ winter_severity_bias = 1 } #ELFARDALR # Yusseter: 15412
+16084 ={ winter_severity_bias = 1 } #RENDALR # Yusseter: 15413
+16085 ={ winter_severity_bias = 1 } #STORA-ELFARDALR # Yusseter: 15414
+16086 ={ winter_severity_bias = 0.6 } #HOLT # Yusseter: 15415
+16087 ={ winter_severity_bias = 0.6 } #SUNDALEID # Yusseter: 15416
+16088 ={ winter_severity_bias = 0.6 } #LANDVIK # Yusseter: 15417
+16089 ={ winter_severity_bias = 0.6 } #SANDR # Yusseter: 15418
+16090 ={ winter_severity_bias = 0.75 } #VALLAR # Yusseter: 15419
+16091 ={ winter_severity_bias = 0.75 } #BYKLAR # Yusseter: 15420
+16092 ={ winter_severity_bias = 0.6 } #HORNNES # Yusseter: 15421
+16093 ={ winter_severity_bias = 0.6 } #VEIKOLFSDALR # Yusseter: 15422
+16094 ={ winter_severity_bias = 0.6 } #ALMLID # Yusseter: 15423
+16095 ={ winter_severity_bias = 0.6 } #ASARALL # Yusseter: 15424
+16096 ={ winter_severity_bias = 0.6 } #HYLJAR # Yusseter: 15425
+16097 ={ winter_severity_bias = 0.6 } #SELEYJAR # Yusseter: 15426
+16098 ={ winter_severity_bias = 0.6 } #KALLADALAND # Yusseter: 15427
+16099 ={ winter_severity_bias = 0.6 } #FORS # Yusseter: 15428
+16100 ={ winter_severity_bias = 0.6 } #BERG # Yusseter: 15429
+16101 ={ winter_severity_bias = 0.6 } #VATN # Yusseter: 15430
+16102 ={ winter_severity_bias = 0.5 } #EIKUNDASUND # Yusseter: 15431
+16103 ={ winter_severity_bias = 0.7 } #SETESDAL AUSTHEI # Yusseter: 15432
+15433 ={ winter_severity_bias = 0.5 } #STAFANGR
+15434 ={ winter_severity_bias = 0.5 } #SOLI
+15435 ={ winter_severity_bias = 0.5 } #GANDR
+15436 ={ winter_severity_bias = 0.5 } #SOKNARDALR
+15437 ={ winter_severity_bias = 0.5 } #HESBY
+15438 ={ winter_severity_bias = 0.5 } #UTSTEINN
+15439 ={ winter_severity_bias = 0.5 } #STROND
+15440 ={ winter_severity_bias = 0.8 } #HJELMELAND
+15441 ={ winter_severity_bias = 0.5 } #VIKEDAL
+15442 ={ winter_severity_bias = 0.5 } #STANGALAND
+15443 ={ winter_severity_bias = 0.5 } #SKARE
+15444 ={ winter_severity_bias = 0.7 } #MUNKALIF
+15445 ={ winter_severity_bias = 0.7 } #LYSA
+15446 ={ winter_severity_bias = 0.7 } #SUND
+15447 ={ winter_severity_bias = 0.7 } #SAEHEIMR
+15448 ={ winter_severity_bias = 0.7 } #HERDLA
+15449 ={ winter_severity_bias = 0.7 } #VAKSDAL
+15450 ={ winter_severity_bias = 0.85 } #FITJAR
+15451 ={ winter_severity_bias = 0.85 } #MOSTR
+15452 ={ winter_severity_bias = 0.85 } #NJARDARLOG
+15453 ={ winter_severity_bias = 0.85 } #ETNE
+15454 ={ winter_severity_bias = 0.85 } #KVAM
+15455 ={ winter_severity_bias = 0.85 } #ODDA
+15456 ={ winter_severity_bias = 0.85 } #EIDFJORD
+15457 ={ winter_severity_bias = 0.85 } #EVANGER
+15458 ={ winter_severity_bias = 0.85 } #LUSTR
+15459 ={ winter_severity_bias = 0.85 } #ARDALR
+15460 ={ winter_severity_bias = 0.85 } #LAERDALR
+15461 ={ winter_severity_bias = 0.85 } #AURLAND
+15462 ={ winter_severity_bias = 0.85 } #KLAEVOLL
+15463 ={ winter_severity_bias = 0.85 } #LAVIK
+15464 ={ winter_severity_bias = 0.85 } #SOLUND
+15465 ={ winter_severity_bias = 0.85 } #STODREIMR
+15466 ={ winter_severity_bias = 0.85 } #SELJA
+15467 ={ winter_severity_bias = 0.85 } #GLOPPEN
+15468 ={ winter_severity_bias = 0.85 } #STRYN
+15469 ={ winter_severity_bias = 0.85 } #KINN
+15470 ={ winter_severity_bias = 0.85 } #GAULAR
+15471 ={ winter_severity_bias = 0.85 } #VATNE
+15472 ={ winter_severity_bias = 0.85 } #SYKKYLVEN
+15473 ={ winter_severity_bias = 0.85 } #NORDDAL
+15474 ={ winter_severity_bias = 0.85 } #VOLDA
+15475 ={ winter_severity_bias = 0.85 } #ULFSTEINN
+15476 ={ winter_severity_bias = 0.85 } #VANYLVEN
+15477 ={ winter_severity_bias = 0.85 } #FRAENA
+15478 ={ winter_severity_bias = 0.85 } #VESTNES
+15479 ={ winter_severity_bias = 0.85 } #GRYTTEN
+15480 ={ winter_severity_bias = 0.85 } #EIRIKSFJORDR
+15481 ={ winter_severity_bias = 0.85 } #STANGARVIK
+15482 ={ winter_severity_bias = 1 } #SURNADALR
+15483 ={ winter_severity_bias = 1 } #SUNNDALR
+15484 ={ winter_severity_bias = 0.85 } #FREI
+15485 ={ winter_severity_bias = 0.85 } #DEY
+15486 ={ winter_severity_bias = 0.85 } #AURE
+15487 ={ winter_severity_bias = 0.85 } #HALSA
+15488 ={ winter_severity_bias = 0.8 } #YRJAR
+15489 ={ winter_severity_bias = 0.8 } #HEFNI
+15490 ={ winter_severity_bias = 0.8 } #RISSA
+15491 ={ winter_severity_bias = 0.8 } #AFJORDR
+15492 ={ winter_severity_bias = 0.8 } #HLADIR
+15493 ={ winter_severity_bias = 0.9 } #LAGATUN
+15494 ={ winter_severity_bias = 0.8 } #LEXUVIK
+15495 ={ winter_severity_bias = 1 } #STOREN
+15496 ={ winter_severity_bias = 1 } #BUDAL
+15497 ={ winter_severity_bias = 1 } #SINGSAS
+15498 ={ winter_severity_bias = 1 } #HOLTALEN
+15499 ={ winter_severity_bias = 0.8 } #GRJOTAR
+15500 ={ winter_severity_bias = 0.8 } #AGDANES
+15501 ={ winter_severity_bias = 0.8 } #BIRGSA
+15502 ={ winter_severity_bias = 0.8 } #MEDALDALR
+15503 ={ winter_severity_bias = 1 } #RENNABU
+15504 ={ winter_severity_bias = 1 } #HEGRA
+15505 ={ winter_severity_bias = 1 } #SELABU
+15506 ={ winter_severity_bias = 1 } #TYDAL
+15507 ={ winter_severity_bias = 0.7 } #TROLLHEIMEN
+15508 ={ winter_severity_bias = 0.9 } #OLVISHAUGR
+15509 ={ winter_severity_bias = 0.9 } #FROLAR
+15510 ={ winter_severity_bias = 0.9 } #EKNI
+15511 ={ winter_severity_bias = 0.8 } #MASARVIK
+15512 ={ winter_severity_bias = 0.9 } #STIKLARSTADIR
+15513 ={ winter_severity_bias = 0.9 } #VERA
+15514 ={ winter_severity_bias = 0.8 } #STEINKER
+15515 ={ winter_severity_bias = 0.8 } #MAERIN
+15516 ={ winter_severity_bias = 0.9 } #OGNARDALR
+15517 ={ winter_severity_bias = 0.85 } #STOD
+15518 ={ winter_severity_bias = 1 } #SNASIR
+15519 ={ winter_severity_bias = 0.8 } #BEITSTADR
+15520 ={ winter_severity_bias = 0.8 } #VERRAN
+15521 ={ winter_severity_bias = 0.85 } #ELDUEID
+15522 ={ winter_severity_bias = 0.85 } #FOSNES
+15523 ={ winter_severity_bias = 0.9 } #NARDEY
+15524 ={ winter_severity_bias = 0.9 } #BIRNUDALR
+15525 ={ winter_severity_bias = 0.9 } #VEGA
+15526 ={ winter_severity_bias = 0.9 } #THJOTTA
+15527 ={ winter_severity_bias = 0.9 } #VEFSN
+15528 ={ winter_severity_bias = 0.9 } #DONNES
+15529 ={ winter_severity_bias = 1 } #MJOL
+15530 ={ winter_severity_bias = 1 } #GILDISKALI
+15531 ={ winter_severity_bias = 1 } #SALPTI
+15532 ={ winter_severity_bias = 0.9 } #STEIG
+15533 ={ winter_severity_bias = 0.9 } #HAMAREY
+15534 ={ winter_severity_bias = 0.9 } #LODINGEN
+15535 ={ winter_severity_bias = 0.9 } #BORG
+15536 ={ winter_severity_bias = 0.9 } #FLAKSTADR
+15537 ={ winter_severity_bias = 0.9 } #HADSEL
+15538 ={ winter_severity_bias = 0.9 } #BO
+15539 ={ winter_severity_bias = 0.9 } #ANDARNES
+15540 ={ winter_severity_bias = 0.9 } #THRANDARNES
+15541 ={ winter_severity_bias = 0.9 } #SENJA
+15542 ={ winter_severity_bias = 0.9 } #SALANGR
+15543 ={ winter_severity_bias = 0.8 } #RODON
+15544 ={ winter_severity_bias = 0.8 } #SUNNE
+15545 ={ winter_severity_bias = 0.7 } #LIT
+15546 ={ winter_severity_bias = 0.7 } #HACKAS
+15547 ={ winter_severity_bias = 0.7 } #BRUNFLO
+15548 ={ winter_severity_bias = 0.7 } #LILLHARDAL
+15549 ={ winter_severity_bias = 0.9 } #MOSFELL
+15550 ={ winter_severity_bias = 0.9 } #ROSMHVALANES
+15551 ={ winter_severity_bias = 0.8 } #HAUKADALR
+15552 ={ winter_severity_bias = 0.8 } #HJALLI
+15553 ={ winter_severity_bias = 0.8 } #ODDI
+15554 ={ winter_severity_bias = 0.9 } #HLIDARENDI
+15555 ={ winter_severity_bias = 0.8 } #BERGTHORSHVALL
+15556 ={ winter_severity_bias = 0.9 } #BORG
+15557 ={ winter_severity_bias = 0.9 } #REYKHOLT
+15558 ={ winter_severity_bias = 0.9 } #STAFHOLT
+15559 ={ winter_severity_bias = 0.9 } #HVAMMR
+15560 ={ winter_severity_bias = 0.9 } #HELGAFELL
+15561 ={ winter_severity_bias = 0.9 } #RAUDAMELR
+15562 ={ winter_severity_bias = 0.9 } #REYKHOLAR
+15563 ={ winter_severity_bias = 0.9 } #HRAFNSEYRI
+15564 ={ winter_severity_bias = 0.9 } #THINGEYRAR
+15565 ={ winter_severity_bias = 0.9 } #MIDFJORDR
+15566 ={ winter_severity_bias = 0.9 } #AS
+15567 ={ winter_severity_bias = 0.9 } #HOLAR
+15568 ={ winter_severity_bias = 0.9 } #FLUGUMYRI
+15569 ={ winter_severity_bias = 0.9 } #MODRUVELLIR
+15570 ={ winter_severity_bias = 0.9 } #GRUND
+15571 ={ winter_severity_bias = 0.9 } #MUNKATHVERA
+15572 ={ winter_severity_bias = 0.9 } #LJOSAVATN
+15573 ={ winter_severity_bias = 0.9 } #OXARFJORDR
+15574 ={ winter_severity_bias = 0.9 } #KRAKALAEKR
+15575 ={ winter_severity_bias = 0.9 } #ADALBOL
+15576 ={ winter_severity_bias = 0.9 } #VALTHJOFSSTADR
+15577 ={ winter_severity_bias = 0.9 } #THVOTTA
+15578 ={ winter_severity_bias = 0.9 } #THYKKVIBAER
+15579 ={ winter_severity_bias = 0.65 } #LAITILA
+15580 ={ winter_severity_bias = 0.65 } #MYNAMAKI
+15581 ={ winter_severity_bias = 0.65 } #NOUSIAINEN
+15582 ={ winter_severity_bias = 0.65 } #LIETO
+15583 ={ winter_severity_bias = 0.65 } #KUUSISTO
+15584 ={ winter_severity_bias = 0.65 } #PAIMIO
+15585 ={ winter_severity_bias = 0.65 } #KEMIO
+15586 ={ winter_severity_bias = 0.65 } #PERNIO
+15587 ={ winter_severity_bias = 0.7 } #HUITTINEN
+15588 ={ winter_severity_bias = 0.7 } #LOIMAA
+15589 ={ winter_severity_bias = 0.7 } #KOYLIO
+15590 ={ winter_severity_bias = 0.7 } #AHLAINEN
+15591 ={ winter_severity_bias = 0.7 } #RAUMA
+15592 ={ winter_severity_bias = 0.7 } #LEMPAALA
+15593 ={ winter_severity_bias = 0.7 } #KANGASALA
+15594 ={ winter_severity_bias = 0.7 } #SASTAMALA
+15595 ={ winter_severity_bias = 0.7 } #KYRO
+15596 ={ winter_severity_bias = 0.7 } #HATTULA
+15597 ={ winter_severity_bias = 0.7 } #SAAKSMAKI
+15598 ={ winter_severity_bias = 0.7 } #JANAKKALA
+15599 ={ winter_severity_bias = 0.7 } #TAMMELA
+15600 ={ winter_severity_bias = 0.7 } #LAMMI
+15601 ={ winter_severity_bias = 0.7 } #HAUHO
+15602 ={ winter_severity_bias = 0.7 } #ASIKKALA
+15603 ={ winter_severity_bias = 0.7 } #PADASJOKI
+15604 ={ winter_severity_bias = 0.65 } #TENHOLA
+15605 ={ winter_severity_bias = 0.65 } #INKOO
+15606 ={ winter_severity_bias = 0.65 } #LOHJA
+15607 ={ winter_severity_bias = 0.65 } #KIRKKONUMMI
+15608 ={ winter_severity_bias = 0.65 } #HELSINGE
+15609 ={ winter_severity_bias = 0.65 } #SIPOO
+15610 ={ winter_severity_bias = 0.65 } #PERNAJA
+15611 ={ winter_severity_bias = 0.65 } #VIROLAHTI
+15612 ={ winter_severity_bias = 0.65 } #VALKEALA
+15613 ={ winter_severity_bias = 0.7 } #TAIPALSAARI
+15614 ={ winter_severity_bias = 0.7 } #LUUMAKI
+15615 ={ winter_severity_bias = 0.7 } #SAKKIJARVI
+15616 ={ winter_severity_bias = 0.7 } #JAASKI
+15617 ={ winter_severity_bias = 0.7 } #RUOKOLAHTI
+15618 ={ winter_severity_bias = 0.7 } #ANTREA
+15619 ={ winter_severity_bias = 0.7 } #AYRAPAA
+15620 ={ winter_severity_bias = 0.7 } #MUOLAA
+15621 ={ winter_severity_bias = 0.7 } #KIVENNAPA
+15622 ={ winter_severity_bias = 0.7 } #KANGASNIEMI
+15623 ={ winter_severity_bias = 0.7 } #JUVA
+15624 ={ winter_severity_bias = 0.7 } #RAISALA
+15625 ={ winter_severity_bias = 0.7 } #SAKKOLA
+15626 ={ winter_severity_bias = 0.7 } #KURKIJOKI
+15627 ={ winter_severity_bias = 0.7 } #HIITOLA
+15628 ={ winter_severity_bias = 0.7 } #JAAKKIMA
+15629 ={ winter_severity_bias = 0.7 } #ILOMANTSI
+15630 ={ winter_severity_bias = 0.7 } #KITEE
+15631 ={ winter_severity_bias = 0.7 } #LIPERI
+15632 ={ winter_severity_bias = 0.7 } #VITELE
+15633 ={ winter_severity_bias = 0.7 } #KIZI
+15634 ={ winter_severity_bias = 0.7 } #LAPVAARTTI
+15635 ={ winter_severity_bias = 0.7 } #VOYRI
+15636 ={ winter_severity_bias = 0.7 } #ILMAJOKI
+15637 ={ winter_severity_bias = 0.7 } #UUSIKAARLEPYY
+15638 ={ winter_severity_bias = 0.7 } #KRUUNUPYY
+15639 ={ winter_severity_bias = 0.7 } #KOKKOLA
+15640 ={ winter_severity_bias = 0.7 } #SALO
+15641 ={ winter_severity_bias = 0.7 } #KALAJOKI
+15642 ={ winter_severity_bias = 0.9 } #SIMO
+15643 ={ winter_severity_bias = 1 } #OHCEJOHKA
+15644 ={ winter_severity_bias = 1 } #DEATNU
+15645 ={ winter_severity_bias = 0.9 } #KUOLAJARVI
+15646 ={ winter_severity_bias = 0.9 } #PACCJOKK
+15647 ={ winter_severity_bias = 0.9 } #NJAUDDAM
+15648 ={ winter_severity_bias = 0.9 } #NUOTTJAURR
+15649 ={ winter_severity_bias = 0.9 } #PUNNOJ
+15650 ={ winter_severity_bias = 0.1 } #VOLTRI
+15651 ={ winter_severity_bias = 0.1 } #POLCEVERA
+15652 ={ winter_severity_bias = 0.1 } #LAVAGNA
+15653 ={ winter_severity_bias = 0.1 } #LA SPEZIA
+15654 ={ winter_severity_bias = 0.25 } #GAVI
+15655 ={ winter_severity_bias = 0.25 } #VOLTAGGIO
+15656 ={ winter_severity_bias = 0.25 } #OVADA
+15657 ={ winter_severity_bias = 0.1 } #NOLI
+15658 ={ winter_severity_bias = 0.1 } #PIEVE DI TECO
+15659 ={ winter_severity_bias = 0.1 } #ANDORA
+15660 ={ winter_severity_bias = 0.4 } #TENDA
+15661 ={ winter_severity_bias = 0.2 } #PORTO MAURIZIO
+15662 ={ winter_severity_bias = 0.5 } #CHERASCO
+15663 ={ winter_severity_bias = 0.5 } #ORMEA
+15664 ={ winter_severity_bias = 0.25 } #MONCALVO
+15665 ={ winter_severity_bias = 0.25 } #CASALE
+15666 ={ winter_severity_bias = 0.5 } #CHIVASSO
+15667 ={ winter_severity_bias = 0.25 } #ALESSANDRIA
+15668 ={ winter_severity_bias = 0.25 } #VALENZA
+15669 ={ winter_severity_bias = 0.5 } #OULX
+15670 ={ winter_severity_bias = 0.7 } #LUSERNA
+15671 ={ winter_severity_bias = 0.5 } #REVELLO
+15672 ={ winter_severity_bias = 0.5 } #SAVIGLIANO
+15673 ={ winter_severity_bias = 0.5 } #FOSSANO
+15674 ={ winter_severity_bias = 0.9 } #DEMONTE
+15675 ={ winter_severity_bias = @the_alps } #MONT THABOR
+15676 ={ winter_severity_bias = @the_alps } #ARGENTERA
+15677 ={ winter_severity_bias = 0.5 } #PAVONE
+15678 ={ winter_severity_bias = 0.9 } #SAN MARTINO
+15679 ={ winter_severity_bias = 0.9 } #VALPERGA
+15680 ={ winter_severity_bias = 0.25 } #SAN BENIGNO
+15681 ={ winter_severity_bias = 0.7 } #VARALLO
+15682 ={ winter_severity_bias = 0.7 } #ORTA
+15683 ={ winter_severity_bias = 0.7 } #DOMODOSSOLA
+15684 ={ winter_severity_bias = @the_alps } #MONTE ROSA
+15685 ={ winter_severity_bias = 0.5 } #MONCALIERI
+15686 ={ winter_severity_bias = 0.7 } #LANZO
+15687 ={ winter_severity_bias = 0.5 } #VIMERCATE
+15688 ={ winter_severity_bias = 0.25 } #ABBIATEGRASSO
+15689 ={ winter_severity_bias = 0.25 } #CERRETO
+15690 ={ winter_severity_bias = 0.25 } #CODOGNO
+15691 ={ winter_severity_bias = 0.9 } #LUINO
+15692 ={ winter_severity_bias = @the_alps } #VALSASSINA
+15693 ={ winter_severity_bias = 0.9 } #MESOCCO
+15694 ={ winter_severity_bias = 0.9 } #CHIAVENNA
+15695 ={ winter_severity_bias = 0.7 } #TREMEZZINA
+15696 ={ winter_severity_bias = 0.9 } #LUGANO
+15697 ={ winter_severity_bias = 0.9 } #LIVIGNO
+15698 ={ winter_severity_bias = 0.25 } #LOMELLO
+15699 ={ winter_severity_bias = 0.25 } #MORTARA
+15700 ={ winter_severity_bias = 0.25 } #PANDINO
+15701 ={ winter_severity_bias = 0.7 } #MARTINENGO
+15702 ={ winter_severity_bias = 0.7 } #CLUSONE
+15703 ={ winter_severity_bias = 0.7 } #ZOGNO
+15704 ={ winter_severity_bias = 0.7 } #LOVERE
+15705 ={ winter_severity_bias = 0.7 } #GARDONE
+15706 ={ winter_severity_bias = 0.25 } #GAMBARA
+15707 ={ winter_severity_bias = 0.9 } #EDOLO
+15708 ={ winter_severity_bias = 0.7 } #PISOGNE
+15709 ={ winter_severity_bias = 0.7 } #VESTONE
+15710 ={ winter_severity_bias = 0.25 } #LONATO
+15711 ={ winter_severity_bias = 0.25 } #BUSSETO
+15712 ={ winter_severity_bias = 0.5 } #CASTELLARQUATO
+15713 ={ winter_severity_bias = 0.5 } #BETTOLA
+15714 ={ winter_severity_bias = 0.5 } #BARDI
+15715 ={ winter_severity_bias = 0.8 } #COMPIANO
+15716 ={ winter_severity_bias = 0.25 } #BORGO SAN DONNINO
+15717 ={ winter_severity_bias = 0.5 } #FORNOVO
+15718 ={ winter_severity_bias = 0.5 } #LANGHIRANO
+15719 ={ winter_severity_bias = 0.9 } #TIRANO
+15720 ={ winter_severity_bias = 0.25 } #CASALMAGGIORE
+15721 ={ winter_severity_bias = 0.25 } #COLORNO
+15722 ={ winter_severity_bias = 0.25 } #MURANO
+15723 ={ winter_severity_bias = 0.25 } #TORCELLO
+15724 ={ winter_severity_bias = 0.25 } #MALAMOCCO
+15725 ={ winter_severity_bias = 0.25 } #EQUILIO
+15726 ={ winter_severity_bias = 0.25 } #CAVARZERE
+15727 ={ winter_severity_bias = 0.25 } #CASTELFRANCO
+15728 ={ winter_severity_bias = 0.7 } #SERRAVALLE
+15729 ={ winter_severity_bias = 0.7 } #CONEGLIANO
+15730 ={ winter_severity_bias = 0.7 } #COLLALTO
+15731 ={ winter_severity_bias = 0.7 } #FELTRE
+15732 ={ winter_severity_bias = 0.7 } #QUERO
+15733 ={ winter_severity_bias = 0.9 } #PRIMIERO
+15734 ={ winter_severity_bias = 0.7 } #ZUMELLE
+15735 ={ winter_severity_bias = 0.9 } #AGORDO
+15736 ={ winter_severity_bias = 0.9 } #AMPEZZO
+15737 ={ winter_severity_bias = 0.9 } #COMELICO
+15738 ={ winter_severity_bias = 0.7 } #MAROSTICA
+15739 ={ winter_severity_bias = 0.7 } #MONTECCHIO
+15740 ={ winter_severity_bias = 0.9 } #ASIAGO
+15741 ={ winter_severity_bias = 0.25 } #PIOVE DI SACCO
+15742 ={ winter_severity_bias = 0.25 } #CAMPOSAMPIERO
+15743 ={ winter_severity_bias = 0.25 } #MONSELICE
+15744 ={ winter_severity_bias = 0.7 } #VALPOLICELLA
+15745 ={ winter_severity_bias = 0.25 } #VILLAFRANCA
+15746 ={ winter_severity_bias = 0.25 } #ISOLA DELLA SCALA
+15747 ={ winter_severity_bias = 0.7 } #MALCESINE
+15748 ={ winter_severity_bias = 0.25 } #LAZISE
+15749 ={ winter_severity_bias = 0.7 } #SOAVE
+15750 ={ winter_severity_bias = 0.25 } #LEGNAGO
+15751 ={ winter_severity_bias = 0.0 } #LENDINARA
+15752 ={ winter_severity_bias = 0.0 } #BADIA
+15753 ={ winter_severity_bias = 0.2 } #BONDENO
+15754 ={ winter_severity_bias = 0.2 } #ARGENTA
+15755 ={ winter_severity_bias = 0.25 } #SAN BENEDETTO
+15756 ={ winter_severity_bias = 0.25 } #CARPI
+15757 ={ winter_severity_bias = 0.25 } #FINALE
+15758 ={ winter_severity_bias = 0.5 } #CARPINETI
+15759 ={ winter_severity_bias = 0.5 } #SASSUOLO
+15760 ={ winter_severity_bias = 0.7 } #FRIGNANO
+15761 ={ winter_severity_bias = 0.5 } #VIGNOLA
+15762 ={ winter_severity_bias = 0.2 } #CASTEL SAN PIETRO
+15763 ={ winter_severity_bias = 0.2 } #MASSA LOMBARDA
+15764 ={ winter_severity_bias = 0.5 } #TOSSIGNANO
+15765 ={ winter_severity_bias = 0.2 } #FAENZA
+15766 ={ winter_severity_bias = 0.5 } #BRISIGHELLA
+15767 ={ winter_severity_bias = 0.5 } #CASTROCARO
+15768 ={ winter_severity_bias = 0.5 } #BERTINORO
+15769 ={ winter_severity_bias = 0.2 } #CESENA
+15770 ={ winter_severity_bias = 0.5 } #SARSINA
+15771 ={ winter_severity_bias = 0.2 } #CLASSE
+15772 ={ winter_severity_bias = 0.2 } #MULAZZO
+15773 ={ winter_severity_bias = 0.2 } #FIVIZZANO
+15774 ={ winter_severity_bias = 0.1 } #PIETRASANTA
+15775 ={ winter_severity_bias = 0.4 } #CASTELNUOVO
+15776 ={ winter_severity_bias = 0.2 } #BARGA
+15777 ={ winter_severity_bias = 0.0 } #CAMAIORE
+15778 ={ winter_severity_bias = 0.0 } #MONTESCUDAIO
+15779 ={ winter_severity_bias = 0.0 } #DONORATICO
+15780 ={ winter_severity_bias = 0.3 } #MONTACCIANICO
+15781 ={ winter_severity_bias = 0.2 } #MONTE SENARIO
+15782 ={ winter_severity_bias = 0.4 } #VERNIO
+15783 ={ winter_severity_bias = 0.5 } #SAMBUCA
+15784 ={ winter_severity_bias = 0.0 } #FUCECCHIO
+15785 ={ winter_severity_bias = 0.0 } #SAN MINIATO
+15786 ={ winter_severity_bias = 0.1 } #COLLE
+15787 ={ winter_severity_bias = 0.2 } #MONTIERI
+15788 ={ winter_severity_bias = 0.5 } #ROMENA
+15789 ={ winter_severity_bias = 0.4 } #BIBBIENA
+15790 ={ winter_severity_bias = 0.3 } #ANGHIARI
+15791 ={ winter_severity_bias = 0.1 } #MONTEVARCHI
+15792 ={ winter_severity_bias = 0.1 } #MURLO
+15793 ={ winter_severity_bias = 0.1 } #ASCIANO
+15794 ={ winter_severity_bias = 0.1 } #MONTE OLIVETO
+15795 ={ winter_severity_bias = 0.4 } #RADICOFANI
+15796 ={ winter_severity_bias = 0.4 } #SANTA FIORA
+15797 ={ winter_severity_bias = 0.0 } #CASTIGLIONE DELLA PESCAIA
+15798 ={ winter_severity_bias = 0.0 } #SCARLINO
+15799 ={ winter_severity_bias = 0.25 } #GOITO
+15800 ={ winter_severity_bias = 0.5 } #CASTIGLIONE
+15801 ={ winter_severity_bias = 0.25 } #GONZAGA
+15802 ={ winter_severity_bias = 0.25 } #CORREGGIO
+15803 ={ winter_severity_bias = 0.25 } #BUDRIO
+15804 ={ winter_severity_bias = 0.25 } #PERSICETO
+15805 ={ winter_severity_bias = 0.5 } #MONTEVEGLIO
+15806 ={ winter_severity_bias = 0.0 } #MAGLIANO
+15807 ={ winter_severity_bias = 0.6 mild_winter_factor_override = 0.3 normal_winter_factor_override = 0.2 harsh_winter_factor_override = 0.0 } #GRECCIO
+15808 ={ winter_severity_bias = 0.0 } #ANAGNI
+15809 ={ winter_severity_bias = 0.0 } #CECCANO
+15810 ={ winter_severity_bias = 0.0 } #PRIVERNO
+15811 ={ winter_severity_bias = 0.1 } #ACQUAPENDENTE
+15812 ={ winter_severity_bias = 0.1 } #MONTEFIASCONE
+15813 ={ winter_severity_bias = 0.1 } #FARNESE
+15814 ={ winter_severity_bias = 0.0 } #CANINO
+15815 ={ winter_severity_bias = 0.0 } #TUSCANIA
+15816 ={ winter_severity_bias = 0.0 } #CORNETO
+15817 ={ winter_severity_bias = 0.0 } #CERVETERI
+15818 ={ winter_severity_bias = 0.0 } #ANGUILLARA
+15819 ={ winter_severity_bias = 0.5 } #SANSEPOLCRO
+15820 ={ winter_severity_bias = 0.4 mild_winter_factor_override = 0.3 normal_winter_factor_override = 0.2 harsh_winter_factor_override = 0.0 } #NOCERA_UMBRA
+15821 ={ winter_severity_bias = 0.4 mild_winter_factor_override = 0.3 normal_winter_factor_override = 0.2 harsh_winter_factor_override = 0.0 } #GUALDO_TADINO
+15822 ={ winter_severity_bias = 0.4 mild_winter_factor_override = 0.3 normal_winter_factor_override = 0.2 harsh_winter_factor_override = 0.0 } #TODI
+15823 ={ winter_severity_bias = 0.4 mild_winter_factor_override = 0.3 normal_winter_factor_override = 0.2 harsh_winter_factor_override = 0.0 } #FOLIGNO
+15824 ={ winter_severity_bias = 0.6 mild_winter_factor_override = 0.3 normal_winter_factor_override = 0.2 harsh_winter_factor_override = 0.0 } #NORCIA
+15825 ={ winter_severity_bias = 0.6 mild_winter_factor_override = 0.3 normal_winter_factor_override = 0.2 harsh_winter_factor_override = 0.0 } #VISSO
+15826 ={ winter_severity_bias = 0.4 mild_winter_factor_override = 0.3 normal_winter_factor_override = 0.2 harsh_winter_factor_override = 0.0 } #AMELIA
+15827 ={ winter_severity_bias = 0.1 } #MARSCIANO
+15828 ={ winter_severity_bias = 0.15 } #RIPATRANSONE
+15829 ={ winter_severity_bias = 0.4 } #SANTA_VITTORIA
+15830 ={ winter_severity_bias = 0.65 } #SAN_SEVERINO
+15831 ={ winter_severity_bias = 0.65 } #MATELICA
+15832 ={ winter_severity_bias = 0.5 } #FABRIANO
+15833 ={ winter_severity_bias = 0.15 } #OSIMO
+15834 ={ winter_severity_bias = 0.2 } #VERUCCHIO
+15835 ={ winter_severity_bias = 0.5 } #CARPEGNA
+15836 ={ winter_severity_bias = 0.5 } #SANTANGELO_IN_VADO
+15837 ={ winter_severity_bias = 0.5 } #CASTELDURANTE
+15838 ={ winter_severity_bias = 0.5 } #FOSSOMBRONE
+15839 ={ winter_severity_bias = 0.2 } #FANO

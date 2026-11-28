@@ -24,11 +24,15 @@ RICE_greenland_struggle_region = {
 		d_ulster
 	
 		d_tir_chonaill d_ailech d_airgialla # Yusseter
+	
+		d_raniriki d_vestfold d_telemark d_rygjafylki d_sygnafylki d_sunnmore d_firdafylki d_gudbrandsdalir d_raumariki d_hadaland d_valdres d_inn_trondelag d_angus d_argyll # Yusseter
 	}
 	counties = {
 		c_middlesex c_dublin c_north_riding c_aalborg c_aarhus 
 	
 		c_cualu c_fingal # Yusseter
+	
+		c_vendsyssel c_thysyssel c_loversyssel c_jellingsyssel # Yusseter
 	}
 }
 
@@ -42,6 +46,8 @@ RICE_norse_frontier_region = {
 		d_ulster d_connacht d_meath d_leinster d_munster
 	
 		d_tir_chonaill d_ailech d_airgialla d_ui_maine d_maigh_eo d_breifne d_brega d_osraige d_urmumu d_desmumu # Yusseter
+	
+		d_angus d_argyll # Yusseter
 	}
 }
 
@@ -104,6 +110,8 @@ RICE_europe_and_mediterranean_region = {
 RICE_greater_scotland = {
 	duchies = {
 		d_the_isles d_galloway d_western_isles d_lothian d_albany d_moray d_northern_isles d_hebrides d_aberdeen d_strathclyde d_sutherland
+	
+		d_angus d_argyll # Yusseter
 	}
 }
 

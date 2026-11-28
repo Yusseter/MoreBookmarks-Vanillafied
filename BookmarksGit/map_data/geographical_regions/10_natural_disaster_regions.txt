@@ -66,6 +66,8 @@ niger_river_region = { # Niger River
 po_river_region = { # Po River
 	counties = {
 		c_ferrara c_bologna c_novellara c_parma c_piacenza c_pavia c_lombardia c_cremona c_mantua c_verona c_polesine c_veneto
+	
+		c_comacchio c_mirandola c_berceto c_val_d_arda c_bardi c_lomellina c_martesana c_burgaria c_lodi c_crema c_gonzaga c_soave c_este # Yusseter
 	}
 }
 rhine_river_region = { # Rhine River

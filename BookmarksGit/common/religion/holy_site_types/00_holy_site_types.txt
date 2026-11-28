@@ -4651,7 +4651,10 @@ konugardr = {
 # Finnish
 
 raivola = {
-	county = c_kakisalmi
+	# MB Added
+	county = c_ayrapaa
+	barony = b_kivennapa
+	# MB Added End
 
 	county_holder_character_modifier = {
 		powerful_vassal_opinion = 5
@@ -4767,7 +4770,9 @@ kaali = {
 # Rapola on Lake Vanajavesi, the great hillfort of the Tavastians
 rapola = {
 	county = c_tavasts
-	barony = b_hameenlinna
+	# MB Added
+	barony = b_saaksmaki
+	# MB Added End
 
 	county_holder_character_modifier = {
 		prowess = 1
@@ -15622,8 +15627,8 @@ oudalan = {
 
 # Relics of St. Luke
 padua = {
-	county = c_polesine
-	barony = b_este #Prevents override of duchy building
+	county = c_padua
+	barony = b_carrpad #Prevents override of duchy building
 
 	county_holder_character_modifier = {
 		men_at_arms_cap = 1

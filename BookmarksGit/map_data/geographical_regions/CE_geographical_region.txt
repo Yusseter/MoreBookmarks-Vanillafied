@@ -69,6 +69,8 @@ ce_strathclyde = {
 	}
 	counties = {
 		c_lanarkshire c_cumberland c_westmorland c_annandale
+	
+		c_douglas # Yusseter
 	}
 }
 
@@ -80,6 +82,8 @@ ce_northern_britain = {
 		c_north_riding c_west_riding c_east_riding c_richmond c_cumberland c_annandale c_lanarkshire
 	
 		c_thirsk # Yusseter
+	
+		c_holderness c_douglas # Yusseter
 	}
 }
 
@@ -320,6 +324,8 @@ ce_custom_england = {
 	duchies = {
 		# England
 		d_somerset d_gloucester d_canterbury d_bedford d_norfolk d_hereford d_lancaster d_york d_essex d_fivebouroughs
+	
+		d_sumorsaete # Yusseter
 	}
 }
 
@@ -461,6 +467,8 @@ ce_pengwern = {
 		c_maldwyn c_sir_faesyfed c_shropshire c_hereford c_worcestershire
 	
 		c_powys_fadog c_oswestry # Yusseter
+	
+		c_wigmore # Yusseter
 	}	
 }
 

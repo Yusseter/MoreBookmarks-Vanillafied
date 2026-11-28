@@ -190,6 +190,8 @@ RICE_distant_from_galicia_region = {
 RICE_brittany_horse_region = {
 	duchies = {
 		d_brittany d_lower_brittany d_poitou d_aquitaine d_anjou d_bourbon d_berry d_normandy d_alencon
+	
+		d_nantes # Yusseter
 	}
 }
 
@@ -234,6 +236,8 @@ RICE_northern_europe_region = {
 		d_berry d_anjou d_normandy d_orleans d_champagne d_valois d_burgundy d_bar d_aquitaine d_gascogne d_poitou d_auvergne d_bourbon d_brittany d_lower_brittany d_upper_burgundy d_transjurania #d_brabant d_flanders
 		
 		d_alencon d_blois d_nevers d_archreims d_artois d_flanders d_limousin
+	
+		d_nantes d_lille # Yusseter
 	}
 }
 
@@ -259,6 +263,8 @@ RICE_greater_normandy_region = {
 		d_holland
 		# k_brittany
 		d_brittany d_lower_brittany
+	
+		d_lille d_nantes # Yusseter
 	}
 }
 
@@ -269,6 +275,8 @@ RICE_normandy_and_brittany = {
 		d_normandy d_anjou
 		# k_brittany
 		d_brittany d_lower_brittany
+	
+		d_nantes # Yusseter
 	}
 }
 
@@ -463,6 +471,8 @@ RICE_lands_near_sicily_region = {
 		
 		d_siena_republic d_ancona d_lucca d_ferrara d_mantua_republic d_monferrato d_savona d_trent d_parma
 		
+	
+		d_treviso d_upper_lombardy d_emilia d_patrimonio d_campagna d_lunigiana # Yusseter
 	}
 }
 

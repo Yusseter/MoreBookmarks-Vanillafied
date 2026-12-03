@@ -251,6 +251,8 @@ RICE_southern_europe_region = {
 		d_aegean_islands d_ephese d_opsikion d_cilicia d_cibyrrhaeot d_anatolia d_thracesia d_optimatoi d_bucellaria d_paphlagonia d_armeniac d_sebasteia d_charsianon d_cappadocia d_chaldia
 		# world_europe_west_francia
 		d_toulouse d_languedoc d_provence d_savoie d_dauphine 
+	
+		d_archipelago d_neokastra d_mylasa d_amaseia # Yusseter
 	}
 }
 
@@ -347,7 +349,10 @@ RICE_mini_pamir_region = {
 
 RICE_greater_kurdistan_region = {
 	duchies = {		
-		d_kurdistan d_vaspurakan d_azerbaijan d_hamadan d_kermanshah d_diyarrabia d_mesopotamia d_taron d_diyarbakr
+		d_kurdistan d_vaspurakan d_azerbaijan d_hamadan d_kermanshah d_diyarrabia   d_diyarbakr
+	}
+	counties = { # Yusseter
+		c_taron c_turuberan c_theodosiopolis c_sper c_dzopk
 	}
 }
 
@@ -435,6 +440,8 @@ RICE_byzantine_heartland_region = {
 
 		# South Italy
 		d_benevento d_capua d_apulia d_salerno d_calabria d_sicily d_napoli
+	
+		d_molise d_principato_ultra d_val_demone d_val_di_noto # Yusseter
 	}
 	regions = { world_europe_south_east world_asia_minor }
 }			
@@ -444,6 +451,8 @@ RICE_insular_sicily = {
 	duchies = {
 		#Sicily
 		d_sicily
+	
+		d_val_demone d_val_di_noto # Yusseter
 	}
 }
 
@@ -452,6 +461,8 @@ RICE_mainland_southern_italy = {
 	duchies = {
 		d_benevento d_capua d_apulia d_salerno d_calabria # d_sicily
 		d_tarent d_bari d_napoli d_atri d_gaeta
+	
+		d_molise d_principato_ultra d_teate # Yusseter
 	}
 }
 
@@ -528,6 +539,8 @@ RICE_italy_volcanism_region = {
 		c_messina
 	
 		c_catania # Yusseter
+	
+		c_milazzo c_patti c_paterno # Yusseter
 	}
 }
 
@@ -585,6 +598,8 @@ RICE_aegean_region = {
 		d_achaia d_krete d_aegean_islands d_athens
 		d_thessaly d_thessalonika d_strymon
 		d_ephese # d_cibyrrhaeot
+	
+		d_lakedaimonia d_archipelago d_negroponte d_neopatras d_boleron d_neokastra # Yusseter
 	}
 	counties = {
 		c_kalliopolis
@@ -592,6 +607,8 @@ RICE_aegean_region = {
 		c_lycia
 		c_ainos
 		c_rhodos
+	
+		c_didymoteichon c_palatia c_apros c_karpathos c_kyzikos c_abydos # Yusseter
 	}
 }
 
@@ -622,6 +639,8 @@ RICE_ivory_center_europe_region = {
 		d_yedisan d_levedia d_don_valley d_khazaria d_ciscaucasia d_itil d_crimea d_alania d_azov d_pecheneg
 		#Volga Bulgaria
 		d_volga_bulgaria d_kazan d_bashkiria d_voronezh d_mordvinia d_chuvashia d_khopyor d_ural d_udmurtia d_martyuba d_uraltau d_aqtobe d_jalmat d_vogulia d_perm		
+	
+		d_pechera d_jugra d_samoyad # Yusseter
 	}
 }
 
@@ -638,6 +657,8 @@ RICE_skiing_region = {
 		d_altay d_kara_khoja d_gurbantunggut d_naiman_gobi
 		#Zhetysu
 		d_zhetysu d_alakol d_tarbagatai d_ili-alatau
+	
+		d_vod d_rusa d_beloozero d_bezichi d_pronsk d_murom d_galich d_yaroslavl d_uglich d_smolensk d_obonezhye # Yusseter
 	}
 }
 
@@ -819,6 +840,8 @@ RICE_galicia_volhynia_region = {
 		d_volhynia d_halych d_cherven_cities
 		#Pontic Steppe
 		#d_yedisan d_levedia d_don_valley d_khazaria d_ciscaucasia d_itil d_crimea d_alania d_azov d_pecheneg
+	
+		d_lutsk d_peremyshl # Yusseter
 	}
 }
 
@@ -826,6 +849,8 @@ RICE_european_cochineal_poland_region = {
 	duchies = {		
 		#Poland
 		d_lesser_poland d_wielkopolska d_mazovia d_upper_silesia d_lower_silesia d_kuyavia d_sandomierz
+	
+		d_kalisz d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_leczyca d_pomerelia # Yusseter
 	}
 }
 
@@ -841,13 +866,20 @@ RICE_european_cochineal_ukraine_region = {
 		d_bukovina d_moldova d_bugeac
 		#Pontic Steppe
 		d_yedisan
+	
+		d_lutsk d_peremyshl d_vitebsk d_orhei # Yusseter
 	}
 }
 
 RICE_european_cochineal_armenia_region = {
 	duchies = {		
 		# Armenian Cochineal
-		d_mesopotamia d_vaspurakan d_greater_armenia d_taron 
+ d_vaspurakan d_greater_armenia d_taron 
+	
+		d_ayrarat # Yusseter
+	}
+	counties = { # Yusseter
+		c_theodosiopolis c_sper c_dzopk
 	}
 }
 
@@ -872,6 +904,8 @@ RICE_volga_dnieper_trade_region = {
 		d_yedisan d_levedia d_don_valley d_khazaria d_ciscaucasia d_itil d_crimea d_alania d_azov d_pecheneg
 		#Volga Bulgaria
 		d_volga_bulgaria d_kazan d_bashkiria d_voronezh d_mordvinia d_chuvashia d_khopyor d_ural d_udmurtia d_martyuba d_uraltau d_aqtobe d_jalmat d_vogulia d_perm
+	
+		d_orhei d_pechera d_jugra d_samoyad d_vym d_sysola d_udora # Yusseter
 	}
 }
 
@@ -914,6 +948,8 @@ RICE_partial_rus_appearance_region = {
 		#c_sebezh
 		#c_luki
 
+	
+		c_drutsk c_usvyat c_rzheva c_priluk c_ladoga c_luga c_izborsk # Yusseter
 	}
 }
 

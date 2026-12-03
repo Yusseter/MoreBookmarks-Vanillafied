@@ -193,9 +193,14 @@ world_europe_west_germania = {
 		# Bohemia
 		d_bohemia d_moravia
 		# Pomerania
-		d_pommerania d_wagria d_lubusz d_nordmark d_lauenburg d_pomerelia d_ostmark
+		d_pommerania d_wagria d_lubusz d_nordmark d_lauenburg  d_ostmark
 	
 		d_rugen d_slawno # Yusseter
+	
+		d_magdeburg d_osterland d_munsterland d_budissin d_ostfriesland d_oberschwaben d_zahringen d_ob_der_enns d_lahngau d_bamberg d_thurgau d_unterelsass d_zatec d_plzen d_bechyne d_hradec d_chrudim d_olomouc d_opava d_brno d_znojmo d_werle d_stargard d_altmark d_prignitz d_uckermark # Yusseter
+	}
+	counties = { # Yusseter
+		c_pila
 	}
 }
 world_europe_west_francia = {
@@ -244,6 +249,11 @@ world_europe_south_east = {
 		d_bosna d_lower_bosna d_krain d_istria d_ragusa d_duklja
 
 
+	
+		d_adrianoupolis d_boleron d_neopatras d_aulon d_negroponte d_lakedaimonia d_nis d_sredets d_polimlje d_dubica d_krbava d_modrus d_pagania d_cetina d_zavrsje d_donjikraji # Yusseter
+	}
+	counties = { # Yusseter
+		c_pozega
 	}
 }
 world_europe_south_italy = {
@@ -254,6 +264,8 @@ world_europe_south_italy = {
 		d_benevento d_capua d_gaeta d_napoli d_apulia d_tarent d_bari d_atri d_salerno d_calabria d_sicily
 	
 		d_treviso d_upper_lombardy d_lunigiana d_emilia d_patrimonio d_campagna # Yusseter
+	
+		d_molise d_principato_ultra d_teate d_val_demone d_val_di_noto # Yusseter
 	}
 }
 world_europe_south = {
@@ -284,6 +296,8 @@ world_europe_east = {
 		d_oltenia d_muntenia d_transylvanian_alps d_moldova d_bugeac d_bukovina
 	
 		d_sudovia # Yusseter
+	
+		d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_kalisz d_leczyca d_pomerelia d_warmia d_sambia d_vitebsk d_nalsia d_vod d_rusa d_beloozero d_bezichi d_galich d_yaroslavl d_uglich d_pronsk d_murom d_obonezhye d_lutsk d_peremyshl d_pecs d_pozsony d_zolyom d_szepes d_szeben d_szekelyfold d_szatmar d_sakala d_ugandi d_orhei # Yusseter
 	}
 }
 world_asia_minor = {
@@ -296,6 +310,8 @@ world_asia_minor = {
 		d_tao-klarjeti d_abkhazia d_imeretia d_hereti d_kakheti d_racha d_kartli d_georgia
 		#Azerbaijan
 		d_shirvan d_derbent d_albania
+	
+		d_archipelago d_neokastra d_mylasa d_amaseia d_ayrarat d_mingrelia d_meshketi # Yusseter
 	}
 }
 world_middle_east_jerusalem = {
@@ -530,6 +546,8 @@ world_siberia = {
 		d_yenisei_kan d_chuna_valley d_lena d_angara
 		#West of the Urals - We don't want the 'western steppe' going so far into the northern forests
 		d_perm d_udmurtia d_kazan d_martyuba d_ural
+	
+		d_pechera d_jugra d_samoyad d_vym d_sysola d_udora # Yusseter
 	}
 }
 
@@ -967,6 +985,8 @@ material_woods_pine_and_fir = {
 		d_bohemia d_moravia
 	
 		d_argyll # Yusseter
+	
+		d_oberschwaben d_ob_der_enns d_zatec d_plzen d_bechyne d_hradec d_chrudim d_olomouc d_opava d_brno d_znojmo # Yusseter
 	}
 }
 
@@ -1058,6 +1078,11 @@ material_woods_yew = {
 		d_slawno # Yusseter
 	
 		d_sumorsaete d_oland d_tioharad d_raniriki d_vestfold d_telemark d_rygjafylki d_sygnafylki d_sodermanland # Yusseter
+	
+		d_czersk d_warmia d_sambia d_leczyca d_kalisz d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_thurgau # Yusseter
+	}
+	counties = { # Yusseter
+		c_gardman c_odishi
 	}
 }
 
@@ -1412,6 +1437,11 @@ material_hsb_tortoiseshell = {
 		d_thrace d_strymon d_thessalonika d_thessaly
 		d_epirus d_dyrrachion d_cephalonia
 		d_athens d_achaia d_cyprus d_mallorca d_krete
+	
+		d_boleron d_neopatras d_aulon d_negroponte d_lakedaimonia # Yusseter
+	}
+	counties = { # Yusseter
+		c_ainos c_didymoteichon c_apros c_kalliopolis
 	}
 }
 
@@ -1435,6 +1465,11 @@ material_hsb_seashell = {
 		d_thrace d_strymon d_thessalonika d_thessaly
 		d_epirus d_dyrrachion d_cephalonia
 		d_athens d_achaia d_cyprus d_krete
+	
+		d_boleron d_neopatras d_aulon d_negroponte d_lakedaimonia # Yusseter
+	}
+	counties = { # Yusseter
+		c_ainos c_didymoteichon c_apros c_kalliopolis
 	}
 }
 
@@ -1476,6 +1511,8 @@ custom_eastern_baltic = {
 		d_sudovia # Yusseter
 	
 		d_aunus d_viipuri d_hame d_nyland d_satakunta d_kvenland # Yusseter
+	
+		d_sakala d_ugandi d_warmia d_sambia d_vitebsk d_nalsia # Yusseter
 	}
 }
 custom_frisia = {
@@ -1483,6 +1520,8 @@ custom_frisia = {
 		d_holland d_gelre d_brabant d_liege d_limburg d_hainaut d_bouillon d_flanders d_rijks_vlaanderen d_artois d_ponthieu d_utrecht d_frisia
 	
 		d_lille # Yusseter
+	
+		d_ostfriesland # Yusseter
 	}
 }
 custom_latvia = {
@@ -1498,16 +1537,22 @@ custom_lotharingia = {
 custom_bavaria = {
 	duchies = {
 		d_niederbayern d_oberbayern d_nordgau d_salzburg d_augsburg d_tubingen d_baden d_teck d_steyermark d_osterreich d_tyrol d_carinthia d_krain d_istria d_currezia d_alsace
+	
+		d_oberschwaben d_zahringen d_ob_der_enns d_thurgau d_unterelsass # Yusseter
 	}
 }
 custom_germany = {
 	duchies = {
 		d_east_franconia d_nuremberg d_west_franconia d_mainz d_hesse d_currezia d_alsace d_swabia d_augsburg d_teck d_baden d_swabia d_pfalz d_tubingen d_transjurania d_tyrol d_trent
+	
+		d_bamberg d_lahngau d_thurgau d_unterelsass d_oberschwaben d_zahringen # Yusseter
 	}
 }
 custom_rhineland = {
 	duchies = {
 		d_luxembourg d_brabant d_rijks_vlaanderen d_liege d_julich d_upper_lorraine d_lower_lorraine d_alsace d_west_franconia d_swabia
+	
+		d_unterelsass d_lahngau # Yusseter
 	}
 }
 custom_northern_italy = {
@@ -1526,6 +1571,8 @@ custom_northern_italy = {
 custom_netherlands = {
 	duchies = {
 		d_holland d_frisia d_utrecht d_gelre
+	
+		d_ostfriesland # Yusseter
 	}
 }
 custom_england = {
@@ -1638,6 +1685,11 @@ custom_roman_empire = { #Only the provinces needed to restore the Empire, not th
 		d_latium d_corsica d_venice d_romagna d_ancona d_sicily d_genoa d_savona d_capua d_gaeta d_napoli d_apulia d_tarent d_bari d_atri d_thrace d_strymon d_antioch d_palestine d_acre d_ascalon d_alexandria d_athens d_tunis d_croatia d_thessalonika d_thessaly
 	
 		d_patrimonio d_campagna # Yusseter
+	
+		d_val_demone d_val_di_noto d_molise d_principato_ultra d_teate d_boleron d_negroponte c_modrus d_dubica d_krbava d_modrus d_neopatras # Yusseter
+	}
+	counties = { # Yusseter
+		c_ainos c_didymoteichon c_apros c_kalliopolis
 	}
 }
 custom_roman_syria_palestina = {
@@ -1698,6 +1750,11 @@ custom_roman_illyricum = {
 		d_croatia
 		d_dalmatia d_krk
 		d_friuli
+	
+		c_toplica d_polimlje d_zavrsje d_donjikraji d_dubica d_krbava d_modrus d_pagania d_cetina # Yusseter
+	}
+	counties = { # Yusseter
+		c_pozega
 	}
 }
 custom_roman_hispania = {
@@ -1816,6 +1873,11 @@ custom_theodosian_ere = {
 		d_shammar
 		# Egypt
 		d_al-wahat d_eastern_desert
+	
+		d_nis d_sredets # Yusseter
+	}
+	counties = { # Yusseter
+		c_adrianopolis
 	}
 }
 
@@ -1827,6 +1889,11 @@ custom_eastern_balkans = {
 		d_transylvanian_alps d_muntenia d_oltenia
 		# Moldavia
 		d_bukovina d_moldova d_bugeac
+	
+		d_nis d_sredets d_orhei # Yusseter
+	}
+	counties = { # Yusseter
+		c_adrianopolis
 	}
 }
 
@@ -1850,12 +1917,16 @@ custom_sicily = {
 	duchies = {
 		#Sicily
 		d_benevento d_capua d_gaeta d_napoli d_apulia d_tarent d_bari d_atri d_salerno d_calabria d_sicily
+	
+		d_molise d_principato_ultra d_teate d_val_demone d_val_di_noto # Yusseter
 	}
 }
 custom_hungary = {
 	duchies = {
 		#Hungary
 		d_visegrad d_somogy d_nyitra d_ungvar d_transcarpathia d_transylvania d_bihar d_temes d_bacs d_gyor d_syrmia
+	
+		d_pecs d_pozsony d_zolyom d_szepes d_szeben d_szekelyfold d_szatmar # Yusseter
 	}
 }
 custom_carpathia = {
@@ -1866,6 +1937,8 @@ custom_carpathia = {
 		d_transylvanian_alps d_muntenia d_oltenia
 		#Moldavia
 		d_bukovina d_moldova d_bugeac
+	
+		d_pecs d_pozsony d_zolyom d_szepes d_szeben d_szekelyfold d_szatmar d_orhei # Yusseter
 	}
 }
 custom_europe_western_germany = {
@@ -1878,6 +1951,8 @@ custom_europe_western_germany = {
 		d_nordgau d_niederbayern d_oberbayern d_augsburg d_tubingen d_baden d_teck d_salzburg d_tyrol
 		#These are more eastern Germany but the stem duchies innovation looks at west germany and there's no reason the Saxons shouldn't have that innovation
 		d_westfalen d_ostfalen d_thuringia d_anhalt d_meissen d_magdeburg d_ostmark d_luneburg d_angria
+	
+		d_lahngau d_bamberg d_thurgau d_unterelsass d_oberschwaben d_zahringen d_munsterland d_osterland d_altmark d_prignitz d_uckermark # Yusseter
 	}
 }
 custom_europe_eastern_germany = {
@@ -1888,6 +1963,8 @@ custom_europe_eastern_germany = {
 		d_anhalt d_angria d_westfalen d_ostfalen d_meissen d_lausitz d_holstein d_thuringia
 		# Bohemia
 		d_bohemia d_moravia
+	
+		d_altmark d_prignitz d_uckermark d_magdeburg d_osterland d_munsterland d_budissin d_zatec d_plzen d_bechyne d_hradec d_chrudim d_olomouc d_opava d_brno d_znojmo # Yusseter
 	}
 }
 
@@ -2002,6 +2079,11 @@ custom_slavia = {
 		d_istria d_krain d_steyermark
 	
 		d_rugen d_slawno # Yusseter
+	
+		d_kalisz d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_leczyca d_werle d_stargard d_altmark d_prignitz d_uckermark d_zatec d_plzen d_bechyne d_hradec d_chrudim d_olomouc d_opava d_brno d_znojmo d_pagania d_cetina d_dubica d_krbava d_modrus d_zavrsje d_donjikraji d_polimlje d_nis d_sredets d_orhei d_pecs d_pozsony d_zolyom d_szepes d_szeben d_szekelyfold d_szatmar d_vitebsk d_galich d_yaroslavl d_uglich d_lutsk d_peremyshl d_pronsk d_murom d_vod d_rusa d_beloozero d_bezichi d_budissin d_osterland # Yusseter
+	}
+	counties = { # Yusseter
+		c_adrianopolis
 	}
 }
 
@@ -2033,6 +2115,8 @@ custom_west_slavia = {
 		d_lausitz d_meissen
 	
 		d_rugen d_slawno # Yusseter
+	
+		d_kalisz d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_leczyca d_werle d_stargard d_altmark d_prignitz d_uckermark d_zatec d_plzen d_bechyne d_hradec d_chrudim d_olomouc d_opava d_brno d_znojmo d_budissin d_osterland # Yusseter
 	}
 }
 
@@ -2050,6 +2134,11 @@ custom_south_slavia = {
 		d_bukovina d_moldova d_bugeac
 		#Bosnia
 		d_bosna d_lower_bosna d_usora d_realusora
+	
+		d_pagania d_cetina d_dubica d_krbava d_modrus d_polimlje d_nis d_sredets d_orhei d_zavrsje d_donjikraji # Yusseter
+	}
+	counties = { # Yusseter
+		c_pozega c_adrianopolis
 	}
 }
 
@@ -2068,6 +2157,8 @@ custom_greater_armenia = {
 		#Syria
 		d_edessa d_antioch
 
+	
+		d_ayrarat # Yusseter
 	}
 }
 
@@ -2094,6 +2185,8 @@ custom_k_epirus = {
 	duchies = {
 		#Epirus
 		d_dyrrachion d_epirus d_cephalonia
+	
+		d_aulon # Yusseter
 	}
 }
 
@@ -2101,6 +2194,8 @@ custom_k_thessalonika = {
 	duchies = {
 		#Thessalonika
 		d_thrace d_strymon d_thessalonika d_thessaly d_aegean_islands
+	
+		d_adrianoupolis d_boleron d_neopatras d_archipelago # Yusseter
 	}
 }
 
@@ -2108,6 +2203,8 @@ custom_k_hellas = {
 	duchies = {
 		#Hellas
 		d_athens d_achaia
+	
+		d_negroponte d_lakedaimonia # Yusseter
 	}
 }
 
@@ -2209,6 +2306,8 @@ custom_carolingian_germany = {
 		d_east_franconia d_nuremberg d_west_franconia d_mainz d_hesse d_currezia d_alsace d_swabia
 		#k_saxony (west)
 		d_westfalen d_angria d_ostfalen d_thuringia d_holstein
+	
+		d_bamberg d_lahngau d_thurgau d_unterelsass d_munsterland # Yusseter
 	}
 }
 
@@ -2218,6 +2317,8 @@ custom_core_switzerland = {
 		d_currezia
 		#k_germany
 		d_transjurania
+	
+		d_thurgau # Yusseter
 	}
 }
 
@@ -2225,6 +2326,8 @@ custom_core_austria = {
 	duchies = {
 		#k_bavaria
 		d_osterreich d_steyermark
+	
+		d_ob_der_enns # Yusseter
 	}
 }
 
@@ -2270,6 +2373,8 @@ custom_polabia = {
 	duchies = {
 		# Polabia
 		d_anhalt d_meissen d_lausitz d_thuringia
+	
+		d_magdeburg d_osterland d_budissin # Yusseter
 	}
 }
 
@@ -2303,6 +2408,8 @@ custom_carthage = {
 		d_tunis d_gabes d_kairouan d_kroumerie d_jerid
 		#Scicili & Sardinia
 		d_sicily d_sardinia d_cagliari d_arborea d_gallura d_logudoro
+	
+		d_val_demone d_val_di_noto # Yusseter
 	}
 }
 
@@ -2492,6 +2599,8 @@ world_horse_buildings_in_hills_and_mountains = {
 
 		#MB
 		d_realusora d_sandomierz d_seleucia d_elbistan d_coloneia d_dzopk d_melitene d_taron
+	
+		d_neokastra d_mylasa d_amaseia d_ayrarat d_lutsk d_peremyshl d_kalisz d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_leczyca d_pomerelia d_pagania d_cetina d_dubica d_krbava d_modrus d_zavrsje d_donjikraji d_polimlje d_nis d_sredets d_pecs d_pozsony d_zolyom d_szepes d_szeben d_szekelyfold d_szatmar d_orhei # Yusseter
 	}
 	regions = {
 		world_africa_north world_africa_sahara world_steppe_east world_steppe_tarim world_middle_east_persia world_middle_east_arabia world_europe_west_iberia
@@ -2499,6 +2608,9 @@ world_horse_buildings_in_hills_and_mountains = {
 	empires = {
 		e_tibet
 		e_yongliang
+	}
+	counties = { # Yusseter
+		c_gardman c_odishi c_adrianopolis
 	}
 }
 
@@ -2645,6 +2757,8 @@ special_mongol_empire_conquest_region_prio_3 = {
 		#k_jin_china
 		d_hedong d_yunshuo d_yanmen d_hezhong
 
+	
+		d_meshketi d_mingrelia d_ayrarat # Yusseter
 	}
 }
 
@@ -2670,6 +2784,8 @@ special_mongol_empire_conquest_region_prio_4 = {
 
 		#k_longxi_china
 		d_fengxiang d_qincheng d_xinan # Yusseter: d_xihe's prio-3 successors are already assigned; d_xinan is the remaining successor here.
+	
+		d_orhei # Yusseter
 	}
 }
 
@@ -2692,6 +2808,8 @@ special_mongol_empire_conquest_region_prio_5 = {
 		d_xichuan d_dongchuan d_wuxin d_qiongnan
 		#k_han_china
 		d_xingyuan d_kuizhong d_jinshang d_baqu
+	
+		d_lutsk d_peremyshl d_vitebsk d_vod d_rusa d_beloozero d_bezichi # Yusseter
 	}
 }
 
@@ -2743,6 +2861,8 @@ special_mongol_empire_conquest_region_bonus = {
 		##k_korea
 		#d_tamna
 
+	
+		d_galich d_yaroslavl d_uglich d_pronsk d_murom # Yusseter
 	}
 }
 
@@ -2777,9 +2897,14 @@ ilkhanate_de_jure_region = {
 		#Jazira
 		d_diyarrabia d_diyarmudar d_diyarbakr d_euphrates
 		#Armenia
-		d_mesopotamia d_vaspurakan d_greater_armenia
+ d_vaspurakan d_greater_armenia
 		#Georgia
 		d_tao-klarjeti d_abkhazia d_georgia
+	
+		d_ayrarat # Yusseter
+	}
+	counties = { # Yusseter
+		c_theodosiopolis c_sper c_bagrewand c_dzopk c_gardman c_odishi
 	}
 }
 
@@ -2829,6 +2954,8 @@ special_mongol_empire_golden_horde_region = {
 		d_kurgan d_mugodzhar_hills d_atyrau d_manatau d_turgay d_kokturgay d_aral_karakum d_qyzylsaryarka d_kush-murun d_tobol-ishim d_atbasar d_saryarka d_kazakh d_kentarlau d_karkaraly d_karabas d_tokumbay d_betpa d_semey d_jinghiz d_degelen
 		d_transcaspiana
 
+	
+		d_vod d_rusa d_beloozero d_bezichi d_galich d_yaroslavl d_uglich d_pronsk d_murom d_pechera d_jugra d_samoyad d_vym d_sysola d_udora # Yusseter
 	}
 }
 
@@ -2878,6 +3005,8 @@ special_mongol_empire_white_horde_region = {
 		d_oltenia d_muntenia d_transylvanian_alps d_moldova d_bugeac d_bukovina
 	
 		d_sudovia # Yusseter
+	
+		d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_kalisz d_leczyca d_pomerelia d_warmia d_sambia d_vitebsk d_nalsia d_obonezhye d_lutsk d_peremyshl d_pecs d_pozsony d_zolyom d_szepes d_szeben d_szekelyfold d_szatmar d_sakala d_ugandi d_orhei # Yusseter
 	}
 }
 
@@ -2892,6 +3021,8 @@ white_horde_de_jure_region = {
 		#Bavaria
 		d_bavaria d_nordgau d_salzburg d_augsburg d_steyermark d_osterreich d_tyrol d_carinthia d_krain d_istria
 
+	
+		d_zatec d_plzen d_bechyne d_hradec d_chrudim d_olomouc d_opava d_brno d_znojmo d_pecs d_pozsony d_zolyom d_szepes d_szeben d_szekelyfold d_szatmar d_orhei d_oberschwaben d_ob_der_enns # Yusseter
 	}
 }
 
@@ -2992,6 +3123,8 @@ special_sicilian_culture_region = {
 	duchies = {
 		#Sicily
 		d_benevento d_capua d_gaeta d_napoli d_apulia d_tarent d_bari d_atri d_salerno d_calabria d_sicily
+	
+		d_molise d_principato_ultra d_teate d_val_demone d_val_di_noto # Yusseter
 	}
 }
 
@@ -3026,6 +3159,8 @@ ghw_region_thessalonika = {
 	duchies = {
 		#Thessalonika
 		d_thrace d_strymon d_thessalonika d_thessaly
+	
+		d_adrianoupolis d_boleron d_neopatras # Yusseter
 	}
 }
 ghw_region_france = {
@@ -3048,6 +3183,8 @@ ghw_region_germany = {
 		d_west_franconia d_mainz d_east_franconia d_nuremberg d_hesse d_currezia d_alsace d_swabia
 		#Bavaria
 		d_niederbayern d_oberbayern d_nordgau d_salzburg d_augsburg d_tubingen d_baden d_teck d_steyermark d_osterreich d_tyrol d_carinthia d_krain d_istria
+	
+		d_magdeburg d_osterland d_munsterland d_budissin d_lahngau d_bamberg d_thurgau d_unterelsass d_oberschwaben d_zahringen d_ob_der_enns # Yusseter
 	}
 }
 ghw_region_greece = {
@@ -3056,6 +3193,8 @@ ghw_region_greece = {
 		d_epirus d_dyrrachion d_cephalonia
 		#Hellas
 		d_athens d_achaia
+	
+		d_aulon d_negroponte d_lakedaimonia # Yusseter
 	}
 }
 ghw_region_england = {
@@ -3076,6 +3215,8 @@ ghw_region_caucasus = {
 		d_shirvan d_derbent d_albania d_azerbaijan d_norshirakan d_daylam
 		#Caucasus
 		d_khazaria d_azov d_alania d_cherson d_tmutarakan d_zichia d_ciscaucasia
+	
+		d_mingrelia d_meshketi d_ayrarat # Yusseter
 	}
 }
 ghw_region_anatolia = {
@@ -3086,6 +3227,8 @@ ghw_region_anatolia = {
 		d_cilicia d_seleucia d_cibyrrhaeot d_anatolia d_cappadocia
 		#Pontus
 		d_paphlagonia d_armeniac d_sebasteia d_elbistan d_coloneia d_charsianon d_chaldia
+	
+		d_neokastra d_mylasa d_amaseia # Yusseter
 	}
 }
 ghw_region_near_east = {
@@ -3110,6 +3253,8 @@ ghw_region_mediterranean = {
 		d_mallorca
 		#Krete
 		d_krete
+	
+		d_val_demone d_val_di_noto d_molise d_principato_ultra d_teate # Yusseter
 	}
 }
 ghw_region_balkans = {
@@ -3122,6 +3267,11 @@ ghw_region_balkans = {
 		d_rashka d_macva d_duklja
 		#Bulgaria
 		d_vidin d_turnovo d_dobrudja d_bulgaria d_philippopolis
+	
+		d_pagania d_cetina d_dubica d_krbava d_modrus d_zavrsje d_donjikraji d_polimlje d_nis d_sredets # Yusseter
+	}
+	counties = { # Yusseter
+		c_pozega c_adrianopolis
 	}
 }
 ghw_region_holy_land = {
@@ -3186,6 +3336,8 @@ ghw_region_germanic = {
 		d_holland d_gelre d_utrecht d_frisia
 		#Lotharingia
 		d_luxembourg d_brabant d_rijks_vlaanderen d_liege d_limburg d_hainaut d_bouillon d_julich d_upper_lorraine d_koln d_trier d_pfalz d_lower_lorraine
+	
+		d_ostfriesland # Yusseter
 	}
 }
 ghw_region_central_european = {
@@ -3204,6 +3356,8 @@ ghw_region_central_european = {
 		d_pommerania d_wagria d_lubusz d_nordmark d_lauenburg d_pomerelia d_ostmark
 	
 		d_rugen d_slawno # Yusseter
+	
+		d_pecs d_pozsony d_zolyom d_szepes d_szeben d_szekelyfold d_szatmar d_orhei d_zatec d_plzen d_bechyne d_hradec d_chrudim d_olomouc d_opava d_brno d_znojmo d_kalisz d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_leczyca d_werle d_stargard d_altmark d_prignitz d_uckermark # Yusseter
 	}
 }
 ghw_region_baltic = {
@@ -3216,6 +3370,11 @@ ghw_region_baltic = {
 		d_pommerania d_wagria d_lubusz d_nordmark d_lauenburg d_pomerelia d_ostmark
 	
 		d_sudovia d_rugen d_slawno # Yusseter
+	
+		d_nalsia d_warmia d_sambia d_sakala d_ugandi d_werle d_stargard d_altmark d_prignitz d_uckermark # Yusseter
+	}
+	counties = { # Yusseter
+		c_pila
 	}
 }
 ghw_region_arabia = {
@@ -3301,6 +3460,8 @@ ghw_region_sicily = {
 	duchies = {
 		#Sicily
 		d_sicily d_benevento d_capua d_gaeta d_napoli d_apulia d_tarent d_bari d_atri d_salerno d_calabria
+	
+		d_val_demone d_val_di_noto d_molise d_principato_ultra d_teate # Yusseter
 	}
 }
 
@@ -3479,6 +3640,8 @@ ghw_region_saxony = {
 	duchies = {
 		#Saxony
 		d_anhalt d_angria d_westfalen d_ostfalen d_meissen d_lausitz d_holstein d_thuringia
+	
+		d_magdeburg d_osterland d_munsterland d_budissin # Yusseter
 	}
 }
 ghw_region_russia = {
@@ -3493,12 +3656,16 @@ ghw_region_russia = {
 		d_kiev d_turov d_pereyaslavl d_chernigov d_novgorod-seversk d_karachev d_novosil
 		#Vladimir
 		d_opolye d_tver d_moskva d_rostov d_ryazan d_nizhny_novgorod
+	
+		d_vod d_rusa d_beloozero d_bezichi d_vitebsk d_lutsk d_peremyshl d_galich d_yaroslavl d_uglich d_pronsk d_murom # Yusseter
 	}
 }
 ghw_region_poland = {
 	duchies = {
 		#Poland
 		d_lesser_poland d_sandomierz d_wielkopolska d_mazovia d_upper_silesia d_lower_silesia d_kuyavia
+	
+		d_kalisz d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_leczyca d_pomerelia # Yusseter
 	}
 }
 ghw_region_steppe = {
@@ -3513,6 +3680,8 @@ ghw_region_steppe = {
 		d_perm d_ural d_udmurtia
 		#Caspian Steppe
 		d_itil d_pecheneg
+	
+		d_pechera d_jugra d_samoyad d_vym d_sysola d_udora # Yusseter
 	}
 }
 ghw_region_hungary = {
@@ -3523,6 +3692,8 @@ ghw_region_hungary = {
 		d_bukovina d_moldova d_bugeac
 		#Wallachia
 		d_transylvanian_alps d_muntenia d_oltenia
+	
+		d_pecs d_pozsony d_zolyom d_szepes d_szeben d_szekelyfold d_szatmar d_orhei # Yusseter
 	}
 }
 ghw_region_wendish_lands = {
@@ -3535,6 +3706,8 @@ ghw_region_wendish_lands = {
 		d_pommerania d_wagria d_lubusz d_nordmark d_lauenburg d_pomerelia d_ostmark
 	
 		d_rugen d_slawno # Yusseter
+	
+		d_zatec d_plzen d_bechyne d_hradec d_chrudim d_olomouc d_opava d_brno d_znojmo d_kalisz d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_leczyca d_werle d_stargard d_altmark d_prignitz d_uckermark # Yusseter
 	}
 }
 ghw_region_mainland_greece = {
@@ -3545,6 +3718,8 @@ ghw_region_mainland_greece = {
 		d_epirus d_dyrrachion d_cephalonia
 		#Hellas
 		d_athens d_achaia
+	
+		d_adrianoupolis d_boleron d_neopatras d_aulon d_negroponte d_lakedaimonia # Yusseter
 	}
 }
 ghw_region_italy = {
@@ -3559,6 +3734,8 @@ ghw_region_italy = {
 		d_venice
 	
 		d_treviso d_upper_lombardy d_lunigiana d_emilia d_patrimonio d_campagna # Yusseter
+	
+		d_val_demone d_val_di_noto d_molise d_principato_ultra d_teate # Yusseter
 	}
 }
 ghw_region_finland_&_estonia = {
@@ -3573,6 +3750,8 @@ ghw_region_finland_&_estonia = {
 		d_giemajohka d_guoldat
 	
 		d_hame d_nyland d_satakunta d_kvenland d_aunus d_viipuri # Yusseter
+	
+		d_sakala d_ugandi d_obonezhye # Yusseter
 	}
 }
 ghw_region_northern_russia = {
@@ -3581,6 +3760,8 @@ ghw_region_northern_russia = {
 		d_novgorod d_vepsia d_luki
 		#Vladimir
 		d_opolye d_tver d_moskva d_rostov d_ryazan d_nizhny_novgorod
+	
+		d_vod d_rusa d_beloozero d_bezichi d_galich d_yaroslavl d_uglich d_pronsk d_murom # Yusseter
 	}
 }
 ghw_region_southern_russia = {
@@ -3591,6 +3772,8 @@ ghw_region_southern_russia = {
 		d_volhynia d_halych d_cherven_cities
 		#Ruthenia
 		d_kiev d_turov d_pereyaslavl d_chernigov d_novgorod-seversk d_karachev d_novosil
+	
+		d_vitebsk d_lutsk d_peremyshl # Yusseter
 	}
 }
 ghw_region_siberia = {
@@ -3661,6 +3844,8 @@ ghw_region_poland_bohemia_bavaria = {
 		d_lesser_poland d_sandomierz d_wielkopolska d_mazovia d_upper_silesia d_lower_silesia d_kuyavia
 		#Bavaria
 		d_niederbayern d_oberbayern d_nordgau d_salzburg d_augsburg d_tubingen d_baden d_teck d_steyermark d_osterreich d_tyrol d_carinthia d_krain d_istria
+	
+		d_zatec d_plzen d_bechyne d_hradec d_chrudim d_olomouc d_opava d_brno d_znojmo d_kalisz d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_leczyca d_pomerelia d_oberschwaben d_zahringen d_ob_der_enns # Yusseter
 	}
 }
 ghw_region_northern_india = {
@@ -3947,6 +4132,8 @@ dlc_fp1_region_mysterious_stranger_locations = {
 		d_biarmia d_vologda d_chudia d_ustyug
 	
 		d_rugen d_slawno d_sudovia # Yusseter
+	
+		d_werle d_stargard d_altmark d_prignitz d_uckermark d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_kalisz d_leczyca d_lutsk d_peremyshl d_nalsia d_warmia d_sambia d_sakala d_ugandi d_vitebsk d_vod d_rusa d_beloozero d_bezichi d_galich d_yaroslavl d_uglich d_pronsk d_murom d_obonezhye # Yusseter
 	}
 }
 
@@ -3994,9 +4181,14 @@ dlc_fp1_region_western_adventure_targets_pomerania_prussia = {
 		#k_pomerania
 		d_pomerelia d_pommerania d_wagria d_lubusz
 		#k_lithuania
-		d_prussia d_trakai
+		d_prussia 
 	
 		d_slawno d_sudovia # Yusseter
+	
+		d_warmia d_sambia c_trakai c_yatvyagi # Yusseter
+	}
+	counties = { # Yusseter
+		c_pila
 	}
 }
 dlc_fp1_region_western_adventure_targets_frisia = {
@@ -4005,6 +4197,8 @@ dlc_fp1_region_western_adventure_targets_frisia = {
 		d_holland d_gelre d_utrecht d_frisia d_flanders d_rijks_vlaanderen d_artois d_ponthieu
 	
 		d_lille # Yusseter
+	
+		d_ostfriesland # Yusseter
 	}
 }
 
@@ -4012,30 +4206,40 @@ dlc_fp1_region_eastern_adventure_targets_novgorod = {
 	duchies = {
 		#k_novgorod
 		d_novgorod d_vepsia d_luki d_pskov
+	
+		d_vod d_rusa d_beloozero d_bezichi # Yusseter
 	}
 }
 dlc_fp1_region_eastern_adventure_targets_white_rus = {
 	duchies = {
 		#k_white_rus
 		d_grodno d_pinsk d_minsk d_polotsk d_smolensk d_toropec
+	
+		d_vitebsk # Yusseter
 	}
 }
 dlc_fp1_region_eastern_adventure_targets_vladimir = {
 	duchies = {
 		#k_vladimir
 		d_opolye d_tver d_moskva d_rostov d_ryazan d_nizhny_novgorod
+	
+		d_galich d_yaroslavl d_uglich d_pronsk d_murom # Yusseter
 	}
 }
 dlc_fp1_region_eastern_adventure_targets_ruthenia = {
 	duchies = {
 		#k_ruthenia
 		d_kiev d_turov d_pereyaslavl d_chernigov d_novgorod-seversk d_ryazan d_karachev d_novosil
+	
+		d_pronsk d_murom # Yusseter
 	}
 }
 dlc_fp1_region_eastern_adventure_targets_estonia = {
 	duchies = {
 		#k_estonia
 		d_esthonia d_osel_wiek d_livonia
+	
+		d_sakala d_ugandi # Yusseter
 	}
 }
 dlc_fp1_region_eastern_adventure_targets_zaporizhia = {
@@ -4078,6 +4282,8 @@ dlc_fp1_region_russian_steppe = {
 		d_grodno d_pinsk d_minsk d_polotsk d_smolensk d_toropec
 		#k_ruthenia
 		d_kiev d_turov d_pereyaslavl d_chernigov d_novgorod-seversk d_karachev d_novosil
+	
+		d_galich d_yaroslavl d_uglich d_pronsk d_murom d_vod d_rusa d_beloozero d_bezichi d_vitebsk # Yusseter
 	}
 }
 
@@ -4110,6 +4316,8 @@ dlc_fp1_region_non_scandinavian_southern_baltic = {
 		c_stralsund c_pyrzyce c_nowogard c_slawno c_bialogarda c_tczew c_pogesania c_medininkai c_mezotne c_jarva # Yusseter
 	
 		c_vehkalahti c_lappee c_jaaski c_ayrapaa c_kurkijoki c_raseborg c_espoo c_vehmaa c_halikko c_ulvila c_narpes c_kyro c_kokkola # Yusseter
+	
+		c_sternberg c_butzow c_parchim c_tribsees c_gutzkow c_demmin c_swidwin c_bialogard c_marienwerder c_nadruvia c_karsuva c_ceklis c_tervete c_turaida c_pernau c_harju c_mohu c_viru # Yusseter
 	}
 }
 
@@ -4125,6 +4333,8 @@ dlc_fp1_region_colonial_eastern_europe = {
 		d_volhynia d_halych d_cherven_cities
 	
 		d_sudovia d_rugen d_slawno # Yusseter
+	
+		d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_kalisz d_leczyca d_warmia d_sambia d_vitebsk d_nalsia d_werle d_stargard d_altmark d_prignitz d_uckermark d_vod d_rusa d_beloozero d_bezichi d_galich d_yaroslavl d_uglich d_pronsk d_murom d_obonezhye d_lutsk d_peremyshl # Yusseter
 	}
 }
 
@@ -4171,6 +4381,8 @@ dlc_fp1_achievement_king_of_all_the_isles = {
 		d_cyprus
 	
 		d_argyll # Yusseter
+	
+		d_val_demone d_val_di_noto # Yusseter
 	}
 	counties = {
 		# k_denmark
@@ -4185,6 +4397,8 @@ dlc_fp1_achievement_king_of_all_the_isles = {
 		c_isle_of_wight
 		# k_thessalonika
 		c_chios c_lesbos c_naxos c_rhodos
+	
+		c_samos c_lemnos c_milos c_andros c_kea c_tinos c_thera c_karpathos # Yusseter
 	}
 }
 
@@ -4202,6 +4416,8 @@ dlc_fp1_achievement_vladimirs_second_choice = {
 		d_opolye d_tver d_moskva d_rostov d_ryazan d_nizhny_novgorod
 		#k_bjarmaland
 		d_biarmia d_vologda d_chudia d_ustyug
+	
+		d_lutsk d_peremyshl d_vitebsk d_vod d_rusa d_beloozero d_bezichi d_galich d_yaroslavl d_uglich d_pronsk d_murom d_obonezhye # Yusseter
 	}
 }
 
@@ -4244,11 +4460,15 @@ dlc_fp2_mediterranean_shoreline = { # Then check is_coastal_county = yes
 		d_cyrenaica d_syrte d_tripolitania d_gabes d_tunis d_kroumerie d_bejaia d_alger d_tlemcen d_rif d_catalunya_nova d_provence d_forcalquier d_seleucia d_acre d_ascalon d_opsikion d_optimatoi
 	
 		d_niebla d_sidonia d_xativa d_girona # Yusseter
+	
+		c_modrus d_dubica d_krbava d_modrus d_pagania d_cetina d_aulon d_lakedaimonia d_archipelago d_negroponte d_neopatras d_boleron d_neokastra d_mylasa # Yusseter
 	}
 
 	regions = { world_europe_south_italy }
 	counties = { # Yusseter
 		c_cabra
+	
+		c_didymoteichon c_ainos c_apros c_kalliopolis # Yusseter
 	}
 }
 
@@ -4382,6 +4602,8 @@ dlc_ep1_region_south_east_europe = {
 		d_verona d_modena_republic d_lombardia d_genoa d_savona d_lucca d_parma d_romagna d_ancona d_toscana d_ferrara d_siena_republic d_pisa d_spoleto d_latium d_corsica d_sardinia d_cagliari d_arborea d_gallura d_logudoro d_venice d_piedmonte d_monferrato d_friuli
 	
 		d_treviso d_upper_lombardy d_lunigiana d_emilia d_patrimonio d_campagna # Yusseter
+	
+		d_oberschwaben d_zahringen d_ob_der_enns d_pagania d_cetina d_dubica d_krbava d_modrus d_pecs d_pozsony d_zolyom d_szepes d_szeben d_szekelyfold d_szatmar d_zatec d_plzen d_bechyne d_hradec d_chrudim d_olomouc d_opava d_brno d_znojmo c_toplica d_polimlje d_zavrsje d_donjikraji d_thurgau # Yusseter
 	}
 }
 
@@ -4528,11 +4750,16 @@ dlc_mpo_steppe_caucasus_expansion = {
 		#Georgia
 		d_tao-klarjeti d_abkhazia d_georgia
 		#Armenia
-		d_mesopotamia d_vaspurakan d_greater_armenia
+ d_vaspurakan d_greater_armenia
 		#Western Daylam
 		d_shirvan d_azerbaijan
 
 		d_taron d_suenik d_artsakh d_albania d_hereti d_kakheti d_kartli d_imeretia d_racha
+	
+		d_mingrelia d_ayrarat d_meshketi # Yusseter
+	}
+	counties = { # Yusseter
+		c_theodosiopolis c_sper c_dzopk
 	}
 }
 
@@ -4611,6 +4838,8 @@ heritage_area_volga_bulgaria = {
 heritage_area_perm = {
 	duchies = {
 		d_ural d_udmurtia d_perm
+	
+		d_vym d_sysola d_udora # Yusseter
 	}
 }
 
@@ -4803,6 +5032,11 @@ tgp_silk_road_occident_region = {
 	}
 	duchies = {
 		d_thrace d_aegean_islands
+	
+		d_archipelago # Yusseter
+	}
+	counties = { # Yusseter
+		c_ainos c_apros c_kalliopolis
 	}
 }
 
@@ -4811,9 +5045,14 @@ tgp_silk_road_asia_minor_minus_georgia = {
 		#Anatolia
 		d_aegean_islands d_ephese d_opsikion d_cilicia d_cibyrrhaeot d_anatolia d_thracesia d_optimatoi d_bucellaria d_paphlagonia d_armeniac d_sebasteia d_charsianon d_cappadocia d_chaldia d_coloneia d_elbistan d_dzopk d_taron d_seleucia
 		#Armenia
-		d_mesopotamia d_vaspurakan d_greater_armenia d_suenik d_artsakh d_albania
+		d_mesopotamia d_vaspurakan d_greater_armenia d_suenik  d_albania
 		#Azerbaijan
 		d_shirvan
+	
+		d_archipelago d_neokastra d_mylasa d_amaseia d_ayrarat # Yusseter
+	}
+	counties = { # Yusseter
+		c_khachen c_haband
 	}
 }
 
@@ -5331,6 +5570,8 @@ dlc_tgp_silk_road_route_occident = {
 		c_seleucia
 		c_isauria
 		
+	
+		c_basileion c_golacha c_lampron c_mamistra # Yusseter
 	}
 }
 
@@ -5654,6 +5895,8 @@ sea_north_sea = {
 sea_white_sea = {
 	provinces = {
 		647 648 649 964 661 985
+	
+		660 # Yusseter
 	}
 }
 sea_english_channel = {
@@ -6042,6 +6285,8 @@ hunt_animal_reindeer_region = {
 		d_halogaland
 	
 		d_aunus d_viipuri d_kvenland # Yusseter
+	
+		d_pechera d_jugra d_samoyad d_vym d_sysola d_udora d_obonezhye d_beloozero # Yusseter
 	}
 	regions = {
 		ghw_region_siberia
@@ -6082,6 +6327,8 @@ hunt_animal_elk_region = {
 		d_kurmanchal d_khasa d_nepal d_limbuwan
 	
 		d_trondelag d_inn_trondelag d_hame d_nyland d_satakunta d_aunus d_viipuri d_kvenland d_narke d_sodermanland d_oland d_tioharad d_dalarna d_varmland d_raniriki d_vestfold d_telemark d_rygjafylki d_sygnafylki d_sunnmore d_firdafylki d_gudbrandsdalir d_raumariki d_hadaland d_valdres # Yusseter
+	
+		d_vod d_rusa d_beloozero d_bezichi d_pronsk d_murom d_obonezhye d_sakala d_ugandi d_warmia d_sambia d_vitebsk d_nalsia d_trakai # Yusseter
 	}
 	regions = {
 		world_steppe
@@ -6168,17 +6415,23 @@ mediteranean_coast = {
 		d_niebla d_sidonia d_xativa d_girona # Yusseter
 	
 		d_lunigiana d_emilia d_patrimonio d_campagna d_treviso # Yusseter
+	
+		d_val_demone d_val_di_noto c_knin c_bribir d_pagania d_cetina d_aulon d_lakedaimonia d_archipelago d_negroponte d_neopatras d_boleron d_neokastra d_mylasa # Yusseter
 	}
 	counties = {
 		c_farama
 	
 		c_cabra # Yusseter
+	
+		c_didymoteichon c_ainos c_apros c_kalliopolis # Yusseter
 	}
 }
 
 greek_backwater_modifier_region = {
 	counties = {
 		c_arcadia c_laconia c_messenia c_korinthos c_achaia c_cephalonia c_attica c_boeotia c_aetolia c_naxos c_euboea c_neopatras c_demetrias c_thessaliotis c_thessalia c_epeiros c_buthrotum c_veria c_metzovo c_chalkidike c_thessalonika c_serres c_mosynopolis c_ohrid c_antipatreia c_dyrrachion c_avlonas
+	
+		c_monemvasia c_geraki c_methone c_argos c_andravida c_kalavryta c_zakynthos c_leukas c_salona c_boudonitza c_milos c_andros c_kea c_tinos c_thera c_oreos c_karystos c_skopelos c_pharsalos c_servia c_moglena c_agrafa c_rentina c_christoupolis c_xantheia c_kastoria c_argyrokastron c_lezhe # Yusseter
 	}
 }
 
@@ -6195,6 +6448,8 @@ black_sea_coast_region = {
 	}
 	counties = {
 		c_oleshye c_kherson c_odessa c_cetatea_alba c_chilia c_constanta c_mesembria c_burgas c_brysis c_byzantion c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_guria c_odishi c_abkhazia c_zichia c_tana c_khortytsia
+	
+		c_isaccea c_varna # Yusseter
 	}
 	generate_prosperity_modifiers = yes
 }
@@ -6250,6 +6505,8 @@ mpo_region_permafrost = {
 		d_bargujin_tukum d_baigaluuls d_tsagaanbaigal d_lena d_chuna_valley d_yenisei_kan d_khakass_hollow d_shoria d_ala_tau d_vasyugan_mire d_baraba_steppe d_tara d_sibir d_kazym d_konda d_pelym d_ostyaki
 		#Additional duchies
 		d_perm d_ural d_eman_samagero d_eman_nivkhia d_eman_bureya d_eman_amar d_sahaliyan
+	
+		d_pechera d_jugra d_samoyad # Yusseter
 	}
 }
 
@@ -6273,6 +6530,8 @@ cp4_music_area = {
 		d_martyuba d_ostyaki d_pelym d_konda d_kazym d_sibir d_ishim d_tara d_vasyugan_mire d_baraba_steppe d_kulyndy_steppe
 	
 		d_sunnmore d_firdafylki d_gudbrandsdalir d_raumariki d_hadaland d_valdres d_rygjafylki d_sygnafylki d_raniriki d_vestfold d_telemark # Yusseter
+	
+		d_pechera d_jugra d_samoyad d_vym d_sysola d_udora d_obonezhye d_beloozero d_vod d_rusa d_bezichi # Yusseter
 	}
 	regions = {
 		custom_swedish
@@ -6294,6 +6553,8 @@ sami_nomad_area = {
 		d_biarmia
 	
 		d_aunus d_viipuri d_kvenland # Yusseter
+	
+		d_obonezhye # Yusseter
 	}
 	counties = { # Yusseter
 		c_namdalfylki c_sysma c_paijala
@@ -6308,6 +6569,8 @@ karelia_nomad_area = {
 		d_biarmia d_finland
 	
 		d_aunus d_viipuri d_kvenland d_hame d_nyland d_satakunta # Yusseter
+	
+		d_obonezhye # Yusseter
 	}
 }
 
@@ -6709,6 +6972,8 @@ et_769_maronite_region = {
 et_769_split_region = {
 	counties = {
 		c_cetina c_zadar c_cherso
+	
+		c_split c_sibenik c_klis c_nin c_sidraga c_bribir c_krk c_rab # Yusseter
 	}
 }
 
@@ -6717,12 +6982,16 @@ et_769_mainz_region = {
 		c_mainz c_nassau c_waldeck c_schmalkalden c_orlamunde c_lobdaburg c_bamberg c_kassel c_fulda c_wiltberg c_coburg c_klingenberg c_frankfurt c_marburg c_wurzburg c_nurnberg c_eichstadt c_burgau c_augsburg c_munchen c_eschenlohe c_innsbruck c_alpsee c_grunningen c_ulm c_strassburg c_speyer c_kaiserslautern c_erbach c_worms c_durne c_hohenlohe c_ansbach c_nordlingen c_vaihingen c_baden c_zollern c_furstenberg c_sankt_gallen c_ravensburg c_grisons c_wurttemberg c_zurich c_nellenburg c_calw c_zweibrucken c_dagsburg c_katzenelnbogen c_trier c_sayn c_koblenz c_saarbrucken c_metz c_briey c_nancy c_neufchateau c_vaucouleurs c_puttlingen c_salzburg c_frontenhausen c_falkenstein c_berchtesgaden c_brixen c_lienz c_kammersberg c_geisenhausen c_rothenburg c_ingolstadt c_parsberg c_leuchtenburg c_villach c_knittelfeld c_hallstatt c_schaumberg c_passau c_hohenburg c_regensburg c_linz c_freistadt c_amstetten c_sankt_polten c_cologne c_bar c_luxembourg c_aachen c_maastricht c_sint_truiden c_antwerpen c_turnhout c_nedersticht c_guelders c_bouillon c_namur c_dinant c_liege c_cleves c_arnhem c_veluwe c_zutphen c_bergh c_chiny c_vianden c_arlon c_laroche c_julich c_altena c_horne c_stavelot c_nijmegen c_limburg c_salm c_den_bosch c_breda c_zeeland c_holland c_amstelland c_westfriesland c_frisia c_groningen c_oversticht c_dortmund c_mark
 	
 		c_andechs c_vinschgau c_schongau c_kempten # Yusseter
+	
+		c_rheingau c_diez c_siegen c_solms c_ziegenhain c_wittgenstein c_gleichen c_beichlingen c_jena c_castell c_eschwege c_fritzlar c_hersfeld c_schweinfurt c_aschaffenburg c_hanau c_eppstein c_munzenberg c_kirchberg c_berg c_wittelsbach c_freising c_tegernsee c_aibling c_oberinntal c_tirol c_urach c_veringen c_hagenau c_alzey c_kreuznach c_veldenz c_bacharach c_lauffen c_rothenburg_tauber c_weinsberg c_truhendingen c_dillingen c_hall c_eberstein c_ortenau c_hohenberg c_kyburg c_memmingen c_werdenberg c_lowenstein c_schwyz c_heiligenberg c_tubingen c_wied c_salm_vosges c_wallerfangen c_mirecourt c_toul c_pongau c_pinzgau c_lungau c_teisbach c_pfarrkirchen c_traunstein c_kufstein c_pustertal c_lengenfeld c_kulmbach c_ortenburg c_ennstal c_ried c_neuburg_inn c_deggendorf c_cham c_abensberg c_bogen c_traungau c_zwettl c_melk c_bonn c_saint_mihiel c_verdun c_cuijk c_bouvignes c_franchimont c_dalhem c_voorne c_schouwen c_rijnland c_kennemerland c_dordrecht c_westergo c_zevenwouden c_drenthe c_vollenhove c_twente c_recklinghausen # Yusseter
 	}
 }
 
 et_769_constantinople_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_rhodopes c_mesembria c_aytos c_burgas c_philippopolis c_beroe c_zherkovo c_adrianopolis c_velbazhd c_pirin c_skopje c_debar c_naissus c_serres c_thessalonika c_strumica c_ohrid c_arbanon c_dyrrachion c_avlonas c_buthrotum c_epeiros c_cephalonia c_achaia c_messenia c_laconia c_chania c_chandax c_korinthos c_attica c_euboea c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_antipatreia c_metzovo c_thessaliotis c_aetolia c_neopatras c_boeotia c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_naxos c_malta c_thracemess c_ainos c_selymbria c_traianopolis c_arcadia c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin c_sredets c_nicopolis
+	
+		c_xantheia c_smolena c_varna c_prilep c_christoupolis c_rentina c_kastoria c_skampa c_lezhe c_zakynthos c_leukas c_andravida c_kalavryta c_methone c_monemvasia c_geraki c_rethymno c_seteia c_argos c_oreos c_karystos c_skopelos c_servia c_moglena c_lemnos c_argyrokastron c_agrafa c_pharsalos c_salona c_boudonitza c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_milos c_andros c_kea c_tinos c_thera c_apros c_bizye c_didymoteichon c_kibyra c_vonitsa # Yusseter
 	}
 }
 
@@ -6746,7 +7015,9 @@ et_769_grado_region = {
 
 et_867_bulgaria_region = {
 	counties = {
-		c_turnovo c_dorostorum c_sredets c_vratsa c_aytos c_burgas c_constanta c_mesembria c_rhodopes c_kran c_philippopolis c_beroe c_zherkovo c_vidin c_branicevo c_beograd c_macva c_szerem c_naissus c_pomoravlje c_velbazhd c_pirin c_skopje c_strumica c_ohrid c_debar c_antipatreia c_avlonas c_nikopolis c_calafat c_severin c_targu_jiu c_craiova c_polovragi c_campulung c_tabla_butii c_giurgiu c_bucuresti c_calarasi c_buzau c_braila c_galati c_stoenesti c_barlad c_neamnt c_tigheci c_chilia c_cetatea_alba c_lapusna c_orhei c_iasi c_dorohoi c_suceava c_hotin c_soroca c_thracemess c_vukovar c_usora c_soli c_rama c_vhrbosna c_hum c_podrinje c_rashka c_sumadija c_hvosno c_arbanon c_dyrrachion
+		c_turnovo c_dorostorum c_sredets c_vratsa c_aytos c_burgas c_constanta c_mesembria c_rhodopes c_kran c_philippopolis c_beroe c_zherkovo c_vidin c_branicevo c_beograd c_macva c_szerem c_naissus c_pomoravlje c_velbazhd c_pirin c_skopje c_strumica c_ohrid c_debar c_antipatreia c_avlonas c_nikopolis c_calafat c_severin c_targu_jiu c_craiova c_polovragi c_campulung c_tabla_butii c_giurgiu c_bucuresti c_calarasi c_buzau c_braila c_galati c_stoenesti c_barlad c_neamnt c_tigheci c_chilia c_cetatea_alba c_lapusna c_orhei c_iasi c_dorohoi c_suceava c_hotin c_soroca c_thracemess c_vukovar c_usora c_soli c_rama c_vhrbosna  c_podrinje c_rashka c_sumadija c_hvosno c_arbanon c_dyrrachion
+	
+		c_cherven_bg c_preslav c_isaccea c_varna c_smolena c_rudnik c_moravica c_toplica c_prilep c_kastoria c_argyrokastron c_lovech c_arges c_teleorman c_baia c_korogy c_uskoplje c_lasva c_polimlje c_lipljan c_skampa c_lezhe # Yusseter
 	}
 }
 
@@ -6827,6 +7098,8 @@ et_867_reims_region = {
 		c_chatillon c_soissons c_fiennes c_wavrin c_gistel c_guise c_nesle c_bethune c_fauquembergues c_joinville c_avesnes # Yusseter
 	
 		c_cassel c_bourbourg # Yusseter
+	
+		c_ath c_enghien c_le_quesnoy c_beaumont_hainaut c_tienen c_vier_ambachten c_nivelles # Yusseter
 	}
 }
 
@@ -6923,6 +7196,8 @@ et_867_narbonne_region = {
 et_867_besancon_region = {
 	counties = {
 		c_besancon c_sundgau c_neuchatel c_breisgau c_vaud c_lausanne c_basel c_montbeliard c_vesoul c_salins
+	
+		c_ferrette c_colmar # Yusseter
 	}
 }
 
@@ -6981,12 +7256,16 @@ et_867_alexandria_region = {
 et_867_cagliari_region = {
 	counties = {
 		c_cagliari c_tortoli c_arborea c_logudoro
+	
+		c_sols c_trexenta c_quirra c_marmilla c_barbagia c_anglona c_ardara c_bosa c_goceano # Yusseter
 	}
 }
 
 et_867_cyprus_region = {
 	counties = {
 		c_nicosia c_famagusta c_limisol
+	
+		c_paphos # Yusseter
 	}
 }
 
@@ -7001,24 +7280,32 @@ et_867_reggio_calabria_region = {
 		c_reggio_calabria c_rossano c_cosenza c_messina c_siracusa c_agrigento c_palermo c_geraci c_trapani
 	
 		c_catania c_castrogiovanni # Yusseter
+	
+		c_gerace c_mileto c_bisignano c_castrovillari c_belvedere c_crotone c_santa_severina c_catanzaro c_squillace c_milazzo c_patti c_paterno c_nicosia_sicily c_cefalu c_modica c_noto_sicily c_butera c_caltanissetta c_mazara c_partanna c_sciacca c_termini c_corleone # Yusseter
 	}
 }
 
 et_867_constantinople_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_adrianopolis c_serres c_thessalonika c_buthrotum c_epeiros c_nicopolis c_cephalonia c_achaia c_messenia c_laconia c_chania c_chandax c_korinthos c_attica c_euboea c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_metzovo c_thessaliotis c_aetolia c_neopatras c_boeotia c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_naxos c_malta c_ainos c_selymbria c_traianopolis c_arcadia c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin
+	
+		c_xantheia c_christoupolis c_rentina c_vonitsa c_zakynthos c_leukas c_andravida c_kalavryta c_methone c_monemvasia c_geraki c_rethymno c_seteia c_argos c_oreos c_karystos c_skopelos c_servia c_moglena c_lemnos c_agrafa c_pharsalos c_salona c_boudonitza c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_milos c_andros c_kea c_tinos c_thera c_apros c_bizye c_didymoteichon c_kibyra # Yusseter
 	}
 }
 
 et_867_antioch_region = {
 	counties = {
 		c_antiocheia c_seleucia c_cilicia c_tall_hamid c_alexandretta c_tripoli c_beirut c_al_aqabah c_maan c_jilat c_balqa c_hauran c_damascus c_juwair c_qaryatan c_palmyra c_samosata c_marash c_aintab c_edessa c_aleppo c_syrrusafa c_suriya c_hama c_shayzar c_homs c_baalbek c_kerak c_maab c_qinnasrin c_dausar c_saone c_anamur c_sis c_tortosa c_manbij c_tyrus
+	
+		c_lampron c_mamistra # Yusseter
 	}
 }
 
 et_867_bari_region = {
 	counties = {
 		c_bari c_lecce c_taranto c_andria
+	
+		c_castellaneta c_brindisi c_gallipoli c_otranto c_montescaglioso c_conversano c_trani # Yusseter
 	}
 }
 
@@ -7037,6 +7324,8 @@ et_867_roma_region = {
 		c_roma_urbs c_segni c_santa_fiora # Yusseter
 	
 		c_tuscania c_civita_castellana c_anguillara c_farnese c_piombino c_donoratico c_versilia c_garfagnana c_mugello c_san_miniato c_perugia c_valdarno c_cortona c_massa_trabaria c_gubbio c_civitas_castelli c_jesi c_macerata c_foligno c_terni c_todi c_ascoli c_velletri c_terracina c_ceccano c_rieti c_matelica c_pesaro c_valdelsa c_pistoia c_chiusi c_grosseto c_massa # Yusseter
+	
+		c_san_flaviano c_penne c_forcona c_caserta c_teano c_teate c_vasto c_valva c_lucera c_troia c_ariano c_gesualdo c_acerra c_sanseverino c_eboli c_cilento c_policastro c_diano c_avellino c_conza c_nebbio c_accia c_aleria c_galtelli c_sangro c_isernia c_sora c_venafro c_civitate c_sorrento c_gaeta # Yusseter
 	}
 }
 
@@ -7045,24 +7334,32 @@ et_867_aquileia_region = {
 		c_aquileia c_gorz c_pula c_ljubljana c_kranj c_friuli c_treviso c_padua c_verona c_trent c_mantua c_bassano c_vicenza c_belluno
 	
 		c_ceneda c_feltre c_cadore c_este c_garda c_soave c_gonzaga # Yusseter
+	
+		c_udine c_carnia c_trieste c_pazin c_ribnica c_windische_mark c_celje c_bozen c_arco # Yusseter
 	}
 }
 
 et_867_split_region = {
 	counties = {
 		c_cetina c_knin c_zadar c_cherso c_gacka c_modrus c_pset c_donjikraji c_zagorje c_zagreb c_zavrsje c_pagania c_ragusa c_travunia c_pomorje c_zachlumia c_duklja c_lika c_vodica c_vrbas c_pozega
+	
+		c_split c_sibenik c_klis c_bribir c_nin c_sidraga c_krk c_rab c_vinodol c_otocac c_gora c_sana c_vrbanja c_varazdin c_krizevci c_virovitica c_garic c_glamoc c_hvar c_korcula c_hum c_skadar c_krbava # Yusseter
 	}
 }
 
 et_867_salzburg_region = {
 	counties = {
 		c_salzburg c_frontenhausen c_falkenstein c_berchtesgaden c_brixen c_lienz c_kammersberg c_geisenhausen c_rothenburg c_ingolstadt c_parsberg c_leuchtenburg c_villach c_karnten c_knittelfeld c_hallstatt c_schaumberg c_passau c_hohenburg c_regensburg c_linz c_freistadt c_amstetten c_sankt_polten c_krems c_hohenau c_vienna c_pitten c_murzzuschlag c_graz c_liebnitz
+	
+		c_pongau c_pinzgau c_lungau c_teisbach c_pfarrkirchen c_traunstein c_kufstein c_pustertal c_wittelsbach c_freising c_lengenfeld c_kulmbach c_ortenburg c_gurk c_jauntal c_lavanttal c_ennstal c_ried c_neuburg_inn c_deggendorf c_cham c_abensberg c_bogen c_traungau c_zwettl c_melk c_hardegg c_raabs c_modling c_hainburg c_ernstbrunn c_hartberg c_leoben c_maribor # Yusseter
 	}
 }
 
 et_867_trier_region = {
 	counties = {
 		c_trier c_sayn c_koblenz c_saarbrucken c_metz c_briey c_nancy c_neufchateau c_vaucouleurs c_puttlingen
+	
+		c_wittlich c_bitburg c_wied c_sponheim c_salm_vosges c_wallerfangen c_mirecourt c_toul # Yusseter
 	}
 }
 
@@ -7071,6 +7368,8 @@ et_867_mainz_region = {
 		c_mainz c_nassau c_arnsberg c_waldeck c_paderborn c_lippe c_minden c_wolpe c_luneburg c_dannenberg c_stendal c_magdeburg c_halberstadt c_mansfeld c_schmalkalden c_orlamunde c_lobdaburg c_bamberg c_brunswick c_hannover c_hildesheim c_gottingen c_blankenburg c_gleichenstein c_kassel c_fulda c_wiltberg c_coburg c_klingenberg c_frankfurt c_marburg c_wurzburg c_mersenburg c_nurnberg c_eichstadt c_burgau c_augsburg c_munchen c_eschenlohe c_innsbruck c_alpsee c_grunningen c_ulm c_strassburg c_speyer c_kaiserslautern c_erbach c_worms c_durne c_hohenlohe c_ansbach c_nordlingen c_vaihingen c_baden c_zollern c_furstenberg c_sankt_gallen c_ravensburg c_grisons c_wurttemberg c_zurich c_ratzeburg c_schwerin c_brandenburg c_ruppin c_berlin c_havelberg c_prenzlau c_wittenberg c_brene c_dessau c_nellenburg c_calw c_zweibrucken c_dagsburg c_schaumburg c_katzenelnbogen
 	
 		c_andechs c_vinschgau c_schongau c_kempten # Yusseter
+	
+		c_rheingau c_diez c_siegen c_solms c_soest c_brilon c_ziegenhain c_wittgenstein c_brakel c_rietberg c_schwalenberg c_hoya c_diepholz c_uelzen c_celle c_gifhorn c_luchow c_salzwedel c_gleichen c_beichlingen c_jena c_castell c_calenberg c_everstein c_grubenhagen c_dassel c_goslar c_hohnstein c_wernigerode c_muhlhausen c_eschwege c_fritzlar c_hersfeld c_schweinfurt c_aschaffenburg c_hanau c_eppstein c_munzenberg c_halle c_kirchberg c_berg c_wittelsbach c_freising c_tegernsee c_aibling c_oberinntal c_tirol c_urach c_veringen c_hagenau c_alzey c_kreuznach c_veldenz c_bacharach c_lauffen c_rothenburg_tauber c_weinsberg c_truhendingen c_dillingen c_hall c_eberstein c_ortenau c_hohenberg c_kyburg c_memmingen c_werdenberg c_lowenstein c_schwyz c_wittenburg c_barnim c_perleberg c_angermunde c_herzberg c_eilenburg c_anhalt c_heiligenberg c_tubingen # Yusseter
 	}
 }
 
@@ -7079,12 +7378,16 @@ et_867_cologne_region = {
 		c_cologne c_bar c_luxembourg c_aachen c_holland c_maastricht c_sint_truiden c_antwerpen c_turnhout c_zeeland c_nedersticht c_guelders c_bouillon c_namur c_dinant c_liege c_cleves c_oversticht c_groningen c_frisia c_dokkum c_westfriesland c_ostfriesland c_oldenburg c_tecklenburg c_osnabruck c_arnhem c_veluwe c_zutphen c_bergh c_mark c_dortmund c_munster c_chiny c_vianden c_arlon c_laroche c_julich c_amstelland c_altena c_horne c_stavelot c_nijmegen c_bentheim c_salm c_limburg c_den_bosch c_breda
 	
 		c_ostringen # Yusseter
+	
+		c_bonn c_saint_mihiel c_verdun c_rijnland c_kennemerland c_dordrecht c_voorne c_schouwen c_cuijk c_bouvignes c_franchimont c_vollenhove c_twente c_drenthe c_westergo c_zevenwouden c_oldambt c_leer c_rustringen c_delmenhorst c_meppen c_stift_osnabruck c_vechta c_recklinghausen c_steinfurt c_coesfeld c_borken c_dalhem # Yusseter
 	}
 }
 
 et_867_hamburg_region = {
 	counties = {
 		c_bremen c_stade c_ditmarschen c_hamburg
+	
+		c_verden c_vorde c_stotel c_holstein # Yusseter
 	}
 }
 
@@ -7095,18 +7398,24 @@ et_867_hamburg_region = {
 et_936_reggio_calabria_region = {
 	counties = { c_reggio_calabria c_cosenza c_messina c_siracusa c_agrigento c_palermo c_geraci c_trapani 
 		c_catania c_castrogiovanni # Yusseter
+	
+		c_gerace c_mileto c_catanzaro c_squillace c_bisignano c_castrovillari c_belvedere c_rossano # Yusseter
 	}
 }
 
 et_936_bulgaria_region = {
 	counties = {
-		c_turnovo c_dorostorum c_sredets c_vratsa c_aytos c_burgas c_constanta c_mesembria c_rhodopes c_kran c_philippopolis c_beroe c_zherkovo c_vidin c_branicevo c_beograd c_macva c_szerem c_naissus c_pomoravlje c_velbazhd c_pirin c_skopje c_strumica c_ohrid c_debar c_antipatreia c_avlonas c_nikopolis c_calafat c_severin c_targu_jiu c_craiova c_polovragi c_campulung c_tabla_butii c_giurgiu c_bucuresti c_calarasi c_buzau c_braila c_galati c_stoenesti c_barlad c_neamnt c_tigheci c_chilia c_cetatea_alba c_lapusna c_orhei c_iasi c_dorohoi c_suceava c_hotin c_soroca c_thracemess c_vukovar c_usora c_soli c_rama c_vhrbosna c_hum c_podrinje c_rashka c_sumadija c_hvosno c_arbanon c_dyrrachion
+		c_turnovo c_dorostorum c_sredets c_vratsa c_aytos c_burgas c_constanta c_mesembria c_rhodopes c_kran c_philippopolis c_beroe c_zherkovo c_vidin c_branicevo c_beograd c_macva c_szerem c_naissus c_pomoravlje c_velbazhd c_pirin c_skopje c_strumica c_ohrid c_debar c_antipatreia c_avlonas c_nikopolis c_calafat c_severin c_targu_jiu c_craiova c_polovragi c_campulung c_tabla_butii c_giurgiu c_bucuresti c_calarasi c_buzau c_braila c_galati c_stoenesti c_barlad c_neamnt c_tigheci c_chilia c_cetatea_alba c_lapusna c_orhei c_iasi c_dorohoi c_suceava c_hotin c_soroca c_thracemess c_vukovar c_usora c_soli c_rama c_vhrbosna  c_podrinje c_rashka c_sumadija c_hvosno c_arbanon c_dyrrachion
+	
+		c_cherven_bg c_preslav c_isaccea c_varna c_smolena c_rudnik c_moravica c_toplica c_prilep c_kastoria c_argyrokastron c_lovech c_arges c_teleorman c_baia c_korogy c_uskoplje c_lasva c_polimlje c_lipljan c_skampa c_lezhe # Yusseter
 	}
 }
 
 et_936_constantinople_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_adrianopolis c_serres c_thessalonika c_buthrotum c_epeiros c_nicopolis c_cephalonia c_achaia c_messenia c_laconia c_chania c_chandax c_korinthos c_attica c_euboea c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_metzovo c_thessaliotis c_aetolia c_neopatras c_boeotia c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_naxos c_malta c_ainos c_selymbria c_traianopolis c_arcadia c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin
+	
+		c_xantheia c_christoupolis c_rentina c_vonitsa c_zakynthos c_leukas c_andravida c_kalavryta c_methone c_monemvasia c_geraki c_rethymno c_seteia c_argos c_oreos c_karystos c_skopelos c_servia c_moglena c_lemnos c_agrafa c_pharsalos c_salona c_boudonitza c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_milos c_andros c_kea c_tinos c_thera c_apros c_bizye c_didymoteichon c_kibyra # Yusseter
 	}
 }
 
@@ -7119,6 +7428,8 @@ et_1018_roma_region = {
 		c_roma_urbs c_segni c_santa_fiora # Yusseter
 	
 		c_tuscania c_civita_castellana c_anguillara c_farnese c_piombino c_donoratico c_versilia c_garfagnana c_mugello c_san_miniato c_perugia c_valdarno c_cortona c_massa_trabaria c_gubbio c_civitas_castelli c_jesi c_macerata c_foligno c_terni c_todi c_ascoli c_velletri c_terracina c_ceccano c_rieti c_valdelsa c_pistoia c_chiusi c_grosseto c_massa c_matelica c_pesaro # Yusseter
+	
+		c_san_flaviano c_penne c_forcona c_teate c_vasto c_valva c_nebbio c_accia c_aleria c_galtelli c_sangro # Yusseter
 	}
 }
 
@@ -7130,6 +7441,8 @@ et_1018_split_region = {
 	counties = {
 		c_cetina c_knin c_zadar c_cherso c_gacka c_modrus c_pset c_donjikraji c_zagorje c_zagreb c_zavrsje c_pagania
 		c_ragusa c_travunia c_pomorje c_zachlumia c_duklja c_lika c_vodica c_vrbas
+	
+		c_split c_sibenik c_klis c_bribir c_nin c_sidraga c_krk c_rab c_vinodol c_otocac c_gora c_sana c_vrbanja c_varazdin c_krizevci c_virovitica c_garic c_glamoc c_hvar c_korcula c_hum c_skadar c_krbava # Yusseter
 	}
 }
 
@@ -7147,12 +7460,16 @@ et_1018_georgia_region = {
 et_1066_amalfi_region = {
 	counties = {
 		c_amalfi
+	
+		c_sorrento # Yusseter
 	}
 }
 
 et_1066_taranto_region = {
 	counties = {
 		c_taranto
+	
+		c_castellaneta # Yusseter
 	}
 }
 
@@ -7179,6 +7496,8 @@ et_1066_auch_region = {
 et_1066_cagliari_region = {
 	counties = {
 		c_cagliari c_tortoli c_logudoro c_arborea
+	
+		c_sols c_trexenta c_quirra c_anglona c_ardara c_bosa c_goceano c_marmilla c_barbagia # Yusseter
 	}
 }
 
@@ -7187,6 +7506,8 @@ et_1066_reggio_calabria_region = {
 		c_reggio_calabria c_cosenza c_messina c_siracusa
 	
 		c_catania # Yusseter
+	
+		c_gerace c_mileto c_catanzaro c_squillace c_bisignano c_castrovillari c_belvedere c_rossano c_milazzo c_patti c_paterno c_modica c_noto_sicily # Yusseter
 	}
 }
 
@@ -7195,12 +7516,16 @@ et_1066_palermo_region = {
 		c_palermo c_agrigento c_geraci c_trapani
 	
 		c_castrogiovanni # Yusseter
+	
+		c_cefalu c_nicosia_sicily c_butera c_caltanissetta c_mazara c_partanna c_sciacca c_termini c_corleone # Yusseter
 	}
 }
 
 et_1066_santa_severina_region = {
 	counties = {
-		c_rossano
+
+	
+		c_crotone c_santa_severina # Yusseter
 	}
 }
 
@@ -7211,78 +7536,104 @@ et_1066_roma_region = {
 		c_roma_urbs c_segni c_santa_fiora # Yusseter
 	
 		c_tuscania c_civita_castellana c_anguillara c_farnese c_piombino c_donoratico c_versilia c_garfagnana c_mugello c_san_miniato c_perugia c_valdarno c_cortona c_massa_trabaria c_gubbio c_civitas_castelli c_jesi c_macerata c_foligno c_terni c_todi c_ascoli c_velletri c_terracina c_ceccano c_rieti c_valdelsa c_pistoia c_chiusi c_grosseto c_massa c_matelica c_pesaro # Yusseter
+	
+		c_san_flaviano c_penne c_forcona c_teate c_vasto c_valva c_nebbio c_accia c_aleria c_galtelli c_sangro # Yusseter
 	}
 }
 
 et_1066_capua_region = {
 	counties = {
 		c_capua c_molise c_alife c_aquino c_fondi
+	
+		c_caserta c_teano c_isernia c_sora c_venafro c_gaeta # Yusseter
 	}
 }
 
 et_1066_napoli_region = {
 	counties = {
 		c_napoli
+	
+		c_acerra # Yusseter
 	}
 }
 
 et_1066_salerno_region = {
 	counties = {
 		c_salerno c_marsico
+	
+		c_sanseverino c_eboli c_cilento c_policastro c_diano c_avellino c_conza c_lagonegro # Yusseter
 	}
 }
 
 et_1066_benevento_region = {
 	counties = {
 		c_benevento c_loritello
+	
+		c_ariano c_gesualdo c_civitate # Yusseter
 	}
 }
 
 et_1066_bari_region = {
 	counties = {
 		c_bari c_andria
+	
+		c_conversano # Yusseter
 	}
 }
 
 et_1066_trani_region = {
 	counties = {
 		c_foggia c_andria
+	
+		c_lucera c_troia c_trani # Yusseter
 	}
 }
 
 et_1066_brindisi_region = {
 	counties = {
 		c_lecce
+	
+		c_brindisi c_gallipoli c_otranto # Yusseter
 	}
 }
 
 et_1066_esztergom_region = {
 	counties = {
 		c_esztergom c_jihlava c_brno c_olomouc c_opava c_prerov c_trenscen c_orava c_lipto c_gemer c_hont c_komarom c_poszony c_vas c_kolon c_sopron c_znojmo c_nyitra c_bars c_zolyom c_gyor c_abauj c_veszprem c_somogy c_tolna c_vukovar c_pozega c_szekesfehervar c_baranya c_bodrog c_bacs c_keve c_krasso c_temes c_hunyad c_feher c_fogaras c_barcasag c_szekelyfold c_beszterce c_marmaros c_bereg c_ungvar c_zemplen c_borsod c_hewes c_visegrad c_csongrad c_csanad c_arad c_zarand c_torda c_szatmar c_szabolcs c_bihar c_bekes
+	
+		c_boskovice c_trebic c_sternberk c_kromeriz c_krnov c_stary_jicin c_spytihnev c_breclav c_turoc c_nograd c_koszeg c_lendva c_kanizsa c_mikulov c_bitov c_sasvar c_moson c_torna c_segesd c_korogy c_csokako c_siklos c_torontal c_mehadia c_kukullo c_segesvar c_medgyes c_szeben c_szaszsebes c_sepsi c_kezd c_csik c_maros c_doboka c_belso_szolnok c_ugocsa c_jaszsag c_kulso_szolnok c_pest c_aranyos c_kolozs c_kraszna c_kozep_szolnok c_adorjan c_debrecen # Yusseter
 	}
 }
 
 et_1066_ohrid_region = {
 	counties = {
-		c_ohrid c_buthrotum c_epeiros c_metzovo c_thessaliotis c_skopje c_strumica c_antipatreia c_avlonas c_debar c_velbazhd c_sredets c_nikopolis c_turnovo c_dorostorum c_mesembria c_constanta c_hvosno c_pomoravlje c_naissus c_sumadija c_beograd c_macva c_szerem c_branicevo c_vidin c_severin c_vratsa c_calafat c_targu_jiu c_craiova c_polovragi c_campulung c_giurgiu c_bucuresti c_tabla_butii c_buzau c_calarasi c_braila c_cetatea_alba c_chilia c_tigheci c_galati c_barlad c_stoenesti c_neamnt c_rashka c_podrinje c_rama c_vhrbosna c_soli c_usora c_arbanon c_dyrrachion c_hum
+		c_ohrid c_buthrotum c_epeiros c_metzovo c_thessaliotis c_skopje c_strumica c_antipatreia c_avlonas c_debar c_velbazhd c_sredets c_nikopolis c_turnovo c_dorostorum c_mesembria c_constanta c_hvosno c_pomoravlje c_naissus c_sumadija c_beograd c_macva c_szerem c_branicevo c_vidin c_severin c_vratsa c_calafat c_targu_jiu c_craiova c_polovragi c_campulung c_giurgiu c_bucuresti c_tabla_butii c_buzau c_calarasi c_braila c_cetatea_alba c_chilia c_tigheci c_galati c_barlad c_stoenesti c_neamnt c_rashka c_podrinje c_rama c_vhrbosna c_soli c_usora c_arbanon c_dyrrachion 
+	
+		c_kastoria c_agrafa c_prilep c_argyrokastron c_lovech c_cherven_bg c_preslav c_varna c_isaccea c_lipljan c_toplica c_rudnik c_moravica c_arges c_teleorman c_polimlje c_uskoplje c_lasva c_skampa c_lezhe # Yusseter
 	}
 }
 
 et_1066_gniezno_region = {
 	counties = {
 		c_gnieznienska c_kaliska c_lubusz c_grunberg c_sprottau c_przemkow c_breslau c_brzeg c_nysa c_ratibor c_cieszyn c_sacz c_spis c_saris c_tarnowska c_lubelska c_stezycka c_czerska c_zakroczymska c_lomzynska c_plocka c_dobrzynska c_kujawy c_krajna c_poznanska c_schweibus c_legnica c_wschowska c_miliez c_wielunska c_opole c_sieradzka c_bethen c_krakowska c_sandomierska c_radomska c_gostyninska c_leczycka c_landsberg c_soldin
+	
+		c_pyzdry c_konin c_sternberg_nm c_swidnica c_lwowek c_boleslawiec c_ziebice c_glogowek c_prudnik c_kozle c_pszczyna c_oswiecim c_wojnicz c_biecz c_zips c_urzedow c_lukow c_warszawa c_nur c_wizna c_wyszogrod c_ciechanow c_michalow c_bydgoszcz c_brzesc c_paluki c_czarnkow c_miedzyrzecz c_glogow c_scinawa c_koscian c_namyslow c_olesno c_piotrkow c_proszowice c_ksiaz c_lelow c_wislica c_checiny c_zarnow c_rawa c_arnswalde c_konigsberg_nm # Yusseter
 	}
 }
 
 et_1066_kyiv_region = {
 	counties = {
 		c_kiev c_lapusna c_iasi c_dorohoi c_suceava c_soroca c_hotin c_halych c_peremyshl c_cherven c_dorohychyn c_berestye c_volkovysk c_novogrudok c_kletsk c_minsk c_lukoml c_polotsk c_sebezh c_pskov c_novgorod c_vodi c_vyangi c_beloozero c_yaroslavl c_suzdal c_vladimir c_moskva c_odoyev c_novosil c_kursk c_romen c_hradyzk c_voin c_pereyaslavl c_korsun c_ushytsia c_orhei c_tikhvin c_bezichi c_valdai c_luki c_rusa c_toropets c_mozhaysk c_tver c_smolensk c_kozelsk c_orsha c_roslavl c_karachev c_starodub c_gnezdovo c_sevsk c_putyvl c_novgorod_seversky c_chernigov c_babruysk c_slutsk c_pinsk c_vitebsk c_volodymyr c_dubrovytsia c_turov c_korosten c_chornobyl c_zvyahel c_zhytomyr c_peresopnytsia c_belz c_zaslavl c_lviv c_terebovl c_lepiel c_zaslawye c_braslau c_koporje c_vologda c_rostov c_lyubim c_rilsk c_vyazma c_uglich c_mstislavl c_gomel
+	
+		c_baia c_sambir c_kholm c_izborsk c_ladoga c_luga c_mologa c_shekhon c_pereyaslavl_zalessky c_yuryev c_serpukhov c_dmitrov c_tarusa c_priluk c_vinnytsia c_msta c_yazholbichi c_porkhov c_klin c_drutsk c_debryansk c_trubetsk c_usvyat c_kamen c_lutsk c_kremenets c_nerekhta c_galich c_rzheva c_kashin # Yusseter
 	}
 }
 
 et_1066_constantinople_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_rhodopes c_aytos c_burgas c_philippopolis c_beroe c_zherkovo c_adrianopolis c_serres c_thessalonika c_achaia c_messenia c_laconia c_chania c_chandax c_korinthos c_attica c_euboea c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_aetolia c_neopatras c_boeotia c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_naxos c_nicopolis c_cephalonia c_kran c_pirin c_malta c_thracemess c_ainos c_selymbria c_traianopolis c_arcadia c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin
+	
+		c_xantheia c_smolena c_christoupolis c_rentina c_andravida c_kalavryta c_methone c_monemvasia c_geraki c_rethymno c_seteia c_argos c_oreos c_karystos c_skopelos c_servia c_moglena c_lemnos c_pharsalos c_salona c_boudonitza c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_milos c_andros c_kea c_tinos c_thera c_vonitsa c_zakynthos c_leukas c_apros c_bizye c_didymoteichon c_kibyra # Yusseter
 	}
 }
 
@@ -7291,12 +7642,16 @@ et_1066_mainz_region = {
 		c_mainz c_nassau c_arnsberg c_waldeck c_paderborn c_lippe c_minden c_wolpe c_luneburg c_dannenberg c_stendal c_halberstadt c_mansfeld c_schmalkalden c_orlamunde c_lobdaburg c_bamberg c_brunswick c_hannover c_hildesheim c_gottingen c_blankenburg c_gleichenstein c_kassel c_fulda c_wiltberg c_coburg c_klingenberg c_frankfurt c_marburg c_wurzburg c_nurnberg c_eichstadt c_burgau c_augsburg c_munchen c_eschenlohe c_innsbruck c_alpsee c_grunningen c_ulm c_strassburg c_speyer c_kaiserslautern c_erbach c_worms c_durne c_hohenlohe c_ansbach c_nordlingen c_vaihingen c_baden c_zollern c_furstenberg c_sankt_gallen c_ravensburg c_grisons c_wurttemberg c_praha c_zatec c_plzen c_doudleby c_caslav c_hradec c_boleslav c_vogtland c_egerland c_naumburg c_zurich c_katzenelnbogen c_ratzeburg c_schwerin c_nellenburg c_calw c_dagsburg c_zweibrucken c_schaumburg
 	
 		c_andechs c_vinschgau c_schongau c_kempten # Yusseter
+	
+		c_rheingau c_diez c_siegen c_solms c_soest c_brilon c_ziegenhain c_wittgenstein c_brakel c_rietberg c_schwalenberg c_hoya c_diepholz c_uelzen c_celle c_gifhorn c_luchow c_salzwedel c_gleichen c_beichlingen c_jena c_castell c_calenberg c_everstein c_grubenhagen c_dassel c_goslar c_hohnstein c_wernigerode c_muhlhausen c_eschwege c_fritzlar c_hersfeld c_schweinfurt c_aschaffenburg c_hanau c_eppstein c_munzenberg c_kirchberg c_berg c_wittelsbach c_freising c_tegernsee c_aibling c_oberinntal c_tirol c_urach c_veringen c_hagenau c_alzey c_kreuznach c_veldenz c_bacharach c_lauffen c_rothenburg_tauber c_weinsberg c_truhendingen c_dillingen c_hall c_eberstein c_ortenau c_hohenberg c_kyburg c_memmingen c_werdenberg c_lowenstein c_kourim c_libice c_slany c_krivoklat c_melnik c_loket c_tachov c_domazlice c_prachen c_strakonice c_pisek c_bechyne c_milevsko c_chynov c_netolice c_krumlov c_jindrichuv_hradec c_chrudim c_vraclav c_lichtenburg c_trutnov c_kladsko c_jicin c_gera c_pleissenland c_schwyz c_wittenburg c_heiligenberg c_tubingen # Yusseter
 	}
 }
 
 et_1066_magdeburg_region = {
 	counties = {
 		c_magdeburg c_mersenburg c_dessau c_wittenberg c_osterland c_wolkenstein c_dresden c_litomerice c_gorlitz c_naumberg c_spreewald c_juterbog c_brene c_cottbus c_meissen c_brandenburg c_ruppin c_berlin c_havelberg c_prenzlau
+	
+		c_halle c_anhalt c_wurzen c_leisnig c_stolpen c_freiberg c_bilina c_decin c_lipa c_bautzen c_guben c_storkow c_herzberg c_eilenburg c_luckau c_kamenz c_barnim c_perleberg c_angermunde # Yusseter
 	}
 }
 
@@ -7307,6 +7662,8 @@ et_1018_hamburg_region = {
 		c_vastergotland c_skara c_nordmark c_dal c_ostergotland c_kinda c_narke c_finnveden c_varend c_more c_oland c_sevede c_njudung
 	
 		c_barvidsyssel c_ellumsyssel c_utlande c_loversyssel c_jellingsyssel c_vendsyssel c_thysyssel c_sallingsyssel c_svendborg c_havn c_kalundborg c_soro c_vordingborg c_lolland c_helsingborg c_skanor c_ystad c_goinge c_norrehalland c_kalland c_vadsbo c_vartofta c_sjuharad c_vedbo c_linkoping c_bjalbo c_norrkoping c_edsberg c_handbord c_aspeland c_tjust c_jonkoping # Yusseter
+	
+		c_verden c_vorde c_stotel c_holstein # Yusseter
 	}
 }
 
@@ -7315,17 +7672,23 @@ et_1066_hamburg_region = {
 		c_bremen c_stade c_ditmarschen c_hamburg c_slesvig c_ribe c_vorbasse c_ringkobing c_aarhus c_viborg c_aalborg c_fyn c_sjaelland c_lolland_falster c_skane c_halland c_finnveden c_varend c_more c_oland c_gutland c_sevede c_njudung c_vastergotland c_kinda c_skara c_ostergotland c_sodermannaland c_narke c_varmland c_nordmark c_dal c_blekinge c_bornholm c_lubeck c_raniriki c_vingulmork c_vestfold c_telemark c_nedenes c_agdeside c_rogalandi c_hordalandi c_sogn c_firdafylki c_norwegian_more c_trandheim c_jamtfir c_helgum c_morarna c_harjadalen c_eystridalir c_gauldala c_gudbrandsdalir c_hedmork c_dalabergslagen c_dalarna c_halsingland c_gastrikland c_vastmanland c_upland c_medelpad c_namdalfylki c_bothin c_vastvag c_orkney c_shetland c_faereyar c_austisland c_nordrland c_vestisland c_sudurland c_aland c_kiel c_sunmore c_vasterbotten c_angermanland
 	
 		c_barvidsyssel c_ellumsyssel c_utlande c_loversyssel c_jellingsyssel c_vendsyssel c_thysyssel c_sallingsyssel c_svendborg c_havn c_kalundborg c_soro c_vordingborg c_lolland c_helsingborg c_skanor c_ystad c_goinge c_norrehalland c_nordertredingen c_medeltredingen c_sudertredingen c_handbord c_aspeland c_tjust c_jonkoping c_linkoping c_bjalbo c_norrkoping c_kalland c_vadsbo c_vartofta c_sjuharad c_toren c_jonaker c_rekarne c_oppunda c_edsberg c_fryksdal c_vase c_vedbo c_ranriki c_drafn c_borgarsysla c_heggin c_raumariki c_eidsvellir c_brunla c_hringariki c_hadaland c_tverrdalir c_grenland c_vestr_telemark c_numedal c_robyggjalag c_lista c_dalane c_hesby c_foldey c_karmsund c_nordhordland c_sunnhordland c_hardanger c_voss c_ytri_sogn c_sunnfjordr c_raumsdalr c_ytri_nordmore c_fosen c_skeyna c_verdalr c_sparbyggja c_eynafylki c_offerdal c_nordr_eystridalir c_orkdalr c_stjordalr c_nordrdalr c_ottadalr c_soleyjar c_valdres c_hallingdal c_hedemora c_vasterdalarna c_sunded c_nordanstig c_akerbo c_tjurbo c_attundaland c_roden c_fjadrundaland c_lidh c_helgeland c_nordr_helgeland c_ofotr c_vestral c_trondenes c_krakalaekjarthing c_hegranesthing c_vadlathing c_thverarthing c_thorsnesthing c_thorskafjardarthing c_hunavatnsthing c_rangarthing c_skaftafellsthing c_sudr_sunnmore c_neteru # Yusseter
+	
+		c_verden c_vorde c_stotel c_holstein c_segeberg c_starigard c_eutin c_fehmarn # Yusseter
 	}
 }
 
 et_1066_acerenza_region = {
 	counties = {
 		c_apulia c_camarda
+	
+		c_montescaglioso c_potenza c_venosa c_montepeloso c_tricarico c_tursi c_chiaromonte # Yusseter
 	}
 }
 
 et_1081_cagliari_region = {
-	counties = { c_cagliari c_tortoli c_arborea }
+	counties = { c_cagliari c_tortoli c_arborea 
+		c_sols c_trexenta c_quirra c_marmilla c_barbagia # Yusseter
+	}
 }
 
 
@@ -7335,6 +7698,8 @@ et_1081_cagliari_region = {
 et_1099_bar_region = {
 	counties = {
 		c_pomorje c_duklja c_travunia
+	
+		c_skadar # Yusseter
 	}
 }
 
@@ -7342,6 +7707,8 @@ et_1099_split_region = {
 	counties = {
 		c_cetina c_knin c_zadar c_cherso c_gacka c_modrus c_pset c_donjikraji c_zagorje c_zagreb c_zavrsje c_pagania
 		c_ragusa c_zachlumia c_lika c_vodica c_vrbas c_hum
+	
+		c_split c_sibenik c_klis c_bribir c_nin c_sidraga c_krk c_rab c_vinodol c_otocac c_gora c_sana c_vrbanja c_varazdin c_krizevci c_virovitica c_garic c_glamoc c_hvar c_korcula c_krbava # Yusseter
 	}
 }
 
@@ -7380,6 +7747,8 @@ et_1178_roma_region = {
 		c_roma_urbs c_segni c_santa_fiora # Yusseter
 	
 		c_tuscania c_civita_castellana c_anguillara c_farnese c_versilia c_garfagnana c_mugello c_san_miniato c_perugia c_valdarno c_cortona c_massa_trabaria c_gubbio c_civitas_castelli c_jesi c_macerata c_foligno c_terni c_todi c_ascoli c_velletri c_terracina c_ceccano c_rieti c_matelica c_pesaro c_valdelsa c_pistoia c_chiusi c_grosseto c_massa # Yusseter
+	
+		c_san_flaviano c_penne c_forcona c_teate c_vasto c_valva c_sangro # Yusseter
 	}
 }
 
@@ -7388,6 +7757,8 @@ et_1178_pisa_region = {
 		c_pisa c_gallura c_ajaccio c_vecchio
 	
 		c_piombino c_donoratico # Yusseter
+	
+		c_galtelli c_aleria # Yusseter
 	}
 }
 
@@ -7396,12 +7767,16 @@ et_1178_mainz_region = {
 		c_mainz c_nassau c_arnsberg c_waldeck c_paderborn c_lippe c_minden c_wolpe c_luneburg c_dannenberg c_stendal c_halberstadt c_mansfeld c_schmalkalden c_orlamunde c_lobdaburg c_bamberg c_brunswick c_hannover c_hildesheim c_gottingen c_blankenburg c_gleichenstein c_kassel c_fulda c_wiltberg c_coburg c_klingenberg c_frankfurt c_marburg c_wurzburg c_nurnberg c_eichstadt c_burgau c_augsburg c_munchen c_eschenlohe c_innsbruck c_alpsee c_grunningen c_ulm c_strassburg c_speyer c_kaiserslautern c_erbach c_worms c_durne c_hohenlohe c_ansbach c_nordlingen c_vaihingen c_baden c_zollern c_furstenberg c_sankt_gallen c_ravensburg c_grisons c_wurttemberg c_praha c_zatec c_plzen c_doudleby c_caslav c_hradec c_boleslav c_vogtland c_egerland c_naumburg c_zurich c_jihlava c_brno c_prerov c_olomouc c_opava c_znojmo c_katzenelnbogen c_ratzeburg c_schwerin c_nellenburg c_calw c_dagsburg c_zweibrucken c_schaumburg
 	
 		c_andechs c_vinschgau c_schongau c_kempten # Yusseter
+	
+		c_rheingau c_diez c_siegen c_solms c_soest c_brilon c_ziegenhain c_wittgenstein c_brakel c_rietberg c_schwalenberg c_hoya c_diepholz c_uelzen c_celle c_gifhorn c_luchow c_salzwedel c_gleichen c_beichlingen c_jena c_castell c_calenberg c_everstein c_grubenhagen c_dassel c_goslar c_hohnstein c_wernigerode c_muhlhausen c_eschwege c_fritzlar c_hersfeld c_schweinfurt c_aschaffenburg c_hanau c_eppstein c_munzenberg c_kirchberg c_berg c_wittelsbach c_freising c_tegernsee c_aibling c_oberinntal c_tirol c_urach c_veringen c_hagenau c_alzey c_kreuznach c_veldenz c_bacharach c_lauffen c_rothenburg_tauber c_weinsberg c_truhendingen c_dillingen c_hall c_eberstein c_ortenau c_hohenberg c_kyburg c_memmingen c_werdenberg c_lowenstein c_kourim c_libice c_slany c_krivoklat c_melnik c_loket c_tachov c_domazlice c_prachen c_strakonice c_pisek c_bechyne c_milevsko c_chynov c_netolice c_krumlov c_jindrichuv_hradec c_chrudim c_vraclav c_lichtenburg c_trutnov c_kladsko c_jicin c_gera c_pleissenland c_schwyz c_boskovice c_trebic c_stary_jicin c_spytihnev c_breclav c_sternberk c_kromeriz c_krnov c_mikulov c_bitov c_wittenburg c_heiligenberg c_tubingen # Yusseter
 	}
 }
 
 et_1178_magdeburg_region = {
 	counties = {
 		c_magdeburg c_mersenburg c_dessau c_wittenberg c_osterland c_wolkenstein c_dresden c_litomerice c_gorlitz c_naumberg c_spreewald c_juterbog c_brene c_cottbus c_meissen c_brandenburg c_ruppin c_havelberg c_berlin
+	
+		c_halle c_anhalt c_wurzen c_leisnig c_stolpen c_freiberg c_bilina c_decin c_lipa c_bautzen c_guben c_storkow c_herzberg c_eilenburg c_luckau c_kamenz c_perleberg c_barnim # Yusseter
 	}
 }
 
@@ -7410,6 +7785,8 @@ et_1178_hamburg_bremen_region = {
 		c_bremen c_stade c_ditmarschen c_hamburg c_lubeck c_mecklenburg c_rostock c_werle c_rugen c_kiel
 	
 		c_stralsund # Yusseter
+	
+		c_verden c_vorde c_stotel c_holstein c_segeberg c_sternberg c_butzow c_parchim c_malchin c_waren c_stargard c_strelitz c_tribsees c_starigard c_eutin c_fehmarn # Yusseter
 	}
 }
 
@@ -7439,29 +7816,39 @@ et_1178_nidaros_region = {
 
 et_1178_kyiv_region = {
 	counties = {
-		c_kiev c_lapusna c_iasi c_dorohoi c_suceava c_soroca c_hotin c_halych c_peremyshl c_cherven c_dorohychyn c_berestye c_volkovysk c_novogrudok c_kletsk c_minsk c_lukoml c_polotsk c_yaroslavl c_suzdal c_vladimir c_moskva c_odoyev c_novosil c_kursk c_romen c_hradyzk c_voin c_pereyaslavl c_korsun c_ushytsia c_orhei c_toropets c_mozhaysk c_tver c_smolensk c_kozelsk c_orsha c_roslavl c_karachev c_starodub c_gnezdovo c_sevsk c_putyvl c_novgorod_seversky c_chernigov c_babruysk c_slutsk c_pinsk c_vitebsk c_volodymyr c_dubrovytsia c_turov c_korosten c_chornobyl c_zvyahel c_zhytomyr c_peresopnytsia c_belz c_zaslavl c_lviv c_terebovl c_murom c_ryazan c_lepiel c_zaslawye c_braslau c_vologda c_rostov c_lyubim c_rilsk c_vyazma c_uglich c_mstislavl c_gomel c_pronsk c_tula
+		c_kiev c_lapusna c_iasi c_dorohoi c_suceava c_soroca c_hotin c_halych c_peremyshl c_cherven c_dorohychyn c_berestye c_volkovysk c_novogrudok c_kletsk c_minsk c_lukoml c_polotsk c_yaroslavl c_suzdal c_vladimir c_moskva c_odoyev c_novosil c_kursk c_romen c_hradyzk c_voin c_pereyaslavl c_korsun c_ushytsia c_orhei c_toropets c_mozhaysk c_tver c_smolensk c_kozelsk c_orsha c_roslavl c_karachev c_starodub c_gnezdovo c_sevsk c_putyvl c_novgorod_seversky c_chernigov c_babruysk c_slutsk c_pinsk c_vitebsk c_volodymyr c_dubrovytsia c_turov c_korosten c_chornobyl c_zvyahel c_zhytomyr c_peresopnytsia c_belz c_zaslavl c_lviv c_terebovl c_murom c_ryazan c_lepiel c_zaslawye c_braslau  c_rostov c_lyubim c_rilsk c_vyazma c_uglich c_mstislavl c_gomel c_pronsk c_tula
+	
+		c_sebezh c_baia c_sambir c_kholm c_mologa c_shekhon c_pereyaslavl_zalessky c_yuryev c_serpukhov c_dmitrov c_tarusa c_priluk c_vinnytsia c_klin c_drutsk c_debryansk c_trubetsk c_usvyat c_kamen c_lutsk c_kremenets c_starodub_klyazma c_pereyaslavl_ryazanski c_meshchera c_nerekhta c_galich c_rzheva c_kashin c_yelets c_kolomna # Yusseter
 	}
 }
 
 et_1178_esztergom_region = {
 	counties = {
-		c_esztergom c_trenscen c_orava c_lipto c_gemer c_hont c_komarom c_poszony c_vas c_kolon c_sopron c_nyitra c_bars c_zolyom c_gyor c_abauj c_veszprem c_somogy c_tolna c_vukovar c_pozega c_baranya c_saris c_spis c_sacz c_cieszyn c_visegrad
+		c_esztergom c_trenscen c_orava c_lipto c_gemer c_hont c_komarom c_poszony c_vas c_kolon c_sopron c_nyitra c_bars c_zolyom c_gyor c_abauj c_veszprem c_somogy c_tolna c_vukovar c_pozega c_baranya c_saris c_spis  c_cieszyn c_visegrad
+	
+		c_turoc c_nograd c_koszeg c_lendva c_kanizsa c_sasvar c_moson c_torna c_segesd c_korogy c_siklos c_zips c_oswiecim c_pest # Yusseter
 	}
 }
 
 et_1178_kalocsa_region = {
 	counties = {
 		c_szekesfehervar c_csongrad c_bodrog c_bacs c_hewes c_borsod c_zemplen c_ungvar c_bereg c_marmaros c_beszterce c_torda c_szekelyfold c_barcasag c_fogaras c_feher c_hunyad c_temes c_krasso c_keve c_csanad c_arad c_zarand c_bekes c_bihar c_szabolcs c_szatmar
+	
+		c_csokako c_jaszsag c_kulso_szolnok c_ugocsa c_doboka c_belso_szolnok c_aranyos c_kolozs c_csik c_maros c_sepsi c_kezd c_kukullo c_segesvar c_medgyes c_szeben c_szaszsebes c_mehadia c_torontal c_adorjan c_debrecen c_kraszna c_kozep_szolnok # Yusseter
 	}
 }
 
 et_1178_split_region = {
-	counties = { c_cetina c_knin c_gacka c_modrus c_pset c_donjikraji c_zagorje c_zagreb c_zavrsje c_pagania c_lika c_vodica c_vrbas }
+	counties = { c_cetina c_knin c_gacka c_modrus c_pset c_donjikraji c_zagorje c_zagreb c_zavrsje c_pagania c_lika c_vodica c_vrbas 
+		c_split c_sibenik c_klis c_bribir c_vinodol c_otocac c_gora c_sana c_vrbanja c_varazdin c_krizevci c_virovitica c_garic c_glamoc c_hvar c_korcula c_krbava # Yusseter
+	}
 }
 
 et_1178_ragusa_region = {
 	counties = {
 		c_ragusa c_zachlumia c_travunia
+	
+		c_hum # Yusseter
 	}
 }
 
@@ -7470,36 +7857,48 @@ et_1178_gniezno_region = {
 		c_gnieznienska c_kaliska c_lubusz c_grunberg c_sprottau c_przemkow c_breslau c_brzeg c_tarnowska c_lubelska c_stezycka c_czerska c_zakroczymska c_lomzynska c_plocka c_dobrzynska c_kujawy c_krajna c_poznanska c_schweibus c_legnica c_wschowska c_miliez c_wielunska c_opole c_sieradzka c_bethen c_krakowska c_sandomierska c_radomska c_gostyninska c_leczycka c_prenzlau c_wolgast c_stettin c_soldin c_landsberg c_kolobrzeg c_cammin c_pila c_miastko c_slupsk c_danzig c_berent c_nysa c_ratibor
 	
 		c_pyrzyce c_nowogard c_szczecinek c_slawno c_bialogarda c_tczew # Yusseter
+	
+		c_pyzdry c_konin c_sternberg_nm c_swidnica c_lwowek c_boleslawiec c_ziebice c_sacz c_wojnicz c_biecz c_urzedow c_lukow c_warszawa c_nur c_wizna c_wyszogrod c_ciechanow c_michalow c_bydgoszcz c_brzesc c_paluki c_czarnkow c_miedzyrzecz c_glogow c_scinawa c_koscian c_namyslow c_olesno c_piotrkow c_proszowice c_ksiaz c_lelow c_wislica c_checiny c_zarnow c_rawa c_angermunde c_gutzkow c_demmin c_konigsberg_nm c_arnswalde c_swidwin c_bialogard c_glogowek c_prudnik c_kozle c_pszczyna # Yusseter
 	}
 }
 
 et_1178_constantinople_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_rhodopes c_aytos c_burgas c_philippopolis c_beroe c_zherkovo c_adrianopolis c_serres c_thessalonika c_achaia c_messenia c_laconia c_chania c_chandax c_korinthos c_attica c_euboea c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_aetolia c_neopatras c_boeotia c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_naxos c_nicopolis c_cephalonia c_kran c_pirin c_thracemess c_ainos c_selymbria c_traianopolis c_arcadia c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin
+	
+		c_xantheia c_smolena c_christoupolis c_rentina c_andravida c_kalavryta c_methone c_monemvasia c_geraki c_rethymno c_seteia c_argos c_oreos c_karystos c_skopelos c_servia c_moglena c_lemnos c_pharsalos c_salona c_boudonitza c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_milos c_andros c_kea c_tinos c_thera c_vonitsa c_zakynthos c_leukas c_apros c_bizye c_didymoteichon c_kibyra # Yusseter
 	}
 }
 
 et_1178_oristano_region = {
 	counties = {
 		c_arborea
+	
+		c_marmilla c_barbagia # Yusseter
 	}
 }
 
 et_1178_antioch_region = {
 	counties = {
 		c_antiocheia c_seleucia c_cilicia c_tall_hamid c_alexandretta c_al_aqabah c_maan c_jilat c_balqa c_hauran c_damascus c_juwair c_qaryatan c_palmyra c_samosata c_marash c_aintab c_edessa c_aleppo c_syrrusafa c_suriya c_hama c_shayzar c_homs c_baalbek c_qinnasrin c_dausar c_saone c_anamur c_sis c_manbij c_tortosa
+	
+		c_lampron c_mamistra # Yusseter
 	}
 }
 
 et_1178_cagliari_region = {
 	counties = {
 		c_cagliari c_tortoli
+	
+		c_sols c_trexenta c_quirra # Yusseter
 	}
 }
 
 et_1178_torres_region = {
 	counties = {
 		c_logudoro
+	
+		c_anglona c_ardara c_bosa c_goceano # Yusseter
 	}
 }
 
@@ -7524,6 +7923,8 @@ et_1178_genoa_region = {
 		c_genoa c_luni c_bastia c_monaco c_savona
 	
 		c_lavagna c_gavi c_mulazzo c_ventimiglia c_clavesana # Yusseter
+	
+		c_nebbio c_accia # Yusseter
 	}
 }
 
@@ -7591,12 +7992,16 @@ et_1178_armagh_region = {
 et_1178_reggio_calabria_region = {
 	counties = {
 		c_reggio_calabria
+	
+		c_gerace c_mileto c_catanzaro c_squillace # Yusseter
 	}
 }
 
 et_1178_cosenza_region = {
 	counties = {
 		c_cosenza
+	
+		c_bisignano c_castrovillari c_belvedere c_rossano # Yusseter
 	}
 }
 
@@ -7605,47 +8010,61 @@ et_1178_messina_region = {
 		c_messina
 	
 		c_catania # Yusseter
+	
+		c_milazzo c_patti c_paterno c_nicosia_sicily c_cefalu c_geraci # Yusseter
 	}
 }
 
 et_1178_palermo_region = {
 	counties = {
-		c_palermo c_agrigento c_malta c_geraci c_trapani c_siracusa
+		c_palermo c_agrigento c_malta  c_trapani c_siracusa
 	
 		c_castrogiovanni # Yusseter
+	
+		c_modica c_noto_sicily c_butera c_caltanissetta c_mazara c_partanna c_sciacca c_termini c_corleone # Yusseter
 	}
 }
 
 et_1178_zadar_region = {
 	counties = {
 		c_zadar c_cherso
+	
+		c_nin c_sidraga c_bribir c_krk c_rab # Yusseter
 	}
 }
 
 et_1178_novgorod_region = {
 	counties = {
-		c_novgorod c_rusa c_sebezh c_koporje c_vodi c_pskov c_luki c_valdai c_bezichi c_vyangi c_tikhvin c_beloozero c_onega c_salinis c_kontupohja c_viena c_kakisalmi c_sortavala c_viipuri
+		c_novgorod c_rusa  c_koporje c_vodi c_pskov c_luki c_valdai c_bezichi c_vyangi c_tikhvin c_beloozero c_onega c_salinis c_kontupohja c_viena c_kakisalmi c_sortavala c_viipuri
 	
 		c_seesjarvi c_kurkijoki c_vehkalahti c_lappee c_jaaski c_ayrapaa # Yusseter
+	
+		c_vologda c_ladoga c_luga c_porkhov c_izborsk c_yazholbichi c_msta # Yusseter
 	}
 }
 
 et_1300_kyiv_region = {
 	counties = {
-		c_kiev c_lapusna c_iasi c_dorohoi c_suceava c_soroca c_hotin c_halych c_peremyshl c_cherven c_dorohychyn c_berestye c_volkovysk c_novogrudok c_kletsk c_minsk c_lukoml c_polotsk c_yaroslavl c_suzdal c_vladimir c_moskva c_odoyev c_novosil c_kursk c_romen c_hradyzk c_voin c_pereyaslavl c_korsun c_ushytsia c_orhei c_toropets c_mozhaysk c_tver c_smolensk c_kozelsk c_orsha c_roslavl c_karachev c_starodub c_gnezdovo c_sevsk c_putyvl c_novgorod_seversky c_chernigov c_babruysk c_slutsk c_pinsk c_vitebsk c_volodymyr c_dubrovytsia c_turov c_korosten c_chornobyl c_zvyahel c_zhytomyr c_peresopnytsia c_belz c_zaslavl c_lviv c_terebovl c_murom c_ryazan c_lepiel c_zaslawye c_braslau c_vologda c_rostov c_lyubim c_rilsk c_vyazma c_uglich c_mstislavl c_gomel c_pronsk c_tula
+		c_kiev c_lapusna c_iasi c_dorohoi c_suceava c_soroca c_hotin c_halych c_peremyshl c_cherven c_dorohychyn c_berestye c_volkovysk c_novogrudok c_kletsk c_minsk c_lukoml c_polotsk c_yaroslavl c_suzdal c_vladimir c_moskva c_odoyev c_novosil c_kursk c_romen c_hradyzk c_voin c_pereyaslavl c_korsun c_ushytsia c_orhei c_toropets c_mozhaysk c_tver c_smolensk c_kozelsk c_orsha c_roslavl c_karachev c_starodub c_gnezdovo c_sevsk c_putyvl c_novgorod_seversky c_chernigov c_babruysk c_slutsk c_pinsk c_vitebsk c_volodymyr c_dubrovytsia c_turov c_korosten c_chornobyl c_zvyahel c_zhytomyr c_peresopnytsia c_belz c_zaslavl c_lviv c_terebovl c_murom c_ryazan c_lepiel c_zaslawye c_braslau  c_rostov c_lyubim c_rilsk c_vyazma c_uglich c_mstislavl c_gomel c_pronsk c_tula
+	
+		c_sebezh c_baia c_sambir c_kholm c_mologa c_shekhon c_pereyaslavl_zalessky c_yuryev c_serpukhov c_dmitrov c_tarusa c_priluk c_vinnytsia c_klin c_drutsk c_debryansk c_trubetsk c_usvyat c_kamen c_lutsk c_kremenets c_starodub_klyazma c_pereyaslavl_ryazanski c_meshchera c_nerekhta c_galich c_rzheva c_kashin c_yelets c_kolomna # Yusseter
 	}
 }
 
 et_1300_novgorod_region = {
 	counties = {
-		c_novgorod c_rusa c_sebezh c_koporje c_vodi c_pskov c_luki c_valdai c_bezichi c_vyangi c_tikhvin c_beloozero c_onega c_salinis c_kontupohja c_viena c_kakisalmi c_sortavala
+		c_novgorod c_rusa  c_koporje c_vodi c_pskov c_luki c_valdai c_bezichi c_vyangi c_tikhvin c_beloozero c_onega c_salinis c_kontupohja c_viena c_kakisalmi c_sortavala
 	
 		c_seesjarvi c_kurkijoki c_jaaski c_ayrapaa # Yusseter
+	
+		c_vologda c_ladoga c_luga c_porkhov c_izborsk c_yazholbichi c_msta # Yusseter
 	}
 }
 
 et_1178_bar_region = {
-	counties = { c_pomorje c_duklja }
+	counties = { c_pomorje c_duklja 
+		c_skadar # Yusseter
+	}
 }
 
 
@@ -7655,18 +8074,24 @@ et_1178_bar_region = {
 et_1204_bar_region = {
 	counties = {
 		c_pomorje c_duklja c_travunia c_arbanon
+	
+		c_skadar c_skampa # Yusseter
 	}
 }
 
 et_1204_split_region = {
 	counties = {
 		c_cetina c_knin c_gacka c_modrus c_pset c_donjikraji c_zagorje c_zagreb c_zavrsje c_pagania c_lika c_vodica c_vrbas
+	
+		c_split c_sibenik c_klis c_bribir c_vinodol c_otocac c_gora c_sana c_vrbanja c_varazdin c_krizevci c_virovitica c_garic c_glamoc c_hvar c_korcula c_krbava # Yusseter
 	}
 }
 
 et_1204_ragusa_region = {
 	counties = {
 		c_ragusa c_zachlumia
+	
+		c_hum # Yusseter
 	}
 }
 
@@ -7681,6 +8106,8 @@ et_1246_lund_region = {
 		c_jarva # Yusseter
 	
 		c_helsingborg c_skanor c_ystad c_goinge c_nordertredingen c_medeltredingen c_sudertredingen c_handbord c_aspeland c_tjust c_jonkoping c_linkoping c_bjalbo c_norrkoping c_kalland c_vadsbo c_vartofta c_sjuharad c_toren c_jonaker c_rekarne c_oppunda c_edsberg c_fryksdal c_vase c_vedbo c_norrehalland c_havn c_kalundborg c_soro c_vordingborg c_lolland c_svendborg c_vendsyssel c_thysyssel c_sallingsyssel c_loversyssel c_jellingsyssel c_barvidsyssel c_ellumsyssel c_utlande # Yusseter
+	
+		c_harju c_viru # Yusseter
 	}
 }
 
@@ -7735,12 +8162,16 @@ et_1337_narbonne_region = {
 et_1187_riga_region = {
 	counties = {
 		c_toreida
+	
+		c_ikskile # Yusseter
 	}
 }
 
 et_1211_riga_region = {
 	counties = {
 		c_toreida c_vidzeme c_kokenois c_selpils c_jersika
+	
+		c_ikskile c_turaida # Yusseter
 	}
 }
 
@@ -7749,6 +8180,8 @@ et_1246_riga_region = {
 		c_toreida c_vidzeme c_kokenois c_selpils c_jersika c_talava c_dorpat c_livs c_osel c_wiek c_bandava c_vanemane c_torun c_malbork c_osterode c_wormditt
 	
 		c_pogesania # Yusseter
+	
+		c_ikskile c_turaida c_rauna c_otepaa c_pernau c_mohu c_ventava c_aizpute c_kulm c_lubawa c_marienwerder # Yusseter
 	}
 }
 
@@ -7757,6 +8190,8 @@ et_1258_riga_region = {
 		c_toreida c_vidzeme c_kokenois c_selpils c_jersika c_talava c_dorpat c_livs c_osel c_wiek c_bandava c_vanemane c_torun c_malbork c_osterode c_wormditt c_natangia c_bartenstein c_konigsberg
 	
 		c_pogesania # Yusseter
+	
+		c_ikskile c_turaida c_rauna c_otepaa c_pernau c_mohu c_ventava c_aizpute c_kulm c_lubawa c_marienwerder c_nadruvia # Yusseter
 	}
 }
 
@@ -7765,6 +8200,8 @@ et_1282_riga_region = {
 		c_toreida c_vidzeme c_kokenois c_selpils c_jersika c_talava c_dorpat c_livs c_osel c_wiek c_bandava c_vanemane c_torun c_malbork c_osterode c_wormditt c_natangia c_bartenstein c_konigsberg c_grobin c_zemigalians
 	
 		c_pogesania c_mezotne # Yusseter
+	
+		c_ikskile c_turaida c_rauna c_otepaa c_pernau c_mohu c_ventava c_aizpute c_kulm c_lubawa c_marienwerder c_nadruvia c_tervete # Yusseter
 	}
 }
 
@@ -7773,6 +8210,8 @@ et_1300_riga_region = {
 		c_toreida c_vidzeme c_kokenois c_selpils c_jersika c_talava c_dorpat c_livs c_osel c_wiek c_bandava c_vanemane c_torun c_malbork c_osterode c_wormditt c_natangia c_bartenstein c_konigsberg c_grobin c_zemigalians c_west_dvina c_aluksne c_allenstein
 	
 		c_pogesania c_mezotne c_angerburg # Yusseter
+	
+		c_ikskile c_turaida c_rauna c_otepaa c_pernau c_mohu c_ventava c_aizpute c_kulm c_lubawa c_marienwerder c_nadruvia c_tervete # Yusseter
 	}
 }
 
@@ -7829,96 +8268,128 @@ et_1337_uppsala_region = {
 et_1204_latin_constantinople_region = {
 	counties = {
 		c_byzantion c_brysis c_selymbria c_kalliopolis c_adrianopolis c_traianopolis c_bithynia c_mysia c_kyzikos c_abydos c_ainos
+	
+		c_bizye c_didymoteichon c_apros # Yusseter
 	}
 }
 
 et_1246_latin_constantinople_region = {
 	counties = {
 		c_byzantion c_brysis c_selymbria
+	
+		c_bizye # Yusseter
 	}
 }
 
 et_1337_latin_constantinople_region = {
 	counties = {
 		c_euboea
+	
+		c_oreos c_karystos c_skopelos # Yusseter
 	}
 }
 
 et_1204_thessalonica_region = {
 	counties = {
 		c_thessalonika c_veria c_chalkidike c_serres c_mosynopolis
+	
+		c_rentina c_moglena c_christoupolis c_xantheia # Yusseter
 	}
 }
 
 et_1204_larissa_region = {
 	counties = {
 		c_thessalia c_demetrias
+	
+		c_servia # Yusseter
 	}
 }
 
 et_1211_neopatras_region = {
 	counties = {
 		c_neopatras
+	
+		c_pharsalos # Yusseter
 	}
 }
 
 et_1211_naxos_region = {
 	counties = {
 		c_naxos
+	
+		c_milos c_andros c_kea c_tinos c_thera # Yusseter
 	}
 }
 
 et_1337_rhodes_region = {
 	counties = {
 		c_rhodos
+	
+		c_karpathos # Yusseter
 	}
 }
 
 et_1211_athens_region = {
 	counties = {
 		c_attica c_boeotia c_euboea
+	
+		c_salona c_boudonitza c_oreos c_karystos c_skopelos # Yusseter
 	}
 }
 
 et_1337_athens_region = {
 	counties = {
 		c_attica c_boeotia
+	
+		c_salona c_boudonitza # Yusseter
 	}
 }
 
 et_1211_patras_region = {
 	counties = {
 		c_achaia c_arcadia c_messenia c_laconia c_cephalonia
+	
+		c_andravida c_kalavryta c_methone c_monemvasia c_geraki c_zakynthos c_leukas # Yusseter
 	}
 }
 
 et_1282_patras_region = {
 	counties = {
 		c_achaia c_arcadia c_messenia c_cephalonia
+	
+		c_andravida c_kalavryta c_methone c_zakynthos c_leukas # Yusseter
 	}
 }
 
 et_1211_corinth_region = {
 	counties = {
 		c_korinthos
+	
+		c_argos # Yusseter
 	}
 }
 
 et_1246_candia_region = {
 	counties = {
 		c_chandax c_chania
+	
+		c_seteia c_rethymno # Yusseter
 	}
 }
 
 et_1204_nicosia_region = {
 	counties = {
 		c_nicosia c_famagusta c_limisol
+	
+		c_paphos # Yusseter
 	}
 }
 
 et_1211_durazzo_region = {
 	counties = {
 		c_dyrrachion
+	
+		c_lezhe # Yusseter
 	}
 }
 
@@ -7930,37 +8401,49 @@ et_1211_corfu_region = {
 
 et_1204_ohrid_region = {
 	counties = {
-		c_ohrid c_buthrotum c_epeiros c_metzovo c_thessaliotis c_skopje c_strumica c_antipatreia c_avlonas c_debar c_velbazhd c_sredets c_nikopolis c_turnovo c_dorostorum c_mesembria c_constanta c_hvosno c_pomoravlje c_naissus c_sumadija c_beograd c_macva c_szerem c_branicevo c_vidin c_severin c_vratsa c_calafat c_targu_jiu c_craiova c_polovragi c_campulung c_giurgiu c_bucuresti c_tabla_butii c_buzau c_calarasi c_braila c_cetatea_alba c_chilia c_tigheci c_galati c_barlad c_stoenesti c_neamnt c_rashka c_podrinje c_rama c_vhrbosna c_soli c_usora c_dyrrachion c_hum c_pirin c_rhodopes c_philippopolis c_zherkovo c_beroe c_kran c_aytos c_thracemess c_burgas c_aetolia c_nicopolis
+		c_ohrid c_buthrotum c_epeiros c_metzovo c_thessaliotis c_skopje c_strumica c_antipatreia c_avlonas c_debar c_velbazhd c_sredets c_nikopolis c_turnovo c_dorostorum c_mesembria c_constanta c_hvosno c_pomoravlje c_naissus c_sumadija c_beograd c_macva c_szerem c_branicevo c_vidin c_severin c_vratsa c_calafat c_targu_jiu c_craiova c_polovragi c_campulung c_giurgiu c_bucuresti c_tabla_butii c_buzau c_calarasi c_braila c_cetatea_alba c_chilia c_tigheci c_galati c_barlad c_stoenesti c_neamnt c_rashka c_podrinje c_rama c_vhrbosna c_soli c_usora c_dyrrachion  c_pirin c_rhodopes c_philippopolis c_zherkovo c_beroe c_kran c_aytos c_thracemess c_burgas c_aetolia c_nicopolis
+	
+		c_kastoria c_agrafa c_prilep c_argyrokastron c_lovech c_cherven_bg c_preslav c_varna c_isaccea c_lipljan c_toplica c_rudnik c_moravica c_arges c_teleorman c_polimlje c_uskoplje c_lasva c_lezhe c_smolena c_vonitsa # Yusseter
 	}
 }
 
 et_1211_ohrid_region = {
 	counties = {
-		c_ohrid c_epeiros c_metzovo c_thessaliotis c_skopje c_strumica c_antipatreia c_avlonas c_debar c_velbazhd c_sredets c_nikopolis c_turnovo c_dorostorum c_mesembria c_constanta c_hvosno c_pomoravlje c_naissus c_sumadija c_beograd c_macva c_szerem c_branicevo c_vidin c_severin c_vratsa c_calafat c_targu_jiu c_craiova c_polovragi c_campulung c_giurgiu c_bucuresti c_tabla_butii c_buzau c_calarasi c_braila c_cetatea_alba c_chilia c_tigheci c_galati c_barlad c_stoenesti c_neamnt c_rashka c_podrinje c_rama c_vhrbosna c_soli c_usora c_hum c_pirin c_rhodopes c_philippopolis c_zherkovo c_beroe c_kran c_aytos c_thracemess c_burgas c_aetolia c_nicopolis
+		c_ohrid c_epeiros c_metzovo c_thessaliotis c_skopje c_strumica c_antipatreia c_avlonas c_debar c_velbazhd c_sredets c_nikopolis c_turnovo c_dorostorum c_mesembria c_constanta c_hvosno c_pomoravlje c_naissus c_sumadija c_beograd c_macva c_szerem c_branicevo c_vidin c_severin c_vratsa c_calafat c_targu_jiu c_craiova c_polovragi c_campulung c_giurgiu c_bucuresti c_tabla_butii c_buzau c_calarasi c_braila c_cetatea_alba c_chilia c_tigheci c_galati c_barlad c_stoenesti c_neamnt c_rashka c_podrinje c_rama c_vhrbosna c_soli c_usora  c_pirin c_rhodopes c_philippopolis c_zherkovo c_beroe c_kran c_aytos c_thracemess c_burgas c_aetolia c_nicopolis
+	
+		c_kastoria c_agrafa c_prilep c_argyrokastron c_lovech c_cherven_bg c_preslav c_varna c_isaccea c_lipljan c_toplica c_rudnik c_moravica c_arges c_teleorman c_polimlje c_uskoplje c_lasva c_smolena c_vonitsa # Yusseter
 	}
 }
 
 et_1258_ohrid_region = {
 	counties = {
 		c_ohrid c_buthrotum c_epeiros c_metzovo c_thessaliotis c_skopje c_strumica c_antipatreia c_avlonas c_debar c_velbazhd c_sredets c_nikopolis c_turnovo c_dorostorum c_mesembria c_constanta c_naissus c_beograd c_macva c_szerem c_branicevo c_vidin c_severin c_vratsa c_calafat c_targu_jiu c_craiova c_polovragi c_campulung c_giurgiu c_bucuresti c_tabla_butii c_buzau c_calarasi c_braila c_cetatea_alba c_chilia c_tigheci c_galati c_barlad c_stoenesti c_neamnt c_rama c_vhrbosna c_soli c_usora c_dyrrachion c_pirin c_rhodopes c_philippopolis c_zherkovo c_beroe c_kran c_aytos c_thracemess c_burgas c_aetolia c_nicopolis
+	
+		c_kastoria c_agrafa c_prilep c_argyrokastron c_lovech c_cherven_bg c_preslav c_varna c_isaccea c_arges c_teleorman c_uskoplje c_lasva c_lezhe c_smolena c_vonitsa # Yusseter
 	}
 }
 
 et_1246_ohrid_region = {
 	counties = {
 		c_ohrid c_buthrotum c_epeiros c_metzovo c_thessaliotis c_skopje c_strumica c_antipatreia c_avlonas c_debar c_velbazhd c_sredets c_nikopolis c_turnovo c_dorostorum c_mesembria c_constanta c_naissus c_beograd c_macva c_szerem c_branicevo c_vidin c_severin c_vratsa c_calafat c_targu_jiu c_craiova c_polovragi c_campulung c_giurgiu c_bucuresti c_tabla_butii c_buzau c_calarasi c_braila c_cetatea_alba c_chilia c_tigheci c_galati c_barlad c_stoenesti c_neamnt c_dyrrachion c_pirin c_rhodopes c_philippopolis c_zherkovo c_beroe c_kran c_aytos c_thracemess c_burgas c_aetolia c_nicopolis c_thessalonika c_veria c_chalkidike c_demetrias c_thessalia c_neopatras
+	
+		c_kastoria c_agrafa c_prilep c_argyrokastron c_lovech c_cherven_bg c_preslav c_varna c_isaccea c_arges c_teleorman c_lezhe c_smolena c_vonitsa c_rentina c_moglena c_servia c_pharsalos # Yusseter
 	}
 }
 
 et_1258_turnovo_region = {
 	counties = {
 		c_velbazhd c_sredets c_nikopolis c_turnovo c_dorostorum c_mesembria c_constanta c_naissus c_beograd c_macva c_szerem c_branicevo c_vidin c_severin c_vratsa c_calafat c_targu_jiu c_craiova c_polovragi c_campulung c_giurgiu c_bucuresti c_tabla_butii c_buzau c_calarasi c_braila c_cetatea_alba c_chilia c_tigheci c_galati c_barlad c_stoenesti c_neamnt c_philippopolis c_zherkovo c_beroe c_kran c_aytos c_thracemess c_burgas
+	
+		c_lovech c_cherven_bg c_preslav c_varna c_isaccea c_arges c_teleorman # Yusseter
 	}
 }
 
 et_1282_turnovo_region = {
 	counties = {
 		c_velbazhd c_sredets c_nikopolis c_turnovo c_dorostorum c_constanta c_naissus c_beograd c_macva c_szerem c_branicevo c_vidin c_severin c_vratsa c_calafat c_targu_jiu c_craiova c_polovragi c_campulung c_giurgiu c_bucuresti c_tabla_butii c_buzau c_calarasi c_braila c_cetatea_alba c_chilia c_tigheci c_galati c_barlad c_stoenesti c_neamnt
+	
+		c_lovech c_cherven_bg c_preslav c_isaccea c_arges c_teleorman # Yusseter
 	}
 }
 
@@ -7969,126 +8452,168 @@ et_1300_turnovo_region = {
 		c_velbazhd c_sredets c_nikopolis c_turnovo c_dorostorum c_constanta c_vidin c_severin c_vratsa c_calafat
 		c_targu_jiu c_craiova c_polovragi c_campulung c_giurgiu c_bucuresti c_tabla_butii c_buzau c_calarasi c_braila
 		c_cetatea_alba c_chilia c_tigheci c_galati c_barlad c_stoenesti c_neamnt
+	
+		c_lovech c_cherven_bg c_preslav c_isaccea c_arges c_teleorman # Yusseter
 	}
 }
 
 et_1337_turnovo_region = {
 	counties = {
 		c_velbazhd c_sredets c_nikopolis c_turnovo c_dorostorum c_mesembria c_constanta c_vidin c_severin c_vratsa c_calafat c_targu_jiu c_craiova c_polovragi c_campulung c_giurgiu c_bucuresti c_tabla_butii c_buzau c_calarasi c_braila c_cetatea_alba c_chilia c_tigheci c_galati c_barlad c_stoenesti c_neamnt c_philippopolis c_zherkovo c_beroe c_kran c_aytos c_thracemess c_burgas
+	
+		c_lovech c_cherven_bg c_preslav c_varna c_isaccea c_arges c_teleorman # Yusseter
 	}
 }
 
 et_1204_constantinople_region = {
 	counties = {
 		c_achaia c_messenia c_laconia c_chania c_chandax c_korinthos c_attica c_euboea c_lesbos c_neopatras c_boeotia c_ionia c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_naxos c_cephalonia c_arcadia c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin
+	
+		c_andravida c_kalavryta c_methone c_monemvasia c_geraki c_rethymno c_seteia c_argos c_oreos c_karystos c_skopelos c_lemnos c_pharsalos c_salona c_boudonitza c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_milos c_andros c_kea c_tinos c_thera c_zakynthos c_leukas c_kibyra # Yusseter
 	}
 }
 
 et_1211_constantinople_region = {
 	counties = {
 		c_chania c_chandax c_lesbos c_ionia c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin
+	
+		c_rethymno c_seteia c_lemnos c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_kibyra # Yusseter
 	}
 }
 
 et_1211_constantinople_candia_region = {
 	counties = {
 		c_demetrias c_thessalia c_lesbos c_ionia c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin
+	
+		c_servia c_lemnos c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_kibyra # Yusseter
 	}
 }
 
 et_1246_constantinople_neopatras_region = {
 	counties = {
 		c_demetrias c_thessalia c_lesbos c_neopatras c_ionia c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_ainos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin
+	
+		c_servia c_lemnos c_pharsalos c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_apros c_kibyra # Yusseter
 	}
 }
 
 et_1246_constantinople_epirus_region = {
 	counties = {
 		c_kalliopolis c_mosynopolis c_adrianopolis c_serres c_lesbos c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_ainos c_traianopolis c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin
+	
+		c_xantheia c_christoupolis c_lemnos c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_apros c_didymoteichon c_kibyra # Yusseter
 	}
 }
 
 et_1258_constantinople_region = {
 	counties = {
 		c_kalliopolis c_mosynopolis c_rhodopes c_adrianopolis c_serres c_thessalonika c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_aetolia c_neopatras c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_nicopolis c_pirin c_ainos c_traianopolis c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin c_ohrid c_buthrotum c_epeiros c_metzovo c_thessaliotis c_skopje c_strumica c_antipatreia c_avlonas c_debar c_dyrrachion
+	
+		c_xantheia c_smolena c_christoupolis c_rentina c_servia c_moglena c_lemnos c_pharsalos c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_vonitsa c_apros c_didymoteichon c_kibyra c_kastoria c_agrafa c_prilep c_argyrokastron c_lezhe # Yusseter
 	}
 }
 
 et_1282_constantinople_corfu_region = {
 	counties = {
 		c_kalliopolis c_mosynopolis c_rhodopes c_adrianopolis c_serres c_thessalonika c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_aetolia c_neopatras c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_nicopolis c_pirin c_ainos c_traianopolis c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin c_ohrid c_epeiros c_metzovo c_thessaliotis c_skopje c_strumica c_antipatreia c_avlonas c_debar c_dyrrachion
+	
+		c_xantheia c_smolena c_christoupolis c_rentina c_servia c_moglena c_lemnos c_pharsalos c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_vonitsa c_apros c_didymoteichon c_kibyra c_kastoria c_agrafa c_prilep c_argyrokastron c_lezhe # Yusseter
 	}
 }
 
 et_1282_constantinople_laconia_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_rhodopes c_adrianopolis c_serres c_thessalonika c_laconia c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_aetolia c_neopatras c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_nicopolis c_pirin c_ainos c_selymbria c_traianopolis c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin c_ohrid c_epeiros c_metzovo c_thessaliotis c_skopje c_strumica c_antipatreia c_avlonas c_debar c_dyrrachion
+	
+		c_xantheia c_smolena c_christoupolis c_rentina c_monemvasia c_geraki c_servia c_moglena c_lemnos c_pharsalos c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_vonitsa c_apros c_bizye c_didymoteichon c_kibyra c_kastoria c_agrafa c_prilep c_argyrokastron c_lezhe # Yusseter
 	}
 }
 
 et_1282_constantinople_thrace_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_rhodopes c_aytos c_burgas c_philippopolis c_beroe c_zherkovo c_adrianopolis c_serres c_thessalonika c_laconia c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_aetolia c_neopatras c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_nicopolis c_kran c_pirin c_thracemess c_ainos c_selymbria c_traianopolis c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin c_ohrid c_epeiros c_metzovo c_thessaliotis c_skopje c_strumica c_antipatreia c_avlonas c_debar c_mesembria c_dyrrachion
+	
+		c_xantheia c_smolena c_christoupolis c_rentina c_monemvasia c_geraki c_servia c_moglena c_lemnos c_pharsalos c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_vonitsa c_apros c_bizye c_didymoteichon c_kibyra c_kastoria c_agrafa c_prilep c_argyrokastron c_varna c_lezhe # Yusseter
 	}
 }
 
 et_1282_constantinople_durazzo_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_rhodopes c_aytos c_burgas c_philippopolis c_beroe c_zherkovo c_adrianopolis c_serres c_thessalonika c_laconia c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_aetolia c_neopatras c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_nicopolis c_kran c_pirin c_thracemess c_ainos c_selymbria c_traianopolis c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin c_ohrid c_epeiros c_metzovo c_thessaliotis c_skopje c_strumica c_antipatreia c_avlonas c_debar c_mesembria
+	
+		c_xantheia c_smolena c_christoupolis c_rentina c_monemvasia c_geraki c_servia c_moglena c_lemnos c_pharsalos c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_vonitsa c_apros c_bizye c_didymoteichon c_kibyra c_kastoria c_agrafa c_prilep c_argyrokastron c_varna # Yusseter
 	}
 }
 
 et_1282_constantinople_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_rhodopes c_aytos c_burgas c_philippopolis c_beroe c_zherkovo c_adrianopolis c_serres c_thessalonika c_laconia c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_aetolia c_neopatras c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_nicopolis c_kran c_pirin c_thracemess c_ainos c_selymbria c_traianopolis c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin c_ohrid c_epeiros c_metzovo c_thessaliotis c_strumica c_antipatreia c_avlonas c_mesembria
+	
+		c_xantheia c_smolena c_christoupolis c_rentina c_monemvasia c_geraki c_servia c_moglena c_lemnos c_pharsalos c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_vonitsa c_apros c_bizye c_didymoteichon c_kibyra c_kastoria c_agrafa c_argyrokastron c_varna # Yusseter
 	}
 }
 
 et_1300_constantinople_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_rhodopes c_aytos c_burgas c_philippopolis c_beroe c_zherkovo c_adrianopolis c_serres c_thessalonika c_laconia c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_aetolia c_neopatras c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_nicopolis c_kran c_pirin c_thracemess c_ainos c_selymbria c_traianopolis c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin c_ohrid c_epeiros c_metzovo c_thessaliotis c_strumica c_antipatreia c_avlonas c_mesembria c_dyrrachion
+	
+		c_xantheia c_smolena c_christoupolis c_rentina c_monemvasia c_geraki c_servia c_moglena c_lemnos c_pharsalos c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_vonitsa c_apros c_bizye c_didymoteichon c_kibyra c_kastoria c_agrafa c_argyrokastron c_varna c_lezhe # Yusseter
 	}
 }
 
 et_1337_constantinople_durazzo_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_rhodopes c_aytos c_burgas c_philippopolis c_beroe c_zherkovo c_adrianopolis c_serres c_thessalonika c_laconia c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_aetolia c_neopatras c_ionia c_abydos c_aeolis c_chios c_rhodos c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_nicopolis c_kran c_pirin c_thracemess c_ainos c_selymbria c_traianopolis c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin c_ohrid c_epeiros c_metzovo c_thessaliotis c_strumica c_antipatreia c_avlonas c_mesembria
+	
+		c_xantheia c_smolena c_christoupolis c_rentina c_monemvasia c_geraki c_servia c_moglena c_lemnos c_pharsalos c_palatia c_samos c_karpathos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_vonitsa c_apros c_bizye c_didymoteichon c_kibyra c_kastoria c_agrafa c_argyrokastron c_varna # Yusseter
 	}
 }
 
 et_1337_constantinople_rhodes_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_rhodopes c_aytos c_burgas c_philippopolis c_beroe c_zherkovo c_adrianopolis c_serres c_thessalonika c_laconia c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_aetolia c_neopatras c_ionia c_abydos c_aeolis c_chios c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_nicopolis c_kran c_pirin c_thracemess c_ainos c_selymbria c_traianopolis c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin c_ohrid c_epeiros c_metzovo c_thessaliotis c_strumica c_antipatreia c_avlonas c_mesembria
+	
+		c_xantheia c_smolena c_christoupolis c_rentina c_monemvasia c_geraki c_servia c_moglena c_lemnos c_pharsalos c_palatia c_samos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_vonitsa c_apros c_bizye c_didymoteichon c_kibyra c_kastoria c_agrafa c_argyrokastron c_varna # Yusseter
 	}
 }
 
 et_1337_constantinople_thrace_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_rhodopes c_aytos c_burgas c_philippopolis c_beroe c_zherkovo c_adrianopolis c_serres c_thessalonika c_laconia c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_aetolia c_ionia c_abydos c_aeolis c_chios c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_nicopolis c_kran c_pirin c_thracemess c_ainos c_selymbria c_traianopolis c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin c_ohrid c_epeiros c_metzovo c_thessaliotis c_strumica c_antipatreia c_avlonas c_mesembria
+	
+		c_xantheia c_smolena c_christoupolis c_rentina c_monemvasia c_geraki c_servia c_moglena c_lemnos c_palatia c_samos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_vonitsa c_apros c_bizye c_didymoteichon c_kibyra c_kastoria c_agrafa c_argyrokastron c_varna # Yusseter
 	}
 }
 
 et_1337_constantinople_region = {
 	counties = {
 		c_byzantion c_brysis c_kalliopolis c_mosynopolis c_rhodopes c_adrianopolis c_serres c_thessalonika c_laconia c_demetrias c_thessalia c_veria c_chalkidike c_lesbos c_aetolia c_ionia c_abydos c_aeolis c_chios c_caria c_lycia c_pamphylia c_isauria c_lycaonia c_philomelium c_pacatiana c_phrygia c_prusa c_kerch c_theodosia c_korchev c_tmutarakan c_mysia c_thyatira c_hadrianeia c_lydia c_chonae c_pisidia c_selge c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_theodosiopolis c_bakriya c_ablastha c_lycandus c_kaisereia c_kyzistra c_cappadocia c_lower_galatia c_galatia_salutaris c_galatia c_hadrianopolis c_nikaea c_pompeiopolis c_euchaita c_charsianon c_zela c_sebasteia c_colonea c_satala c_azysia c_mesopotamia c_nicopolis c_pirin c_ainos c_selymbria c_traianopolis c_kyzikos c_smyrna c_dorylaion c_laodikeia c_vithynion c_gangra c_dzopk c_sper c_realgalatia c_archelais c_tzamandos c_neokaisareia c_karin c_ohrid c_epeiros c_metzovo c_thessaliotis c_strumica c_antipatreia c_avlonas
+	
+		c_xantheia c_smolena c_christoupolis c_rentina c_monemvasia c_geraki c_servia c_moglena c_lemnos c_palatia c_samos c_maiandros c_synnada c_kotyaion c_chliara c_golacha c_basileion c_cheriana c_vonitsa c_apros c_bizye c_didymoteichon c_kibyra c_kastoria c_agrafa c_argyrokastron # Yusseter
 	}
 }
 
 et_1246_serbia_region = {
 	counties = {
-		c_rashka c_hvosno c_sumadija c_podrinje c_hum c_pomoravlje c_vhrbosna c_soli c_usora c_rama
+		c_rashka c_hvosno c_sumadija c_podrinje  c_pomoravlje c_vhrbosna c_soli c_usora c_rama
+	
+		c_lipljan c_toplica c_moravica c_rudnik c_polimlje c_uskoplje c_lasva # Yusseter
 	}
 }
 
 et_1282_serbia_region = {
 	counties = {
-		c_rashka c_hvosno c_sumadija c_podrinje c_hum c_pomoravlje c_skopje c_debar c_vhrbosna c_soli c_usora c_rama
+		c_rashka c_hvosno c_sumadija c_podrinje  c_pomoravlje c_skopje c_debar c_vhrbosna c_soli c_usora c_rama
+	
+		c_lipljan c_toplica c_moravica c_rudnik c_polimlje c_prilep c_uskoplje c_lasva # Yusseter
 	}
 }
 
 et_1300_serbia_region = {
 	counties = {
-		c_rashka c_hvosno c_sumadija c_podrinje c_hum c_pomoravlje c_skopje c_debar c_branicevo c_beograd c_macva c_naissus c_szerem c_vhrbosna c_soli c_usora c_rama
+		c_rashka c_hvosno c_sumadija c_podrinje  c_pomoravlje c_skopje c_debar c_branicevo c_beograd c_macva c_naissus c_szerem c_vhrbosna c_soli c_usora c_rama
+	
+		c_lipljan c_polimlje c_prilep c_rudnik c_moravica c_toplica c_uskoplje c_lasva # Yusseter
 	}
 }
 
@@ -8101,6 +8626,8 @@ et_1300_jerusalem_region = {
 et_1300_antioch_region = {
 	counties = {
 		c_antiocheia c_seleucia c_cilicia c_tall_hamid c_alexandretta c_al_aqabah c_maan c_jilat c_balqa c_hauran c_damascus c_juwair c_qaryatan c_palmyra c_samosata c_marash c_aintab c_edessa c_aleppo c_syrrusafa c_suriya c_hama c_shayzar c_homs c_baalbek c_qinnasrin c_dausar c_saone c_anamur c_sis c_manbij c_tortosa c_tripoli
+	
+		c_lampron c_mamistra # Yusseter
 	}
 }
 
@@ -8259,6 +8786,8 @@ et_769_india_region = {
 custom_slavic_rite_mission_region = {
 	counties = {
 		c_poszony c_hont c_gemer c_abauj c_spis c_lipto c_nyitra c_trenscen c_bars c_zolyom c_prerov c_olomouc c_opava c_borsod c_cieszyn c_ratibor c_bethen c_opole c_brzeg c_nysa c_saris c_orava
+	
+		c_nograd c_torna c_zips c_sasvar c_turoc c_stary_jicin c_spytihnev c_breclav c_sternberk c_kromeriz c_krnov c_oswiecim c_pszczyna c_olesno c_ziebice c_glogowek c_prudnik c_kozle # Yusseter
 	}
 }
 
@@ -8362,6 +8891,8 @@ special_russian_culture_region = {
 		d_yedisan d_bukovina d_moldova
 		#Novgorod
 		d_novgorod d_vepsia d_luki d_pskov
+	
+		d_vitebsk d_lutsk d_peremyshl d_galich d_yaroslavl d_uglich d_pronsk d_murom d_orhei d_vod d_rusa d_beloozero d_bezichi # Yusseter
 	}
 }
 
@@ -8370,6 +8901,8 @@ special_novgorod_culture_region = {
 	duchies = {
 		#Novgorod
 		d_novgorod d_vepsia d_luki d_pskov
+	
+		d_vod d_rusa d_beloozero d_bezichi # Yusseter
 	}
 }
 
@@ -8391,12 +8924,16 @@ custom_franceMB = {
 custom_ruthenian_culture = {
 	duchies = {
 		d_bukovina d_kiev d_halych d_cherven_cities d_volhynia d_turov d_pinsk d_minsk d_polotsk d_chernigov d_pereyaslavl d_karachev d_novgorod-seversk
+	
+		d_peremyshl d_lutsk d_vitebsk # Yusseter
 	}
 }
 
 custom_greatrus_culture = {
 	duchies = {
 	 d_novosil d_ryazan d_moskva d_smolensk d_toropec d_tver d_opolye d_nizhny_novgorod d_vologda d_rostov d_vepsia
+	
+		d_pronsk d_murom d_galich d_yaroslavl d_uglich d_beloozero # Yusseter
 	}
 }
 
@@ -8406,6 +8943,8 @@ custom_greatrus_culture = {
 custom_volyn_culture = {
 	duchies = {
 	 d_halych d_volhynia d_cherven_cities
+	
+		d_lutsk d_peremyshl # Yusseter
 	}
 }
 custom_kyivian_culture = {
@@ -8421,21 +8960,29 @@ custom_chernigovian_culture = {
 custom_ryazanian_culture = {
 	duchies = {
 	 d_ryazan d_novosil
+	
+		d_pronsk d_murom # Yusseter
 	}
 }
 custom_polotsk_culture = {
 	duchies = {
 	 d_polotsk d_minsk d_smolensk d_pinsk d_toropec d_lettigale
+	
+		d_vitebsk # Yusseter
 	}
 }
 custom_vladimir_culture = {
 	duchies = {
 	 d_moskva d_tver d_opolye d_rostov d_yaroslavl d_nizhny_novgorod
+	
+		d_galich d_uglich # Yusseter
 	}
 }
 custom_novgorod_culture = {
 	duchies = {
 	 d_ustyug d_chudia d_vologda d_luki d_novgorod d_pskov
+	
+		d_bezichi d_vod d_rusa # Yusseter
 	}
 }
 
@@ -8504,6 +9051,8 @@ custom_northern_plague = {
 	 d_guoldat d_duortnoseatnu d_giemajohka d_aarjetje d_halogaland d_norrland d_pohjanmaa d_karelia d_biarmia d_ustyug d_chudia d_vologda d_savo d_bargujin_tukum d_baigaluuls d_lena d_udmurtia d_ural d_ostyaki d_pelym d_konda d_kazym d_ishim d_sibir d_tara d_vasyugan_mire d_ala_tau d_baraba_steppe d_yenisei_kan d_chuna_valley d_angara d_tsagaanbaigal d_eastern_sayan d_kargassia d_khakass_hollow d_shoria d_dauria d_SW_lingxiguo d_SW_qingxingan d_eman_nivkhia d_eman_amar d_eman_samagero d_eman_boli d_eman_sikhotebei d_eman_bureya d_BAL_hoewon d_BAL_yeojintang d_BAL_anwon d_BAL_dongpyeong d_BAL_cheolli d_SW_puyudao d_SW_ruzheguo d_SW_dashiweiguo d_uda_valley d_selenga_valley d_EM_onon d_khiyat_china d_BAL_parhae d_BAL_moe_su
 	
 		d_kvenland d_aunus d_viipuri # Yusseter
+	
+		d_obonezhye # Yusseter
 	}
 	counties = { # Yusseter
 		c_namdalfylki c_sysma c_paijala
@@ -8527,6 +9076,8 @@ custom_easteurope_plague = {
 		d_lesser_poland d_sandomierz d_wielkopolska d_mazovia d_upper_silesia d_lower_silesia d_kuyavia
 		d_cherven_cities d_halych d_transcarpathia d_ungvar d_bohemia
 
+	
+		d_magdeburg d_osterland d_budissin d_kalisz d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_leczyca d_pomerelia d_peremyshl d_szepes d_zatec d_plzen d_bechyne d_hradec d_chrudim # Yusseter
 	}
 }
 
@@ -8563,9 +9114,9 @@ dlc_mpo_steppe_western_steppe = {
 		#Moldavia
 		d_bugeac d_moldova d_bukovina
 		#Dacia
-		d_muntenia
+
 		#Bulgaria
-		d_dobrudja
+
 		#Hungary
 		d_bihar d_temes d_bacs d_visegrad #Sure not all of this is 'steppe' but it's better than doing it in a fragmented way
 		#Pontic Steppe
@@ -8576,6 +9127,8 @@ dlc_mpo_steppe_western_steppe = {
 		d_manatau d_atyrau d_mugodzhar_hills d_aral_il d_syr_darya d_aral_karakum d_turgay d_kokturgay d_qyzylsaryarka d_saryarka
 		#Turkestan
 		d_transcaspiana d_jemba d_barsuki
+	
+		d_orhei c_constanta c_isaccea c_mesembria c_varna c_preslav d_szatmar # Yusseter
 	}
 	counties = {
 		c_craiova c_calafat c_vidin c_severin
@@ -8585,6 +9138,8 @@ dlc_mpo_steppe_western_steppe = {
 		c_halych
 		#Hungary
 		c_bereg c_feher c_torda c_szekelyfold c_barcasag
+	
+		c_szabolcs c_hewes c_jaszsag c_kulso_szolnok c_giurgiu c_teleorman c_bucuresti c_calarasi c_buzau c_braila c_preslav c_cherven_bg c_lovech c_ugocsa c_kukullo c_segesvar c_medgyes c_szeben c_szaszsebes c_aranyos c_kolozs c_csik c_maros c_sepsi c_kezd # Yusseter
 	}
 }
 
@@ -8657,6 +9212,8 @@ custom_qocho = {
 germanized_bavaria_areas = {
 	duchies = {
 		d_steyermark d_osterreich
+	
+		d_ob_der_enns # Yusseter
 	}
 }
 
@@ -8778,6 +9335,8 @@ custom_great_moravia = {
 	duchies = {
 		d_moravia
 		d_nyitra
+	
+		d_olomouc d_opava d_brno d_znojmo d_pozsony d_zolyom # Yusseter
 	}
 }
 
@@ -8824,9 +9383,13 @@ custom_lothair_realm = {
 		d_friuli d_verona d_piedmonte d_lombardia d_genoa d_emilia d_pisa d_toscana
 	
 		d_treviso d_upper_lombardy d_lunigiana # Yusseter
+	
+		d_ostfriesland d_unterelsass # Yusseter
 	}
 	counties = {
 		c_trent # vanilla d_upper_lombardy: Como is in d_lombardia here, Trent sits in d_tyrol
+	
+		c_bozen c_arco # Yusseter
 	}
 }
 
@@ -8852,6 +9415,8 @@ custom_nile_empire = {
 custom_novgorod_and_adjacent = {
 	duchies = {
 		d_novgorod d_vepsia d_luki
+	
+		d_vod d_rusa d_beloozero d_bezichi # Yusseter
 	}
 }
 
@@ -8873,6 +9438,8 @@ custom_roman_anatolia = {
 		d_cibyrrhaeot
 		d_anatolia
 		d_cappadocia
+	
+		d_neokastra d_mylasa # Yusseter
 	}
 }
 
@@ -8909,6 +9476,8 @@ custom_roman_dacia = {
 		d_vidin
 		d_rashka
 		d_duklja
+	
+		d_polimlje # Yusseter
 	}
 	counties = {
 		c_sredets
@@ -8917,6 +9486,8 @@ custom_roman_dacia = {
 		c_pomoravlje
 		c_velbazhd
 		c_skopje
+	
+		c_toplica c_prilep # Yusseter
 	}
 }
 
@@ -8950,6 +9521,11 @@ custom_roman_illyricum_core = {
 		d_usora	#Zachlumia
 		d_croatia
 		d_dalmatia
+	
+		c_moravica c_rudnik d_zavrsje d_donjikraji d_polimlje d_dubica d_krbava d_modrus d_pagania d_cetina # Yusseter
+	}
+	counties = { # Yusseter
+		c_pozega
 	}
 }
 
@@ -8965,6 +9541,11 @@ custom_roman_macedonia = {
 		d_achaia
 		d_krete
 		d_cephalonia
+	
+		d_boleron d_neopatras d_aulon d_negroponte d_lakedaimonia # Yusseter
+	}
+	counties = { # Yusseter
+		c_didymoteichon
 	}
 }
 
@@ -8977,6 +9558,8 @@ custom_roman_pontica = {
 		d_armeniac
 		d_sebasteia
 		d_chaldia
+	
+		d_amaseia # Yusseter
 	}
 }
 
@@ -9004,12 +9587,16 @@ custom_roman_thracia = {
 	duchies = {
 		d_thrace
 		d_philippopolis
-		d_dobrudja
+
+	
+		d_adrianoupolis c_constanta c_isaccea c_mesembria c_varna c_preslav # Yusseter
 	}
 	counties = {
 		c_turnovo
 		c_nikopolis
 		c_dorostorum
+	
+		c_cherven_bg c_lovech c_preslav # Yusseter
 	}
 }
 
@@ -9020,31 +9607,44 @@ custom_sea_of_marmara = {
 		d_opsikion
 	}
 	counties = {
-		c_abydos
+
+	
+		c_ainos c_apros c_kalliopolis # Yusseter
 	}
 }
 
 custom_serbia_core = {
 	duchies = {
 		d_rashka d_macva d_duklja
+	
+		c_toplica d_polimlje # Yusseter
 	}
 }
 
 custom_serbian_empire_albania = {
 	duchies = {
 		d_dyrrachion d_epirus
+	
+		d_aulon # Yusseter
 	}
 }
 
 custom_serbian_empire_macedonia = {
 	duchies = {
 		d_strymon d_thessalonika d_thessaly
+	
+		d_boleron d_neopatras # Yusseter
+	}
+	counties = { # Yusseter
+		c_didymoteichon
 	}
 }
 
 custom_sorbia_core = {
 	duchies = {
 		d_meissen d_lausitz
+	
+		d_osterland d_budissin # Yusseter
 	}
 }
 
@@ -9057,6 +9657,8 @@ custom_stem_duchy_bavaria = {
 custom_stem_duchy_franconia = {
 	duchies = {
 		d_east_franconia d_west_franconia
+	
+		d_bamberg d_mainz d_lahngau # Yusseter
 	}
 }
 
@@ -9069,12 +9671,16 @@ custom_stem_duchy_lotharingia = {
 custom_stem_duchy_saxony = {
 	duchies = {
 		d_angria d_westfalen d_ostfalen
+	
+		d_munsterland # Yusseter
 	}
 }
 
 custom_stem_duchy_swabia = {
 	duchies = {
 		d_swabia d_alsace
+	
+		d_unterelsass # Yusseter
 	}
 }
 
@@ -9111,12 +9717,16 @@ custom_wallachia_empire = {
 		d_bukovina d_moldova d_bugeac
 		# Transylvania (k_hungary)
 		d_transylvania
+	
+		d_orhei d_szeben d_szekelyfold # Yusseter
 	}
 }
 
 et_1066_sinis_tharros_region = {
 	counties = {
 		c_arborea
+	
+		c_marmilla c_barbagia # Yusseter
 	}
 }
 
@@ -9150,6 +9760,8 @@ gdp_guelph_ghibelline_northern_italy_region = {
 	kingdoms = {
 		k_italy
 		k_romagna
+	
+		k_tuscany # Yusseter
 	}
 }
 
@@ -9160,6 +9772,8 @@ gdp_guelph_ghibelline_region = {
 		k_sardinia
 		k_bavaria
 		k_venice
+	
+		k_tuscany # Yusseter
 	}
 }
 
@@ -9270,6 +9884,8 @@ hanseatic_trade_region = {
 		c_gistel c_tczew c_barnard_castle c_hedingham c_nowogard c_kesteven c_lauderdale c_pogesania c_mar c_thirsk c_ostringen c_medininkai c_jarva c_stralsund c_slawno c_bialogarda c_mezotne # Yusseter
 	
 		c_vendsyssel c_thysyssel c_loversyssel c_jellingsyssel c_lista c_neteru c_krakalaekjarthing c_nordr_helgeland c_garioch c_holderness c_vehmaa c_halikko c_sunnfjordr c_svendborg c_nordertredingen c_medeltredingen c_sudertredingen c_norrehalland c_sunded c_nordanstig c_nordhordland c_sunnhordland c_hardanger c_voss c_kurkijoki c_lolland c_lidh c_narpes c_kyro c_helgeland c_robyggjalag c_hegranesthing c_vadlathing c_alnwick c_raumsdalr c_ytri_nordmore c_fosen c_raseborg c_espoo c_kokkola c_ranriki c_dalane c_hesby c_foldey c_karmsund c_ulvila c_havn c_kalundborg c_soro c_vordingborg c_helsingborg c_skanor c_ystad c_goinge c_barvidsyssel c_ellumsyssel c_utlande c_toren c_jonaker c_rekarne c_oppunda c_ytri_sogn c_rangarthing c_skaftafellsthing c_grenland c_vestr_telemark c_numedal c_skeyna c_verdalr c_sparbyggja c_eynafylki c_attundaland c_roden c_fjadrundaland c_ofotr c_vestral c_trondenes c_brunla c_hringariki c_hadaland c_tverrdalir c_thverarthing c_thorsnesthing c_thorskafjardarthing c_hunavatnsthing c_vehkalahti c_lappee c_jaaski c_ayrapaa c_drafn c_borgarsysla c_heggin c_raumariki c_eidsvellir # Yusseter
+	
+		c_bialogard c_holstein c_oldambt c_westergo c_zevenwouden c_ventava c_aizpute c_drenthe c_rijnland c_kennemerland c_dordrecht c_stettin c_pyrzyce c_swidwin c_pernau c_dorpat c_segeberg c_starigard c_eutin c_fehmarn c_marienwerder c_kulm c_torun c_sternberg c_butzow c_parchim c_wittenburg c_karsuva c_viru c_ladoga c_luga c_leer c_rustringen c_vollenhove c_twente c_ceklis c_harju c_mohu c_tribsees c_stotel c_turaida c_ikskile c_talava c_kokenois c_gutzkow c_demmin c_voorne c_schouwen c_tervete # Yusseter
 	}
 }
 
@@ -9321,6 +9937,11 @@ ruin_region_egyptian = {
 ruin_region_greek = {
 	duchies = {
 		d_achaia d_krete d_athens d_epirus d_thessaly d_thessalonika d_strymon d_optimatoi d_aegean_islands d_ephese d_thracesia d_opsikion d_thrace d_cibyrrhaeot d_cephalonia
+	
+		d_lakedaimonia d_negroponte d_neopatras d_boleron d_archipelago d_neokastra d_mylasa # Yusseter
+	}
+	counties = { # Yusseter
+		c_ainos c_didymoteichon c_apros c_kalliopolis
 	}
 }
 

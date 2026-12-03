@@ -13,6 +13,8 @@
 		# Poland
 		d_upper_silesia
 		d_lower_silesia
+	
+		d_zatec d_plzen d_bechyne d_hradec d_chrudim d_olomouc d_opava d_brno d_znojmo d_osterland d_budissin d_ob_der_enns d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica # Yusseter
 	}
 }
 
@@ -24,6 +26,8 @@ ultraquist_heresy_region = {
 		d_bohemia
 		d_osterreich
 		d_moravia
+	
+		d_magdeburg d_osterland d_budissin d_zatec d_plzen d_bechyne d_hradec d_chrudim d_ob_der_enns d_olomouc d_opava d_brno d_znojmo # Yusseter
 	}
 }
 
@@ -34,6 +38,8 @@ taborite_heresy_region = {
 		d_upper_silesia
 		d_lower_silesia
 		d_nyitra
+	
+		d_zatec d_plzen d_bechyne d_hradec d_chrudim d_olomouc d_opava d_brno d_znojmo d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_pozsony d_zolyom # Yusseter
 	}
 }
 
@@ -73,12 +79,14 @@ cilicia_heresy_region = {
 		d_coloneia
 		d_elbistan
 		d_seleucia
+	
+		d_mylasa d_amaseia # Yusseter
 	}
 }
 
 armenia_heresy_region = {
 	duchies = {
-		d_mesopotamia
+
 		d_vaspurakan
 		d_greater_armenia
 		d_abkhazia
@@ -104,6 +112,11 @@ armenia_heresy_region = {
 		d_albania
 		d_derbent
 		d_zichia
+	
+		d_ayrarat d_mingrelia d_meshketi # Yusseter
+	}
+	counties = { # Yusseter
+		c_theodosiopolis c_sper c_dzopk
 	}
 }
 
@@ -123,6 +136,8 @@ african_heresy_region = {
 		d_tripolitania
 		d_syrte
 		d_sicily
+	
+		d_val_demone d_val_di_noto # Yusseter
 	}
 }
 
@@ -229,6 +244,8 @@ ruthenian_heresy_region = {
 		d_crimea
 		d_novgorod-seversk
 		d_toropec
+	
+		d_lutsk d_peremyshl d_vitebsk d_nalsia d_trakai d_szepes # Yusseter
 	}
 }
 
@@ -291,6 +308,11 @@ bohemian_church_region = {
 		d_bohemia
 		d_upper_silesia
 		d_lower_silesia
+	
+		d_szepes d_pozsony d_zolyom d_olomouc d_opava d_brno d_znojmo d_zatec d_plzen d_bechyne d_hradec d_chrudim d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica # Yusseter
+	}
+	counties = { # Yusseter
+		c_ungvar
 	}
 }
 
@@ -341,6 +363,8 @@ ambrosian_rite_region = {
 		d_currezia #In Switzerland, sources indicate Ambrosian rite used here
 	
 		d_upper_lombardy # Yusseter
+	
+		d_thurgau # Yusseter
 	}
 }
 
@@ -660,6 +684,8 @@ antioch_pentarch_region = {
 		d_kucha
 		d_bayad
 		
+	
+		d_ayrarat d_pechera d_jugra d_samoyad d_vym d_sysola d_udora # Yusseter
 	}
 	counties = {
 		c_huaiyuan
@@ -889,6 +915,11 @@ constantinople_pentarch_region = {
 		d_voronezh
 		d_chuvashia
 		d_khopyor
+	
+		d_adrianoupolis d_galich d_yaroslavl d_uglich d_meshketi d_zavrsje d_donjikraji c_knin c_bribir d_pagania d_cetina d_peremyshl d_lutsk d_boleron d_archipelago d_neopatras d_aulon d_negroponte d_lakedaimonia d_polimlje d_nis d_sredets d_neokastra d_mylasa d_amaseia d_mingrelia d_orhei d_vod d_rusa d_beloozero d_bezichi d_vitebsk d_pronsk d_murom d_obonezhye # Yusseter
+	}
+	counties = { # Yusseter
+		c_gardman
 	}
 }
 
@@ -909,5 +940,7 @@ rome_pentarch_region = {
 		d_krain d_istria d_krk
 	
 		d_sudovia # Yusseter
+	
+		d_nalsia d_warmia d_sambia d_sakala d_ugandi d_pagania d_cetina d_dubica d_krbava d_modrus d_pecs d_pozsony d_zolyom d_szepes d_szeben d_szekelyfold d_szatmar # Yusseter
 	}
 }

@@ -73,11 +73,15 @@ po_river_region = { # Po River
 rhine_river_region = { # Rhine River
 	counties = {
 		c_zeeland c_breda c_altena c_den_bosch c_nijmegen c_cleves c_cologne c_koblenz c_sayn c_bergh c_dortmund c_zutphen c_arnhem c_holland
+	
+		c_voorne c_schouwen c_wied c_recklinghausen c_rijnland c_kennemerland c_dordrecht # Yusseter
 	}
 }
 elbe_river_region = { # Elbe River
 	counties = {
 		c_stade c_luneburg c_dannenberg c_stendal c_magdeburg c_brandenburg c_havelberg c_schwerin c_ratzeburg c_hamburg c_ditmarschen
+	
+		c_stotel c_salzwedel c_perleberg c_wittenburg c_holstein # Yusseter
 	}
 }
 rhone_river_region = { # Rhone River
@@ -113,38 +117,52 @@ vistula_river_region = { # Vistula River
 		c_malbork c_torun c_dobrzynska c_plocka c_zakroczymska c_czerska c_stezycka c_radomska c_gostyninska c_kujawy c_berent c_danzig
 	
 		c_pogesania c_tczew # Yusseter
+	
+		c_marienwerder c_kulm c_wyszogrod c_warszawa c_lubelska c_rawa c_bydgoszcz c_brzesc # Yusseter
 	}
 }
 danube_river_region = { # Danube River
 	counties = {
 		c_poszony c_gyor c_komarom c_esztergom c_visegrad c_hont c_szekesfehervar c_tolna c_bodrog c_baranya c_bacs c_vukovar c_szerem c_keve c_beograd c_branicevo c_krasso c_severin c_vidin c_calafat c_vratsa c_craiova c_nikopolis c_giurgiu c_turnovo c_dorostorum c_calarasi c_constanta c_braila c_galati c_tigheci c_chilia
+	
+		c_moson c_pest c_nograd c_csokako c_siklos c_korogy c_torontal c_mehadia c_lovech c_teleorman c_cherven_bg c_preslav c_isaccea # Yusseter
 	}
 }
 dniester_river_region = { # Dniester River
 	counties = {
 		c_odessa c_cetatea_alba c_lapusna c_orhei c_ladyzyn c_soroca c_ushytsia c_hotin c_terebovl c_halych c_lviv
+	
+		c_sambir # Yusseter
 	}
 }
 dnieper_river_region = { # Dnieper River
 	counties = {
 		c_kherson c_oleshye c_lower_dniepr c_khortytsia c_dnipro c_samar c_hradyzk c_cherkassy c_voin c_kiev c_pereyaslavl c_chornobyl c_chernigov c_babruysk c_roslavl c_orsha c_smolensk c_gnezdovo c_gomel c_vyazma 
+	
+		c_korsun c_priluk c_drutsk c_rzheva # Yusseter
 	}
 }
 daugava_river_region = { # Daugava River
 	counties = {
-		c_vitebsk c_lukoml c_polotsk c_braslau c_jersika c_selpils c_kokenois c_zemigalians c_vidzeme
+		c_vitebsk c_lukoml c_polotsk c_braslau c_jersika c_selpils c_kokenois c_zemigalians 
 	
 		c_mezotne # Yusseter
+	
+		c_usvyat c_toreida c_ikskile c_west_dvina c_tervete # Yusseter
 	}
 }
 lovat_river_region = { # Lovat River
 	counties = {
 		c_sebezh c_luki c_rusa c_novgorod c_tikhvin
+	
+		c_porkhov c_ladoga c_luga c_msta # Yusseter
 	}
 }
 volga_river_region = { # Volga River
 	counties = {
-		c_valdai c_toropets c_mozhaysk c_tver c_yaroslavl c_suzdal c_vologda c_plyos c_manturovo c_nizhny_novgorod c_murom c_rakcha c_cykma c_lachyk-uba c_yoshkar-ola c_cheboksary c_kazan c_ashli c_bolghar c_karabolam c_samar_VB c_saratov c_jambalar c_sarysyn c_itil c_beksima c_astrakhan c_saqsin
+		c_valdai c_toropets c_mozhaysk c_tver c_yaroslavl c_suzdal c_vologda  c_manturovo c_nizhny_novgorod c_murom c_rakcha c_cykma c_lachyk-uba c_yoshkar-ola c_cheboksary c_kazan c_ashli c_bolghar c_karabolam c_samar_VB c_saratov c_jambalar c_sarysyn c_itil c_beksima c_astrakhan c_saqsin
+	
+		c_yazholbichi c_rzheva c_kashin c_uglich c_mologa c_shekhon c_nerekhta c_pereyaslavl_zalessky c_yuryev c_lyubim c_gorodez c_starodub_klyazma # Yusseter
 	}
 }
 don_river_region = { # Don River

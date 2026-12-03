@@ -133,3 +133,11 @@ island_region_gutland = {
 island_region_bornholm = {
 	counties = { c_bornholm }
 }
+
+island_region_fehmarn = {
+counties = { c_fehmarn }
+}
+
+island_region_rugen = {
+counties = { c_rugen }
+}

@@ -310,7 +310,7 @@ impassable_mountains = LIST { 10183 }
 
 # IMPASSABLE SEA ZONES
 # These sea provinces cannot be crossed/sailed
-impassable_seas = LIST { 660 976 978 984 998 1465 1467 8690 8701 }
+impassable_seas = LIST { 976 978 984 998 1465 1467 8690 8701 }
 
 # UNUSED PROVINCES
 # These provinces cause issues because they are passable land, but not part of any title.
@@ -335,7 +335,7 @@ impassable_mountains = RANGE { 14039 14081 }
 #Empty provinces from Rajas port over or they were already empty in Rajas. When emptying provinces make sure to remove the 'name' in definitions to prevent an error report
 
 # Yusseter: Source 3222 has no pixels in the current projection.
-impassable_mountains = LIST { 399 416 420 4024 4056 4071 4224 4415 4512 4884 5802 6304 7108 7113 7117 7267 7268 8153 8162 8167 8168 9040 9041 } # Yusseter
+impassable_mountains = LIST { 399 416 420 4024 4056 4071 4224 4415 4512 4884 6304 7108 7113 7117 7267 7268 8153 8162 8167 8168 9040 9041 } # Yusseter
 #impassable_mountains = LIST { 399 416 420 3222 4024 4056 4071 4224 4415 4512 4884 5802 6304 7108 7113 7117 7267 7268 8153 8162 8167 8168 9040 9041 }
 impassable_mountains = LIST { 9069 9074 9084 9171 9184 9185 9193 9227 9236 9295 9360 9394 9468 11512 12001 12035 12799 12888 12946 13430 13450 13503 }
 impassable_mountains = LIST { 13504 13615 }
@@ -478,3 +478,25 @@ impassable_mountains = LIST { 15507 }
 impassable_mountains = LIST { 15675 }
 impassable_mountains = LIST { 15676 }
 impassable_mountains = LIST { 15684 }
+# MB Added
+impassable_mountains = LIST { 17167 } # Yusseter: 15867
+impassable_mountains = LIST { 17271 } # Yusseter: 15971
+impassable_mountains = LIST { 17282 } # Yusseter: 15982
+impassable_mountains = LIST { 16619 }
+impassable_mountains = LIST { 16628 }
+impassable_mountains = LIST { 16636 }
+impassable_mountains = LIST { 16678 }
+impassable_mountains = LIST { 16712 }
+impassable_mountains = LIST { 16713 }
+impassable_mountains = LIST { 16720 }
+impassable_mountains = LIST { 16870 }
+impassable_mountains = LIST { 16892 }
+impassable_mountains = LIST { 17084 }
+impassable_mountains = LIST { 17116 }
+impassable_mountains = LIST { 17118 }
+impassable_mountains = LIST { 17124 }
+impassable_mountains = LIST { 17125 }
+impassable_mountains = LIST { 17138 }
+impassable_mountains = LIST { 17139 }
+sea_zones = LIST { 660 }
+# MB Added End

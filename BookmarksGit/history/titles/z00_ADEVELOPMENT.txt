@@ -751,6 +751,18 @@
 	1310.1.1 = { change_development_level = 26 }
 	}
 
+	# MB Added
+	k_livonia = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 7 }
+	1166.1.1 = { change_development_level = 11 }
+	1204.1.1 = { change_development_level = 16 }
+	1241.1.1 = { change_development_level = 20 }
+	1310.1.1 = { change_development_level = 26 }
+	}
+	# MB Added End
+
 	k_lithuania = {
 	769.1.1 = { change_development_level = 2 }
 	1000.1.1 = { change_development_level = 5 }
@@ -830,6 +842,18 @@
 	1241.1.1 = { change_development_level = 3 }
 	1310.1.1 = { change_development_level = 4 }
 	}
+
+	# MB Added
+	c_kirillov = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 0 }
+	1166.1.1 = { change_development_level = 1 }
+	1204.1.1 = { change_development_level = 2 }
+	1241.1.1 = { change_development_level = 3 }
+	1310.1.1 = { change_development_level = 4 }
+	}
+	# MB Added End
 
 	k_bulgaria = {
 	769.1.1 = { change_development_level = 5 }
@@ -3656,6 +3680,16 @@
 	1310.1.1 = { change_development_level = 38 }
 	}
 
+	c_rheingau = {
+	769.1.1 = { change_development_level = 10 }
+	1000.1.1 = { change_development_level = 16 }
+	1124.1.1 = { change_development_level = 19 }
+	1166.1.1 = { change_development_level = 23 }
+	1204.1.1 = { change_development_level = 28 }
+	1241.1.1 = { change_development_level = 32 }
+	1310.1.1 = { change_development_level = 38 }
+	}
+
 	c_worms = {
 	769.1.1 = { change_development_level = 8 }
 	1000.1.1 = { change_development_level = 12 }
@@ -3677,6 +3711,24 @@
 	}
 
 	c_bremen = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+	c_verden = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+	c_vorde = {
 	769.1.1 = { change_development_level = 6 }
 	1000.1.1 = { change_development_level = 9 }
 	1124.1.1 = { change_development_level = 12 }
@@ -3715,8 +3767,27 @@
 	1241.1.1 = { change_development_level = 28 }
 	1310.1.1 = { change_development_level = 34 }
 	}
+	c_halle = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
 
 	d_lausitz = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	d_budissin = {
 	769.1.1 = { change_development_level = 4 }
 	1000.1.1 = { change_development_level = 8 }
 	1124.1.1 = { change_development_level = 11 }
@@ -3745,8 +3816,53 @@
 	1241.1.1 = { change_development_level = 25 }
 	1310.1.1 = { change_development_level = 31 }
 	}
+	c_stolpen = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+	c_freiberg = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
 
 	c_luneburg = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+	c_uelzen = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+	c_celle = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+	c_gifhorn = {
 	769.1.1 = { change_development_level = 6 }
 	1000.1.1 = { change_development_level = 9 }
 	1124.1.1 = { change_development_level = 12 }
@@ -3826,6 +3942,16 @@
 	1310.1.1 = { change_development_level = 35 }
 	}
 
+	c_wallerfangen = {
+	769.1.1 = { change_development_level = 9 }
+	1000.1.1 = { change_development_level = 13 }
+	1124.1.1 = { change_development_level = 16 }
+	1166.1.1 = { change_development_level = 20 }
+	1204.1.1 = { change_development_level = 25 }
+	1241.1.1 = { change_development_level = 29 }
+	1310.1.1 = { change_development_level = 35 }
+	}
+
 	c_cologne = {
 	769.1.1 = { change_development_level = 10 }
 	1000.1.1 = { change_development_level = 15 }
@@ -3856,6 +3982,26 @@
 	1310.1.1 = { change_development_level = 34 }
 	}
 
+	c_vollenhove = {
+	769.1.1 = {	change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+
+	c_twente = {
+	769.1.1 = {	change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+
 	c_regensburg = {
 	769.1.1 = { change_development_level = 10 }
 	1000.1.1 = { change_development_level = 14 }
@@ -3867,6 +4013,15 @@
 	}
 
 	c_linz = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+	c_traungau = {
 	769.1.1 = { change_development_level = 8 }
 	1000.1.1 = { change_development_level = 12 }
 	1124.1.1 = { change_development_level = 15 }
@@ -3895,8 +4050,53 @@
 	1241.1.1 = { change_development_level = 26 }
 	1310.1.1 = { change_development_level = 32 }
 	}
+	c_modling = {
+	769.1.1 = { change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	c_hainburg = {
+	769.1.1 = { change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	c_ernstbrunn = {
+	769.1.1 = { change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
 
 	c_innsbruck = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+	c_oberinntal = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+	c_tirol = {
 	769.1.1 = { change_development_level = 8 }
 	1000.1.1 = { change_development_level = 12 }
 	1124.1.1 = { change_development_level = 15 }
@@ -3915,8 +4115,44 @@
 	1241.1.1 = { change_development_level = 26 }
 	1310.1.1 = { change_development_level = 32 }
 	}
+	c_gurk = {
+	769.1.1 = { change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	c_jauntal = {
+	769.1.1 = { change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	c_lavanttal = {
+	769.1.1 = { change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
 
 	c_villach = {
+	769.1.1 = { change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	c_ortenburg = {
 	769.1.1 = { change_development_level = 7 }
 	1000.1.1 = { change_development_level = 10 }
 	1124.1.1 = { change_development_level = 13 }
@@ -3935,6 +4171,51 @@
 	1241.1.1 = { change_development_level = 24 }
 	1310.1.1 = { change_development_level = 30 }
 	}
+	d_zatec = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+	d_plzen = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+	d_bechyne = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+	d_hradec = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+	d_chrudim = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
 
 	c_praha = {
 	769.1.1 = { change_development_level = 5 }
@@ -3945,8 +4226,62 @@
 	1241.1.1 = { change_development_level = 28 }
 	1310.1.1 = { change_development_level = 34 }
 	}
+	c_kourim = {
+	769.1.1 = { change_development_level = 5 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+	c_libice = {
+	769.1.1 = { change_development_level = 5 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+	c_slany = {
+	769.1.1 = { change_development_level = 5 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+	c_krivoklat = {
+	769.1.1 = { change_development_level = 5 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+	c_melnik = {
+	769.1.1 = { change_development_level = 5 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
 
 	c_zatec = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	c_loket = {
 	769.1.1 = { change_development_level = 4 }
 	1000.1.1 = { change_development_level = 10 }
 	1124.1.1 = { change_development_level = 13 }
@@ -3975,6 +4310,24 @@
 	1241.1.1 = { change_development_level = 26 }
 	1310.1.1 = { change_development_level = 32 }
 	}
+	c_sternberk = {
+	769.1.1 = { change_development_level = 5 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	c_kromeriz = {
+	769.1.1 = { change_development_level = 5 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
 
 	c_prerov = {
 	769.1.1 = { change_development_level = 6 }
@@ -3985,8 +4338,53 @@
 	1241.1.1 = { change_development_level = 25 }
 	1310.1.1 = { change_development_level = 31 }
 	}
+	c_stary_jicin = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+	c_spytihnev = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
 
 	c_znojmo = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+	c_mikulov = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+	c_bitov = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+	c_breclav = {
 	769.1.1 = { change_development_level = 6 }
 	1000.1.1 = { change_development_level = 9 }
 	1124.1.1 = { change_development_level = 12 }
@@ -4392,6 +4790,26 @@
 	1241.1.1 = { change_development_level = 27 }
 	1310.1.1 = { change_development_level = 33 }
 	}
+	# MB Added
+	d_val_demone = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+	d_val_di_noto = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+	# MB Added End
 
 	c_palermo = {
 	769.1.1 = { change_development_level = 12 }
@@ -4402,6 +4820,44 @@
 	1241.1.1 = { change_development_level = 34 }
 	1310.1.1 = { change_development_level = 40 }
 	}
+	# MB Added
+	c_partanna = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 21 }
+	1166.1.1 = { change_development_level = 25 }
+	1204.1.1 = { change_development_level = 30 }
+	1241.1.1 = { change_development_level = 34 }
+	1310.1.1 = { change_development_level = 40 }
+	}
+	c_sciacca = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 21 }
+	1166.1.1 = { change_development_level = 25 }
+	1204.1.1 = { change_development_level = 30 }
+	1241.1.1 = { change_development_level = 34 }
+	1310.1.1 = { change_development_level = 40 }
+	}
+	c_termini = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 21 }
+	1166.1.1 = { change_development_level = 25 }
+	1204.1.1 = { change_development_level = 30 }
+	1241.1.1 = { change_development_level = 34 }
+	1310.1.1 = { change_development_level = 40 }
+	}
+	c_corleone = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 21 }
+	1166.1.1 = { change_development_level = 25 }
+	1204.1.1 = { change_development_level = 30 }
+	1241.1.1 = { change_development_level = 34 }
+	1310.1.1 = { change_development_level = 40 }
+	}
+	# MB Added End
 
 	d_capua = {
 	769.1.1 = { change_development_level = 8 }
@@ -4412,6 +4868,26 @@
 	1241.1.1 = { change_development_level = 28 }
 	1310.1.1 = { change_development_level = 34 }
 	}
+	# MB Added
+	d_molise = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+	d_principato_ultra = {
+	769.1.1 = { change_development_level = 5 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+	# MB Added End
 
 	c_napoli = {
 	769.1.1 = { change_development_level = 13 }
@@ -4432,8 +4908,44 @@
 	1241.1.1 = { change_development_level = 29 }
 	1310.1.1 = { change_development_level = 35 }
 	}
+	c_trani = {
+	769.1.1 = { change_development_level = 10 }
+	1000.1.1 = { change_development_level = 13 }
+	1124.1.1 = { change_development_level = 16 }
+	1166.1.1 = { change_development_level = 20 }
+	1204.1.1 = { change_development_level = 25 }
+	1241.1.1 = { change_development_level = 29 }
+	1310.1.1 = { change_development_level = 35 }
+	}
 
 	c_apulia = {
+	769.1.1 = { change_development_level = 10 }
+	1000.1.1 = { change_development_level = 13 }
+	1124.1.1 = { change_development_level = 16 }
+	1166.1.1 = { change_development_level = 20 }
+	1204.1.1 = { change_development_level = 25 }
+	1241.1.1 = { change_development_level = 29 }
+	1310.1.1 = { change_development_level = 35 }
+	}
+	c_potenza = {
+	769.1.1 = { change_development_level = 10 }
+	1000.1.1 = { change_development_level = 13 }
+	1124.1.1 = { change_development_level = 16 }
+	1166.1.1 = { change_development_level = 20 }
+	1204.1.1 = { change_development_level = 25 }
+	1241.1.1 = { change_development_level = 29 }
+	1310.1.1 = { change_development_level = 35 }
+	}
+	c_venosa = {
+	769.1.1 = { change_development_level = 10 }
+	1000.1.1 = { change_development_level = 13 }
+	1124.1.1 = { change_development_level = 16 }
+	1166.1.1 = { change_development_level = 20 }
+	1204.1.1 = { change_development_level = 25 }
+	1241.1.1 = { change_development_level = 29 }
+	1310.1.1 = { change_development_level = 35 }
+	}
+	c_montepeloso = {
 	769.1.1 = { change_development_level = 10 }
 	1000.1.1 = { change_development_level = 13 }
 	1124.1.1 = { change_development_level = 16 }
@@ -4464,6 +4976,24 @@
 	}
 
 	c_cagliari = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	c_sols = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	c_trexenta = {
 	769.1.1 = { change_development_level = 6 }
 	1000.1.1 = { change_development_level = 10 }
 	1124.1.1 = { change_development_level = 13 }
@@ -4861,7 +5391,57 @@
 	1310.1.1 = { change_development_level = 34 }
 	}
 
+	c_proszowice = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+
+	c_ksiaz = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+
+	c_lelow = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+
 	c_sandomierska = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+
+	c_wislica = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+
+	c_checiny = {
 	769.1.1 = { change_development_level = 3 }
 	1000.1.1 = { change_development_level = 10 }
 	1124.1.1 = { change_development_level = 13 }
@@ -4881,7 +5461,27 @@
 	1310.1.1 = { change_development_level = 31 }
 	}
 
+	c_urzedow = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
 	d_wielkopolska = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	d_kalisz = {
 	769.1.1 = { change_development_level = 3 }
 	1000.1.1 = { change_development_level = 8 }
 	1124.1.1 = { change_development_level = 11 }
@@ -4901,6 +5501,26 @@
 	1310.1.1 = { change_development_level = 31 }
 	}
 
+	c_czarnkow = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
+	c_miedzyrzecz = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
 	c_gnieznienska = {
 	769.1.1 = { change_development_level = 3 }
 	1000.1.1 = { change_development_level = 9 }
@@ -4911,7 +5531,36 @@
 	1310.1.1 = { change_development_level = 31 }
 	}
 
+	c_pyzdry = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
+	c_konin = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
 	d_mazovia = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 6 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+	d_czersk = {
 	769.1.1 = { change_development_level = 2 }
 	1000.1.1 = { change_development_level = 6 }
 	1124.1.1 = { change_development_level = 9 }
@@ -4931,7 +5580,77 @@
 	1310.1.1 = { change_development_level = 30 }
 	}
 
+	d_nysa = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
 	d_lower_silesia = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	d_glogow = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	d_legnica = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	d_swidnica = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	d_bytom = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	d_ratibor = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	d_cieszyn = {
 	769.1.1 = { change_development_level = 3 }
 	1000.1.1 = { change_development_level = 8 }
 	1124.1.1 = { change_development_level = 11 }
@@ -4961,7 +5680,37 @@
 	1310.1.1 = { change_development_level = 31 }
 	}
 
+	c_bydgoszcz = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
+	c_brzesc = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
 	d_pommerania = { #Post conversion Pommerania
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	c_pila = {
 	769.1.1 = { change_development_level = 2 }
 	1000.1.1 = { change_development_level = 8 }
 	1124.1.1 = { change_development_level = 11 }
@@ -5011,6 +5760,16 @@
 	1310.1.1 = { change_development_level = 32 }
 	}
 
+	c_bialogard = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+
 	d_nordmark = {
 	769.1.1 = { change_development_level = 2 }
 	1000.1.1 = { change_development_level = 5 }
@@ -5023,6 +5782,26 @@
 
 	# MB Added
 	d_rugen = { #Rügen
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 8 }
+	1166.1.1 = { change_development_level = 12 }
+	1204.1.1 = { change_development_level = 17 }
+	1241.1.1 = { change_development_level = 21 }
+	1310.1.1 = { change_development_level = 27 }
+	}
+
+	d_werle = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 8 }
+	1166.1.1 = { change_development_level = 12 }
+	1204.1.1 = { change_development_level = 17 }
+	1241.1.1 = { change_development_level = 21 }
+	1310.1.1 = { change_development_level = 27 }
+	}
+
+	d_stargard = {
 	769.1.1 = { change_development_level = 2 }
 	1000.1.1 = { change_development_level = 5 }
 	1124.1.1 = { change_development_level = 8 }
@@ -5066,6 +5845,36 @@
 	}
 
 	d_ostmark = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	d_altmark = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	d_prignitz = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	d_uckermark = {
 	769.1.1 = { change_development_level = 2 }
 	1000.1.1 = { change_development_level = 8 }
 	1124.1.1 = { change_development_level = 11 }
@@ -5125,6 +5934,56 @@
 	1310.1.1 = { change_development_level = 28 }
 	}
 
+	c_osterode = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 6 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_michalow = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 6 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_lubawa = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 6 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_allenstein = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 6 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_angerburg = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 6 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
 	c_zemigalians = {
 	769.1.1 = { change_development_level = 3 }
 	1000.1.1 = { change_development_level = 7 }
@@ -5135,7 +5994,28 @@
 	1310.1.1 = { change_development_level = 29 }
 	}
 
+	# MB Added
+	c_tervete = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 10 }
+	1166.1.1 = { change_development_level = 14 }
+	1204.1.1 = { change_development_level = 19 }
+	1241.1.1 = { change_development_level = 23 }
+	1310.1.1 = { change_development_level = 29 }
+	}
+	# MB Added End
+
 	c_reval = {
+	769.1.1 = { change_development_level = 3 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 10 }
+	1166.1.1 = { change_development_level = 14 }
+	1204.1.1 = { change_development_level = 19 }
+	1241.1.1 = { change_development_level = 23 }
+	1310.1.1 = { change_development_level = 29 }
+	}
+	c_harju = {
 	769.1.1 = { change_development_level = 3 }
 	1000.1.1 = { change_development_level = 7 }
 	1124.1.1 = { change_development_level = 10 }
@@ -5178,8 +6058,27 @@
 	1241.1.1 = { change_development_level = 24 }
 	1310.1.1 = { change_development_level = 30 }
 	}
+	c_priluk = {
+	769.1.1 = {	change_development_level = 3 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
 
 	d_karachev = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 8 }
+	1166.1.1 = { change_development_level = 12 }
+	1204.1.1 = { change_development_level = 17 }
+	1241.1.1 = { change_development_level = 21 }
+	1310.1.1 = { change_development_level = 27 }
+	}
+
+	c_sevsk = {
 	769.1.1 = { change_development_level = 2 }
 	1000.1.1 = { change_development_level = 5 }
 	1124.1.1 = { change_development_level = 8 }
@@ -5259,7 +6158,37 @@
 	1310.1.1 = { change_development_level = 31 }
 	}
 
+	c_kamen = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
+	c_lutsk = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
 	c_halych = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
+	c_sambir = {
 	769.1.1 = { change_development_level = 2 }
 	1000.1.1 = { change_development_level = 9 }
 	1124.1.1 = { change_development_level = 12 }
@@ -5289,7 +6218,47 @@
 	1310.1.1 = { change_development_level = 27 }
 	}
 
+	d_vod = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 8 }
+	1166.1.1 = { change_development_level = 12 }
+	1204.1.1 = { change_development_level = 17 }
+	1241.1.1 = { change_development_level = 21 }
+	1310.1.1 = { change_development_level = 27 }
+	}
+
+	d_rusa = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 8 }
+	1166.1.1 = { change_development_level = 12 }
+	1204.1.1 = { change_development_level = 17 }
+	1241.1.1 = { change_development_level = 21 }
+	1310.1.1 = { change_development_level = 27 }
+	}
+
 	c_novgorod = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 8 }
+	1166.1.1 = { change_development_level = 14 }
+	1204.1.1 = { change_development_level = 19 }
+	1241.1.1 = { change_development_level = 23 }
+	1310.1.1 = { change_development_level = 29 }
+	}
+
+	c_ladoga = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 8 }
+	1166.1.1 = { change_development_level = 14 }
+	1204.1.1 = { change_development_level = 19 }
+	1241.1.1 = { change_development_level = 23 }
+	1310.1.1 = { change_development_level = 29 }
+	}
+
+	c_luga = {
 	769.1.1 = { change_development_level = 0 }
 	1000.1.1 = { change_development_level = 5 }
 	1124.1.1 = { change_development_level = 8 }
@@ -5308,6 +6277,17 @@
 	1241.1.1 = { change_development_level = 18 }
 	1310.1.1 = { change_development_level = 24 }
 	}
+	# MB Added
+	d_obonezhye = {
+	769.1.1 = { change_development_level = 1 }
+	1000.1.1 = { change_development_level = 2 }
+	1124.1.1 = { change_development_level = 5 }
+	1166.1.1 = { change_development_level = 9 }
+	1204.1.1 = { change_development_level = 14 }
+	1241.1.1 = { change_development_level = 18 }
+	1310.1.1 = { change_development_level = 24 }
+	}
+	# MB Added End
 
 #	-End-
 
@@ -5343,6 +6323,18 @@
 	1310.1.1 = { change_development_level = 30 }
 	}
 
+	# MB Added
+	c_csokako = {
+	801.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+	# MB Added End
+
 	d_nyitra = {
 	769.1.1 = { change_development_level = 4 }
 	1000.1.1 = { change_development_level = 8 }
@@ -5353,6 +6345,28 @@
 	1310.1.1 = { change_development_level = 30 }
 	}
 
+	# MB Added
+	d_pozsony = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	d_zolyom = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+	# MB Added End
+
 	c_nyitra = {
 	769.1.1 = { change_development_level = 6 }
 	1000.1.1 = { change_development_level = 10 }
@@ -5362,6 +6376,18 @@
 	1241.1.1 = { change_development_level = 26 }
 	1310.1.1 = { change_development_level = 32 }
 	}
+
+	# MB Added
+	c_sasvar = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	# MB Added End
 
 	c_poszony = {
 	769.1.1 = { change_development_level = 6 }
@@ -5383,6 +6409,18 @@
 	1310.1.1 = { change_development_level = 32 }
 	}
 
+	# MB Added
+	c_zips = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	# MB Added End
+
 	d_gyor = {
 	801.1.1 = { change_development_level = 4 }
 	1000.1.1 = { change_development_level = 7 }
@@ -5391,6 +6429,26 @@
 	1204.1.1 = { change_development_level = 20 }
 	1241.1.1 = { change_development_level = 24 }
 	1310.1.1 = { change_development_level = 30 }
+	}
+
+	c_veszprem = {
+	801.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	c_pozega = {
+	769.1.1 = { change_development_level = 5 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 10 }
+	1166.1.1 = { change_development_level = 14 }
+	1204.1.1 = { change_development_level = 19 }
+	1241.1.1 = { change_development_level = 23 }
+	1310.1.1 = { change_development_level = 29 }
 	}
 
 	d_moldova = {
@@ -5403,11 +6461,40 @@
 	1310.1.1 = { change_development_level = 24 }
 	}
 
+	d_orhei = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 2 }
+	1124.1.1 = { change_development_level = 5 }
+	1166.1.1 = { change_development_level = 9 }
+	1204.1.1 = { change_development_level = 14 }
+	1241.1.1 = { change_development_level = 18 }
+	1310.1.1 = { change_development_level = 24 }
+	}
+
+	c_lapusna = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 7 }
+	1166.1.1 = { change_development_level = 11 }
+	1204.1.1 = { change_development_level = 16 }
+	1241.1.1 = { change_development_level = 20 }
+	1310.1.1 = { change_development_level = 26 }
+	}
+
 #	-End-
 
 #Balkans
 
 	c_beograd = {
+	769.1.1 = { change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	c_rudnik = {
 	769.1.1 = { change_development_level = 7 }
 	1000.1.1 = { change_development_level = 10 }
 	1124.1.1 = { change_development_level = 13 }
@@ -5427,6 +6514,56 @@
 	1310.1.1 = { change_development_level = 33 }
 	}
 
+	d_cetina = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
+	c_knin = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
+	c_bribir = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
+	c_nin = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
+	c_sidraga = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
 	c_pagania = {
 	769.1.1 = { change_development_level = 8 }
 	1000.1.1 = { change_development_level = 11 }
@@ -5437,7 +6574,47 @@
 	1310.1.1 = { change_development_level = 33 }
 	}
 
+	c_hvar = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
+	c_korcula = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
 	c_cherso = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
+	c_krk = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
+	c_rab = {
 	769.1.1 = { change_development_level = 8 }
 	1000.1.1 = { change_development_level = 11 }
 	1124.1.1 = { change_development_level = 14 }
@@ -5476,6 +6653,15 @@
 	1241.1.1 = { change_development_level = 25 }
 	1310.1.1 = { change_development_level = 31 }
 	}
+	c_cherven_bg = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
 
 	c_sredets = {
 	769.1.1 = { change_development_level = 6 }
@@ -5496,6 +6682,15 @@
 	1241.1.1 = { change_development_level = 27 }
 	1310.1.1 = { change_development_level = 33 }
 	}
+	c_lovech = {
+	769.1.1 = { change_development_level = 8 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
 
 	c_dorostorum = {
 	769.1.1 = { change_development_level = 7 }
@@ -5506,8 +6701,26 @@
 	1241.1.1 = { change_development_level = 26 }
 	1310.1.1 = { change_development_level = 32 }
 	}
+	c_preslav = {
+	769.1.1 = { change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
 
 	c_constanta = {
+	769.1.1 = { change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	c_isaccea = {
 	769.1.1 = { change_development_level = 7 }
 	1000.1.1 = { change_development_level = 10 }
 	1124.1.1 = { change_development_level = 13 }
@@ -5591,7 +6804,27 @@
 	1310.1.1 = { change_development_level = 34 }
 	}
 
+	c_karpathos = {
+	769.1.1 = {	change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+
 	c_chalkidike = {
+	769.1.1 = {	change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+
+	c_rentina = {
 	769.1.1 = {	change_development_level = 8 }
 	1000.1.1 = { change_development_level = 12 }
 	1124.1.1 = { change_development_level = 15 }
@@ -5611,7 +6844,37 @@
 	1310.1.1 = { change_development_level = 37 }
 	}
 
+	d_negroponte = {
+	769.1.1 = { change_development_level = 10 }
+	1000.1.1 = { change_development_level = 15 }
+	1124.1.1 = { change_development_level = 18 }
+	1166.1.1 = { change_development_level = 22 }
+	1204.1.1 = { change_development_level = 27 }
+	1241.1.1 = { change_development_level = 31 }
+	1310.1.1 = { change_development_level = 37 }
+	}
+
 	c_laconia = {
+	769.1.1 = {	change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+
+	c_monemvasia = {
+	769.1.1 = {	change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+
+	c_geraki = {
 	769.1.1 = {	change_development_level = 8 }
 	1000.1.1 = { change_development_level = 12 }
 	1124.1.1 = { change_development_level = 15 }
@@ -5630,6 +6893,17 @@
 	1241.1.1 = { change_development_level = 26 }
 	1310.1.1 = { change_development_level = 32 }
 	}
+	# MB Added
+	c_lezhe = {
+	769.1.1 = {	change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	# MB Added End
 
 #	-End-
 
@@ -5680,6 +6954,26 @@
 	1310.1.1 = { change_development_level = 33 }
 	}
 
+	d_mylasa = {
+	769.1.1 = {	change_development_level = 7 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
+	d_neokastra = {
+	769.1.1 = {	change_development_level = 7 }
+	1000.1.1 = { change_development_level = 11 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
 	c_lydia = {
 	769.1.1 = {	change_development_level = 7 }
 	1000.1.1 = { change_development_level = 10 }
@@ -5701,6 +6995,16 @@
 	}
 
 	c_laodikeia = {
+	769.1.1 = {	change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+
+	c_kibyra = {
 	769.1.1 = {	change_development_level = 7 }
 	1000.1.1 = { change_development_level = 10 }
 	1124.1.1 = { change_development_level = 13 }
@@ -5800,6 +7104,26 @@
 	1310.1.1 = { change_development_level = 32 }
 	}
 
+	c_lampron = {
+	769.1.1 = {	change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+
+	c_mamistra = {
+	769.1.1 = {	change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+
 	c_lycia = {
 	769.1.1 = {	change_development_level = 8 }
 	1000.1.1 = { change_development_level = 12 }
@@ -5811,6 +7135,16 @@
 	}
 
 	c_caria = {
+	769.1.1 = {	change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+
+	c_maiandros = {
 	769.1.1 = {	change_development_level = 7 }
 	1000.1.1 = { change_development_level = 10 }
 	1124.1.1 = { change_development_level = 13 }
@@ -5850,6 +7184,18 @@
 	1310.1.1 = { change_development_level = 32 }
 	}
 
+	# MB Added
+	d_amaseia = {
+	20.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
+	}
+	# MB Added End
+
 	c_sebasteia = {
 	769.1.1 = {	change_development_level = 6 }
 	1000.1.1 = { change_development_level = 10 }
@@ -5868,6 +7214,16 @@
 	1204.1.1 = { change_development_level = 24 }
 	1241.1.1 = { change_development_level = 28 }
 	1310.1.1 = { change_development_level = 34 }
+	}
+
+	c_golacha = {
+	20.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 13 }
+	1166.1.1 = { change_development_level = 17 }
+	1204.1.1 = { change_development_level = 22 }
+	1241.1.1 = { change_development_level = 26 }
+	1310.1.1 = { change_development_level = 32 }
 	}
 
 	c_famagusta = {
@@ -6312,6 +7668,16 @@
 	1310.1.1 = { change_development_level = 32 }
 	}
 
+	c_javakheti = {
+	769.1.1 = {	change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
 	c_guria = {
 	769.1.1 = {	change_development_level = 7 }
 	1000.1.1 = { change_development_level = 10 }
@@ -6323,6 +7689,16 @@
 	}
 
 	d_georgia = {
+	769.1.1 = {	change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
+	c_gardman = {
 	769.1.1 = {	change_development_level = 6 }
 	1000.1.1 = { change_development_level = 9 }
 	1124.1.1 = { change_development_level = 12 }
@@ -10644,6 +12020,28 @@
 	1241.1.1 = { change_development_level = 6 }
 	1310.1.1 = { change_development_level = 8 }
 	}
+	# MB Added
+	k_vychegda = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 0 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 4 }
+	1241.1.1 = { change_development_level = 6 }
+	1310.1.1 = { change_development_level = 8 }
+	}
+	# MB Added End
+	# MB Added
+	k_pechora = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 0 }
+	1166.1.1 = { change_development_level = 1 }
+	1204.1.1 = { change_development_level = 2 }
+	1241.1.1 = { change_development_level = 3 }
+	1310.1.1 = { change_development_level = 4 }
+	}
+	# MB Added End
 
 	k_bashkiria = {
 	769.1.1 = { change_development_level = 0 }

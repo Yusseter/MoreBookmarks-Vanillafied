@@ -3574,7 +3574,7 @@ MB_saint_vitus = {
 			pam_canonize_saint_effect = {
 				CANONIZER = root
 				CANDIDATE = root
-				CONSECRATION_PROVINCE = province:8806 # Corvey, the abbey, to which his relics were brought from Saint-Denis in 836
+				CONSECRATION_PROVINCE = province:15237 # Yusseter: province:8806 # Corvey, the abbey, to which his relics were brought from Saint-Denis in 836
 				PRESET = yes
 			}
 			religion:christianity_religion = {
@@ -3685,7 +3685,7 @@ MB_saint_willibrord = {
 			pam_canonize_saint_effect = {
 				CANONIZER = root
 				CANDIDATE = root
-				CONSECRATION_PROVINCE = province:8756 # Echternach, the abbey, his foundation and tomb
+				CONSECRATION_PROVINCE = province:15187 # Yusseter: province:8756 # Echternach, the abbey, his foundation and tomb
 				PRESET = yes
 			}
 			religion:christianity_religion = {

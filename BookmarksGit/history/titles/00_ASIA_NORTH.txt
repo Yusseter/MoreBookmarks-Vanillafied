@@ -16204,7 +16204,7 @@ c_pelym = { # Pelym
 	769.1.1 = {
 		holder = 769steppe20 # Azeg
 		government = tribal_government
-
+		#liege = d_konda # Yusseter: For non-Yusseter bug
 	}
 	866.1.2 = {
 	}

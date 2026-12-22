@@ -81794,16 +81794,10 @@ rite = armenian_rite
 	}
 }
 
-9657 = {	# 9657 - Udaipur
-	
-	# Misc
-	culture = bengali
-	rite = theravada
-	
+9657 = { # Dhalai - Rāṅgāmāṭi
+	culture = tripuri
+	rite = chaturdasha
 	holding = none
-	
-	# History
-
 }
 
 9658 = {	# Thaungdut

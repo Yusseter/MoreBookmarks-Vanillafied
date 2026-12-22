@@ -75342,7 +75342,7 @@ MB_conti_nicolo = { # Nicola Conti, senator of Rome in 1332
 			pam_canonize_saint_effect = {
 				CANONIZER = character:71837 # Clement V
 				CANDIDATE = root
-				CONSECRATION_PROVINCE = province:8886 # Aquila, Santa Maria di Collemaggio, his foundation, where his body was brought from Ferentino in 1327
+				CONSECRATION_PROVINCE = province:15317 # Yusseter: province:8886 # Aquila, Santa Maria di Collemaggio, his foundation, where his body was brought from Ferentino in 1327
 				PRESET = yes
 			}
 			religion:christianity_religion = {
@@ -145029,7 +145029,7 @@ MB_benevento_rossemanno = { # Rossemanno, of the obedience of Anacletus II; buil
 			pam_canonize_saint_effect = {
 				CANONIZER = root
 				CANDIDATE = root
-				CONSECRATION_PROVINCE = province:8780 # Nonantola, whose abbey held his body from 756
+				CONSECRATION_PROVINCE = province:15211 # Yusseter: province:8780 # Nonantola, whose abbey held his body from 756
 				PRESET = yes
 			}
 			religion:christianity_religion = {

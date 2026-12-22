@@ -3268,7 +3268,7 @@
 			pam_canonize_saint_effect = {
 				CANONIZER = character:71810 # Alexander III
 				CANDIDATE = root
-				CONSECRATION_PROVINCE = province:15216 # Ringsted, the abbey church of St Bendt, his tomb
+				CONSECRATION_PROVINCE = province:15887 # Yusseter: province:15216 # Ringsted, the abbey church of St Bendt, his tomb
 				PRESET = yes
 			}
 			religion:christianity_religion = {

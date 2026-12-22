@@ -400,7 +400,8 @@ takrit = { # Tagrit, seat of the Maphrian of the East from the appointment of Ma
 }
 
 mor_mattai = { # The monastery of Mor Mattai near Mosul, whose monks the Council of Capharthutha (869) placed under the maphrian, and the maphrian's seat from 1155
-	county = c_mosul
+	county = c_ninive
+	barony = b_dayr_mar_matta
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -454,7 +455,7 @@ mor_barsauma = { # The monastery of Mor Barsauma near Melitene, seat of the Syri
 }
 
 kfarhy = { # Kfarhy near Batroun, where John Maron, the first Maronite patriarch (d. 707), was buried and is honoured at his shrine
-	county = c_gibelet
+	county = c_batrun
 	barony = b_gatroun
 
 	county_holder_character_modifier = {
@@ -1668,7 +1669,8 @@ baalbek = { # Birthplace of Sheikh Adi, who was renowned his great asceticism as
 }
 
 lalish = { # Tomb of Sheikh Adi. Considered by some to be the holiest site is Yazidism.
-	county = c_ninive
+	county = c_baadhra
+	barony = b_baadhra
 
 	county_holder_character_modifier = {
 		piety_standalone_gain_mult = 0.05
@@ -1758,7 +1760,8 @@ dashtestan = {
 
 # Druze
 zozan = {
-	county = c_bakharz # Birthplace of Hamza ibn-'Ali ibn-Ahmad
+	county = c_khwaf # Birthplace of Hamza ibn-'Ali ibn-Ahmad at Zuzan
+	barony = b_zuzan
 
 	county_holder_character_modifier = {
 		same_faith_opinion = 3
@@ -1822,7 +1825,8 @@ semien = {
 }
 
 sufed = {
-	county = c_acre
+	county = c_safad
+	barony = b_safed
 
 	county_holder_character_modifier = {
 		same_faith_opinion = 5
@@ -2096,7 +2100,7 @@ hamadan = { # Tomb of Esther and Modechai
 
 babylon = { # Babylon was very important in early Judaism, where the Babylonian Talmud was written
 	county = c_tadmor
-	barony = b_al-hila
+	barony = b_babil
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -2249,8 +2253,8 @@ toledo = {
 }
 
 memphis = {
-	county = c_cairo
-	barony = b_hulwan-cairo
+	county = c_giza
+	barony = b_manf
 
 	county_holder_character_modifier = {
 		stewardship = 1
@@ -2398,7 +2402,8 @@ sanchi = { # Important temple complex
 }
 
 ajanta = { # Caves & stone-cut temples, proto-Indian cave art.
-	county = c_vatsagulma
+	county = c_erandol
+	barony = b_ajanta
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -2721,7 +2726,8 @@ mathura = {
 }
 
 haridwar = {
-	county = c_sthanisvara
+	county = c_gangadvara
+	barony = b_gangadvara # Gaṅgādvāra (Hardwār), Har kī Pauṛī
 
 	county_holder_character_modifier = {
 		health = 0.05
@@ -2780,6 +2786,7 @@ kanchipuram = {
 
 ujjayini = {
 	county = c_ujjayini
+	barony = b_ujjayini
 
 	county_holder_character_modifier = {
 		stewardship = 1
@@ -2809,6 +2816,7 @@ ujjayini = {
 
 dwarka = {
 	county = c_dvaraka
+	barony = b_dvaraka
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -2866,8 +2874,8 @@ puri = {
 }
 
 badrinath = {
-	county = c_garwhal
-	barony = b_uttarkashi
+	county = c_badari
+	barony = b_badrinath
 
 	county_holder_character_modifier = {
 		vassal_opinion = 2
@@ -2896,7 +2904,7 @@ badrinath = {
 }
 
 shringeri = {
-	county = c_banavasi
+	county = c_kalasa
 	barony = b_shringeri
 
 	county_holder_character_modifier = {
@@ -2925,7 +2933,7 @@ shringeri = {
 }
 
 konarak = {
-	county = c_kataka
+	county = c_puri
 	barony = b_konarak
 
 	county_holder_character_modifier = {
@@ -3321,8 +3329,8 @@ bupaya = { #Theravada
 #Jain
 
 palitana = {
-	county = c_somnath
-
+	county = c_palitana
+	barony = b_shatrunjaya
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -3382,8 +3390,8 @@ shikharj = {
 }
 
 ranakpur = {
-	county = c_naddula
-
+	county = c_arbuda
+	barony = b_achalgarh
 
 	county_holder_character_modifier = {
 		stewardship = 1
@@ -3444,7 +3452,8 @@ ellora = {
 }
 
 sittannavasal = {
-	county = c_kongu
+	county = c_konadu
+	barony = b_sittannavasal
 
 	county_holder_character_modifier = {
 		direct_vassal_opinion = 3
@@ -3976,7 +3985,8 @@ yazd = {
 }
 
 nok_kundi = {
-	county = c_riqan
+	county = c_zaranj
+	barony = b_karkuya
 
 	county_holder_character_modifier = {
 		build_gold_cost = -0.05
@@ -4035,7 +4045,7 @@ adur_farnbag = {
 }
 
 adur_burzen_mihr = {
-	county = c_nishapur
+	county = c_rivand
 	barony = b_rivand
 
 	county_holder_character_modifier = {
@@ -4066,7 +4076,7 @@ adur_burzen_mihr = {
 }
 
 takht-i-sangin = {
-	county = c_wakhsh
+	county = c_qubadhiyan
 	barony = b_awzaj
 
 	county_holder_character_modifier = {
@@ -4096,7 +4106,8 @@ takht-i-sangin = {
 }
 
 takht-e_soleyman = {
-	county = c_urmiya
+	county = c_anjarud
+	barony = b_shiz
 
 	county_holder_character_modifier = {
 		knight_effectiveness_mult = 0.05
@@ -4154,8 +4165,8 @@ ushi-darena = {
 }
 
 mount_damavand = { #A mountain in ancient Iranian legend, where the hero Faridun imprisoned the dragon Zahhak
-	county = c_baduspan
-	barony = b_firrim
+	county = c_dunbawand
+	barony = b_dumbawand
 
 	county_holder_character_modifier = {
 		prowess = 2
@@ -4183,8 +4194,8 @@ mount_damavand = { #A mountain in ancient Iranian legend, where the hero Faridun
 }
 
 badd = { #Site of Babak Khorammdin Fort, and the khurramite last stand
-	county = c_tabriz
-	barony = b_ahar
+	county = c_ahar
+	barony = b_kalanbar
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -4215,7 +4226,7 @@ badd = { #Site of Babak Khorammdin Fort, and the khurramite last stand
 
 ctesiphon = { #Important site for Mazdakism
 	county = c_iskaf
-	barony = b_an-nahrawan
+	barony = b_al_madain
 
 	county_holder_character_modifier = {
 		prestige_standalone_gain_mult = 0.025
@@ -4274,7 +4285,7 @@ ani = {
 }
 
 mizdahqan = { #Zoroastrian centre in Khwarezmia, large necropolis
-	county = c_kurdar
+	county = c_mizdakhqan
 	barony = b_mizdahqan
 
 	county_holder_character_modifier = {
@@ -4303,7 +4314,8 @@ mizdahqan = { #Zoroastrian centre in Khwarezmia, large necropolis
 }
 
 dunhuang = { #Sogdian Zoroastrian and early Buddhist centre on the Silk Road in China
-	county = c_dunhuang
+	county = c_shazhou
+	barony = b_mogao
 
 	county_holder_character_modifier = {
 		different_culture_opinion = 5
@@ -4364,7 +4376,7 @@ samosata = {
 
 # Armaztsikhe above Mtskheta, where Parnavaz, first king of Kartli, raised the idol of Armazi
 armazi = {
-	county = c_kartli
+	county = c_mtskheta
 	barony = b_mtskheta
 
 	county_holder_character_modifier = {
@@ -5496,7 +5508,6 @@ kerch = { # Crimea
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		all_tax_mult = 0.01
-		build_herd_cost = -0.01
 		religious_tax_mult = holy_site_relic_tax_bonus
 		trade_good_incense_sell_price_mult = holy_site_relic_sell_price_bonus
 		trade_good_copper_sell_price_mult = holy_site_relic_sell_price_bonus
@@ -5513,6 +5524,7 @@ kerch = { # Crimea
 		scale = holy_site_total_artifact_rarity
 		army_maintenance_mult = -0.005
 		max_loot_mult = 0.01
+		build_herd_cost = -0.01
 	}
 }
 
@@ -5903,7 +5915,8 @@ multan = {
 }
 
 bost = {
-	county = c_bost
+	county = c_zamindawar
+	barony = b_jabal_al_zur
 
 	county_holder_character_modifier = {
 		same_faith_opinion = 3
@@ -5935,7 +5948,7 @@ bost = {
 
 khotan = {
 	county = c_khotan
-	barony = b_lafak #Rawak Stupa
+	barony = b_gosrnga #Gośṛṅga, the holy hill of Khotan (Kohmari)
 
 	county_holder_character_modifier = {
 		different_culture_opinion = 5
@@ -6082,8 +6095,8 @@ tyumen = {
 	}
 }
 
-surgut = {
-	county = c_kazym
+numto = { # Num-to, the lake of the sky god Num
+	county = c_numto
 
 	county_holder_character_modifier = {
 		health = 0.05
@@ -6111,8 +6124,10 @@ surgut = {
 	}
 }
 
-ob = {
-	county = c_ob
+
+
+ob = { # The lower Ob at Zelënyj Jar, with its burial ground of the 8th-13th centuries
+	county = c_zelenyj_jar
 
 	county_holder_character_modifier = {
 		fertility = 0.05
@@ -7712,7 +7727,7 @@ jebel_barkal = {
 # Gish Abbay, the spring of the Abbay in the Agaw country, where the Agaw offered cattle to the river
 gish_abbay = {
 	county = c_agaw_meder
-	barony = b_agaw_meder
+	barony = b_gish_abbay
 
 	county_holder_character_modifier = {
 		stewardship = 1
@@ -7844,7 +7859,7 @@ sennar = { # Potentially historically important region for these cults.
 	# Again, Phoenicia.
 
 tenerife = {
-	county = c_canarias
+	county = c_tenerife
 	barony = b_tenerife
 
 	county_holder_character_modifier = {
@@ -7976,6 +7991,7 @@ danakil = { # Potentially historically important region for this faith.
 # Kafa, the forested highlands of the Gonga, where the alamo serve the eqo
 kaffa = { # Potentially historically important region for this faith.
 	county = c_kaffa
+	barony = b_welamo-west
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -8033,7 +8049,8 @@ harar = { # Generally considered a holy place by many faiths in the region, so m
 }
 
 makhir = { # A place of pilgrimage for two rather important Somali clans.
-	county = c_makhir
+	county = c_mait
+	barony = b_mait
 
 	county_holder_character_modifier = {
 		diplomacy = 1
@@ -8307,8 +8324,8 @@ kilimanjaro = { # Central to Chagga worship of Ngai
 
 # Aw Barkhadle near Hargeysa, a burial and ritual ground with phallic stelae, sacred long before it took the name of the Muslim saint
 aw_barkhadle = {
-	county = c_hargaya
-	barony = b_hargaya
+	county = c_fafan
+	barony = b_hargeisa
 
 	county_holder_character_modifier = {
 		fertility = 0.1
@@ -8337,8 +8354,8 @@ aw_barkhadle = {
 
 # Madda Walaabuu in Bale, seat of the Abbaa Muudaa, to whom the Oromo send the jila
 madda_walaabuu = {
-	county = c_bali
-	barony = b_bali
+	county = c_harenna
+	barony = b_bali-west
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.1
@@ -10471,7 +10488,7 @@ quanzhou = {
 }
 
 turpan = {
-	county = c_kara_khoja
+	county = c_yar
 	barony = b_turpan
 
 	county_holder_character_modifier = {
@@ -11682,8 +11699,8 @@ nanhua = {
 }
 
 sarasvati = {
-	county = c_sarasvati
-	barony = b_sarasvati
+	county = c_sthanisvara
+	barony = b_prthudaka # Pṛthūdaka (Pehowa) on the Sarasvatī
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -12095,7 +12112,7 @@ ceuta = {
 }
 
 mila = {
-	county = c_satif
+	county = c_mila
 
 	county_holder_character_modifier = {
 		same_faith_opinion = 5
@@ -12299,7 +12316,7 @@ cappadocia = {
 }
 
 mardin = {
-	county = c_upper_khabur
+	county = c_mardin
 	barony = b_mardin
 
 	county_holder_character_modifier = {
@@ -12422,8 +12439,8 @@ ur = {
 
 # Shrine of Imam Ali ar-Ridha, the eighth Imam: famed for his learning and his treatise on medicine, and held to be the guarantor of those who visit him
 tus = {
-	county = c_tus
-	barony = b_tus
+	county = c_nuqan
+	barony = b_sanabad
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -12488,7 +12505,7 @@ qom = {
 # The twin shrines of Musa al-Kadhim and Muhammad al-Jawad, the seventh and ninth Imams, in the Quraysh cemetery of Baghdad
 kadhimayn = { # The Kazimayn shrines in the cemetery of Quraysh, north-west of the Round City of Baghdad
 	county = c_baghdad
-	barony = b_baghdad
+	barony = b_kadhimayn
 
 	county_holder_character_modifier = {
 		diplomacy = 1
@@ -12589,7 +12606,7 @@ bilizma = {
 
 # Abalessa in the Ahaggar, where Tin Hinan, the ancestress of the Kel Ahaggar, was buried in the fourth or fifth century
 ahaggar = {
-	county = c_djanet
+	county = c_haqqar
 	barony = b_ahaggar
 
 	county_holder_character_modifier = {
@@ -12619,7 +12636,8 @@ ahaggar = {
 
 # Ghirza in the Tripolitanian pre-desert, with its temple of votive altars and its reliefs of bull sacrifice; al-Bakri found Berber tribes still worshipping a stone idol on the hill of Gherza in the eleventh century
 ghirza = {
-	county = c_labda
+	county = c_hal
+	barony = b_tinnai
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -12736,7 +12754,7 @@ goalpara = {# goalpara
 }
 
 tripura = {# tripura
-	county = c_karmanta
+	county = c_dhalai
 	barony = b_tripura
 
 	county_holder_character_modifier = {
@@ -12819,6 +12837,30 @@ srihatta = {# srihatta
 		scale = holy_site_total_artifact_rarity
 		powerful_vassal_opinion = 0.5
 		monthly_piety_gain_mult = 0.01
+	}
+}
+
+shah_jalal = {
+	county = c_srihatta
+	barony = b_dargah_shah_jalal
+
+	county_holder_character_modifier = {
+		learning = 1
+	}
+
+	county_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		prosperity_growth_factor = 0.01
+		popular_opinion_add = 1
+		religious_tax_mult = holy_site_relic_tax_bonus
+		trade_good_incense_sell_price_mult = holy_site_relic_sell_price_bonus
+		trade_good_copper_sell_price_mult = holy_site_relic_sell_price_bonus
+		trade_good_books_paper_sell_price_mult = holy_site_relic_sell_price_bonus
+	}
+
+	faith_character_modifier = {
+		name = holy_site_shah_jalal_effect_name
+		monthly_piety_gain_mult = 0.05
 	}
 }
 
@@ -12997,7 +13039,7 @@ mdaga = {
 
 # Jebel Marra, the mountain heart of the Fur country
 jebel_marra = {
-	county = c_el_fasher
+	county = c_jabal_marra
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -13665,7 +13707,7 @@ glazov = {
 }
 # Great Perm, the land of the Permians on the upper Kama, the Kolva and the Vishera
 great_perm = {
-	county = c_ural
+	county = c_kerken
 
 	county_holder_character_modifier = {
 		monthly_prestige_gain_mult = 0.05
@@ -13920,7 +13962,7 @@ kainuu = {
 }
 
 kassogia = {
-	county = c_racha
+	county = c_zichia
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -14005,7 +14047,7 @@ kordofan = {
 
 # The hills of Tagali in southern Kordofan, where the kujur call the rain
 tagali = {
-	county = c_tagali
+	county = c_south_kordofan
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.1
@@ -14948,7 +14990,7 @@ aquileia = {
 }
 
 asir = {
-	county = c_asir
+	county = c_bisha
 
 	county_holder_character_modifier = {
 		health = 0.1
@@ -14976,8 +15018,8 @@ asir = {
 }
 
 ballaleshwar = {
-	county = c_surparaka
-	barony = b_ambaranatha
+	county = c_diveagara
+	barony = b_pali_konkan
 
 	county_holder_character_modifier = {
 		direct_vassal_opinion = 5
@@ -15004,7 +15046,7 @@ ballaleshwar = {
 }
 
 caucasian_albania = {
-	county = c_shaki
+	county = c_hereti # Shaki and the church of Kish
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -15091,8 +15133,8 @@ chiang_mai = {
 }
 
 dhandayuthapani = {
-	county = c_kongu
-	barony = b_kovai
+	county = c_palani
+	barony = b_palani
 
 	county_holder_character_modifier = {
 		dynasty_house_opinion = 5
@@ -15286,8 +15328,8 @@ ghadames = {
 }
 
 girjatmaj = {
-	county = c_trikuta
-	barony = b_seunapura
+	county = c_jirnanagara
+	barony = b_jirnanagara
 
 	county_holder_character_modifier = {
 		different_faith_opinion = 5
@@ -15460,7 +15502,7 @@ mankessim = {
 # For Northwest African Christians
 marrakesh = {
 	county = c_marrakesh
-	barony = b_aitiyat
+	barony = b_marrakesh
 
 	county_holder_character_modifier = {
 		same_faith_opinion = 10
@@ -15488,8 +15530,8 @@ marrakesh = {
 }
 
 mayureshwar = {
-	county = c_kondana
-	barony = b_kondana
+	county = c_sasvada
+	barony = b_morgava
 
 	county_holder_character_modifier = {
 		same_culture_opinion = 5
@@ -15723,8 +15765,8 @@ paris = {
 }
 
 pazhamudircholai = {
-	county = c_uraiyur
-	barony = b_dindigul
+	county = c_dindigul
+	barony = b_alagarkoyil
 
 	county_holder_character_modifier = {
 		direct_vassal_opinion = 5
@@ -15812,7 +15854,7 @@ rai = {
 }
 
 rameswaram = {
-	county = c_madurai
+	county = c_sethu
 	barony = b_rameshvaram
 
 	county_holder_character_modifier = {
@@ -15984,8 +16026,8 @@ tatamailau = {
 }
 
 tiruchendur = {
-	county = c_tirunelveli
-	barony = b_korkai
+	county = c_kayal
+	barony = b_tiruchendur
 
 	county_holder_character_modifier = {
 		clergy_opinion = 5
@@ -17157,8 +17199,8 @@ nunuk_ragang = {
 
 # Lum Sohpetbneng, 'the navel of heaven', where the golden ladder once joined earth to sky until men cut the tree that held it
 lum_sohpetbneng = {
-	county = c_srihatta
-	barony = b_jangalbari
+	county = c_ri_khasi
+	barony = b_ri_bhoi
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -17187,7 +17229,7 @@ lum_sohpetbneng = {
 # Kamakhya on Nilachal hill: the goddess of the Khasi and Garo before the Hindu temple
 kamakhya = {
 	county = c_guvahati
-	barony = b_pragyotisapura
+	barony = b_kamakhya
 
 	county_holder_character_modifier = {
 		religious_vassal_opinion = 5
@@ -17630,8 +17672,8 @@ kangla = {
 
 # Makhel, where the ancestors of the Naga peoples lived together before they parted
 makhel = {
-	county = c_dimapur
-	barony = b_kohima
+	county = c_manipur
+	barony = b_makhel
 
 	county_holder_character_modifier = {
 		monthly_dynasty_prestige_mult = 0.05
@@ -17776,7 +17818,7 @@ unakoti = {
 # Tamreswari, the copper temple of Kechai Khaiti near Sadiya, kept by the Deori
 tamreswari = {
 	county = c_kundina
-	barony = b_kundina
+	barony = b_paya
 
 	county_holder_character_modifier = {
 		dread_gain_mult = 0.1
@@ -19157,8 +19199,8 @@ gomo = {
 
 # Sanabad by Tus, where Imam Ali al-Rida was buried in 818
 mashhad = {
-	county = c_tus
-	barony = b_tus
+	county = c_nuqan
+	barony = b_sanabad
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -19187,8 +19229,8 @@ mashhad = {
 
 # The tekke of Hacı Bektaş Veli (d. 1271), by Kırşehir
 hacibektas = {
-	county = c_charsianon
-	barony = b_galatia
+	county = c_kirsehir
+	barony = b_hacibektas
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -19216,7 +19258,7 @@ hacibektas = {
 
 # Sri Pada, the mountain of the Buddha's footprint, climbed by pilgrims from all Lanka
 sri_pada = {
-	county = c_dakhina_desa
+	county = c_gangasiripura
 	barony = b_malaya_rata
 
 	county_holder_character_modifier = {
@@ -19335,7 +19377,7 @@ yen_tu = {
 # Swayambhu, the stupa on the hill above the Kathmandu valley
 swayambhu = {
 	county = c_kathmandu
-	barony = b_kathmandu
+	barony = b_svayambhu
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -19393,7 +19435,7 @@ samye = {
 
 # Srirangam, the island shrine of Ranganatha in the Kaveri and seat of Ramanuja
 srirangam = {
-	county = c_tagadur
+	county = c_uraiyur
 	barony = b_srirangam
 
 	county_holder_character_modifier = {
@@ -19513,7 +19555,7 @@ pashupatinath = {
 # Hinglaj, the cave shrine of the goddess in the Hingol gorge
 hinglaj = {
 	county = c_khawr
-	barony = b_armabil
+	barony = b_kokahdan
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -19543,7 +19585,7 @@ hinglaj = {
 # Jwalamukhi, where the flames of the goddess burn from the rock in Kangra
 jwalamukhi = {
 	county = c_kangra
-	barony = b_kangra
+	barony = b_jwalamukhi
 
 	county_holder_character_modifier = {
 		same_faith_opinion = 3
@@ -19573,6 +19615,7 @@ jwalamukhi = {
 # Damot, the pagan kingdom south of the Abbay whose king Motalami fought the Christian kings of Ethiopia in the 13th century
 damot = {
 	county = c_damot
+	barony = b_jibat
 
 	county_holder_character_modifier = {
 		monthly_prestige_gain_mult = 0.05
@@ -19601,8 +19644,8 @@ damot = {
 
 # Abbo Wonsho, the sacred forest where Abbo, ancestor of the Sidama clans, lies buried
 abbo_wonsho = {
-	county = c_sidamo
-	barony = b_west_sidamo
+	county = c_dara
+	barony = b_dara-sharka
 
 	county_holder_character_modifier = {
 		monthly_dynasty_prestige_mult = 0.05
@@ -19660,8 +19703,8 @@ tuto_fela = {
 
 # Hambaricho, the mountain where the seven kin-groups of the Kambaata first dwelt
 hambaricho = {
-	county = c_sharka
-	barony = b_kambata
+	county = c_kambata
+	barony = b_hambaricho
 
 	county_holder_character_modifier = {
 		direct_vassal_opinion = 3
@@ -19691,7 +19734,7 @@ hambaricho = {
 # Chelba-Tutitti, the field of phallic stelae beside Tuto Fela
 chelba_tutitti = {
 	county = c_dara
-	barony = b_borama
+	barony = b_calba
 
 	county_holder_character_modifier = {
 		fertility = 0.1
@@ -19719,8 +19762,8 @@ chelba_tutitti = {
 
 # Tiya in the Soddo country, a field of carved stelae over graves of the 11th to 13th centuries
 tiya = {
-	county = c_damot
-	barony = b_gurage
+	county = c_waj
+	barony = b_geberge
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -19779,8 +19822,8 @@ damota = {
 
 # Kindo Didaye by the Omo, where the Wolaita trace the beginning of their people and their kings
 kindo_didaye = {
-	county = c_gamo
-	barony = b_omo
+	county = c_welamo
+	barony = b_kindo
 
 	county_holder_character_modifier = {
 		monthly_prestige_gain_mult = 0.05
@@ -19869,8 +19912,8 @@ kataragama = {
 
 # The Prasun valley, where the great temple of Imra stood, the holiest shrine of the Kafirs
 prasun = {
-	county = c_chitral
-	barony = b_kunar
+	county = c_kator
+	barony = b_parun
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -20251,7 +20294,7 @@ mukkumlung = {
 # Halesi, the cave of Khotang above the Dudh Kosi, holy to the Khambu
 halesi = {
 	county = c_khotang
-	barony = b_khotang
+	barony = b_halesi
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -20280,7 +20323,7 @@ halesi = {
 
 # Salpa Pokhari, the lake in the hills above the Arun from which the Khambu ancestors came
 salpa = {
-	county = c_yangwarok
+	county = c_hatuwa
 	barony = b_bhojpur_tibet
 
 	county_holder_character_modifier = {
@@ -20425,8 +20468,8 @@ damodar = {
 
 # Lugu Buru, the hill where the Santal say their laws were first made
 lugu_buru = {
-	county = c_rajrappa
-	barony = b_kenduli
+	county = c_damin_i_koh
+	barony = b_badam
 
 	county_holder_character_modifier = {
 		diplomacy = 1
@@ -20454,7 +20497,7 @@ lugu_buru = {
 
 # Ayodhya Buru, the hill of the great hunt held by the Santal every spring
 ayodhya_buru = {
-	county = c_mallabhum
+	county = c_manbhum
 	barony = b_baghmundi
 
 	county_holder_character_modifier = {
@@ -20483,7 +20526,7 @@ ayodhya_buru = {
 
 # Kachargarh, the cave in the hills where the Gonds were shut away until Pari Kupar Lingo freed them
 kachargarh = {
-	county = c_vairagara
+	county = c_lanjika
 	barony = b_gondia
 
 	county_holder_character_modifier = {
@@ -20512,7 +20555,7 @@ kachargarh = {
 
 # Amarkantak, the source of the Narmada on the Maikal plateau, holy to the Gonds and the Hindus alike
 amarkantak = {
-	county = c_tummana
+	county = c_komo
 	barony = b_amarkantak
 
 	county_holder_character_modifier = {
@@ -20542,8 +20585,8 @@ amarkantak = {
 
 # Chauragarh in the Mahadeo hills, the mountain of Bara Deo
 mahadeo = {
-	county = c_chauragarh
-	barony = b_chauragarh
+	county = c_sandiya
+	barony = b_pachmarhi
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -20572,7 +20615,7 @@ mahadeo = {
 # Dantewada, at the meeting of the Shankhini and Dankini, seat of the goddess of Bastar
 danteshwari = {
 	county = c_barasuru
-	barony = b_barasuru
+	barony = b_dantewada
 
 	county_holder_character_modifier = {
 		monthly_prestige_gain_mult = 0.05
@@ -20629,7 +20672,7 @@ khinjali = {
 
 # Pavagadh, the hill of Kalika above Champaner
 pavagadh = {
-	county = c_dadhipadra
+	county = c_godraha
 	barony = b_champaner
 
 	county_holder_character_modifier = {
@@ -20658,8 +20701,8 @@ pavagadh = {
 
 # Dev Mogra, the mother goddess of the Satpura Bhil, on her hill above the Narmada
 dev_mogra = {
-	county = c_navasarika
-	barony = b_rajpipla
+	county = c_nandipuri
+	barony = b_dev_mogra
 
 	county_holder_character_modifier = {
 		fertility = 0.05
@@ -20687,7 +20730,7 @@ dev_mogra = {
 
 # Kalaji at Dhulev, the black god to whom the Bhil of the Aravallis bring their vows
 kalaji = {
-	county = c_medapata
+	county = c_javara
 	barony = b_rishabhdeo
 
 	county_holder_character_modifier = {
@@ -20716,8 +20759,8 @@ kalaji = {
 
 # Bhilat Dev, the god of the Bhil of Nimar, in the hills south of the Narmada
 bhilat_dev = {
-	county = c_asirgarh
-	barony = b_khargone
+	county = c_badavani
+	barony = b_sendhwa
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -21006,8 +21049,8 @@ yenisei = {
 
 # Sa'da, where al-Hadi ila'l-Haqq Yahya ibn al-Husayn founded the Zaydi imamate of the Yemen in 897, and where he lies buried
 sada = {
-	county = c_najran
-	barony = b_sada
+	county = c_sada
+	barony = b_jami_al-hadi
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -21102,8 +21145,8 @@ qahira = {
 
 # Wadi al-Taym, the valley between Mount Hermon and the Biqa', home of the first Druze communities, to whom Hamza ibn Ali and al-Muqtana Baha al-Din wrote their epistles
 wadi_al_taym = {
-	county = c_baalbek
-	barony = b_anjar
+	county = c_wadi_al_taym
+	barony = b_hasbaya
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -21198,7 +21241,7 @@ shaykh_yabraq = {
 
 # Latakia, where Abu Sa'id Maymun al-Tabarani (d. 1034) led the Nusayris and lies buried, and from where their teaching took root in the coastal mountains
 latakia = {
-	county = c_saone
+	county = c_latakia
 	barony = b_latakia
 
 	county_holder_character_modifier = {
@@ -21316,8 +21359,8 @@ nisibis = { # Nisibis, seat of the School of Nisibis, and Mount Izla, where Abra
 }
 
 mylapore = { # Mylapore, the shrine of the tomb of St Thomas on the Coromandel coast
-	county = c_kanchipuram
-	barony = b_mamallapuram
+	county = c_pulal
+	barony = b_mayilappur
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.1
@@ -21374,7 +21417,7 @@ ohrid = {
 
 # David Gareja, the desert lavra founded by David, one of the Thirteen Assyrian Fathers, in the 6th century
 david_gareja = {
-	county = c_kakheti
+	county = c_kukheti
 	barony = b_davidgareja
 
 	county_holder_character_modifier = {
@@ -21516,5 +21559,33 @@ gniezno = {
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		monthly_income_mult = 0.005
+	}
+}
+
+mahabhairava = {
+	county = c_haruppeswara
+	barony = b_hatakasulin
+
+	county_holder_character_modifier = {
+		monthly_piety_gain_mult = 0.05
+	}
+
+	county_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		prosperity_growth_factor = 0.01
+		popular_opinion_add = 1
+		religious_tax_mult = holy_site_relic_tax_bonus
+		trade_good_incense_sell_price_mult = holy_site_relic_sell_price_bonus
+		trade_good_copper_sell_price_mult = holy_site_relic_sell_price_bonus
+		trade_good_books_paper_sell_price_mult = holy_site_relic_sell_price_bonus
+	}
+
+	faith_character_modifier = {
+		monthly_piety_gain_mult = 0.1
+	}
+
+	faith_character_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		monthly_piety_gain_mult = 0.01
 	}
 }

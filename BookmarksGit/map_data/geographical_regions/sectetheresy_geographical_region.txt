@@ -62,6 +62,8 @@ antioch_heresy_region = {
 		d_diyarbakr
 		d_euphrates
 		d_kurdistan
+	
+		d_hama d_hauran d_baalbek d_hulwan d_mosul d_hakkari # Yusseter
 	}
 }
 
@@ -81,6 +83,8 @@ cilicia_heresy_region = {
 		d_seleucia
 	
 		d_mylasa d_amaseia # Yusseter
+	
+		d_lycaonia d_pisidia # Yusseter
 	}
 }
 
@@ -114,9 +118,13 @@ armenia_heresy_region = {
 		d_zichia
 	
 		d_ayrarat d_mingrelia d_meshketi # Yusseter
+	
+		d_xlat d_qazwin d_ruyan d_ardabil d_mugan # Yusseter
 	}
 	counties = { # Yusseter
 		c_theodosiopolis c_sper c_dzopk
+	
+		c_basean c_karin c_maragha c_mayanij c_anjarud # Yusseter
 	}
 }
 
@@ -134,10 +142,15 @@ african_heresy_region = {
 		d_gabes
 		d_jerid
 		d_tripolitania
-		d_syrte
+
 		d_sicily
 	
 		d_val_demone d_val_di_noto # Yusseter
+	
+		d_figuig d_ashir d_shalif d_satif d_hodna d_wargla d_qamuda d_baja d_sahil d_buna # Yusseter
+	}
+	counties = { # Yusseter
+		c_syrte
 	}
 }
 
@@ -166,6 +179,11 @@ egypt_heresy_region = {
 		d_krete
 		d_abwab
 		d_badi
+	
+		d_gharbiyya d_sharqiyya d_minufiyya d_fayyum d_bahnasa d_asyut d_ikhmim d_endarta d_maikele_bahr d_amhara d_semien d_ifat d_maqs d_karsa d_qadarif d_sawakin d_qataa d_taflin # Yusseter
+	}
+	counties = { # Yusseter
+		c_ajadabiya c_awjila
 	}
 }
 
@@ -185,6 +203,8 @@ jerusalem_heresy_region = {
 		d_yamama
 		d_ascalon
 		d_acre
+	
+		d_sidon d_aqiq d_jabal_tayyi # Yusseter
 	}
 }
 
@@ -212,10 +232,15 @@ persian_heresy_region = {
 		d_daylam
 		d_tabaristan
 		d_gurgan
-		d_bushehr
+
 		d_ahvaz
 		d_kumis
 		d_guzgan
+	
+		d_batina d_dhahira d_sharqiyah d_shapur c_minab d_gharchistan d_qazwin d_lur_buzurg d_lur_kuchik d_arrajan d_istakhr d_sirjan d_tus d_bayhaq d_ruyan # Yusseter
+	}
+	counties = { # Yusseter
+		c_mandestan c_rishahr c_tawwaj c_irahistan c_siraf c_nariz c_fasa c_west-tokharestan
 	}
 }
 
@@ -246,6 +271,8 @@ ruthenian_heresy_region = {
 		d_toropec
 	
 		d_lutsk d_peremyshl d_vitebsk d_nalsia d_trakai d_szepes # Yusseter
+	
+		d_terebovl d_zvenigorod d_dorogichin # Yusseter
 	}
 }
 
@@ -283,6 +310,8 @@ india_heresy_region = {
 		d_dakhina_desa
 		d_ruhunu
 		d_sinhala
+	
+		d_sirpura d_vatsagulma d_balipattana d_punaka d_karahata d_kollapura d_paliyanda d_tardavadi d_sagara d_manne d_hoysalanadu d_sindavadi d_gutti d_uccangi d_santalige d_kundi d_belvola d_banavasi d_tenpandi d_kerala_singa d_kongu d_vadakongu d_vadakarai d_nadunadu d_nigarili d_kolattunadu d_venadu d_perumbanappadi d_renadu d_velanadu d_kollipaka d_sabbi d_metuku d_koravi d_kandur d_malaya d_yalppanam d_nandivardhana d_jhadi # Yusseter
 	}
 }
 
@@ -328,6 +357,8 @@ caucasian_albania_region = {
 		c_lori #In d_georgia
 		c_kakheti #In d_georgia
 		c_gardman
+	
+		c_kukheti c_samshvilde c_tavush # Yusseter
 	}
 }
 
@@ -339,7 +370,7 @@ maphrianate_region = {
 		d_wasit
 		d_samarra
 		d_diyarrabia
-		d_diyarmudar
+
 		d_euphrates
 		d_kurdistan
 		d_jawf
@@ -352,6 +383,11 @@ maphrianate_region = {
 		d_al-hasa
 		d_bahrain
 		d_oman
+	
+		d_aqiq d_jabal_tayyi d_batina d_dhahira d_sharqiyah d_hulwan d_mosul # Yusseter
+	}
+	counties = { # Yusseter
+		c_raqqa c_harran c_dausar
 	}
 }
 
@@ -382,6 +418,11 @@ jacobite_region = {
 		d_urdunn
 		d_sinai
 		d_amman
+	
+		d_hama d_hauran d_baalbek d_sidon # Yusseter
+	}
+	counties = { # Yusseter
+		c_ghazza c_ramla
 	}
 }
 
@@ -411,6 +452,8 @@ jerusalem_pentarch_region = {
 		d_sinai
 		d_ascalon
 		d_acre
+	
+		d_aqiq d_jabal_tayyi d_batina d_dhahira d_sharqiyah d_sadah d_sulaymanid d_zabid d_najran d_aden d_dhofar d_sidon # Yusseter
 	}
 }
 
@@ -517,7 +560,7 @@ antioch_pentarch_region = {
 		d_azerbaijan
 		d_shirvan
 		d_makran
-		d_jabal_kufs
+
 		d_sistan
 		d_kabul
 		d_zabulistan
@@ -648,7 +691,7 @@ antioch_pentarch_region = {
 		d_khotan
 		d_kashgar
 		d_karashar
-		d_charkliq
+
 		d_transcaspiana
 		d_jemba
 		d_aral_il
@@ -671,7 +714,7 @@ antioch_pentarch_region = {
 		d_vogulia
 		d_guzgan
 		d_ahvaz
-		d_bushehr
+
 		d_walishtan
 		d_artsakh
 		d_suenik
@@ -686,9 +729,13 @@ antioch_pentarch_region = {
 		
 	
 		d_ayrarat d_pechera d_jugra d_samoyad d_vym d_sysola d_udora # Yusseter
+	
+		d_hama d_hauran d_baalbek d_candradvipa d_samatata d_radha d_vardhamana d_kamata d_haruppeswara d_ahom d_kalanga d_dimasa d_anga d_rohitasva d_talahari d_dakshina_tosali d_svetaka d_visakhapattana d_bhramarakota d_srihatta d_manipur d_tripura d_durgara d_campa d_kuluta d_sirmaur d_kolattunadu d_venadu d_sirpura d_vatsagulma d_balipattana d_punaka d_karahata d_kollapura d_paliyanda d_tardavadi d_sagara d_manne d_hoysalanadu d_sindavadi d_gutti d_uccangi d_santalige d_kundi d_belvola d_banavasi d_tenpandi d_kerala_singa d_kongu d_vadakongu d_vadakarai d_nadunadu d_nigarili d_perumbanappadi d_renadu d_velanadu d_kollipaka d_sabbi d_metuku d_koravi d_kandur d_malaya d_yalppanam d_shapur c_minab d_bamiyan d_turan c_jabal_kufs c_riqan d_bampur d_daybul d_siwistan d_budha d_binban d_uch d_bhera d_dipalpur d_jud d_baran d_samana d_bayana d_katehar d_gopadri d_awadh d_kara d_kali_kumaon d_garhwal d_doti d_dullu d_bheri d_gandaki d_navakota d_khambuwan d_sikkim d_madavarajya d_darvabhisara d_giligitta d_obdor d_vojkar d_ljapin d_kunovat d_kasum d_nadym d_jamal d_pur d_qumul d_shar d_mishmi d_aqsu d_yarkand d_ustyurt d_farab d_bukhara d_kish d_chaghaniyan d_kath d_inva d_osa d_cilma d_izva d_shchugor d_ylydz d_pechora_jyv d_kolva d_adzva d_luza d_kulom d_gajny d_sovkar d_kalmez d_vyatka d_gharchistan d_xlat d_qazwin d_lur_buzurg d_lur_kuchik d_hulwan d_arrajan d_istakhr d_sirjan d_tus d_bayhaq d_ruyan d_mosul d_hakkari d_ardabil d_mugan d_kalanjara d_damoh d_narmadapura d_mekala d_apara d_nandivardhana d_jhadi d_khetaka d_godraha d_valabhi d_kaccha d_kanthadurga d_dasapura d_upendrapura d_khandesh d_khandillapura d_ranastambhapura d_vairata d_naddula d_jabalipura d_arbuda d_citrakuta d_kota d_vagada d_bhumilka d_loulan # Yusseter
 	}
 	counties = {
 		c_huaiyuan
+	
+		c_samshvilde c_mandestan c_rishahr c_tawwaj c_irahistan c_siraf c_maragha c_mayanij c_anjarud c_nariz c_fasa c_rukhaj c_nay_i_laman c_panjway c_zamindawar c_tall c_uruzgan c_narmashir c_charkliq c_dunhuang c_luobupo c_cherchen c_kumtag # Yusseter
 	}
 }
 
@@ -807,6 +854,11 @@ alexandria_pentarch_region = {
 		d_kaabu
 		d_wuli
 		d_kasa
+	
+		d_endarta d_maikele_bahr d_taflin d_qataa d_amhara d_semien d_ifat d_maqs d_karsa d_qadarif d_sawakin d_innarya d_bale d_gharbiyya d_sharqiyya d_minufiyya d_fayyum d_bahnasa d_asyut d_ikhmim d_fitri d_haqqar d_kufra d_zawila # Yusseter
+	}
+	counties = { # Yusseter
+		c_ajadabiya c_awjila c_zalla c_tajarft
 	}
 }
 
@@ -917,9 +969,13 @@ constantinople_pentarch_region = {
 		d_khopyor
 	
 		d_adrianoupolis d_galich d_yaroslavl d_uglich d_meshketi d_zavrsje d_donjikraji c_knin c_bribir d_pagania d_cetina d_peremyshl d_lutsk d_boleron d_archipelago d_neopatras d_aulon d_negroponte d_lakedaimonia d_polimlje d_nis d_sredets d_neokastra d_mylasa d_amaseia d_mingrelia d_orhei d_vod d_rusa d_beloozero d_bezichi d_vitebsk d_pronsk d_murom d_obonezhye # Yusseter
+	
+		d_terebovl d_zvenigorod d_hellespontos d_lycaonia d_pisidia d_dorogichin # Yusseter
 	}
 	counties = { # Yusseter
 		c_gardman
+	
+		c_tavush # Yusseter
 	}
 }
 

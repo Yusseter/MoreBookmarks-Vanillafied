@@ -197,12 +197,16 @@ custom_avaria = {
 custom_yemen = {
 	duchies = {
 		d_sanaa d_jawf-al-yamani d_taizz d_hadramawt d_mahra d_socotra
+	
+		d_sadah d_sulaymanid d_zabid d_najran d_aden d_dhofar # Yusseter
 	}
 }
 
 custom_persian_gulf = {
 	duchies = {
 		d_oman d_bahrain d_al-hasa 
+	
+		d_batina d_dhahira d_sharqiyah # Yusseter
 	}
 }
 
@@ -214,35 +218,56 @@ custom_persian_caucasus = {
  d_vaspurakan d_greater_armenia d_taron d_artsakh d_suenik d_albania
 	
 		d_ayrarat # Yusseter
+	
+		d_xlat # Yusseter
 	}
 	counties = { # Yusseter
 		c_theodosiopolis c_sper c_dzopk
+	
+		c_samshvilde c_basean c_karin # Yusseter
 	}
 }
 
 custom_egypt = {
 	duchies = {
 		d_alexandria d_delta d_cairo d_al-said d_sinai
+	
+		d_gharbiyya d_sharqiyya d_minufiyya d_fayyum d_bahnasa d_asyut d_ikhmim # Yusseter
 	}
 }
 
 special_seljuk_empire_start_region = {
 	duchies = {
 		d_merv d_nasa d_herat d_nishapur d_gurgan d_ghur d_guzgan
+	
+		d_gharchistan d_tus # Yusseter
+	}
+	counties = { # Yusseter
+		c_baihaq c_mazinan c_zamij c_busht c_samaiqan c_zirkuh c_isfarayin
 	}
 }
 
 special_seljuk_empire_cb_extent = {
 	duchies = {
-		 d_ephese d_thracesia d_cibyrrhaeot d_anatolia d_cappadocia d_charsianon d_sebasteia d_mesopotamia d_vaspurakan d_greater_armenia d_georgia d_isfahan d_kirman d_yazd d_rayy d_hamadan d_fars d_hormuz d_khuzestan d_kermanshah d_nishapur d_merv d_ghur d_herat d_balkh d_nasa d_kohestan d_daylam d_tabaristan d_gurgan d_azerbaijan d_makran d_jabal_kufs d_sistan d_kabul d_zabulistan d_samarra d_wasit d_kufa d_basra d_baghdad d_diyarrabia d_diyarmudar d_diyarbakr d_euphrates d_kurdistan d_ahvaz d_bushehr d_kumis d_guzgan d_albania d_taron d_suenik d_artsakh d_coloneia d_elbistan d_dzopk d_melitene
+		 d_ephese d_thracesia d_cibyrrhaeot d_anatolia d_cappadocia d_charsianon d_sebasteia d_mesopotamia d_vaspurakan d_greater_armenia d_georgia d_isfahan d_kirman d_yazd d_rayy d_hamadan d_fars d_hormuz d_khuzestan d_kermanshah d_nishapur d_merv d_ghur d_herat d_balkh d_nasa d_kohestan d_daylam d_tabaristan d_gurgan d_azerbaijan d_makran  d_sistan d_kabul d_zabulistan d_samarra d_wasit d_kufa d_basra d_baghdad d_diyarrabia d_diyarmudar d_diyarbakr d_euphrates d_kurdistan d_ahvaz  d_kumis d_guzgan d_albania d_taron d_suenik d_artsakh d_coloneia d_elbistan d_dzopk d_melitene
 	
 		d_neokastra d_mylasa d_ayrarat # Yusseter
+	
+		d_lycaonia d_pisidia d_shapur c_minab d_bamiyan d_turan c_jabal_kufs c_riqan d_bampur d_gharchistan d_xlat d_qazwin d_lur_buzurg d_lur_kuchik d_hulwan d_arrajan d_istakhr d_sirjan d_tus d_bayhaq d_ruyan d_mosul d_hakkari d_ardabil d_mugan # Yusseter
+	}
+	counties = { # Yusseter
+		c_samshvilde c_mandestan c_rishahr c_tawwaj c_irahistan c_siraf c_maragha c_mayanij c_anjarud c_nariz c_fasa c_rukhaj c_nay_i_laman c_panjway c_zamindawar c_tall c_uruzgan c_narmashir
 	}
 }
 
 special_seljuk_empire_borderlands = {
 	duchies = {
-		d_diyarrabia d_diyarmudar d_euphrates d_daylam d_tabaristan d_gurgan d_azerbaijan d_samarra d_kurdistan d_wasit d_kufa d_basra d_baghdad d_isfahan d_kirman d_yazd d_rayy d_hamadan d_fars d_hormuz d_khuzestan d_kermanshah d_ahvaz d_bushehr
+		d_diyarrabia  d_euphrates d_daylam d_tabaristan d_gurgan d_azerbaijan d_samarra d_kurdistan d_wasit d_kufa d_basra d_baghdad d_isfahan d_kirman d_yazd d_rayy d_hamadan d_fars d_hormuz d_khuzestan d_kermanshah d_ahvaz 
+	
+		d_shapur c_minab d_qazwin d_lur_buzurg d_lur_kuchik d_hulwan d_arrajan d_istakhr d_sirjan d_ruyan d_mosul d_ardabil d_mugan # Yusseter
+	}
+	counties = { # Yusseter
+		c_mandestan c_rishahr c_tawwaj c_irahistan c_siraf c_maragha c_mayanij c_anjarud c_nariz c_fasa c_raqqa c_harran c_dausar
 	}
 }
 
@@ -254,6 +279,8 @@ wendish_empire = {
 		d_rugen d_slawno d_sudovia # Yusseter
 	
 		d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_kalisz d_leczyca d_sakala d_ugandi d_warmia d_sambia d_vitebsk d_nalsia d_werle d_stargard d_altmark d_prignitz d_uckermark # Yusseter
+	
+		d_dorogichin # Yusseter
 	}
 }
 
@@ -436,6 +463,8 @@ ce_special_russian_culture_region = {
 		d_sudovia # Yusseter
 	
 		d_leczyca d_czersk d_peremyshl d_lutsk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_kalisz d_galich d_yaroslavl d_uglich d_warmia d_sambia d_nalsia d_sakala d_ugandi d_orhei d_vitebsk d_vod d_rusa d_bezichi d_beloozero d_pronsk d_murom # Yusseter
+	
+		d_terebovl d_zvenigorod d_dorogichin # Yusseter
 	}
 }
 
@@ -473,9 +502,13 @@ ce_nile_river = {
 		d_delta d_cairo d_al-said
 		# Nubia
 		d_nobatia
+	
+		d_gharbiyya d_sharqiyya d_minufiyya d_fayyum d_bahnasa d_asyut d_ikhmim d_maqs # Yusseter
 	}
 	counties = {
 		c_sai c_dongola c_meroe c_shamir c_kurgus c_atbara c_abwab c_alodia c_ushara c_al-buhaira c_eleila c_fazughli
+	
+		c_salima c_baqun c_bakhit c_kirbekan c_danqayl c_matamma c_kaduru c_burri c_hawf_ramsis c_rufaa # Yusseter
 	}
 }
 
@@ -498,6 +531,11 @@ ce_byzantine_frontier = {
 		d_cilicia d_sebasteia d_chaldia d_mesopotamia d_antioch d_edessa d_diyarbakr d_vaspurakan d_greater_armenia d_coloneia d_dzopk d_melitene d_taron d_elbistan
 	
 		d_ayrarat # Yusseter
+	
+		d_xlat d_hakkari # Yusseter
+	}
+	counties = { # Yusseter
+		c_shabakhtan
 	}
 }
 
@@ -532,6 +570,8 @@ ce_khwarazm_region = {
 	duchies = {
 		# Chorasmia
 		d_khorezm d_uzboy
+	
+		d_kath # Yusseter
 	}
 }
 
@@ -545,9 +585,13 @@ custom_transcaucasia = {
 		d_shirvan
 	
 		d_mingrelia d_ayrarat d_meshketi # Yusseter
+	
+		d_xlat # Yusseter
 	}
 	counties = { # Yusseter
 		c_theodosiopolis c_sper c_dzopk
+	
+		c_basean c_karin # Yusseter
 	}
 }
 
@@ -566,5 +610,7 @@ ce_pengwern = {
 ce_talish = {
 	counties = {
 		c_talish c_ardabil c_mugan
+	
+		c_saraw c_ahar c_pishkin c_khalkhal c_barzand # Yusseter
 	}	
 }

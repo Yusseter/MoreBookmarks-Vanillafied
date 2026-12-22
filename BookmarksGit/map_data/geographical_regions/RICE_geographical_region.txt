@@ -24,6 +24,11 @@ RICE_hephthalite_heartland_region = {
 		d_balkh
 		#k_transoxiana
 		d_badakhshan d_khuttal
+	
+		d_chaghaniyan # Yusseter
+	}
+	counties = { # Yusseter
+		c_west-tokharestan
 	}
 }
 
@@ -39,6 +44,11 @@ RICE_hephthalite_former_empire_region = {
 		d_herat d_ghur d_merv d_balkh d_guzgan
 		#k_transoxiana
 		d_soghd d_badakhshan d_khuttal d_osrushana d_ferghana
+	
+		d_madavarajya d_darvabhisara d_giligitta d_binban d_uch d_bhera d_dipalpur d_jud d_bamiyan d_gharchistan d_bukhara d_kish d_chaghaniyan # Yusseter
+	}
+	counties = { # Yusseter
+		c_zirkuh c_rukhaj c_nay_i_laman c_panjway c_zamindawar c_tall c_uruzgan c_bakharz c_khwaf
 	}
 }
 
@@ -84,6 +94,8 @@ RICE_sogdia = {
 	duchies = {
 		#k_transoxiana
 		d_soghd d_badakhshan d_khuttal d_osrushana d_ferghana d_khorezm d_uzboy
+	
+		d_bukhara d_kish d_chaghaniyan d_kath # Yusseter
 	}
 }
 
@@ -95,24 +107,39 @@ RICE_greater_pamir_region = {
 		d_ladakh d_zanskar d_baltiyul
 		#Kashmir
 		d_pamir #d_kasmira
+	
+		d_giligitta # Yusseter
 	}
 }
 
 RICE_southern_tarim_basin = {
 	duchies = {
 		d_kashgar d_khotan d_kucha
+	
+		d_aqsu d_yarkand d_loulan # Yusseter
+	}
+	counties = { # Yusseter
+		c_cherchen
 	}
 }
 
 RICE_northern_tarim_basin = {
 	duchies = {
-		d_karashar d_charkliq
+		d_karashar 
+	}
+	counties = { # Yusseter
+		c_charkliq c_dunhuang c_luobupo c_kumtag
 	}
 }
 
 RICE_greater_khotan_area = {
 	duchies = {
 		d_kashgar d_khotan d_aksai_chin d_baltiyul d_zanskar d_ladakh d_pamir d_badakhshan d_kucha
+	
+		d_aqsu d_yarkand d_giligitta d_loulan # Yusseter
+	}
+	counties = { # Yusseter
+		c_cherchen
 	}
 }
 
@@ -133,6 +160,8 @@ RICE_former_tang_western_region = {
 		d_muyunkum d_chah #d_syr_darya 
 		# Others
 		d_pamir d_baltiyul d_ladakh d_aksai_chin d_zanskar
+	
+		d_qumul d_bukhara d_kish d_chaghaniyan d_farab d_giligitta # Yusseter
 	}
 	counties = {
 		c_huaiyuan
@@ -156,10 +185,12 @@ RICE_dunhuang_region = {
 		#Dzungaria
 		#d_kara_khoja
 		#Khotan
-		d_charkliq
+
 	}
 	counties = {
 		c_chamil c_huaiyuan #c_beshbalik c_kara_khoja
+	
+		c_charkliq c_dunhuang c_luobupo c_kumtag # Yusseter
 	}
 
 }
@@ -203,13 +234,18 @@ RICE_lower_oxus_region = {
 	duchies = {
 		#k_transoxiana
 		d_khorezm
+	
+		d_kath # Yusseter
 	}
 }
 
 RICE_khuzestan_region = {
 	duchies = {
 		#k_transoxiana
-		d_khuzestan
+
+	}
+	counties = { # Yusseter
+		c_dawraq c_ramhurmuz c_sardan c_askar_mukram c_idhaj
 	}
 }
 
@@ -253,6 +289,8 @@ RICE_southern_europe_region = {
 		d_toulouse d_languedoc d_provence d_savoie d_dauphine 
 	
 		d_archipelago d_neokastra d_mylasa d_amaseia # Yusseter
+	
+		d_hellespontos d_lycaonia d_pisidia # Yusseter
 	}
 }
 
@@ -308,6 +346,11 @@ RICE_red_sea_region = {
 		d_eastern_desert
 		
 		d_gojjam d_gondar d_aksum d_badi d_lasta d_najd
+	
+		d_sawakin d_qataa d_innarya d_aqiq d_sadah d_sulaymanid d_zabid d_najran d_aden d_dhofar d_semien d_endarta d_maikele_bahr d_amhara d_jabal_tayyi # Yusseter
+	}
+	counties = { # Yusseter
+		c_dara c_sharka c_arababni
 	}
 }
 
@@ -344,21 +387,32 @@ RICE_mini_pamir_region = {
 	duchies = {		
 		#Kashmir
 		d_pamir d_kasmira
+	
+		d_giligitta d_madavarajya d_darvabhisara # Yusseter
 	}
 }
 
 RICE_greater_kurdistan_region = {
 	duchies = {		
 		d_kurdistan d_vaspurakan d_azerbaijan d_hamadan d_kermanshah d_diyarrabia   d_diyarbakr
+	
+		d_lur_kuchik d_mosul d_hakkari d_ardabil d_mugan # Yusseter
 	}
 	counties = { # Yusseter
 		c_taron c_turuberan c_theodosiopolis c_sper c_dzopk
+	
+		c_sasun c_basean c_karin c_apahunik c_aliovit c_maragha c_mayanij c_anjarud c_shabakhtan # Yusseter
 	}
 }
 
 RICE_yarsani_region = {
 	duchies = {		
 		d_kurdistan d_hamadan d_kermanshah
+	
+		d_lur_kuchik # Yusseter
+	}
+	counties = { # Yusseter
+		c_hadithat_mawsil c_aqr
 	}
 }								 
 #####
@@ -384,9 +438,14 @@ RICE_roman_africa_region = {
 RICE_ifriqiya_region = {
 	duchies = {
 		#k_africa
-		d_kairouan d_tunis d_kroumerie d_gabes d_jerid d_tripolitania d_syrte
+		d_kairouan d_tunis d_kroumerie d_gabes d_jerid d_tripolitania 
 		#Tahert
 		d_tlemcen d_tahert d_alger d_bejaia d_zab
+	
+		d_qamuda d_baja d_sahil d_buna d_figuig d_ashir d_shalif d_satif d_hodna # Yusseter
+	}
+	counties = { # Yusseter
+		c_syrte
 	}
 }
 
@@ -414,6 +473,8 @@ RICE_west_mediterranean_shoreline = { # Then check is_coastal_county = yes
 		d_catalunya_nova d_provence
 	
 		d_niebla d_sidonia d_xativa d_girona # Yusseter
+	
+		d_baja d_sahil d_buna d_satif d_shalif d_habt # Yusseter
 	}
 
 	regions = { world_europe_south_italy }
@@ -427,6 +488,9 @@ RICE_sardinia_christian_decision_opportunist_region = {
 		d_tripolitania d_cyrenaica
 	}
 	regions = { world_europe_south_italy world_africa_north_west world_europe_west_iberia ghw_region_southern_france }
+	counties = { # Yusseter
+		c_ajadabiya c_awjila
+	}
 }
 
 RICE_western_christendom_region = {
@@ -442,6 +506,8 @@ RICE_byzantine_heartland_region = {
 		d_benevento d_capua d_apulia d_salerno d_calabria d_sicily d_napoli
 	
 		d_molise d_principato_ultra d_val_demone d_val_di_noto # Yusseter
+	
+		d_baalbek d_hauran d_hama d_sidon # Yusseter
 	}
 	regions = { world_europe_south_east world_asia_minor }
 }			
@@ -484,6 +550,9 @@ RICE_lands_near_sicily_region = {
 		
 	
 		d_treviso d_upper_lombardy d_emilia d_patrimonio d_campagna d_lunigiana # Yusseter
+	}
+	counties = { # Yusseter
+		c_ajadabiya c_awjila
 	}
 }
 
@@ -557,6 +626,8 @@ RICE_hephthalite_influence_region = {
 		d_ngari d_kinnaur d_purang
 		#Maryul
 		d_ladakh d_zanskar d_baltiyul d_aksai_chin d_rutog
+	
+		d_giligitta # Yusseter
 	}
 }
 
@@ -609,6 +680,8 @@ RICE_aegean_region = {
 		c_rhodos
 	
 		c_didymoteichon c_palatia c_apros c_karpathos c_kyzikos c_abydos # Yusseter
+	
+		c_strobilos c_skamandros # Yusseter
 	}
 }
 
@@ -641,6 +714,8 @@ RICE_ivory_center_europe_region = {
 		d_volga_bulgaria d_kazan d_bashkiria d_voronezh d_mordvinia d_chuvashia d_khopyor d_ural d_udmurtia d_martyuba d_uraltau d_aqtobe d_jalmat d_vogulia d_perm		
 	
 		d_pechera d_jugra d_samoyad # Yusseter
+	
+		d_gajny d_sovkar d_kalmez d_vyatka d_inva d_osa d_cilma d_izva d_shchugor d_ylydz d_pechora_jyv d_kolva d_adzva # Yusseter
 	}
 }
 
@@ -659,6 +734,8 @@ RICE_skiing_region = {
 		d_zhetysu d_alakol d_tarbagatai d_ili-alatau
 	
 		d_vod d_rusa d_beloozero d_bezichi d_pronsk d_murom d_galich d_yaroslavl d_uglich d_smolensk d_obonezhye # Yusseter
+	
+		d_qumul # Yusseter
 	}
 }
 
@@ -686,6 +763,8 @@ RICE_upper_tibet = {
 		d_ngari d_kinnaur d_purang
 		#Maryul
 		d_ladakh d_zanskar d_baltiyul d_aksai_chin d_rutog
+	
+		d_giligitta # Yusseter
 	}
 }
 
@@ -714,6 +793,8 @@ RICE_eastern_tibet = {
 		d_gyalrong d_chakla d_golog d_malho d_gainlho
 		#Lhomon
 		d_bumthang d_paro d_monyul d_lhoyul d_dzayul
+	
+		d_shar d_sikkim d_mishmi # Yusseter
 	}
 }
 
@@ -729,6 +810,8 @@ RICE_himachal_pradesh_and_nepal = {
 		d_kinnaur
 		#Himalaya
 		d_kurmanchal d_khasa d_nepal d_limbuwan
+	
+		d_kali_kumaon d_garhwal d_doti d_dullu d_bheri d_gandaki d_navakota d_khambuwan d_sikkim # Yusseter
 	}
 }
 
@@ -760,6 +843,11 @@ RICE_pamir_and_tocharistan_region = {
 		d_badakhshan d_khuttal d_ferghana
 		#k_khorasan
 		d_ghur d_herat d_balkh
+	
+		d_giligitta d_madavarajya d_darvabhisara d_jud d_chaghaniyan d_bamiyan # Yusseter
+	}
+	counties = { # Yusseter
+		c_zirkuh c_rukhaj c_nay_i_laman c_panjway c_zamindawar c_tall c_uruzgan c_bakharz c_khwaf c_bannu c_kurraman
 	}
 }
 
@@ -779,6 +867,8 @@ RICE_western_central_tibet_and_northern_india = {
 		d_kurmanchal d_khasa d_nepal d_limbuwan
 		#Xia
 		d_qilin d_aksay
+	
+		d_giligitta d_madavarajya d_darvabhisara d_kali_kumaon d_garhwal d_doti d_dullu d_bheri d_gandaki d_navakota d_khambuwan d_sikkim # Yusseter
 	}
 }
 
@@ -797,6 +887,8 @@ RICE_basic_terton_region = {
 		d_langshan d_zhenfan d_liangzhou d_shanzhou d_qilin d_ganzhou d_yijinai d_guiyi d_aksay
 		#Himalaya
 		d_kurmanchal d_khasa d_nepal d_limbuwan
+	
+		d_madavarajya d_darvabhisara d_kali_kumaon d_garhwal d_doti d_dullu d_bheri d_gandaki d_navakota d_khambuwan d_sikkim # Yusseter
 	}
 	counties = {
 		c_huaiyuan
@@ -827,6 +919,8 @@ RICE_greater_himalayan_region = {
 		d_aksay
 		#Himalaya
 		d_kurmanchal d_khasa d_nepal d_limbuwan
+	
+		d_madavarajya d_darvabhisara d_kali_kumaon d_garhwal d_doti d_dullu d_bheri d_gandaki d_navakota d_khambuwan d_sikkim # Yusseter
 	}
 }
 
@@ -842,6 +936,8 @@ RICE_galicia_volhynia_region = {
 		#d_yedisan d_levedia d_don_valley d_khazaria d_ciscaucasia d_itil d_crimea d_alania d_azov d_pecheneg
 	
 		d_lutsk d_peremyshl # Yusseter
+	
+		d_terebovl d_zvenigorod # Yusseter
 	}
 }
 
@@ -868,6 +964,8 @@ RICE_european_cochineal_ukraine_region = {
 		d_yedisan
 	
 		d_lutsk d_peremyshl d_vitebsk d_orhei # Yusseter
+	
+		d_terebovl d_zvenigorod d_dorogichin # Yusseter
 	}
 }
 
@@ -877,9 +975,13 @@ RICE_european_cochineal_armenia_region = {
  d_vaspurakan d_greater_armenia d_taron 
 	
 		d_ayrarat # Yusseter
+	
+		d_xlat # Yusseter
 	}
 	counties = { # Yusseter
 		c_theodosiopolis c_sper c_dzopk
+	
+		c_basean c_karin # Yusseter
 	}
 }
 
@@ -906,6 +1008,8 @@ RICE_volga_dnieper_trade_region = {
 		d_volga_bulgaria d_kazan d_bashkiria d_voronezh d_mordvinia d_chuvashia d_khopyor d_ural d_udmurtia d_martyuba d_uraltau d_aqtobe d_jalmat d_vogulia d_perm
 	
 		d_orhei d_pechera d_jugra d_samoyad d_vym d_sysola d_udora # Yusseter
+	
+		d_gajny d_sovkar d_kalmez d_vyatka d_inva d_osa d_cilma d_izva d_shchugor d_ylydz d_pechora_jyv d_kolva d_adzva d_luza d_kulom # Yusseter
 	}
 }
 
@@ -950,6 +1054,8 @@ RICE_partial_rus_appearance_region = {
 
 	
 		c_drutsk c_usvyat c_rzheva c_priluk c_ladoga c_luga c_izborsk # Yusseter
+	
+		c_rechitsa c_mogilev c_drysa c_glubokoe c_lepel c_dokshitsy c_dorogobuzh c_kasplja c_verzhavsk c_zarub c_krechjut c_jelnja c_okovets c_fominsk c_vasilev c_zdvizhen c_mezhibozhje c_kolodjazhin c_korsun_ros c_kanev c_volodarev c_vruchij c_oster c_pesochen c_sakov c_lyubech c_unenezh c_vsevolozh c_gorodishche # Yusseter
 	}
 }
 
@@ -969,11 +1075,16 @@ RICE_greater_qocho_region = {
 	}
 	duchies = {
 		# Khotan
-		d_karashar d_charkliq d_loulan
+		d_karashar  
 		#Dzungaria
 		d_altay d_kara_khoja d_gurbantunggut d_naiman_gobi d_beshbalik
 		#Xia
 		#d_guiyi d_aksay d_ganzhou d_yijinai
+	
+		d_qumul d_changbaliq # Yusseter
+	}
+	counties = { # Yusseter
+		c_charkliq c_dunhuang c_luobupo c_kumtag
 	}
 }
 

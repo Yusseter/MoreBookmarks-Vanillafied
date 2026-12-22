@@ -1258,13 +1258,31 @@ MB_culture_setup = {
 			title:c_ghazna = {
 				set_county_culture = culture:afghan
 			}
+			title:c_muqur = {
+				set_county_culture = culture:afghan
+			}
+			title:c_sharan = {
+				set_county_culture = culture:afghan
+			}
 			title:c_zabulistan = {
 				set_county_culture = culture:khalaj
 			}
 			title:c_zamindawar = {
 				set_county_culture = culture:khalaj
 			}
+			title:c_tall = {
+				set_county_culture = culture:khalaj
+			}
+			title:c_uruzgan = {
+				set_county_culture = culture:khalaj
+			}
 			title:c_bost = {
+				set_county_culture = culture:khalaj
+			}
+			title:c_dilaram = {
+				set_county_culture = culture:khalaj
+			}
+			title:c_firuzqand = {
 				set_county_culture = culture:khalaj
 			}
 			title:c_wasit = {
@@ -1274,6 +1292,12 @@ MB_culture_setup = {
 				set_county_culture = culture:tajik
 			}
 			title:c_west-tokharestan = {
+				set_county_culture = culture:tajik
+			}
+			title:c_walwalij = {
+				set_county_culture = culture:tajik
+			}
+			title:c_baghlan = {
 				set_county_culture = culture:tajik
 			}
 		}
@@ -1287,6 +1311,18 @@ MB_culture_setup = {
 				set_county_culture = culture:brahuii
 			}
 			title:c_sibi = {
+				set_county_culture = culture:brahuii
+			}
+			title:c_asfanjay = {
+				set_county_culture = culture:brahuii
+			}
+			title:c_mastang = {
+				set_county_culture = culture:brahuii
+			}
+			title:c_qiqan = {
+				set_county_culture = culture:brahuii
+			}
+			title:c_mashkay = {
 				set_county_culture = culture:brahuii
 			}
 		}
@@ -3494,7 +3530,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -3507,7 +3542,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -3521,7 +3555,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -3534,7 +3567,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessaly.holder ?= {
 				if = {
@@ -3588,7 +3620,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -3602,7 +3633,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_ephese.holder ?= {
 				if = {
@@ -3870,7 +3900,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -3883,7 +3912,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -3897,7 +3925,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -3910,7 +3937,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessaly.holder ?= {
 				if = {
@@ -3977,7 +4003,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -3991,7 +4016,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_ephese.holder ?= {
 				if = {
@@ -4258,7 +4282,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -4271,7 +4294,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -4285,7 +4307,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -4298,7 +4319,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessalonika.holder ?= {
 				if = {
@@ -4339,7 +4359,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -4353,7 +4372,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_ephese.holder ?= {
 				if = {
@@ -4818,7 +4836,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -4831,7 +4848,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -4845,7 +4861,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -4858,7 +4873,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessaly.holder ?= {
 				if = {
@@ -4925,7 +4939,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -4939,7 +4952,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_ephese.holder ?= {
 				if = {
@@ -5351,7 +5363,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -5364,7 +5375,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -5378,7 +5388,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -5391,7 +5400,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessaly.holder ?= {
 				if = {
@@ -5458,7 +5466,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -5472,7 +5479,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_ephese.holder ?= {
 				if = {
@@ -5913,7 +5919,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -5926,7 +5931,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -5940,7 +5944,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -5953,7 +5956,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessaly.holder ?= {
 				if = {
@@ -6020,7 +6022,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -6034,7 +6035,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_ephese.holder ?= {
 				if = {
@@ -6485,7 +6485,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -6498,7 +6497,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -6512,7 +6510,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -6525,7 +6522,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessaly.holder ?= {
 				if = {
@@ -6592,7 +6588,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -6606,7 +6601,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_cibyrrhaeot.holder ?= {
 				if = {
@@ -6966,7 +6960,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -6979,7 +6972,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -6993,7 +6985,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -7006,7 +6997,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessaly.holder ?= {
 				if = {
@@ -7073,7 +7063,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -7087,7 +7076,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_ephese.holder ?= {
 				if = {
@@ -7342,7 +7330,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -7355,7 +7342,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -7369,7 +7355,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -7382,7 +7367,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessaly.holder ?= {
 				if = {
@@ -7449,7 +7433,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -7463,7 +7446,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_ephese.holder ?= {
 				if = {
@@ -7744,7 +7726,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -7757,7 +7738,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -7771,7 +7751,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -7784,7 +7763,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessaly.holder ?= {
 				if = {
@@ -7851,7 +7829,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -7865,7 +7842,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_ephese.holder ?= {
 				if = {
@@ -8158,7 +8134,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -8171,7 +8146,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -8185,7 +8159,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -8198,7 +8171,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessaly.holder ?= {
 				if = {
@@ -8265,7 +8237,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -8279,7 +8250,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_ephese.holder ?= {
 				if = {
@@ -8817,7 +8787,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -8830,7 +8799,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -8844,7 +8812,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -8857,7 +8824,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessaly.holder ?= {
 				if = {
@@ -8924,7 +8890,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -8938,7 +8903,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_ephese.holder ?= {
 				if = {
@@ -9258,7 +9222,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -9271,7 +9234,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -9285,7 +9247,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -9298,7 +9259,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessaly.holder ?= {
 				if = {
@@ -9365,7 +9325,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -9379,7 +9338,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_ephese.holder ?= {
 				if = {
@@ -9620,7 +9578,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_lakedaimonia.holder ?= {
 				if = {
 					limit = {
@@ -9633,7 +9590,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_athens.holder ?= {
 				if = {
@@ -9647,7 +9603,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_negroponte.holder ?= {
 				if = {
 					limit = {
@@ -9660,7 +9615,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_thessaly.holder ?= {
 				if = {
@@ -9727,7 +9681,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added
 			title:d_archipelago.holder ?= {
 				if = {
 					limit = {
@@ -9741,7 +9694,6 @@ MB_contracts = {
 					}
 				}
 			}
-			# MB Added End
 
 			title:d_ephese.holder ?= {
 				if = {
@@ -26964,13 +26916,13 @@ MB_set_regencies = {
 			limit = { game_start_date = 1178.10.1 }
 
 
-			## Jerusalem
-			character:223523 ?= { designate_diarch = character:188908 }
+			### Jerusalem
+			#character:223523 ?= { designate_diarch = character:188908 }
 
-			remove_generated_diarch_consequences_effect = {
-				NEW_DIARCH = character:188908
-				LIEGE = character:223523
-			}
+			#remove_generated_diarch_consequences_effect = {
+			#NEW_DIARCH = character:188908
+			#LIEGE = character:223523
+			#}
 
 		}
 
@@ -29613,8 +29565,6 @@ MB_set_de_jure = {
 
 			#title:k_liuqiu = { set_de_jure_liege_title = title:e_kalimantan } # I don't want China conquering it # Yusseter
 
-			title:k_maldives = { set_de_jure_liege_title = title:e_null_maldives }
-
 			title:c_yamashiro = { set_de_jure_liege_title = title:d_tenno }
 
 
@@ -29654,15 +29604,6 @@ MB_set_de_jure = {
 
 		}
 
-		if = {
-			limit = {
-				game_start_date >= 769.1.1
-				game_start_date <= 936.1.1
-			}
-
-			title:k_jazira = { set_de_jure_liege_title = title:e_arabia }
-		}
-
 
 		#867 - 2 Setup (For bookmark where e_francia does not exist)
 
@@ -29677,46 +29618,6 @@ MB_set_de_jure = {
 
 		###############################################################################################Asia###############################################################################################
 
-		if = {
-			limit = {
-				game_start_date >= 900.1.1
-				game_start_date <= 1143.1.1
-			}
-
-			title:k_zhetysu = { set_de_jure_liege_title = title:e_turan }
-			title:k_khwarezmia = { set_de_jure_liege_title = title:e_turan }
-
-		}
-
-		#if = {
-		#	limit = {
-		#		game_start_date >= 1038.1.1
-		#	}
-		#
-		#	title:k_khotan = { set_de_jure_liege_title = title:e_turan }
-		#	title:k_dzungaria = { set_de_jure_liege_title = title:e_turan }
-		#
-		#}
-
-		if = {
-			limit = {
-				game_start_date >= 1144.1.1
-			}
-
-			title:k_zhetysu = { set_de_jure_liege_title = title:e_turan }
-			title:k_khwarezmia = { set_de_jure_liege_title = title:e_turan }
-			title:k_oghuz_il = { set_de_jure_liege_title = title:e_tartaria }
-
-		}
-
-		if = {
-			limit = {
-				game_start_date >= 1234.1.1
-			}
-
-			title:k_oghuz_il = { set_de_jure_liege_title = title:e_blue_horde }
-
-		}
 
 		if = {
 			limit = {
@@ -29735,113 +29636,6 @@ MB_set_de_jure = {
 
 		}
 
-		if = {
-			limit = {
-				game_start_date >= 1060.1.1
-				game_start_date <= 1338.1.1
-			}
-
-			title:d_hormuz = { set_de_jure_liege_title = title:k_ormus }
-
-		}
-
-		if = {
-			limit = {
-				game_start_date >= 1215.1.1
-			}
-
-			title:d_sinhala = { set_de_jure_liege_title = title:k_jaffna }
-
-		}
-
-		if = {
-			limit = {
-				game_start_date >= 1147.1.1
-			}
-
-			title:d_anartta = { set_de_jure_liege_title = title:k_kutch }
-
-		}
-
-
-		if = {
-			limit = {
-				game_start_date >= 915.1.1
-			}
-
-			title:c_bhumilka = { set_de_jure_liege_title = title:d_bhumilka }
-			title:c_somnath = { set_de_jure_liege_title = title:d_bhumilka }
-
-		}
-
-		if = {
-			limit = {
-				game_start_date >= 1324.1.1
-			}
-
-			title:d_dandakaranya = { set_de_jure_liege_title = title:k_bastar }
-
-		}
-
-		if = {
-			limit = {
-				game_start_date >= 1324.1.1
-			}
-
-			title:d_vidharba = { set_de_jure_liege_title = title:k_chanda }
-
-		}
-
-		if = {
-			limit = {
-				game_start_date >= 1170.1.1
-			}
-
-			title:d_sutiya = { set_de_jure_liege_title = title:k_chutia }
-		}
-
-		if = {
-			limit = {
-				game_start_date >= 1228.1.1
-			}
-
-			title:d_ahom = { set_de_jure_liege_title = title:k_ahom }
-			title:c_haruppeswara = { set_de_jure_liege_title = title:d_ahom }
-			title:c_charaideo = { set_de_jure_liege_title = title:d_ahom }
-			title:d_para_lauhitya = { set_de_jure_liege_title = title:k_kachari }
-		}
-
-		if = {
-			limit = {
-				game_start_date >= 734.1.1
-			}
-
-			title:d_medapata = { set_de_jure_liege_title = title:k_mewar }
-		}
-
-		if = {
-			limit = {
-				game_start_date >= 1226.1.1
-			}
-
-			title:d_maru = { set_de_jure_liege_title = title:k_mawar }
-		}
-
-		if = {
-			limit = {
-				game_start_date >= 1156.1.1
-			}
-
-			title:d_stravani = { set_de_jure_liege_title = title:k_jaisalmer }
-		}
-
-		if = {
-			limit = {
-				game_start_date >= 1192.1.1
-			}
-
-			title:d_jangladesh = { set_de_jure_liege_title = title:k_jangladesh }
-		}
 
 		if = {
 			limit = {
@@ -29849,34 +29643,6 @@ MB_set_de_jure = {
 			}
 
 			title:d_baltiyul = { set_de_jure_liege_title = title:k_maqpon }
-		}
-
-		if = {
-			limit = {
-				game_start_date >= 760.1.1
-			}
-
-			title:d_pamir = { set_de_jure_liege_title = title:k_gilgit }
-		}
-
-		#Shan States
-		if = {
-			limit = {
-				game_start_date >= 760.1.1
-			}
-
-			#title:c_mongkawng = { set_de_jure_liege_title = title:d_mongkawng } # Yusseter
-			#title:c_momauk = { set_de_jure_liege_title = title:d_mongkawng } # Yusseter
-			#title:c_hkamti = { set_de_jure_liege_title = title:d_mongkawng } # Yusseter
-		}
-
-		if = {
-			limit = {
-				game_start_date >= 1110.1.1
-			}
-
-			#title:d_tengchong = { set_de_jure_liege_title = title:k_mong_mao } # Yusseter
-			#title:c_bhamo = { set_de_jure_liege_title = title:d_tengchong } # Yusseter
 		}
 
 		##By the 1200's prob a good idea to make northern Japan de jure part of k_yamato rather than ezo
@@ -31852,9 +31618,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_tzadik_aaron }
-				title:c_negev.holder ?= { faith = { has_saint_character = character:MB_tzadik_aaron } }
+				title:c_shawbak.holder ?= { faith = { has_saint_character = character:MB_tzadik_aaron } }
 			}
-			title:c_negev.holder ?= {
+			title:c_shawbak.holder ?= {
 				consume_saint_relic_charge = character:MB_tzadik_aaron
 				consume_saint_relic_charge = character:MB_tzadik_aaron
 				consume_saint_relic_charge = character:MB_tzadik_aaron
@@ -31867,9 +31633,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_tzadik_samuel }
-				title:c_jaffa.holder ?= { faith = { has_saint_character = character:MB_tzadik_samuel } }
+				title:c_jerusalem.holder ?= { faith = { has_saint_character = character:MB_tzadik_samuel } }
 			}
-			title:c_jaffa.holder ?= {
+			title:c_jerusalem.holder ?= {
 				consume_saint_relic_charge = character:MB_tzadik_samuel
 				consume_saint_relic_charge = character:MB_tzadik_samuel
 				consume_saint_relic_charge = character:MB_tzadik_samuel
@@ -31882,9 +31648,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_tzadik_david }
-				title:c_jaffa.holder ?= { faith = { has_saint_character = character:MB_tzadik_david } }
+				title:c_jerusalem.holder ?= { faith = { has_saint_character = character:MB_tzadik_david } }
 			}
-			title:c_jaffa.holder ?= {
+			title:c_jerusalem.holder ?= {
 				consume_saint_relic_charge = character:MB_tzadik_david
 				consume_saint_relic_charge = character:MB_tzadik_david
 				consume_saint_relic_charge = character:MB_tzadik_david
@@ -31927,9 +31693,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_tzadik_ezekiel }
-				title:c_tadmor.holder ?= { faith = { has_saint_character = character:MB_tzadik_ezekiel } }
+				title:c_kufa.holder ?= { faith = { has_saint_character = character:MB_tzadik_ezekiel } }
 			}
-			title:c_tadmor.holder ?= {
+			title:c_kufa.holder ?= {
 				consume_saint_relic_charge = character:MB_tzadik_ezekiel
 				consume_saint_relic_charge = character:MB_tzadik_ezekiel
 				consume_saint_relic_charge = character:MB_tzadik_ezekiel
@@ -31987,9 +31753,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_tzadik_ezra }
-				title:c_abbadan.holder ?= { faith = { has_saint_character = character:MB_tzadik_ezra } }
+				title:c_maysan.holder ?= { faith = { has_saint_character = character:MB_tzadik_ezra } }
 			}
-			title:c_abbadan.holder ?= {
+			title:c_maysan.holder ?= {
 				consume_saint_relic_charge = character:MB_tzadik_ezra
 				consume_saint_relic_charge = character:MB_tzadik_ezra
 				consume_saint_relic_charge = character:MB_tzadik_ezra
@@ -32002,9 +31768,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_tzadik_hillel }
-				title:c_tiberias.holder ?= { faith = { has_saint_character = character:MB_tzadik_hillel } }
+				title:c_safad.holder ?= { faith = { has_saint_character = character:MB_tzadik_hillel } }
 			}
-			title:c_tiberias.holder ?= {
+			title:c_safad.holder ?= {
 				consume_saint_relic_charge = character:MB_tzadik_hillel
 				consume_saint_relic_charge = character:MB_tzadik_hillel
 				consume_saint_relic_charge = character:MB_tzadik_hillel
@@ -32017,9 +31783,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_tzadik_yohanan_ben_zakkai }
-				title:c_acre.holder ?= { faith = { has_saint_character = character:MB_tzadik_yohanan_ben_zakkai } }
+				title:c_tiberias.holder ?= { faith = { has_saint_character = character:MB_tzadik_yohanan_ben_zakkai } }
 			}
-			title:c_acre.holder ?= {
+			title:c_tiberias.holder ?= {
 				consume_saint_relic_charge = character:MB_tzadik_yohanan_ben_zakkai
 				consume_saint_relic_charge = character:MB_tzadik_yohanan_ben_zakkai
 				consume_saint_relic_charge = character:MB_tzadik_yohanan_ben_zakkai
@@ -32032,9 +31798,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_tzadik_akiva }
-				title:c_beersheb.holder ?= { faith = { has_saint_character = character:MB_tzadik_akiva } }
+				title:c_tiberias.holder ?= { faith = { has_saint_character = character:MB_tzadik_akiva } }
 			}
-			title:c_beersheb.holder ?= {
+			title:c_tiberias.holder ?= {
 				consume_saint_relic_charge = character:MB_tzadik_akiva
 				consume_saint_relic_charge = character:MB_tzadik_akiva
 				consume_saint_relic_charge = character:MB_tzadik_akiva
@@ -32047,9 +31813,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_tzadik_shimon_bar_yochai }
-				title:c_acre.holder ?= { faith = { has_saint_character = character:MB_tzadik_shimon_bar_yochai } }
+				title:c_safad.holder ?= { faith = { has_saint_character = character:MB_tzadik_shimon_bar_yochai } }
 			}
-			title:c_acre.holder ?= {
+			title:c_safad.holder ?= {
 				consume_saint_relic_charge = character:MB_tzadik_shimon_bar_yochai
 				consume_saint_relic_charge = character:MB_tzadik_shimon_bar_yochai
 				consume_saint_relic_charge = character:MB_tzadik_shimon_bar_yochai
@@ -32092,9 +31858,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_fravashi_gayomart }
-				title:c_mazandaran.holder ?= { faith = { has_saint_character = character:MB_fravashi_gayomart } }
+				title:c_sariya.holder ?= { faith = { has_saint_character = character:MB_fravashi_gayomart } }
 			}
-			title:c_mazandaran.holder ?= {
+			title:c_sariya.holder ?= {
 				consume_saint_relic_charge = character:MB_fravashi_gayomart
 				consume_saint_relic_charge = character:MB_fravashi_gayomart
 				consume_saint_relic_charge = character:MB_fravashi_gayomart
@@ -32122,9 +31888,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_fravashi_kay_khosrow }
-				title:c_maragha.holder ?= { faith = { has_saint_character = character:MB_fravashi_kay_khosrow } }
+				title:c_anjarud.holder ?= { faith = { has_saint_character = character:MB_fravashi_kay_khosrow } }
 			}
-			title:c_maragha.holder ?= {
+			title:c_anjarud.holder ?= {
 				consume_saint_relic_charge = character:MB_fravashi_kay_khosrow
 				consume_saint_relic_charge = character:MB_fravashi_kay_khosrow
 				consume_saint_relic_charge = character:MB_fravashi_kay_khosrow
@@ -32212,9 +31978,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_fravashi_bihafarid }
-				title:c_bakharz.holder ?= { faith = { has_saint_character = character:MB_fravashi_bihafarid } }
+				title:c_khwaf.holder ?= { faith = { has_saint_character = character:MB_fravashi_bihafarid } }
 			}
-			title:c_bakharz.holder ?= {
+			title:c_khwaf.holder ?= {
 				consume_saint_relic_charge = character:MB_fravashi_bihafarid
 				consume_saint_relic_charge = character:MB_fravashi_bihafarid
 				consume_saint_relic_charge = character:MB_fravashi_bihafarid
@@ -32227,9 +31993,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_fravashi_babak }
-				title:c_tabriz.holder ?= { faith = { has_saint_character = character:MB_fravashi_babak } }
+				title:c_ahar.holder ?= { faith = { has_saint_character = character:MB_fravashi_babak } }
 			}
-			title:c_tabriz.holder ?= {
+			title:c_ahar.holder ?= {
 				consume_saint_relic_charge = character:MB_fravashi_babak
 				consume_saint_relic_charge = character:MB_fravashi_babak
 				consume_saint_relic_charge = character:MB_fravashi_babak
@@ -32242,9 +32008,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_siddha_rishabhanatha }
-				title:c_valabhi.holder ?= { faith = { has_saint_character = character:MB_siddha_rishabhanatha } }
+				title:c_palitana.holder ?= { faith = { has_saint_character = character:MB_siddha_rishabhanatha } }
 			}
-			title:c_valabhi.holder ?= {
+			title:c_palitana.holder ?= {
 				consume_saint_relic_charge = character:MB_siddha_rishabhanatha
 				consume_saint_relic_charge = character:MB_siddha_rishabhanatha
 				consume_saint_relic_charge = character:MB_siddha_rishabhanatha
@@ -32257,9 +32023,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_siddha_bahubali }
-				title:c_mahishaka.holder ?= { faith = { has_saint_character = character:MB_siddha_bahubali } }
+				title:c_belgola.holder ?= { faith = { has_saint_character = character:MB_siddha_bahubali } }
 			}
-			title:c_mahishaka.holder ?= {
+			title:c_belgola.holder ?= {
 				consume_saint_relic_charge = character:MB_siddha_bahubali
 				consume_saint_relic_charge = character:MB_siddha_bahubali
 				consume_saint_relic_charge = character:MB_siddha_bahubali
@@ -32332,9 +32098,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_siddha_bhadrabahu }
-				title:c_mahishaka.holder ?= { faith = { has_saint_character = character:MB_siddha_bhadrabahu } }
+				title:c_belgola.holder ?= { faith = { has_saint_character = character:MB_siddha_bhadrabahu } }
 			}
-			title:c_mahishaka.holder ?= {
+			title:c_belgola.holder ?= {
 				consume_saint_relic_charge = character:MB_siddha_bhadrabahu
 				consume_saint_relic_charge = character:MB_siddha_bhadrabahu
 				consume_saint_relic_charge = character:MB_siddha_bhadrabahu
@@ -32467,9 +32233,9 @@ MB_saint_no_relics_pulse = {
 		if = {
 			limit = {
 				NOT = { has_global_variable = MB_norelic_MB_siddha_gorakhnath }
-				title:c_sravasti.holder ?= { faith = { has_saint_character = character:MB_siddha_gorakhnath } }
+				title:c_gorakhpur.holder ?= { faith = { has_saint_character = character:MB_siddha_gorakhnath } }
 			}
-			title:c_sravasti.holder ?= {
+			title:c_gorakhpur.holder ?= {
 				consume_saint_relic_charge = character:MB_siddha_gorakhnath
 				consume_saint_relic_charge = character:MB_siddha_gorakhnath
 				consume_saint_relic_charge = character:MB_siddha_gorakhnath

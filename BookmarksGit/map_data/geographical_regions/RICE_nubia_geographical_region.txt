@@ -28,9 +28,14 @@ RICE_greater_egypt = {
 		d_oultrejourdain d_palestine d_urdunn
 		#Arabia
 		d_amman d_shammar
+	
+		d_gharbiyya d_sharqiyya d_minufiyya d_fayyum d_bahnasa d_asyut d_ikhmim d_sidon # Yusseter
 	}
 	regions = {
 		RICE_greater_nubia_region
+	}
+	counties = { # Yusseter
+		c_ghazza c_ramla
 	}
 }
 
@@ -52,6 +57,8 @@ RICE_greater_nubia_region = {
 		d_naqis d_bazin d_baqlin
 		# IBL Duchies
 		#d_wadi_milk d_abwab d_djarin
+	
+		d_maqs d_karsa d_qadarif d_sawakin d_badi d_qataa # Yusseter
 	}
 }
 
@@ -90,6 +97,8 @@ RICE_nile_egypt = {
 		c_qus c_bahnasa c_ushmun c_asyut c_aswan
 		# d_alexandria
 		c_alexandria
+	
+		c_hawf_ramsis c_fuwwa c_nastarawa c_rashid c_faqus c_qalyub c_atfih c_busir c_itsa c_qina c_armant c_hiw c_minya c_suhaj c_manfalut c_isna c_udfu c_lubiya # Yusseter
 	}
 }
 
@@ -101,6 +110,8 @@ RICE_nile_north_nubia = {
 		c_shamir c_abu_hammad c_kurgus
 		# IBL Counties
 		#c_bayuda c_keraba
+	
+		c_baqun c_salima c_bakhit c_wadi_abu_dom c_matamma c_danqayl c_kirbekan # Yusseter
 	}
 }
 
@@ -111,6 +122,8 @@ RICE_nile_south_nubia = {
 		c_wolqayt c_showak c_kassala 
 		# IBL Counties
 		#c_musmar
+	
+		c_kaduru c_burri c_jabal_qayli c_rayra c_geteina c_rufaa c_jabalayn c_anaj c_hawata c_bariya c_taflin # Yusseter
 	}
 }
 
@@ -127,6 +140,8 @@ RICE_nile_ethiopia = {
 		c_wellega
 		c_kaffa
 		c_innarya
+	
+		c_gafat_damot c_ganz c_shinasha c_metekel c_mertule_maryam c_achefer c_wagara c_salamt c_sheka c_garo # Yusseter
 	}
 }
 
@@ -142,6 +157,11 @@ RICE_nubia_and_ethiopia = {
 		d_damot d_kaffa d_sharka
 		# IBL Duchies
 		#d_wadi_milk d_abwab d_djarin
+	
+		d_fitri d_endarta d_maikele_bahr d_amhara d_semien d_ifat d_maqs d_karsa d_qadarif d_innarya # Yusseter
+	}
+	counties = { # Yusseter
+		c_dara c_sharka c_arababni
 	}
 }
 
@@ -156,12 +176,19 @@ RICE_southern_nubia_and_western_ethiopia = {
 		d_damot d_kaffa d_sharka
 		# IBL Duchies
 		#d_djarin
+	
+		d_karsa d_qadarif d_innarya # Yusseter
+	}
+	counties = { # Yusseter
+		c_dara c_sharka c_arababni
 	}
 }
 
 RICE_greater_darfur = {
 	duchies = {
 		d_darfur d_west_darfur d_wadai d_kordofan
+	
+		d_fitri # Yusseter
 	}
 }
 
@@ -177,6 +204,8 @@ RICE_egypt_and_nubia_frontier = {
 RICE_nubia_frontier = {
 	duchies = {
 		d_nobatia d_naqis
+	
+		d_maqs # Yusseter
 	}
 }
 
@@ -184,6 +213,8 @@ RICE_nubia_frontier = {
 RICE_egypt_frontier = {
 	duchies = {
 		d_al-said d_eastern_desert
+	
+		d_bahnasa d_asyut d_ikhmim # Yusseter
 	}
 }
 

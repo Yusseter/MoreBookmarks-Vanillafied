@@ -13,6 +13,8 @@ RICE_volga_river_region = {
 		d_perm d_ural d_udmurtia
 		#Caspian Steppe
 		d_itil d_pecheneg
+	
+		d_inva d_osa d_gajny d_sovkar d_kalmez d_vyatka # Yusseter
 	}
 	counties = {
 		c_beksima c_astrakhan c_azov c_manych c_sarkel

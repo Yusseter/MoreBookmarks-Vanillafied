@@ -6,6 +6,11 @@
 tgp_bao_region = {
 	kingdoms = {
 		k_khotan
+	
+		k_kashgar # Yusseter
+	}
+	duchies = { # Yusseter
+		d_kucha
 	}
 }
 tgp_bi_region = {
@@ -213,6 +218,11 @@ tgp_qian_region = {
 tgp_qin_region = {
 	kingdoms = {
 		k_guannei k_khotan k_longxi_china
+	
+		k_kashgar # Yusseter
+	}
+	duchies = { # Yusseter
+		d_kucha
 	}
 }
 tgp_qiong_region = {

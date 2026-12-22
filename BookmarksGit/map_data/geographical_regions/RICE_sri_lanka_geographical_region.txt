@@ -16,6 +16,8 @@ RICE_sri_lanka_struggle_region = {
 	duchies = {
 		#Lanka
 		d_dakhina_desa d_ruhunu d_sinhala
+	
+		d_malaya d_yalppanam # Yusseter
 	}
 }
 
@@ -33,5 +35,7 @@ RICE_tamilakam_and_lanka = {
 		d_chola_nadu d_pandya_nadu d_chera_nadu d_tondai_nadu
 		#Lanka
 		d_dakhina_desa d_ruhunu d_sinhala
+	
+		d_vadakarai d_nadunadu d_nigarili d_tenpandi d_kerala_singa d_kongu d_vadakongu d_kolattunadu d_venadu d_perumbanappadi d_malaya d_yalppanam # Yusseter
 	}
 }

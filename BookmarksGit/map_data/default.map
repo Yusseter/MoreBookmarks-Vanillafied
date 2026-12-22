@@ -159,7 +159,7 @@ river_provinces = LIST { 8577 8602 }
 ########
 # LAKES
 ########
-lakes = LIST { 943 956 957 979 1018 1080 1088 1107 1108 1486 3265 8736 8737 }
+lakes = LIST { 943 956 957 979 1018 1486 3265 8736 8737 }
 lakes = RANGE { 10088 10090 }
 lakes = RANGE { 1472 1478 }
 lakes = LIST { 1483 1484 }
@@ -176,9 +176,12 @@ lakes = LIST { 7208 }
 # Blocks unit movement.
 
 #Africa
-impassable_mountains = RANGE { 1049 1051 }
-impassable_mountains = LIST { 1080 1088 1089 3294 }
-impassable_mountains = RANGE { 790 807 }
+impassable_mountains = LIST { 1049 }
+impassable_mountains = LIST { 1051 }
+impassable_mountains = LIST { 1088 3294 }
+impassable_mountains = LIST { 790 }
+impassable_mountains = RANGE { 793 799 }
+impassable_mountains = RANGE { 801 807 }
 impassable_mountains = LIST { 1045 1046 }
 impassable_mountains = LIST { 1047 1048 }
 impassable_mountains = LIST { 1334 }
@@ -186,13 +189,17 @@ impassable_mountains = RANGE { 6583 6589 }
 impassable_mountains = RANGE { 6592 6600 }
 impassable_mountains = LIST { 6603 }
 impassable_mountains = RANGE { 6605 6607 }
-impassable_mountains = RANGE { 6416 6426 }
+impassable_mountains = RANGE { 6416 6417 }
+impassable_mountains = RANGE { 6421 6422 }
+impassable_mountains = RANGE { 6424 6426 }
 impassable_mountains = RANGE { 6788 6790 }
 impassable_mountains = RANGE { 6902 6904 }
 impassable_mountains = LIST { 6998 6999 }
 impassable_mountains = RANGE { 8089 8091 }
 impassable_mountains = RANGE { 8097 8099 }
-impassable_mountains = RANGE { 8439 8449 }
+impassable_mountains = RANGE { 8440 8442 }
+impassable_mountains = RANGE { 8445 8447 }
+impassable_mountains = LIST { 8449 }
 
 #Anatolia
 impassable_mountains = RANGE { 5685 5688 }
@@ -243,7 +250,7 @@ impassable_mountains = RANGE { 3289 3292 }
 impassable_mountains = LIST { 1437 1471 1485 }
 impassable_mountains = LIST { 2580 2601 2667 2668 2702 2716 2718 2734 2740 2754 2881 }
 impassable_mountains = LIST { 2884 2908 2929 2930 2944 2974 2996 3002 3011 3022 3026 }
-impassable_mountains = LIST { 3029 3031 3036 }
+impassable_mountains = LIST { 3031 3036 }
 
 #Russia
 impassable_mountains = RANGE { 5516 5518 }
@@ -298,14 +305,15 @@ impassable_mountains = LIST { 1107 1108 1280 6114 }
 impassable_mountains = LIST { 6115 }
 impassable_mountains = LIST { 1320 1322 6123 }
 impassable_mountains = LIST { 1343 1344 1373 1379 1380 6124 }
-impassable_mountains = LIST { 1326 1330 1332 1335 6167 6173 6202 6256 }
-impassable_mountains = RANGE { 6318 6320 }
-impassable_mountains = LIST { 6142 6277 }
+impassable_mountains = LIST { 1326 1330 1332 6167 6202 6256 }
+impassable_mountains = LIST { 6318 }
+impassable_mountains = LIST { 6320 }
+impassable_mountains = LIST { 6142 }
 impassable_mountains = RANGE { 6323 6328 }
 impassable_mountains = RANGE { 7210 7212 }
 impassable_mountains = RANGE { 10131 10133 }
 impassable_mountains = LIST { 10135 10136 }
-impassable_mountains = RANGE { 10140 10145 }
+impassable_mountains = RANGE { 10141 10145 }
 impassable_mountains = LIST { 10183 }
 
 # IMPASSABLE SEA ZONES
@@ -321,12 +329,16 @@ impassable_seas = LIST { 976 978 984 998 1465 1467 8690 8701 }
 
 
 #Places Paradox made up in nearly uninhabited places like mountains and deserts to pad barony count that should actually be impassable/wasteland provinces
-impassable_mountains = LIST { 4267 4538 4541 4629 4817 6870 6981 8174 }
+impassable_mountains = LIST { 4267 4817 6981 8174 }
 
 #Added impassable regions
 impassable_mountains = RANGE { 10156 10162 }
 impassable_mountains = RANGE { 10186 10202 }
-impassable_mountains = RANGE { 10205 10235 }
+impassable_mountains = RANGE { 10205 10214 }
+impassable_mountains = RANGE { 10216 10218 }
+impassable_mountains = RANGE { 10220 10225 }
+impassable_mountains = RANGE { 10227 10232 }
+impassable_mountains = LIST { 10234 }
 impassable_mountains = RANGE { 14303 14309 }
 impassable_mountains = RANGE { 14367 14370 }
 impassable_mountains = RANGE { 13422 13426 }
@@ -335,7 +347,7 @@ impassable_mountains = RANGE { 14039 14081 }
 #Empty provinces from Rajas port over or they were already empty in Rajas. When emptying provinces make sure to remove the 'name' in definitions to prevent an error report
 
 # Yusseter: Source 3222 has no pixels in the current projection.
-impassable_mountains = LIST { 399 416 420 4024 4056 4071 4224 4415 4512 4884 6304 7108 7113 7117 7267 7268 8153 8162 8167 8168 9040 9041 } # Yusseter
+impassable_mountains = LIST { 399 416 420 4024 4056 4224 4415 4512 4884 6304 7108 7113 7117 7267 7268 8153 8162 8167 8168 9040 9041 } # Yusseter
 #impassable_mountains = LIST { 399 416 420 3222 4024 4056 4071 4224 4415 4512 4884 5802 6304 7108 7113 7117 7267 7268 8153 8162 8167 8168 9040 9041 }
 impassable_mountains = LIST { 9069 9074 9084 9171 9184 9185 9193 9227 9236 9295 9360 9394 9468 11512 12001 12035 12799 12888 12946 13430 13450 13503 }
 impassable_mountains = LIST { 13504 13615 }
@@ -345,7 +357,7 @@ impassable_mountains = RANGE { 13919 13922 }
 impassable_mountains = LIST { 13945 14033 14088 }
 impassable_mountains = RANGE { 14091 14094 }
 impassable_mountains = LIST { 14096 }
-impassable_mountains = RANGE { 14098 14100 }
+impassable_mountains = RANGE { 14099 14100 }
 impassable_mountains = LIST { 14105 14165 14166 }
 impassable_mountains = RANGE { 14199 14203 }
 impassable_mountains = LIST { 14363 }
@@ -494,9 +506,119 @@ impassable_mountains = LIST { 16892 }
 impassable_mountains = LIST { 17084 }
 impassable_mountains = LIST { 17116 }
 impassable_mountains = LIST { 17118 }
-impassable_mountains = LIST { 17124 }
-impassable_mountains = LIST { 17125 }
-impassable_mountains = LIST { 17138 }
-impassable_mountains = LIST { 17139 }
+#impassable_mountains = LIST { 17124 } # Yusseter
+#impassable_mountains = LIST { 17125 } # Yusseter
+#impassable_mountains = LIST { 17138 } # Yusseter
+#impassable_mountains = LIST { 17139 } # Yusseter
 sea_zones = LIST { 660 }
+# MB Added End
+# MB Added
+impassable_mountains = LIST { 6122 }
+impassable_mountains = LIST { 7148 }
+impassable_mountains = LIST { 8716 }
+impassable_mountains = LIST { 17463 }
+impassable_mountains = RANGE { 17562 17569 }
+impassable_mountains = LIST { 17578 }
+impassable_mountains = LIST { 17586 }
+impassable_mountains = LIST { 17789 }
+impassable_mountains = LIST { 17845 }
+impassable_mountains = LIST { 17914 }
+impassable_mountains = LIST { 17988 }
+impassable_mountains = RANGE { 17994 17999 }
+impassable_mountains = RANGE { 18069 18070 }
+impassable_mountains = LIST { 18096 }
+impassable_mountains = RANGE { 18102 18103 }
+impassable_mountains = LIST { 18129 }
+impassable_mountains = LIST { 18136 }
+impassable_mountains = RANGE { 18155 18156 }
+impassable_mountains = RANGE { 18161 18162 }
+impassable_mountains = RANGE { 18168 18170 }
+impassable_mountains = LIST { 18179 }
+impassable_mountains = RANGE { 18184 18185 }
+impassable_mountains = LIST { 18191 }
+impassable_mountains = LIST { 18201 }
+impassable_mountains = LIST { 18206 }
+impassable_mountains = LIST { 18215 }
+impassable_mountains = RANGE { 18217 18218 }
+impassable_mountains = RANGE { 18222 18223 }
+impassable_mountains = RANGE { 18228 18230 }
+impassable_mountains = RANGE { 18238 18239 }
+impassable_mountains = LIST { 18242 }
+impassable_mountains = RANGE { 18258 18259 }
+impassable_mountains = RANGE { 18262 18263 }
+impassable_mountains = LIST { 18270 }
+impassable_mountains = LIST { 18276 }
+impassable_mountains = RANGE { 18279 18280 }
+impassable_mountains = RANGE { 18286 18287 }
+impassable_mountains = RANGE { 18290 18291 }
+impassable_mountains = RANGE { 18414 18415 }
+impassable_mountains = LIST { 18424 }
+impassable_mountains = LIST { 18453 }
+impassable_mountains = LIST { 18474 }
+impassable_mountains = LIST { 18526 }
+impassable_mountains = LIST { 18709 }
+impassable_mountains = LIST { 18747 }
+impassable_mountains = LIST { 18808 }
+impassable_mountains = LIST { 18837 }
+impassable_mountains = RANGE { 18897 18898 }
+impassable_mountains = LIST { 18940 }
+impassable_mountains = RANGE { 18952 18953 }
+impassable_mountains = LIST { 18979 }
+impassable_mountains = LIST { 18997 }
+impassable_mountains = LIST { 19004 }
+impassable_mountains = LIST { 19023 }
+impassable_mountains = LIST { 19030 }
+impassable_mountains = RANGE { 19238 19239 }
+impassable_mountains = LIST { 19475 }
+impassable_mountains = LIST { 19973 }
+impassable_mountains = LIST { 19986 }
+impassable_mountains = LIST { 19993 }
+impassable_mountains = RANGE { 20135 20138 }
+impassable_mountains = RANGE { 20164 20165 }
+impassable_mountains = LIST { 20340 }
+impassable_mountains = RANGE { 20354 20355 }
+impassable_mountains = RANGE { 20386 20389 }
+impassable_mountains = RANGE { 20398 20399 }
+impassable_mountains = LIST { 20411 }
+impassable_mountains = LIST { 20426 }
+impassable_mountains = RANGE { 20450 20452 }
+impassable_mountains = RANGE { 20463 20464 }
+impassable_mountains = LIST { 20481 }
+impassable_mountains = RANGE { 20490 20491 }
+impassable_mountains = RANGE { 20503 20504 }
+impassable_mountains = RANGE { 20513 20514 }
+impassable_mountains = LIST { 20538 }
+impassable_mountains = LIST { 20552 }
+impassable_mountains = LIST { 20566 }
+impassable_mountains = RANGE { 20580 20581 }
+impassable_mountains = RANGE { 20591 20592 }
+impassable_mountains = RANGE { 20600 20601 }
+impassable_mountains = LIST { 20609 }
+impassable_mountains = LIST { 20646 }
+impassable_mountains = LIST { 20688 }
+impassable_mountains = RANGE { 20705 20706 }
+impassable_mountains = RANGE { 20722 20723 }
+impassable_mountains = LIST { 20730 }
+impassable_mountains = LIST { 20836 }
+impassable_mountains = LIST { 20983 }
+impassable_mountains = RANGE { 21004 21005 }
+impassable_mountains = LIST { 21020 }
+impassable_mountains = RANGE { 21060 21062 }
+impassable_mountains = RANGE { 21145 21146 }
+impassable_mountains = LIST { 21196 }
+impassable_mountains = LIST { 21227 }
+impassable_mountains = LIST { 21233 }
+impassable_mountains = LIST { 21244 }
+impassable_mountains = LIST { 21264 }
+impassable_mountains = RANGE { 21290 21291 }
+impassable_mountains = LIST { 21302 }
+impassable_mountains = LIST { 21307 }
+impassable_mountains = LIST { 21476 } # Yusseter: 17222
+impassable_mountains = LIST { 21484 } # Yusseter: 17230
+impassable_mountains = LIST { 21526 } # Yusseter: 17283
+river_provinces = LIST { 20290 }
+river_provinces = RANGE { 20384 20385 }
+river_provinces = LIST { 21472 } # Yusseter: 17218
+sea_zones = RANGE { 17946 17949 }
+sea_zones = LIST { 21617 } # Yusseter: 10552
 # MB Added End

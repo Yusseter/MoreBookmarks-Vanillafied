@@ -130,6 +130,8 @@ RICE_enset_region = {
 		d_bali d_samalo # d_shabelle
 		#Adal
 		d_dawaro #d_adal d_mora
+	
+		d_innarya d_bale d_endarta d_maikele_bahr d_amhara d_semien d_ifat # Yusseter
 	}
 }
 
@@ -147,6 +149,8 @@ RICE_south_ethiopia_region = {
 		d_shabelle d_bali d_samalo
 		#Adal
 		d_dawaro d_adal
+	
+		d_qadarif d_innarya d_bale d_ifat # Yusseter
 	}
 }
 

@@ -1407,7 +1407,7 @@ aquileia_to_verona_road = {
 	tier = 1
 	provinces = {
 		2508 #AQUILEIA
-		15197 #PORTOGRUARO # Yusseter: 8766
+		#8766 #PORTOGRUARO # Yusseter
 		2512 #CAORLE
 		2505 #TREVISO
 		2503 #PADUA
@@ -3530,7 +3530,7 @@ benevento_to_capua_road = {
 	tier = 1 # via_appia
 	provinces = {
 		2609 #BENEVENTO
-		15187 #AVERSA # Yusseter: 8756
+		9757 #AVERSA # Yusseter: 8756
 		2606 #CAPUA
 	}
 }
@@ -3944,10 +3944,10 @@ bianzhou_to_yanzhou_road = {
 	provinces = {
 		9822 #KAIFENG
 		9825 #CHENLIU
-		15321 #YUANJU # Yusseter: 8890
-		15320 #NANHUA # Yusseter: 8889
-		15313 #JUYE # Yusseter: 8882
-		15312 #XIAQIU # Yusseter: 8881
+		8890 #YUANJU
+		8889 #NANHUA
+		8882 #JUYE
+		8881 #XIAQIU
 	}
 }
 
@@ -4038,8 +4038,7 @@ bikrampur_to_pundravardhana_road = { # Yusseter
 	provinces = {
 		828 #CHATIGAMA
 		829 #CANDRANATHA
-		830 #
-		1131 #
+		1318 #DEVAPARVATA
 		834 #CHANDPUR
 		1319 #BIKRAMPUR
 		851 #DHAKESHWARI_JATIYA_MANDIR
@@ -4981,7 +4980,7 @@ canasha_to_sukhothai_road = {
 cangzhou_to_hejian_road = {
 	tier = 0
 	provinces = {
-		15322 #QINGCHI # Yusseter: 8891
+		8891 #QINGCHI
 		9712 #SHUCHENG
 		9710 #HEJIAN
 	}
@@ -5041,7 +5040,7 @@ cangzhou_to_yunzhou_road = {
 cangzhou_to_zhenzhou_road = {
 	tier = 0
 	provinces = {
-		15322 #QINGCHI # Yusseter: 8891
+		8891 #QINGCHI
 		9712 #SHUCHENG
 		9711 #LESHOU
 		10312 #RAOYANG
@@ -5088,7 +5087,7 @@ capua_to_salerno_road = {
 	tier = 0
 	provinces = {
 		2606 #CAPUA
-		15187 #AVERSA # Yusseter: 8756
+		9757 #AVERSA # Yusseter: 8756
 		789 #AVELLINO
 		2612 #SALERNO
 	}
@@ -5259,6 +5258,7 @@ chakla_to_barkam_road = {
 	tier = 0
 	provinces = {
 		9330 #Dartsedo
+		12277 #YAOCHUAN # Yusseter
 		9333 #Rongdrak
 		9466 #Tsenlha
 		9467 #Kharsa
@@ -8936,8 +8936,8 @@ goalpara_to_bikrampur_road = { # Yusseter
 		20151 #EGARASINDHUR
 		20147 #BELAVA
 		1324 #SUVARNAGRAM
-		1131 #
-		830 #
+		834 #CHANDPUR
+		1318 #DEVAPARVATA
 		829 #CANDRANATHA
 		828 #CHATIGAMA
 	}
@@ -9339,10 +9339,10 @@ grodno_to_yatvyagi_road = {
 guangzhou_1_to_rongzhou_2_road = {
 	tier = 1
 	provinces = {
-		15323 #NANHAI # Yusseter: 8892
-		15354 #PINGXING # Yusseter: 8923
-		15353 #YONGSHUN # Yusseter: 8922
-		15360 #JINSHUI_1 # Yusseter: 8929
+		8892 #NANHAI
+		8923 #PINGXING
+		8922 #YONGSHUN
+		8929 #JINSHUI_1
 		10238 #CENXI
 		10237 #PUNING_1
 	}
@@ -9480,7 +9480,7 @@ guizhou_1_to_yongzhou_road = {
 	tier = 1
 	provinces = {
 		10056 #LINGUI
-		15388 #XIANGYUAN_1 # Yusseter: 8957
+		8957 #XIANGYUAN_1
 	}
 }
 
@@ -10173,7 +10173,7 @@ hedmork_to_vastergotland_road = {
 	tier = 0
 	provinces = {
 		236 #HEDMORK
-		15200 #STANGE # Yusseter: 8769
+		10117 #STANGE # Yusseter: 8769
 		232 #ROMERRIKI
 		8731 #NORDMARK
 		322 #TISSELSKOG
@@ -10760,9 +10760,9 @@ huichuan_to_yinzhou_1_road = {
 huizhou_1_to_guangzhou_1_road = {
 	tier = 0
 	provinces = {
-		15331 #GUISHAN # Yusseter: 8900
+		8900 #GUISHAN
 		10293 #DONGGUAN
-		15323 #NANHAI # Yusseter: 8892
+		8892 #NANHAI
 	}
 }
 
@@ -12962,21 +12962,12 @@ kanyakubja_to_vodamayutja_road = {
 kara_khoja_to_balgun_road = { # Yusseter
 	tier = 0
 	provinces = {
-		1446 #Qočo
-		21183 #Murtuq
-		21206 #Jiǔquán
-		21185 #Lükčüng
-		21207 #Qongsïr
-		21187 #Pičan
-		21188 #Čïqtïm
-		7470 #Chángquán
-		21301 #Bir Balïq
-		7462 #Xiánquán
-		21211 #Píngquán
-		21212 #Mùxù
-		7507 #Morin Tolochai
-		7504 #Kabtag
-		7502 #Balgun
+		1446 #KARA_KHOJA
+		7470 #LIAOTUN
+		7471 #PULEI
+		7472 #YIZHI
+		7504 #KABTAG
+		7502 #BALGUN
 	}
 }
 
@@ -15051,8 +15042,7 @@ laksmanavati_to_bikrampur_road = { # Yusseter
 		851 #DHAKESHWARI_JATIYA_MANDIR
 		1319 #BIKRAMPUR
 		834 #CHANDPUR
-		1131 #
-		830 #
+		1318 #DEVAPARVATA
 		829 #CANDRANATHA
 		828 #CHATIGAMA
 	}
@@ -15428,7 +15418,7 @@ lennox_to_ulster_road = {
 		1685 #GIRVAN
 		1684 #WIGTOWN
 		14 #CARRICKFERGUS
-		15172 #BANGOR # Yusseter: 8741
+		10106 #BANGOR # Yusseter: 8741
 		15 #DOWNPATRICK
 	}
 }
@@ -17049,8 +17039,8 @@ maurienne_to_viennois_road = {
 mayo_to_dublin_road = {
 	tier = 0
 	provinces = {
-		15176 #CRUACHU # Yusseter: 8745
-		15175 #ADRAGH # Yusseter: 8744
+		10109 #CRUACHU # Yusseter: 8745
+		10112 #ADRAGH # Yusseter: 8744
 		36 #UISNEACH
 		31 #TRIM
 		28 #DUBLIN
@@ -17060,10 +17050,10 @@ mayo_to_dublin_road = {
 mayo_to_thomond_road = {
 	tier = 0
 	provinces = {
-		15176 #CRUACHU # Yusseter: 8745
-		15178 #DA_CHAINOC # Yusseter: 8747
+		10109 #CRUACHU # Yusseter: 8745
+		10111 #DA_CHAINOC # Yusseter: 8747
 		23 #ATHENRY
-		15180 #KINCORA # Yusseter: 8749
+		10113 #KINCORA # Yusseter: 8749
 		47 #NENAGH
 		50 #EMLY
 		49 #WATERFORD
@@ -17073,9 +17063,9 @@ mayo_to_thomond_road = {
 mayo_to_ulster_road = {
 	tier = 0
 	provinces = {
-		15176 #CRUACHU # Yusseter: 8745
+		10109 #CRUACHU # Yusseter: 8745
 		26 #LONGFORD
-		15173 #CLOGHER # Yusseter: 8742
+		10107 #CLOGHER # Yusseter: 8742
 		18 #DUNDALK
 		15 #DOWNPATRICK
 	}
@@ -17707,7 +17697,7 @@ moray_to_inner_hebrides_road = {
 	provinces = {
 		1715 #ELGIN
 		1709 #INVERNESS
-		15206 #URQUHART # Yusseter: 8775
+		10103 #URQUHART # Yusseter: 8775
 		1711 #GLENFINNAN
 		35 #ARDNAMURCHON
 		1691 #MULL
@@ -17721,7 +17711,7 @@ moray_to_orkney_road = {
 		1715 #ELGIN
 		1709 #INVERNESS
 		1703 #DINGWALL
-		15208 #TAIN # Yusseter: 8777
+		10100 #TAIN # Yusseter: 8777
 		1705 #DORNOCH
 		1707 #THURSO
 		8 #KIRKWALL
@@ -18021,8 +18011,7 @@ nabadwipa_to_bikrampur_road = { # Yusseter
 		1311 #RIVER_GANGES
 		1319 #BIKRAMPUR
 		834 #CHANDPUR
-		1131 #
-		830 #
+		1318 #DEVAPARVATA
 		829 #CANDRANATHA
 		828 #CHATIGAMA
 	}
@@ -20652,7 +20641,7 @@ rongzhou_2_to_yongzhou_1_road = {
 	tier = 0
 	provinces = {
 		10237 #PUNING_1
-		15348 #XINGYE # Yusseter: 8917
+		8917 #XINGYE
 		9785 #NINGPU
 		10284 #YONGDING
 		9781 #WUYAUN_1
@@ -21601,7 +21590,7 @@ siggevara_to_peaccam_road = {
 	tier = 0
 	provinces = {
 		380 #SIGGEVARA
-		15214 #YLIKAINUU # Yusseter: 8783
+		10120 #YLIKAINUU # Yusseter: 8783
 		424 #DUORTNUS
 		425 #GIEMPA
 	}
@@ -21837,7 +21826,7 @@ sjeltie_to_siggevara_road = {
 	provinces = {
 		430 #SJELTIE
 		429 #LUSSPIE
-		15212 #UME # Yusseter: 8781
+		10118 #UME # Yusseter: 8781
 		427 #ARJEPLUOVVE
 		374 #LUOKTA
 		373 #JAHKAMAKKE
@@ -21851,7 +21840,7 @@ sjeltie_to_vastvag_road = {
 	provinces = {
 		430 #SJELTIE
 		429 #LUSSPIE
-		15212 #UME # Yusseter: 8781
+		10118 #UME # Yusseter: 8781
 		427 #ARJEPLUOVVE
 		374 #LUOKTA
 		373 #JAHKAMAKKE
@@ -24541,7 +24530,7 @@ ulster_to_inner_hebrides_road = {
 	tier = 0
 	provinces = {
 		15 #DOWNPATRICK
-		15172 #BANGOR # Yusseter: 8741
+		10106 #BANGOR # Yusseter: 8741
 		14 #CARRICKFERGUS
 		13 #SLEMISH
 		1690 #ARRAN
@@ -24688,7 +24677,7 @@ vastergotland_to_vingulmork_road = {
 		317 #LODOSE
 		321 #DALABORG
 		322 #TISSELSKOG
-		15199 #SKI # Yusseter: 8768
+		10116 #SKI # Yusseter: 8768
 		234 #OSLOSYSLAR
 	}
 }
@@ -24761,7 +24750,7 @@ vastvag_to_jamtfir_road = {
 		373 #JAHKAMAKKE
 		374 #LUOKTA
 		427 #ARJEPLUOVVE
-		15212 #UME # Yusseter: 8781
+		10118 #UME # Yusseter: 8781
 		429 #LUSSPIE
 		432 #VUALTJERE
 		438 #FINNFORSAR
@@ -25457,11 +25446,11 @@ yangzhou_to_jiangning_road = {
 yangzhou_to_shouzhou_road = {
 	tier = 0
 	provinces = {
-		15364 #JIANGDU # Yusseter: 8933
-		15366 #LIUHE # Yusseter: 8935
-		15367 #QINGLIU # Yusseter: 8936
-		15368 #QUANJIAO # Yusseter: 8937
-		15372 #SHEN # Yusseter: 8941
+		8933 #JIANGDU
+		8935 #LIUHE
+		8936 #QINGLIU
+		8937 #QUANJIAO
+		8941 #SHEN
 		10249 #SHOUCHUN
 	}
 }
@@ -25819,11 +25808,11 @@ yunyang_to_yuezhou_road = {
 yunzhou_to_huazhou_road = {
 	tier = 0
 	provinces = {
-		15308 #LICHENG # Yusseter: 8877
-		15305 #CHANGQING # Yusseter: 8874
-		15314 #XUCHANG # Yusseter: 8883
-		15316 #JUANCHENG # Yusseter: 8885
-		15317 #PUYANG # Yusseter: 8886
+		8877 #LICHENG
+		8874 #CHANGQING
+		8883 #XUCHANG
+		8885 #JUANCHENG
+		8886 #PUYANG
 		9819 #BAIMA
 	}
 }

@@ -4,6 +4,10 @@ Thumbs.db
 desktop.ini
 
 # IDE, local editor and agent folders and files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.claude/
 .agents/
 .codex/
 /AGENTS.md
@@ -29,5 +33,4 @@ development/local/
 
 # Python cache
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]

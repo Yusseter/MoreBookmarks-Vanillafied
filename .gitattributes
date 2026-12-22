@@ -12,6 +12,7 @@
 *.ps1 text eol=lf
 *.patch text eol=lf
 *.code-workspace text eol=lf
+.editorconfig text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
 

@@ -12,7 +12,7 @@ The project's goals are to:
 
 ## Development Status
 
-This project is under active development and follows the upstream More Bookmarks+ project's ongoing CK3 1.20 updates. Compatibility can vary between revisions and bookmarks.
+This project is under active development and follows the upstream More Bookmarks+ project's ongoing CK3 1.21 updates. Compatibility can vary between revisions and bookmarks.
 
 ## Using The Source
 

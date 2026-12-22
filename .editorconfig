@@ -1,15 +1,19 @@
+# Root
 root = true
 
+# Default
 # Indentation only: preserve existing encoding, line endings, and file contents.
 [*]
 indent_style = tab
 indent_size = 4
 tab_width = 4
 
+# Python files
 [*.py]
 indent_style = space
 indent_size = 4
 
+# Structured text files
 [*.{yml,yaml,md}]
 indent_style = space
 indent_size = 2

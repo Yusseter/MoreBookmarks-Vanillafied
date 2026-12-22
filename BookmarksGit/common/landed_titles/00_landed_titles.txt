@@ -55639,12 +55639,12 @@ e_transcaucasia = { # Localized as Transcaucasia
 					color = { 128 40 20 }
 				}
 			
-				b_khosrekh = { # Localized as Khosrekh
-					province = 17464
+#				b_khosrekh = { # Localized as Khosrekh # Yusseter
+#					province = 17464
 
-					color = { 221 203 156 }
+#					color = { 221 203 156 }
 
-				}
+#				}
 			}
 		
 			c_didoeti = { # Localized as Didoeti
@@ -55796,6 +55796,12 @@ e_transcaucasia = { # Localized as Transcaucasia
 				b_kuli = { # Yusseter: moved from c_lazia/MPE_21457
 					province = 13328
 					color = { 128 40 20 }
+				}
+				b_khosrekh = { # Localized as Khosrekh # Yusseter: Moved from c_gumik
+					province = 17464
+
+					color = { 221 203 156 }
+
 				}
 			}
 
@@ -113417,12 +113423,6 @@ e_persia = { # Localized as Persian Empire
 				}
 				b_rev_ardashir = { # Localized as Rēv-Ardashīr
 					province = 17865
-
-					color = { 145 235 45 }
-
-				}
-				b_kharak = { # Localized as Khārak
-					province = 17868
 
 					color = { 145 235 45 }
 
@@ -190931,10 +190931,10 @@ h_india = {					  # Titular, created by special decision only if entire India is
 							}
 	
 						}
-					b_makhel = { # Localized as Makhel
-						province = 20264
-						color = { 95 170 90 }
-					}
+#					b_makhel = { # Localized as Makhel # Yusseter
+#						province = 20264
+#						color = { 95 170 90 }
+#					}
 					}
 			
 				c_khoupum = { # Localized as Khoupum
@@ -190945,6 +190945,10 @@ h_india = {					  # Titular, created by special decision only if entire India is
 						color = { 95 170 90 }
 	
 						}
+					b_makhel = { # Localized as Makhel # Yusseter: Moved from c_manipur
+						province = 20264
+						color = { 95 170 90 }
+					}
 
 				}
 			}
@@ -207654,11 +207658,11 @@ e_qixi = { # Localized as Qixi
 						name_list_han_chu = cn_chiting
 					}
 				}
-				b_liaotun = { # Localized as Chángquán
-					province = 7470
+#				b_liaotun = { # Localized as Chángquán # Yusseter
+#					province = 7470
 
-					color = { 110 40 135 }
-				}
+#					color = { 110 40 135 }
+#				}
 
 
 			}
@@ -207762,6 +207766,18 @@ e_qixi = { # Localized as Qixi
 
 					color = { 145 55 100 }
 				}
+				# Yusseter 0
+				b_liaotun = { # Localized as Chángquán # Yusseter: Moved from c_pichan
+					province = 7470
+
+					color = { 110 40 135 }
+				}
+				b_minggam = { # Localized as Chángliúshuǐ # Yusseter: Moved from c_burgasutai
+					province = 9617
+
+					color = { 180 75 105 }
+				}
+				# Yusseter 1
 			}
 			c_barkul = { # Localized as Barköl
 				color = { 20 192 57 }
@@ -207819,11 +207835,11 @@ e_qixi = { # Localized as Qixi
 
 					color = { 210 105 135 }
 				}
-				b_minggam = { # Localized as Chángliúshuǐ
-					province = 9617
+#				b_minggam = { # Localized as Chángliúshuǐ # Yusseter
+#					province = 9617
 
-					color = { 180 75 105 }
-				}
+#					color = { 180 75 105 }
+#				}
 			
 				b_urtu_bulak = { # Localized as Kǔshuǐ
 					province = 9619

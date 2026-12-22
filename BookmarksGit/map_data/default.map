@@ -619,6 +619,11 @@ impassable_mountains = LIST { 21526 } # Yusseter: 17283
 river_provinces = LIST { 20290 }
 river_provinces = RANGE { 20384 20385 }
 river_provinces = LIST { 21472 } # Yusseter: 17218
-sea_zones = RANGE { 17946 17949 }
-sea_zones = LIST { 21617 } # Yusseter: 10552
+# Yusseter 0
+# Yusseter: These source seas are dry land in the native heightmap.
+impassable_mountains = RANGE { 17946 17949 }
+impassable_mountains = LIST { 21617 } # Yusseter: 10552
+#sea_zones = RANGE { 17946 17949 }
+#sea_zones = LIST { 21617 }
+# Yusseter 1
 # MB Added End

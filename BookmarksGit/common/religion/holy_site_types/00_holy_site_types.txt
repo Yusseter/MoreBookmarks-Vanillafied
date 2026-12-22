@@ -17672,7 +17672,7 @@ kangla = {
 
 # Makhel, where the ancestors of the Naga peoples lived together before they parted
 makhel = {
-	county = c_manipur
+	county = c_khoupum # Yusseter: c_manipur
 	barony = b_makhel
 
 	county_holder_character_modifier = {

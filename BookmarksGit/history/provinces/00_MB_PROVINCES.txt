@@ -130042,14 +130042,6 @@ rite = armenian_rite
 		holding = none
 	}
 }
-17868 = { # Rīshahr - Khārak
-	# Khārak, an island off the coast of Ardashīr-Khurra, with a large Church of the East monastery (church, library, refectory and monks' cells) of the 7th to 9th centuries
-	holding = church_holding
-	900.1.1 = {
-		# The monastery's pottery ends in the 9th century; later the island was known for its pearls, dates and fruit, and as a stage for ships between India and Baṣra
-		holding = none
-	}
-}
 18261 = { # Rīshahr - Ṣafāra
 	# Ṣafāra, the town of Dasht al-Dastaqān, a hot lowland through which the Shādhkān river reaches the sea; in Iṣṭakhrī's day most of it belonged to Muẓaffar b. Jaʿfar
 	holding = none

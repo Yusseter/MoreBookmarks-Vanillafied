@@ -33439,7 +33439,7 @@ mpo_1234_tributary_setup_effect = {
 	# k_dali
     title:k_dali.holder ?= {
         save_scope_as = suzerain
-		title:d_tengchong.holder ?= {
+		title:c_myitkyina.holder ?= { # Yusseter: title:d_myitkyina.holder
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
 		#title:d_muang_thaeng.holder ?= { # Yusseter
@@ -33496,7 +33496,7 @@ mpo_1234_tributary_setup_effect = {
         #title:c_hsipaw.holder ?= { # Yusseter
         #    break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         #}
-        title:d_yongchang.holder ?= {
+        title:c_hsenwi.holder ?= { # Yusseter: title:d_north_shan.holder
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
         title:d_mongnai.holder ?= {

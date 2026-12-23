@@ -165373,20 +165373,20 @@ hedong_kew_001 = { #高永年 Gao Yongnian. 河東路蕃官如京副使 until 10
 		name = "Nangxiao"
 		add_pressed_claim = title:k_xia
 		effect = {
-			set_realm_capital = title:c_xingqing
+			set_realm_capital = title:c_huaiyuan # Yusseter: title:c_xingqing
 			spawn_army = {
 				uses_supply = no
 				inheritable = yes
 				name = mongol_event_troops
 				levies = 1000
-				location = province:12157
-				origin = province:12157
+				location = province:12960 # Yusseter: province:9546
+				origin = province:12960 # Yusseter: province:9546
 			}
 			spawn_army = {
 				name = event_troop_default_name
 				levies = 2000
-				location = province:12157
-				origin = province:12157
+				location = province:12960 # Yusseter: province:9546
+				origin = province:12960 # Yusseter: province:9546
 				inheritable = yes
 			}
 		}

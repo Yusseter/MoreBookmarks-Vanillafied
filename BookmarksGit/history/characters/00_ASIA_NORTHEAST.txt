@@ -23556,10 +23556,75 @@ korean_gang_sincheon_140 = {
 
 # Extension of korean_baek_daeheung_1 line
 
+korean_baek_daeheung_2 = {
+	name = "Dae_sung"
+	dynasty = korean_gang_sincheon
+	father = korean_baek_daeheung_1 # Yu
+	rite = avatamsaka
+	culture = goryeo
+	1143.6.22 = {
+		birth = yes
+	}
+	1209.1.18 = {
+		death = yes
+	}
+}
 
+korean_baek_daeheung_3 = {
+	name = "Sang_heon"
+	dynasty = korean_gang_sincheon
+	father = korean_baek_daeheung_2 # Dae_sung
+	rite = avatamsaka
+	culture = goryeo
+	1173.3.9 = {
+		birth = yes
+	}
+	1241.7.30 = {
+		death = yes
+	}
+}
 
+korean_baek_daeheung_4 = {
+	name = "Bok_heung"
+	dynasty = korean_gang_sincheon
+	father = korean_baek_daeheung_3 # Sang_heon
+	rite = avatamsaka
+	culture = goryeo
+	1203.8.17 = {
+		birth = yes
+	}
+	1272.4.5 = {
+		death = yes
+	}
+}
 
+korean_baek_daeheung_5 = {
+	name = "Jin_heung"
+	dynasty = korean_gang_sincheon
+	father = korean_baek_daeheung_4 # Bok_heung
+	rite = avatamsaka
+	culture = goryeo
+	1234.1.25 = {
+		birth = yes
+	}
+	1305.9.12 = {
+		death = yes
+	}
+}
 
+korean_baek_daeheung_6 = {
+	name = "Myeong_won"
+	dynasty = korean_gang_sincheon
+	father = korean_baek_daeheung_5 # Jin_heung
+	rite = avatamsaka
+	culture = goryeo
+	1265.6.4 = {
+		birth = yes
+	}
+	1340.2.18 = {
+		death = yes
+	}
+}
 
 ####################################### Dynasty: korean_geom_bonghwa #######################################
 korean_geom_bonghwa_1 = {

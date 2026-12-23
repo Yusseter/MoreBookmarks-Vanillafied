@@ -1775,6 +1775,30 @@ colored_emblem_texture_lists = {
 		1000 = "ce_tamgha_oghuz_yazgir.dds"
 		1000 = "ce_tamgha_oghuz_eymur.dds"
 		1000 = "ce_endless_knot_square.dds"
+		#Other Tamgha
+		1000 = "tamga1.dds"
+		1000 = "tamga2.dds"
+		1000 = "tamga3.dds"
+		1000 = "tamga4.dds"
+		1000 = "tamga5.dds"
+		1000 = "tamga6.dds"
+		1000 = "tamga7.dds"
+		1000 = "tamga8.dds"
+		1000 = "tamga9.dds"
+		1000 = "tamga10.dds"
+		1000 = "tamga11.dds"
+		1000 = "tamga12.dds"
+		1000 = "tamga13.dds"
+		1000 = "tamga14.dds"
+		1000 = "tamga15.dds"
+		1000 = "tamga16.dds"
+		1000 = "tamga17.dds"
+		1000 = "tamga18.dds"
+		1000 = "tamga19.dds"
+		1000 = "tamga20.dds"
+		1000 = "tamga21.dds"
+		1000 = "tamga22.dds"
+		1000 = "tamga23.dds"
 		# Mongols
 		1000 = "ce_tamgha_mongol_mengu_timur.dds"
 		1000 = "ce_tamgha_mongol_kaidu.dds"
@@ -3977,7 +4001,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Wang_738B"
 						dynasty_has_base_name = "dynn_Wang_738B_KO"
 						dynasty_has_base_name = "dynn_Vuong_738B"
-						dynasty_has_base_name = "dynn_Wang1"			# MB: China super-dynasty # Yusseter
+						dynasty_has_base_name = "dynn_Wang1"			# MB: China super-dynasty
 					}
 				}
 			}
@@ -3991,7 +4015,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Li_674E"
 						dynasty_has_base_name = "dynn_I_674E"
 						dynasty_has_base_name = "dynn_Ly_674E"
-						dynasty_has_base_name = "dynn_Li1"				# MB: China super-dynasty # Yusseter
+						dynasty_has_base_name = "dynn_Li1"				# MB: China super-dynasty
 					}
 				}
 			}
@@ -4005,7 +4029,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Zhang_5F35"
 						dynasty_has_base_name = "dynn_Jang_5F35"
 						dynasty_has_base_name = "dynn_Truong_5F35"
-						dynasty_has_base_name = "dynn_Zhang1"			# MB: China super-dynasty # Yusseter
+						dynasty_has_base_name = "dynn_Zhang1"			# MB: China super-dynasty
 					}
 				}
 			}
@@ -4019,7 +4043,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Liu_5289"
 						dynasty_has_base_name = "dynn_Yu_5289"
 						dynasty_has_base_name = "dynn_Luu_5289"
-						dynasty_has_base_name = "dynn_Liu1"				# MB: China super-dynasty 劉 # Yusseter
+						dynasty_has_base_name = "dynn_Liu1"				# MB: China super-dynasty 劉
 					}
 				}
 			}
@@ -4032,9 +4056,9 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Chen_9673"
 						dynasty_has_base_name = "dynn_Tran_9673"
-						dynasty_has_base_name = "dynn_Jin_C9C4"			# MB: Korea Jin (generic, assigned 陳) # Yusseter
-						dynasty_has_base_name = "dynn_Jin_kor"			# MB: Korea Jin (generic) # Yusseter
-						dynasty_has_base_name = "dynn_Chen1"			# MB: China super-dynasty 陳 # Yusseter
+						dynasty_has_base_name = "dynn_Chen1"			# MB: China super-dynasty 陳
+						dynasty_has_base_name = "dynn_Jin_C9C4"			# MB: Korea Jin (generic, assigned 陳)
+						dynasty_has_base_name = "dynn_Jin_kor"			# MB: Korea Jin (generic)
 					}
 				}
 			}
@@ -4049,7 +4073,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Yang_694A_KO"
 						dynasty_has_base_name = "dynn_An_694A"
 						dynasty_has_base_name = "dynn_Duong_694A"
-						dynasty_has_base_name = "dynn_Yang1"			# MB: China super-dynasty 楊 # Yusseter
+						dynasty_has_base_name = "dynn_Yang1"			# MB: China super-dynasty 楊
 					}
 				}
 			}
@@ -4063,8 +4087,8 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Huang_9EC3"
 						dynasty_has_base_name = "dynn_Hoang_9EC3"
 						dynasty_has_base_name = "dynn_Huang_9EC4"
-						dynasty_has_base_name = "dynn_Hwang"			# MB: Korea Hwang 黃 # Yusseter
-						dynasty_has_base_name = "dynn_Huang1"			# MB: China super-dynasty 黃 # Yusseter
+						dynasty_has_base_name = "dynn_Huang1"			# MB: China super-dynasty 黃
+						dynasty_has_base_name = "dynn_Hwang"			# MB: Korea Hwang 黃
 					}
 				}
 			}
@@ -4078,7 +4102,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Zhao_8D99"
 						dynasty_has_base_name = "dynn_Jo_8D99"
 						dynasty_has_base_name = "dynn_Trieu_8D99"
-						dynasty_has_base_name = "dynn_Zhao1"			# MB: China super-dynasty 趙 # Yusseter
+						dynasty_has_base_name = "dynn_Zhao1"			# MB: China super-dynasty 趙
 					}
 				}
 			}
@@ -4092,7 +4116,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Wu_5433"
 						dynasty_has_base_name = "dynn_O_5433"
 						dynasty_has_base_name = "dynn_Ngo_5433"
-						dynasty_has_base_name = "dynn_Wu1"				# MB: China super-dynasty 吳 # Yusseter
+						dynasty_has_base_name = "dynn_Wu1"				# MB: China super-dynasty 吳
 					}
 				}
 			}
@@ -4105,7 +4129,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Zhou_5468"
 						dynasty_has_base_name = "dynn_Ju_5468"
-						dynasty_has_base_name = "dynn_Zhou1"			# MB: China super-dynasty 周 # Yusseter
+						dynasty_has_base_name = "dynn_Zhou1"			# MB: China super-dynasty 周
 					}
 				}
 			}
@@ -4118,7 +4142,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Xu_5F90"
 						dynasty_has_base_name = "dynn_Seo_5F90"
-						dynasty_has_base_name = "dynn_Xu1"				# MB: China super-dynasty 徐 # Yusseter
+						dynasty_has_base_name = "dynn_Xu1"				# MB: China super-dynasty 徐
 					}
 				}
 			}
@@ -4131,7 +4155,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Sun_5B6B"
 						dynasty_has_base_name = "dynn_Ton_5B6B"
-						dynasty_has_base_name = "dynn_Sun1"				# MB: China super-dynasty 孫 # Yusseter
+						dynasty_has_base_name = "dynn_Sun1"				# MB: China super-dynasty 孫
 					}
 				}
 			}
@@ -4144,7 +4168,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Ma_99AC"
 						dynasty_has_base_name = "dynn_Ma_99AC_KO"
-						dynasty_has_base_name = "dynn_Ma1"				# MB: China super-dynasty 馬 # Yusseter
+						dynasty_has_base_name = "dynn_Ma1"				# MB: China super-dynasty 馬
 					}
 				}
 			}
@@ -4158,7 +4182,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Zhu_6731"
 						dynasty_has_base_name = "dynn_Ju_6731"
 						dynasty_has_base_name = "dynn_Chu_6731"
-						dynasty_has_base_name = "dynn_Zhu1"				# MB: China super-dynasty 朱 # Yusseter
+						dynasty_has_base_name = "dynn_Zhu1"				# MB: China super-dynasty 朱
 					}
 				}
 			}
@@ -4184,7 +4208,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Guo_90ED"
 						dynasty_has_base_name = "dynn_Gwak_90ED"
 						dynasty_has_base_name = "dynn_Quach_90ED"
-						dynasty_has_base_name = "dynn_Guo1"				# MB: China super-dynasty 郭 # Yusseter
+						dynasty_has_base_name = "dynn_Guo1"				# MB: China super-dynasty 郭
 					}
 				}
 			}
@@ -4210,8 +4234,8 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Lin_6797"
 						dynasty_has_base_name = "dynn_Rim_6797"
 						dynasty_has_base_name = "dynn_Lam_6797"
-						dynasty_has_base_name = "dynn_Yim"				# MB: Korea Yim 林 # Yusseter
-						dynasty_has_base_name = "dynn_Lin1"				# MB: China super-dynasty 林 # Yusseter
+						dynasty_has_base_name = "dynn_Lin1"				# MB: China super-dynasty 林
+						dynasty_has_base_name = "dynn_Yim"				# MB: Korea Yim 林
 					}
 				}
 			}
@@ -4225,7 +4249,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Gao_9AD8"
 						dynasty_has_base_name = "dynn_Go_9AD8"
 						dynasty_has_base_name = "dynn_Cao_9AD8"
-						dynasty_has_base_name = "dynn_Gao1"				# MB: China super-dynasty 高 # Yusseter
+						dynasty_has_base_name = "dynn_Gao1"				# MB: China super-dynasty 高
 					}
 				}
 			}
@@ -4251,7 +4275,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Zheng_912D"
 						dynasty_has_base_name = "dynn_Jeong_912D"
 						dynasty_has_base_name = "dynn_Trinh_912D"
-						dynasty_has_base_name = "dynn_Zheng1"			# MB: China super-dynasty 鄭 # Yusseter
+						dynasty_has_base_name = "dynn_Zheng1"			# MB: China super-dynasty 鄭
 					}
 				}
 			}
@@ -4264,7 +4288,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Liang_6881"
 						dynasty_has_base_name = "dynn_Yang_6881"
-						dynasty_has_base_name = "dynn_Liang1"			# MB: China super-dynasty 梁 # Yusseter
+						dynasty_has_base_name = "dynn_Liang1"			# MB: China super-dynasty 梁
 					}
 				}
 			}
@@ -4277,7 +4301,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Xie_8B1D"
 						dynasty_has_base_name = "dynn_Ta_8B1D"
-						dynasty_has_base_name = "dynn_Xie1"				# MB: China super-dynasty 謝 # Yusseter
+						dynasty_has_base_name = "dynn_Xie1"				# MB: China super-dynasty 謝
 					}
 				}
 			}
@@ -4291,7 +4315,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Song_5B8B"
 						dynasty_has_base_name = "dynn_Song_5B8B_KO"
 						dynasty_has_base_name = "dynn_Tong_5B8B"
-						dynasty_has_base_name = "dynn_Song1"			# MB: China super-dynasty 宋 # Yusseter
+						dynasty_has_base_name = "dynn_Song1"			# MB: China super-dynasty 宋
 					}
 				}
 			}
@@ -4301,7 +4325,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Tang_5510"
 						dynasty_has_base_name = "dynn_Tang1"			# MB: China super-dynasty 唐
 					}
@@ -4312,12 +4336,13 @@ colored_emblem_texture_lists = {
 	
 		special_selection = {
 			trigger = {
-				dynasty ?= { # Yusseter
+				dynasty ?= {
 					OR = {
 						dynasty_has_base_name = "dynn_Xu_8A31"
+						dynasty_has_base_name = "dynn_Xu2"				# MB: China super-dynasty 許
 						dynasty_has_base_name = "dynn_Heo_8F09"		# MB: Korea Heo 許 (note: key hex may be typo, should be 8A31)
-						dynasty_has_base_name = "dynn_Heo"		# MB: Korea Heo 許
-						dynasty_has_base_name = "dynn_Xu2"				# MB: China super-dynasty 許 # Yusseter
+						dynasty_has_base_name = "dynn_Heo_8A31"		# MB: Korea Heo 許 (alt key if corrected)
+						dynasty_has_base_name = "dynn_Heo"		# MB: Korea Heo 許 
 					}
 				}
 			}
@@ -4330,7 +4355,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Deng_9127"
 						dynasty_has_base_name = "dynn_Dang_9127"
-						dynasty_has_base_name = "dynn_Deng1"			# MB: China super-dynasty 鄧 # Yusseter
+						dynasty_has_base_name = "dynn_Deng1"			# MB: China super-dynasty 鄧
 					}
 				}
 			}
@@ -4343,7 +4368,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Han_97D3"
 						dynasty_has_base_name = "dynn_Han_97D3_KO"
-						dynasty_has_base_name = "dynn_Han1"				# MB: China super-dynasty 韓 # Yusseter
+						dynasty_has_base_name = "dynn_Han1"				# MB: China super-dynasty 韓
 					}
 				}
 			}
@@ -4357,7 +4382,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Feng_99AE"
 						dynasty_has_base_name = "dynn_Pung_99AE"
 						dynasty_has_base_name = "dynn_Phung_99AE"
-						dynasty_has_base_name = "dynn_Feng2"			# MB: China super-dynasty 馮 # Yusseter
+						dynasty_has_base_name = "dynn_Feng2"			# MB: China super-dynasty 馮
 					}
 				}
 			}
@@ -4367,7 +4392,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Cao_66F9"
 						dynasty_has_base_name = "dynn_Cao"				# MB: China super-dynasty 曹 (short key)
 						dynasty_has_base_name = "dynn_Cao1"				# MB: China super-dynasty 曹 (numbered key)
@@ -4394,7 +4419,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Xiao_856D"
 						dynasty_has_base_name = "dynn_Xiao1"			# MB: China super-dynasty 蕭
 					}
@@ -4428,7 +4453,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Pan_6F58"
 						dynasty_has_base_name = "dynn_Phan_6F58"
-						dynasty_has_base_name = "dynn_Pan1"				# MB: China super-dynasty 潘 # Yusseter
+						dynasty_has_base_name = "dynn_Pan1"				# MB: China super-dynasty 潘
 					}
 				}
 			}
@@ -4438,7 +4463,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Yuan_8881"
 						dynasty_has_base_name = "dynn_Yuan1"			# MB: China super-dynasty 袁
 					}
@@ -4453,7 +4478,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Cai_8521"
 						dynasty_has_base_name = "dynn_Chae_8521"
-						dynasty_has_base_name = "dynn_Cai1"				# MB: China super-dynasty 蔡 # Yusseter
+						dynasty_has_base_name = "dynn_Cai1"				# MB: China super-dynasty 蔡
 					}
 				}
 			}
@@ -4463,7 +4488,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Jiang_8523"
 						dynasty_has_base_name = "dynn_Jiang1"			# MB: China super-dynasty 蔣
 					}
@@ -4475,7 +4500,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Yu_4F59"
 						dynasty_has_base_name = "dynn_Yu4"				# MB: China super-dynasty 余 (Luoyuan branch)
 						dynasty_has_base_name = "dynn_Yu6"				# MB: China super-dynasty 余 (Shangrao branch)
@@ -4504,7 +4529,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Du_675C"
 						dynasty_has_base_name = "dynn_Du_675C_KO"
 						dynasty_has_base_name = "dynn_Do_675C"
-						dynasty_has_base_name = "dynn_Du1"				# MB: China super-dynasty 杜 # Yusseter
+						dynasty_has_base_name = "dynn_Du1"				# MB: China super-dynasty 杜
 					}
 				}
 			}
@@ -4528,7 +4553,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Wei_9B4F"
 						dynasty_has_base_name = "dynn_Wei1"				# MB: China super-dynasty 魏
 					}
@@ -4556,7 +4581,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Lu_5442"
 						dynasty_has_base_name = "dynn_Yeo_5442"
-						dynasty_has_base_name = "dynn_Lv1"				# MB: China super-dynasty 呂 # Yusseter
+						dynasty_has_base_name = "dynn_Lv1"				# MB: China super-dynasty 呂
 					}
 				}
 			}
@@ -4569,7 +4594,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Ding_4E01"
 						dynasty_has_base_name = "dynn_Dinh_4E01"
-						dynasty_has_base_name = "dynn_Ding1"			# MB: China super-dynasty 丁 # Yusseter
+						dynasty_has_base_name = "dynn_Ding1"			# MB: China super-dynasty 丁
 					}
 				}
 			}
@@ -4582,7 +4607,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Ren_4EFB"
 						dynasty_has_base_name = "dynn_Im_4EFB"
-						dynasty_has_base_name = "dynn_Ren1"				# MB: China super-dynasty 任 # Yusseter
+						dynasty_has_base_name = "dynn_Ren1"				# MB: China super-dynasty 任
 					}
 				}
 			}
@@ -4606,7 +4631,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Shen_6C88"
 						dynasty_has_base_name = "dynn_Shen1"			# MB: China super-dynasty 沈
 					}
@@ -4640,7 +4665,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Cui_5D14"
 						dynasty_has_base_name = "dynn_Choe_5D14"
-						dynasty_has_base_name = "dynn_Cui1"				# MB: China super-dynasty 崔 # Yusseter
+						dynasty_has_base_name = "dynn_Cui1"				# MB: China super-dynasty 崔
 					}
 				}
 			}
@@ -4662,7 +4687,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Lu_9678"
 						dynasty_has_base_name = "dynn_Lu2"				# MB: China super-dynasty 陸 (Wujun)
 					}
@@ -4677,7 +4702,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Fan_8303"
 						dynasty_has_base_name = "dynn_Pham_8303"
-						dynasty_has_base_name = "dynn_Fan1"				# MB: China super-dynasty 范 # Yusseter
+						dynasty_has_base_name = "dynn_Fan1"				# MB: China super-dynasty 范
 					}
 				}
 			}
@@ -4687,7 +4712,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Wang_6C6A"
 						dynasty_has_base_name = "dynn_Wang3"			# MB: China super-dynasty 汪 (Xin'an)
 					}
@@ -4725,7 +4750,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Wei_97CB"
 						dynasty_has_base_name = "dynn_Wei2"				# MB: China super-dynasty 韋 (Jingzhao)
 					}
@@ -4737,7 +4762,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Jia_8CC8"
 						dynasty_has_base_name = "dynn_Jia1"				# MB: China super-dynasty 賈
 					}
@@ -4768,7 +4793,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Fang_65B9"
 						dynasty_has_base_name = "dynn_Fang2"			# MB: China super-dynasty 方 (Chun'an)
 					}
@@ -4820,7 +4845,7 @@ colored_emblem_texture_lists = {
 	
 		special_selection = {
 			trigger = {
-				dynasty ?= { # Yusseter
+				dynasty ?= {
 					OR = {
 						dynasty_has_base_name = "dynn_Qiu_90B1"
 						dynasty_has_base_name = "dynn_Qiu3"				# MB: China super-dynasty 丘 (Bohai Qiu)
@@ -4833,7 +4858,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Hou_4FAF"
 						dynasty_has_base_name = "dynn_Hou1"				# MB: China super-dynasty 侯
 					}
@@ -4855,7 +4880,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Yin_5C39"
 						dynasty_has_base_name = "dynn_Yun_5C39"
-						dynasty_has_base_name = "dynn_Yin1"				# MB: China super-dynasty 尹 (Daibei) # Yusseter
+						dynasty_has_base_name = "dynn_Yin1"				# MB: China super-dynasty 尹 (Daibei)
 					}
 				}
 			}
@@ -4882,7 +4907,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Duan_6BB5"
 						dynasty_has_base_name = "dynn_Doan_6BB5"
-						dynasty_has_base_name = "dynn_Duan1"			# MB: China super-dynasty 段 # Yusseter
+						dynasty_has_base_name = "dynn_Duan1"			# MB: China super-dynasty 段
 					}
 				}
 			}
@@ -4959,7 +4984,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Mao_6BDB"
 						dynasty_has_base_name = "dynn_Mao1"				# MB: China super-dynasty 毛
 					}
@@ -5016,7 +5041,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Wu_6B66"
 						dynasty_has_base_name = "dynn_Vu_6B66"
-						dynasty_has_base_name = "dynn_Wu2"				# MB: China super-dynasty 武 (Zetian Wu) # Yusseter
+						dynasty_has_base_name = "dynn_Wu2"				# MB: China super-dynasty 武 (Zetian Wu)
 					}
 				}
 			}
@@ -5026,7 +5051,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Qian_9322"
 						dynasty_has_base_name = "dynn_Qian1"			# MB: China super-dynasty 錢
 					}
@@ -5048,7 +5073,7 @@ colored_emblem_texture_lists = {
 					OR = {
 						dynasty_has_base_name = "dynn_Yan_56B4"
 						dynasty_has_base_name = "dynn_Nghiem_56B4"
-						dynasty_has_base_name = "dynn_Yan1"				# MB: China super-dynasty 嚴 (Linchuan Yan) # Yusseter
+						dynasty_has_base_name = "dynn_Yan1"				# MB: China super-dynasty 嚴 (Linchuan Yan)
 					}
 				}
 			}
@@ -5167,7 +5192,7 @@ colored_emblem_texture_lists = {
 						dynasty_has_base_name = "dynn_Wen_6587"
 						dynasty_has_base_name = "dynn_Mun_6587"
 						dynasty_has_base_name = "dynn_Van_6587"
-						dynasty_has_base_name = "dynn_Wen2"				# MB: China super-dynasty 文 (Jiexi Wen) # Yusseter
+						dynasty_has_base_name = "dynn_Wen2"				# MB: China super-dynasty 文 (Jiexi Wen)
 					}
 				}
 			}
@@ -5209,7 +5234,7 @@ colored_emblem_texture_lists = {
 			100 = "ce_seal_name_chu_695a.dds"
 		}
 
-			special_selection = {
+		special_selection = {
 			trigger = {
 				dynasty ?= { dynasty_has_base_name = "dynn_Yan_71D5" }
 			}
@@ -5310,7 +5335,7 @@ colored_emblem_texture_lists = {
 		special_selection = {
 			trigger = {
 				dynasty ?= {
-					OR = { # Yusseter
+					OR = {
 						dynasty_has_base_name = "dynn_Murong_6155_5BB9"
 						dynasty_has_base_name = "dynn_Murong"			# MB: China super-dynasty 慕容 (short key)
 					}
@@ -5319,7 +5344,322 @@ colored_emblem_texture_lists = {
 			100 = "ce_seal_name_rong_5bb9.dds"
 		}
 
+		# MB: 歐陽 compound — uses 歐 seal as closest representative character
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Ouyang1" }
+			}
+			100 = "ce_seal_name_ou_6b50.dds"
+		}
+
+		# MB: 司馬 compound — uses 司 seal as closest representative character
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Sima1" }
+			}
+			100 = "ce_seal_name_si_53f8.dds"
+		}
+
+		# -----------------------------------------------------------------------
+		# MB: NEW BLOCKS — KOREAN PARADOX SEALS
+		# -----------------------------------------------------------------------
+
+		# 洪 (홍) Hong
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Hong_6D2A" }
+			}
+			100 = "ce_seal_name_hong_6d2a.dds"
+		}
+
+		# 安 (안) An
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_An_5B89" }
+			}
+			100 = "ce_seal_name_an_5b89.dds"
+		}
+
+		# 閔 (민) Min
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Min_9594" }
+			}
+			100 = "ce_seal_name_min_95a9.dds"
+		}
+
+		# 慶 (경) Gyeong
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Gyeong_6176" }
+			}
+			100 = "ce_seal_name_qing_6176.dds"
+		}
+
+		# 太 (태) Tae — Balhae Dae descendants in Goryeo
+		# No 太 seal exists; uses 大 as deliberate visual callback to Balhae origin
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Tae_592A" }
+			}
+			100 = "ce_seal_name_da_5927.dds"
+		}
+
+		# -----------------------------------------------------------------------
+		# MB: NEW BLOCKS — BAIJIA SEALS (China)
+		# -----------------------------------------------------------------------
+
+		# 葛 (Gě) Ge — baijia44
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Ge1" }
+			}
+			100 = "baijia44.dds"
+		}
+
+		# 苗 (Miáo) Miao — baijia53
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Miao1" }
+			}
+			100 = "baijia53.dds"
+		}
+
+		# 滕 (Téng) Teng — baijia73
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Teng1" }
+			}
+			100 = "baijia73.dds"
+		}
+
+		# 畢 (Bì) Bi — baijia76
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Bi1" }
+			}
+			100 = "baijia76.dds"
+		}
+
+		# 狄 (Dí) Di — baijia108
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Di1" }
+			}
+			100 = "baijia108.dds"
+		}
+
+		# 刁 (Diāo) Diao — baijia148
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Diao1" }
+			}
+			100 = "baijia148.dds"
+		}
+
+		# 裴 (Péi) Pei — baijia197
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Pei1" }
+			}
+			100 = "baijia197.dds"
+		}
+
+		# 翁 (Wēng) Weng — baijia200
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Weng1" }
+			}
+			100 = "baijia200.dds"
+		}
+
+		# 祖 (Zǔ) Zu — baijia249
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Zu1" }
+			}
+			100 = "baijia249.dds"
+		}
+
+		# 和 (Hé) He — baijia97
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_He3" }
+			}
+			100 = "baijia97.dds"
+		}
+
+		# -----------------------------------------------------------------------
+		# MB: NEW BLOCKS — BAIJIA SEALS (China + Korea shared character)
+		# -----------------------------------------------------------------------
+
+		# 柳 (Liǔ/Ryu) — baijia60
+		# Chinese: dynn_Liu3 (Yizhen Liu branch = 柳氏)
+		# Korean:  dynn_Ryu_67F3
+		special_selection = {
+			trigger = {
+				dynasty ?= {
+					OR = {
+						dynasty_has_base_name = "dynn_Liu3"
+						dynasty_has_base_name = "dynn_Ryu_67F3"
+					}
+				}
+			}
+			100 = "baijia60.dds"
+		}
+
+		# -----------------------------------------------------------------------
+		# MB: NEW BLOCKS — BAIJIA SEALS (Korea only)
+		# -----------------------------------------------------------------------
+
+		# 廉 (염) Yeom — baijia66
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Yeom_5EC9" }
+			}
+			100 = "baijia66.dds"
+		}
+
+		# 元 (원) Won — baijia91
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Won" }
+			}
+			100 = "baijia91.dds"
+		}
+
+		# 卜 (복) Bok — baijia92
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Bok_535C" }
+			}
+			100 = "baijia92.dds"
+		}
+
+		# 平 (평) Pyeong — baijia95
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Pyeong_5E73" }
+			}
+			100 = "baijia95.dds"
+		}
+
+		# 解 (해) Hae — baijia174
+		# Covers both Korean Hae and Balhae diplomatic family
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Hae_89E3" }
+			}
+			100 = "baijia174.dds"
+		}
+
+		# 甄 (견) Gyeon — baijia205
+		# Later Baekje ruling family
+		special_selection = {
+			trigger = {
+				dynasty ?= {
+					OR = {
+						dynasty_has_base_name = "dynn_Gyeon_7504"
+						dynasty_has_base_name = "dynn_Gyeon"
+					}
+				}
+			}
+			100 = "baijia205.dds"
+		}
+
+		# 烏 (오) O — baijia221
+		# Balhae right-surname family; distinct from 吳 O_5433 which uses wu_5433
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_O_70CF" }
+			}
+			100 = "baijia221.dds"
+		}
+
+		# 全 (전) Jeon — baijia233
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Jeon" }
+			}
+			100 = "baijia233.dds"
+		}
+
+		# 申 (신) Sin — baijia298
+		# Distinct from 辛 Sin (dynn_Sin_8F9B) which uses ce_seal_name_xin_8f9b
+		special_selection = {
+			trigger = {
+				dynasty ?= { dynasty_has_base_name = "dynn_Sin_7533" }
+			}
+			100 = "baijia298.dds"
+		}
+
+		# -----------------------------------------------------------------------
+		# MB: CHINESE FAMILIES — BAIJIA POSITIONS UNCONFIRMED
+		# These need their baijia number verified visually before use.
+		# Character identified from houses file; position is estimated.
+		# -----------------------------------------------------------------------
+
+		# 邊 (Biān) Bian — baijia position unconfirmed
+		# special_selection = {
+		#     trigger = { dynasty ?= { dynasty_has_base_name = "dynn_Bian1" } }
+		#     100 = "baijiaXXX.dds"
+		# }
+
+		# 寇 (Kòu) Kou — baijia position unconfirmed
+		# special_selection = {
+		#     trigger = { dynasty ?= { dynasty_has_base_name = "dynn_Kou1" } }
+		#     100 = "baijiaXXX.dds"
+		# }
+
+		# 敬 (Jìng) Jing — baijia position unconfirmed
+		# special_selection = {
+		#     trigger = { dynasty ?= { dynasty_has_base_name = "dynn_Jing3" } }
+		#     100 = "baijiaXXX.dds"
+		# }
+
+		# 查 (Chá) Cha — baijia position unconfirmed
+		# special_selection = {
+		#     trigger = { dynasty ?= { dynasty_has_base_name = "dynn_Cha1" } }
+		#     100 = "baijiaXXX.dds"
+		# }
+
+		# 連 (Lián) Lian — baijia position unconfirmed
+		# Korean: character is 連 not 廉
+		# special_selection = {
+		#     trigger = { dynasty ?= { dynasty_has_base_name = "dynn_Lian3" } }
+		#     100 = "baijiaXXX.dds"
+		# }
+
+		# 晏 (Yàn) Yan — baijia position unconfirmed; may not be in list
+		# Note: dynn_Yan1 = 晏 (Linchuan Yan), distinct from dynn_Yan_56B4 = 嚴
+		# special_selection = {
+		#     trigger = { dynasty ?= { dynasty_has_base_name = "dynn_Yan1" } }
+		#     100 = "baijiaXXX.dds"
+		# }
+		# NOTE: dynn_Yan1 is currently mapped to ce_seal_name_yan_56b4 (嚴) above
+		# which is WRONG if Yan1 = 晏. Remove from yan_56b4 block and uncomment this
+		# once baijia position is confirmed.
+
+		# -----------------------------------------------------------------------
+		# MB: FAMILIES WITH NO AVAILABLE SEAL
+		# Cannot be represented with any single-character seal:
+		#
+		# 晁 (Cháo) dynn_Chao1   — 晁 not in 百家姓 or Paradox list
+		# 仲/充 dynn_Chong1       — character not confirmed; likely not in either list
+		# 袁? dynn_Yuan4          — character not confirmed
+		# 宇文 dynn_Yuwen         — compound surname (宇文) no single-character seal
+		# 皇甫 dynn_Hwangbo       — compound surname, Korea
+		# 鮮于 dynn_Seonu         — compound surname, Korea
+		# 古 dynn_Go_53E4         — 古 not in either list
+		# 琴 dynn_Geum            — 琴 not in either list
+		# 箕 dynn_Gi_7B95         — 箕 not in either list
+		# 拓 dynn_Cheok_62D3      — 拓 not in either list
+		# 門 dynn_Mun_9580        — 門 not in either list
+		# 卓 dynn_Tak_5353        — verify baijia505-507 range
+		# -----------------------------------------------------------------------
+
 	}
+	
 	chinese_seal_vertical_pictorial = {
 		10 = "ce_seal_pictorial_vertical_tiger.dds"
 		10 = "ce_seal_pictorial_vertical_dog.dds"

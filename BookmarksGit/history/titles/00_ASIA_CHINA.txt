@@ -5524,6 +5524,8 @@ d_huaixi = {
 	1171.1.1 = { holder = fengxian_li_006 }
 	1189.1.1 = { holder = xiaxian_sima_049 }
 	1213.1.1 = { holder = pingji_song_039 }
+	1226.1.1 = { liege = h_china } # Yusseter: k_huainan has no holder until 1232.
+	1232.1.1 = { liege = k_huainan } # Yusseter
 	1243.1.1 = { holder = jinling_du_016 }
 	1248.7.19 = { holder = juancheng_li_034 }
 	1263.1.1 = { holder = jinling_du_027 }
@@ -16057,6 +16059,8 @@ c_jiezhou = {
 	#
 	#544.1.1 = { name = "Wuzhou" effect = { set_coa = d_wuzhou } }
 	769.1.1 = { holder = 1416161 }
+	769.1.1 = { liege = e_tibet } # Yusseter
+	785.1.1 = { liege = 0 } # Yusseter
 	#Tang
 	863.2.22 = {
 		holder = 1403364
@@ -16182,6 +16186,8 @@ c_wenzhou = {
 		government = celestial_government
 	}
 	769.1.1 = { holder = 1416161 }
+	769.1.1 = { liege = e_tibet } # Yusseter
+	785.1.1 = { liege = 0 } # Yusseter
 	864.4.7 = { holder = 1402579 liege = d_xingyuan } #Xiao Ye
 	868.3.3 = { holder = longxi_li_1439 } #Li Dang - can't find info that he held this post in any sources, but he appears in the lists even with the dates.
 	871.1.1 = { holder = 1403328 } #Wang Zong - can't find info that he existed
@@ -30534,10 +30540,6 @@ c_youzhou = {
 
 }
 
-b_ji = {
-	2.1.1 = { name = "b_youzhoujixian_china" }
-}
-
 c_tanzhou_2 = {
 	750.1.28 = {
 		government = celestial_government
@@ -31528,7 +31530,9 @@ d_chengde = {
 		holder = 0
 	} # Yusseter
 	1063.1.1 = { holder = 1803234 } #Zhou Hang
+	1072.1.1 = { liege = h_china } # Yusseter: k_hebei has no holder until 1081.
 	1081.1.1 = { holder = 1801635 }
+	1081.1.1 = { liege = k_hebei } # Yusseter
 	1099.1.1 = { holder = anyang_li_004 }
 	1102.2.12 = {
 		holder = 0

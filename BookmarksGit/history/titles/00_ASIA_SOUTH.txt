@@ -103605,6 +103605,7 @@ c_sittaung = {
 	}
 
 	1057.1.1 = { holder = monMB124 	 }
+	1057.1.1 = { liege = k_pagan } # Yusseter
 	1070.1.1 = { holder = monMB125 	 }
 	1100.1.1 = { holder = monMB126 	 }
 	1115.1.1 = { holder = monMB127 	 }
@@ -113624,7 +113625,7 @@ c_phetchabun = {
 	1115.1.1 = { holder = SEAsiaMB241	}
 	1140.1.1 = { holder = SEAsiaMB242	}
 	1180.1.1 = {
-		holder = 0
+		holder = SEAsiaMB243
 	}
 	1195.1.1 = { holder = 1000202033	}
 	1208.1.1 = {
@@ -115494,7 +115495,6 @@ c_sam_nuea = {
 	737.9.3 = {
 		holder = LuuMB2		# Trong Nghia
 	}
-	760.1.1 = {  holder = SEAsiaMB476 liege = k_viet	}
 	765.11.17 = {
 		holder = LuuMB3		# Nhat Vu
 		liege = k_viet
@@ -115511,7 +115511,6 @@ c_sam_nuea = {
 	881.12.8 = {
 		holder = LuuMB7		# Huu Thuc
 	}
-	905.1.1 = {  government = feudal_government	}
 	910.6.29 = {
 		holder = LuuMB8		# Van Bang
 	}
@@ -115520,7 +115519,6 @@ c_sam_nuea = {
 
 		government = meritocratic_government
 	}
-	955.1.1 = {  holder = SEAsiaMB482 liege = k_viet	}
 	968.2.25 = {
 		holder = LuuMB10	# Toan Trung
 	}
@@ -121816,7 +121814,6 @@ c_shicheng = {
 	}
 	1066.1.1 = { change_development_level = 9 }
 
-	760.1.1 = {  government = clan_government	}
 	900.1.1 = { liege = k_dali government = meritocratic_government	}
 	1091.11.24 = {
 		holder = YiTribesPung14
@@ -122954,6 +122951,8 @@ c_muze = {
 	1262.12.25 = {
 		holder = YiTribesShizong20  # Shu_Qi
 	}
+	1271.1.1 = { liege = k_dali } # Yusseter: d_tonghai has no holder until 1284.
+	1284.1.1 = { liege = d_tonghai } # Yusseter
 
 	1291.9.18 = {
 		holder = YiTribesShizong21  # Jji_Zze
@@ -133107,6 +133106,7 @@ c_SUM_riak_nan_berbedur = {
 	1272.11.14 = {
 		holder = MB_inderapura_20 # Jayanasa (son of Ranggawuni)
 	}
+	1286.1.1 = { liege = 0 } # Yusseter: e_srivijaya stands for Java from here on.
 	1300.5.21 = {
 		holder = MB_inderapura_21 # Wirakeranda (eldest son of Jayanasa)
 	}

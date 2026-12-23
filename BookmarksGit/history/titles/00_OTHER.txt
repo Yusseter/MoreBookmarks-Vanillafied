@@ -2453,7 +2453,7 @@ b_sabzavar = { # Sabzavār
 	}
 }
 
-b_enryakuji = { # Enryakuji
+b_enryaku_ji = { # Enryakuji # Yusseter: b_enryakuji
 	995.6.8 = {
 		holder = japanese_fujiwara_1 # Fujiwara no Michinaga
 	}
@@ -2540,7 +2540,7 @@ b_enryakuji = { # Enryakuji
 	}
 }
 
-b_uda = { # Uda
+b_kofuku_ji = { # Uda # Yusseter: b_uda
 	995.6.8 = {
 		holder = japanese_fujiwara_1 # Fujiwara no Michinaga
 	}

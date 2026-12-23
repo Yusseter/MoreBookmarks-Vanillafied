@@ -7345,6 +7345,7 @@ c_kii = {
 	}
 	955.1.1={
 		holder=japanese_tachibana_126
+		government=japan_feudal_government # Yusseter
 	}
 
 	983.12.21={
@@ -9425,7 +9426,25 @@ c_nushiro = {
 	1050.1.1 = {
 		holder = 11004630
 	}
-	1070.1.1 = { 		holder = japanese_fujiwara_339	}
+	# Yusseter 0
+	# Yusseter: From c_hinai, whose ground belongs to the native Nushiro.
+	1063.1.1 = { # Made chinjufu-shogun after the Zenkunen War; the Kiyohara rule inland Dewa
+		holder = japanese_kiyohara_12 # Kiyohara Takenori
+	}
+	1069.1.1 = {
+		holder = japanese_kiyohara_11 # Kiyohara Takesada
+	}
+	1082.1.1 = {
+		holder = japanese_kiyohara_13 # Kiyohara Sanehira
+	}
+	1083.1.1 = {
+		holder = japanese_kiyohara_14 # Kiyohara Iehira
+	}
+	1087.12.1 = { # The Gosannen War destroys the Kiyohara
+		holder = japanese_fujiwara_339 # Fujiwara Kiyohira
+	}
+	#1070.1.1 = { 		holder = japanese_fujiwara_339	}
+	# Yusseter 1
 
 	1100.1.1={
 		liege="d_hitakami"

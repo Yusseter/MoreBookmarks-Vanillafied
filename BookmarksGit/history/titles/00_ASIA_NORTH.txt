@@ -53919,6 +53919,7 @@ c_BAL_west_hyeondeok = {
 	1138.1.1 = { holder = MBJurchen1 }
 	1188.1.1 = { holder = jurchen1289 }
 	1205.1.1 = { holder = jurchen1290 liege = d_BAL_moe_su }
+	1210.1.1 = { liege = d_sumo_china } # Yusseter
 	1220.1.1 = { holder = JurchenPucha36 liege = d_sumo_china } # Yusseter
 	#1220.1.1 = { holder = JurchenPucha36 }
 	1243.4.26 = { holder = JurchenPucha42 }
@@ -53939,6 +53940,7 @@ c_BAL_east_hyeondeok = {
 	#长白山女直
 	730.1.1 = {
 		holder = BalhaeMa1  # Xuanling
+		government = meritocratic_government # Yusseter
 		liege = k_balhae
 	}
 	738.9.3 = {
@@ -53963,20 +53965,27 @@ c_BAL_east_hyeondeok = {
 	916.11.8 = {
 		holder = BalhaeMa8  # Dunxin
 	}
+	928.1.1 = { government = steppe_admin_government } # Yusseter
 	943.1.1 = { holder = 1419913 liege = d_sumo_china }
 	967.1.1 = { holder = 1419914 }
+	967.1.1 = { government = tribal_government } # Yusseter
 	1018.1.1 = { holder = 1419915 }
 	1043.1.1 = { holder = 1419916 } #柴葛 Chaige. 長白山太師 in 1048.8.6.
 	1070.1.1 = { holder = 1419917 }
 	1098.1.1 = { holder = 1419918 }
 	1116.6.13 = { liege = d_BAL_moe_su }
+	1127.1.1 = { government = meritocratic_government } # Yusseter
 	1138.1.1 = { holder = MBJurchen1 }
 	1188.1.1 = { holder = jurchen1289 }
 	1205.1.1 = { holder = jurchen1290 liege = d_BAL_moe_su }
+	1210.1.1 = { liege = d_sumo_china } # Yusseter
 	1220.1.1 = { holder = NieHanMB7 liege = d_sumo_china } # Yusseter
 	#1220.1.1 = { holder = NieHanMB7 }
 	1240.1.5 = { holder = NieHanMB8 }
 	1268.4.9 = { holder = NieHanMB9 }
+	1271.1.1 = { government = meritocratic_government } # Yusseter
+	1279.3.19 = { government = meritocratic_government } # Yusseter
+	1285.1.1 = { government = meritocratic_government } # Yusseter
 	1297.8.23 = { holder = NieHanMB10 }
 	1325.11.4 = { holder = NieHanMB11 }
 }
@@ -60596,6 +60605,7 @@ c_BAL_north_anbyeon = {
 	1255.1.27 = {
 		holder = EastSteppe1236  # Sagezhou
 	}
+	1279.3.19 = { liege = h_china } # Yusseter
 	
 	1283.9.15 = {
 		holder = EastSteppe1237  # Elun (first son)

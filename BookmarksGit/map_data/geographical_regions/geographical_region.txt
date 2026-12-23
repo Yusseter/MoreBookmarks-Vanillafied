@@ -660,9 +660,6 @@ world_burma = {
 		# Arakan
 		d_chattogram d_arakan
 	}
-	counties = {
-		c_nyaungshwe
-	}
 }
 
 world_asia = { # East, Southeast, and Northeast Asia
@@ -698,7 +695,7 @@ world_asia_north_east = {
 		d_bohai_longyuan d_sumo_china
 	}
 	counties = { # Yusseter
-		c_lxj_yunneizhou c_qingshan c_rouyuan c_jiushijiuquan c_huaian c_tiande
+		c_lxj_yunneizhou c_qingshan c_rouyuan c_jiushijiuquan c_huaian
 	}
 }
 world_asia_sakhalin_hokkaido = {
@@ -760,9 +757,6 @@ world_asia_vietnam = {
 	duchies = {
 		d_hai_dong d_thang_long d_nghe_an d_lam_tay
 	}
-	counties = {
-		c_nghe_an c_sam_nuea c_lam_tay
-	}
 	# Yusseter: No current title counterpart: d_nong d_lao_nhai
 }
 
@@ -770,9 +764,6 @@ world_asia_thailand = {
 	kingdoms = {
 		k_dvaravati k_chenla
 		k_isana # Yusseter
-	}
-	duchies = {
-		d_haripunjaya
 	}
 	counties = { # Yusseter
 		c_nan_asia
@@ -2871,9 +2862,6 @@ special_mongol_empire_conquest_region_prio_1 = {
 		d_em_tataria d_EM_yujuelu d_EM_wajiezi d_em_wuguguo d_gobi_dadaels d_gobi_shatuoguo d_gobi_ongi d_murin_china d_teriqan_china  d_EM_onon d_khiyat_china d_SW_heicheziguo d_sanggan
 	
 		d_aqsu d_yarkand d_qumul d_changbaliq
-	}
-	counties = { # Yusseter
-		c_tiande
 	}
 }
 
@@ -6144,21 +6132,18 @@ dlc_tgp_mainland_southeast_asia_region = { #This region isn't referenced by anyt
 		k_viet k_champa k_funan k_chenla k_mongnai k_pagan k_pegu k_dvaravati
 		k_chiang_hung k_isana # Yusseter
 	}
-	duchies = {
-		d_haripunjaya
-	}
 	# Yusseter: No current title counterpart: k_tay_bac k_loeu k_tagaung
 }
 
 dlc_tgp_great_wall_shanhai = {
-	provinces = {	
-		12445 12387 12344 #Not sure on this one. Half the provinces Paradox had here for their map didn't even exist
+	provinces = { # Yusseter
+		12419 12426 12429 12417 12416
 	}
 }
 
 dlc_tgp_great_wall_liaodong = {
-	provinces = {
-		12240 12279 14180 12376 14177 12439 12370 12450 12453 12398 14188 14182
+	provinces = { # Yusseter
+		13018 12421 12424 11760 11759 11754 11758 11766 11767 11770 11771 11781 11779 11803 11799 11800 11796 11957 11958
 	}
 }
 
@@ -6433,8 +6418,8 @@ sea_inland_steppe_seas = {
 	}
 }
 sea_caspian_sea = {
-	provinces = {
-		1062 952 1064 9929 9958
+	provinces = { # Yusseter
+		1062 1064 9929 9958
 	}
 }
 sea_aral_sea = {
@@ -6467,83 +6452,83 @@ sea_pacific_ocean = {
 }
 
 sea_andaman = {
-	provinces = {
-		8687 8686 13559 13546 13514 13513 13468 13469 13470 13471 13472
+	provinces = { # Yusseter
+		8686 8687 8691 12768 12769 12850
 	}
 }
 sea_west_sumatra = {
-	provinces = {
-		13547 13548 13549 13550 13551 13932 13556
+	provinces = { # Yusseter
+		12738 12739 12740 12741 12742
 	}
 }
 sea_strait_of_malacca = {
-	provinces = {
-		13473 13474 13475 11745
+	provinces = { # Yusseter
+		12721 12722 12723 12724 12725 12726 12727
 	}
 }
 sea_gulf_of_thailand = {
-	provinces = {
-		13507 13510 13509 13508 13511
+	provinces = { # Yusseter
+		12728 12729 12730 12731 12732
 	}
 }
 sea_malay_sea = {
-	provinces = {
-		13476 13512 13477
+	provinces = { # Yusseter
+		12760 12762
 	}
 }
 sea_gulf_of_tonkin = {
-	provinces = {
-		13522 13521 13520 13929 13930
+	provinces = { # Yusseter
+		12746 12747 12753
 	}
 }
 sea_cham_sea = {
-	provinces = {
-		13519 10803 10822 10827 13496 13518 13558 13557 13494 13505 10553 13495 13931 13478 13479 13480 11733 11734
+	provinces = { # Yusseter
+		12733 12734 12735 12736 12737 12754 12755 12756 12757 12758 12759 12761
 	}
 }
 sea_south_china_sea = {
-	provinces = {
-		10799 10802 10567 10808
+	provinces = { # Yusseter
+		12748 12750 12751 12752
 	}
 }
 sea_east_china_sea = {
-	provinces = {
-		10821 13897 13923 13898 10811 13919 13534 13896 13900 13899 13532
+	provinces = { # Yusseter
+		12613 12614 12615 12616 12617 12618 12619 12620 12621 12622 12623 12624 12631 12632 12633 12634 12635
 	}
 }
 sea_yellow_sea = {
-	provinces = {
-		13916 13540 13917 13526 13533 13530 13927 13928
+	provinces = { # Yusseter
+		12597 12598 12599 12600 12601 12602 12603 12604 12605 12606 12607 12608 12609
 	}
 }
 sea_coast_of_luzon = {
-	provinces = {
-		13481 13483 13485 13486 13902 13903 13904 13905 13901 13908 13907 13909 13906 11728 11712 11721 11726 11725 11731 11732 11729 11730 11743 11666 11741 11740 11742
+	provinces = { # Yusseter
+		12625 12626 12627 12628 12629 12636 12639 12640 12641 12643 12661 12662 12663 12664 12667 12668 12669 12670 12671 12672 12673 12677 12749
 	}
 }
 sea_sulu_sea = {
-	provinces = {
-		13484 13497 13500 13502 13499 13498 13501 13487 10598 10607 10591 10585 10588 10593 10584 11703 11704 11705 14035 11708 11691 11692 11677 11676 11668 11672 11682 11689 11688 11736 11685 11681 11735 11746 11747 11738 11737 11694 11698 11670 11727 11690
+	provinces = { # Yusseter
+		12674 12675 12676 12678 12679 12680 12682 12683 12684 12685 12686 12687 12688 12689 12691 12692 12695 12701 12702 12706 12707 12827 12828 12829 12831
 	}
 }
 sea_java_sea = {
-	provinces = {
-		13488 13489 13492 13493 13490 13553 13552 13555 13933 11700 11744
+	provinces = { # Yusseter
+		12690 12704 12708 12709 12710 12711 12712 12713 12714 12715 12716 12717 12718 12719 12720
 	}
 }
 sea_sunda_isles = {
-	provinces = {
-		13491 13554 10572 10574 10559 10566 10580 10578 13952 11739 11693 10570
+	provinces = { # Yusseter
+		12693 12694 12696 12699 12703 12705 12833
 	}
 }
 sea_japan_sea = {
-	provinces = {
-		13894 13543 13639 13638 13637 13636 13924 13910 13925 13528 13529 13915 13631 13629 13628 13627 13895 13918 13630 13626 13625 13624 13623 13621 13634 13635 13632 13622 13620 13535 13524 13840 13633 13525 13944
+	provinces = { # Yusseter
+		12575 12576 12577 12578 12579 12580 12581 12582 12583 12584 12585 12586 12587 12588 12589 12590 12591 12592 12593 12594 12595 12596 12610 12611 12612 12645 12646 12647 12648 12649 12650 12651 12653 12654 12655 12656 12657 12658 12659 12770
 	}
 }
 sea_sea_okhotsk = {
-	provinces = {
-		13619 13841 13926 13618 13617 13527 13934
+	provinces = { # Yusseter
+		12574 12660 12821 12822
 	}
 }
 

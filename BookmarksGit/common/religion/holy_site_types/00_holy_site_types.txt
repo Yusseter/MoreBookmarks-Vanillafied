@@ -3359,8 +3359,8 @@ palitana = {
 }
 
 shikharj = {
-	county = c_radha
-
+	county = c_damin_i_koh
+	barony = b_shikarji
 
 	county_holder_character_modifier = {
 		stress_loss_mult = 0.05
@@ -3421,8 +3421,8 @@ ranakpur = {
 }
 
 ellora = {
-	county = c_vatsagulma
-
+	county = c_devagiri
+	barony = b_elapura
 
 	county_holder_character_modifier = {
 		different_culture_opinion = 3
@@ -8778,6 +8778,7 @@ mount_tai = {
 mount_mian = {
 	#Important Taoist and Buddhist site
 	county = c_yangcheng
+	barony = b_mianshang # Yusseter: b_mianshang_china
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -8809,6 +8810,7 @@ mount_kunyu = {
 	#Location where the quanzhen school was founded
 	#Curated by emperors and Taoist monks
 	county = c_dengzhou
+	barony = b_wendeng # Yusseter: b_wendeng_china
 
 	county_holder_character_modifier = {
 		stress_loss_mult = 0.05
@@ -9235,6 +9237,7 @@ hangzhou = {
 
 wutai = { # Mount Wutai
 	county = c_daizhou
+	barony = b_tanglin # Yusseter: b_wutaishan_china
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -11363,6 +11366,7 @@ nguu_hong = {
 
 yangtze = {
 	county = c_ezhou
+	barony = b_wuchang # Yusseter: b_wuchang_fangang_china
 
 	county_holder_character_modifier = {
 		dynasty_house_opinion = 3

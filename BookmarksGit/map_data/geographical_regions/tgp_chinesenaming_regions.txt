@@ -1,6 +1,7 @@
 ﻿tgp_ba_region = {
 	kingdoms = {
 		k_xichuan
+		k_dongchuan # Yusseter
 	}
 }
 tgp_bao_region = {
@@ -46,6 +47,7 @@ tgp_chu_region = {
 tgp_dai_region = {
 	kingdoms = {
 		k_hedong k_xia_china
+		k_daibei # Yusseter
 	}
 }
 tgp_dao_region = {
@@ -141,6 +143,9 @@ tgp_jin_region = {
 	duchies = {
 		d_hedong d_hezhong
 	}
+	counties = { # Yusseter
+		c_yangcheng
+	}
 }
 tgp_jing_region = {
 	duchies = {
@@ -175,6 +180,7 @@ tgp_liang_west_region = {
 tgp_liao_region = {
 	kingdoms = {
 		k_khitan k_youji
+		k_raole # Yusseter
 	}
 }
 tgp_lu_region = {
@@ -213,6 +219,7 @@ tgp_qi_guannei_region = {
 tgp_qian_region = {
 	kingdoms = {
 		k_qianzhong
+		k_kuizhou # Yusseter
 	}
 }
 tgp_qin_region = {
@@ -243,6 +250,7 @@ tgp_shen_region = {
 tgp_shu_region = {
 	kingdoms = {
 		k_xichuan
+		k_dongchuan # Yusseter
 	}
 }
 tgp_song_region = {
@@ -286,6 +294,7 @@ tgp_wey_region = {
 tgp_wu_region = {
 	kingdoms = {
 		k_huainan
+		k_jiangdong # Yusseter
 	}
 }
 tgp_xi_region = {
@@ -372,6 +381,7 @@ tgp_yue_region = {
 tgp_yue_2_region = {
 	kingdoms = {
 		k_lingnan
+		k_lingxi # Yusseter
 	}
 }
 tgp_zhao_region = {

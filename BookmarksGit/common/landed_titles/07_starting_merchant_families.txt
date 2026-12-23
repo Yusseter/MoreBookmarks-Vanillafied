@@ -674,13 +674,12 @@ c_merchant_starting_tamatsukuri_nushiro = {
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
-# Yusseter: Source merchant title has no retained county counterpart.
-# c_merchant_starting_warmadewa_mal_langkasuka = {
-# 	color = { 100 100 100 }
-# 	capital = c_chaiya
-# 	
-# 	ai_primary_priority = { add = @never_primary_score }
-# }
+c_merchant_starting_warmadewa_mal_langkasuka = {
+	color = { 100 100 100 }
+	capital = c_THAI_takua_pa # Yusseter: c_chaiya
+	
+	ai_primary_priority = { add = @never_primary_score }
+}
 c_merchant_starting_kharoda_visegrad = {
 	color = { 100 100 100 }
 	capital = c_szekesfehervar
@@ -1583,13 +1582,12 @@ c_merchant_starting_barito_kutai = {
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
-# Yusseter: Source merchant title has no retained county counterpart.
-# c_merchant_starting_mauli_tidore = {
-# 	color = { 100 100 100 }
-# 	capital = c_tidore
-# 	
-# 	ai_primary_priority = { add = @never_primary_score }
-# }
+c_merchant_starting_mauli_tidore = {
+	color = { 100 100 100 }
+	capital = c_SuMa_tidore # Yusseter: c_tidore
+	
+	ai_primary_priority = { add = @never_primary_score }
+}
 c_merchant_starting_warmadewa_pahang = {
 	color = { 100 100 100 }
 	capital = c_MAL_pahang # Yusseter: c_pekan
@@ -2065,13 +2063,12 @@ c_merchant_starting_vardanisdze_odishi = {
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
-# Yusseter: Source merchant title has no retained county counterpart.
-# c_merchant_starting_ogtong_panay = {
-# 	color = { 100 100 100 }
-# 	capital = c_akean
-# 	
-# 	ai_primary_priority = { add = @never_primary_score }
-# }
+c_merchant_starting_ogtong_panay = {
+	color = { 100 100 100 }
+	capital = c_PHI_panay # Yusseter: c_akean
+	
+	ai_primary_priority = { add = @never_primary_score }
+}
 c_merchant_starting_frankopan_pula = {
 	color = { 100 100 100 }
 	capital = c_pula
@@ -4271,13 +4268,12 @@ c_merchant_starting_barito_kutai_2 = {
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
-# Yusseter: Source merchant title has no retained county counterpart.
-# c_merchant_starting_shailendra_tidore = {
-# 	color = { 100 100 100 }
-# 	capital = c_tidore
-# 	
-# 	ai_primary_priority = { add = @never_primary_score }
-# }
+c_merchant_starting_shailendra_tidore = {
+	color = { 100 100 100 }
+	capital = c_SuMa_tidore # Yusseter: c_tidore
+	
+	ai_primary_priority = { add = @never_primary_score }
+}
 c_merchant_starting_rajasa_pahang = {
 	color = { 100 100 100 }
 	capital = c_MAL_pahang # Yusseter: c_pekan
@@ -4729,13 +4725,12 @@ c_merchant_starting_sologashvili_odishi = {
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
-# Yusseter: Source merchant title has no retained county counterpart.
-# c_merchant_starting_ogtong_panay_2 = {
-# 	color = { 100 100 100 }
-# 	capital = c_akean
-# 	
-# 	ai_primary_priority = { add = @never_primary_score }
-# }
+c_merchant_starting_ogtong_panay_2 = {
+	color = { 100 100 100 }
+	capital = c_PHI_panay # Yusseter: c_akean
+	
+	ai_primary_priority = { add = @never_primary_score }
+}
 c_merchant_starting_vit_pula = {
 	color = { 100 100 100 }
 	capital = c_pula
@@ -7046,13 +7041,12 @@ c_merchant_starting_namba_nushiro = {
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
-# Yusseter: Source merchant title has no retained county counterpart.
-# c_merchant_starting_bhamakangara_phonsavan = {
-# 	color = { 100 100 100 }
-# 	capital = c_phainam
-# 	
-# 	ai_primary_priority = { add = @never_primary_score }
-# }
+c_merchant_starting_bhamakangara_phonsavan = {
+	color = { 100 100 100 }
+	capital = c_vien_chan # Yusseter: c_phainam
+	
+	ai_primary_priority = { add = @never_primary_score }
+}
 c_merchant_starting_fu_gyalrong = {
 	color = { 100 100 100 }
 	capital = c_zoige
@@ -7150,13 +7144,12 @@ c_merchant_starting_hei_hitakami = {
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
-# Yusseter: Source merchant title has no retained county counterpart.
-# c_merchant_starting_bhamakangara_phonsavan_2 = {
-# 	color = { 100 100 100 }
-# 	capital = c_phainam
-# 	
-# 	ai_primary_priority = { add = @never_primary_score }
-# }
+c_merchant_starting_bhamakangara_phonsavan_2 = {
+	color = { 100 100 100 }
+	capital = c_vien_chan # Yusseter: c_phainam
+	
+	ai_primary_priority = { add = @never_primary_score }
+}
 c_merchant_starting_dru_xigaze = {
 	color = { 100 100 100 }
 	capital = c_xigaze
@@ -7752,13 +7745,12 @@ c_merchant_starting_barito_kutai_3 = {
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
-# Yusseter: Source merchant title has no retained county counterpart.
-# c_merchant_starting_sanjaya_tidore = {
-# 	color = { 100 100 100 }
-# 	capital = c_tidore
-# 	
-# 	ai_primary_priority = { add = @never_primary_score }
-# }
+c_merchant_starting_sanjaya_tidore = {
+	color = { 100 100 100 }
+	capital = c_SuMa_tidore # Yusseter: c_tidore
+	
+	ai_primary_priority = { add = @never_primary_score }
+}
 c_merchant_starting_bendahara_pahang = {
 	color = { 100 100 100 }
 	capital = c_MAL_pahang # Yusseter: c_pekan
@@ -8209,13 +8201,12 @@ c_merchant_starting_diasamidze_odishi = {
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
-# Yusseter: Source merchant title has no retained county counterpart.
-# c_merchant_starting_agusan_panay = {
-# 	color = { 100 100 100 }
-# 	capital = c_akean
-# 	
-# 	ai_primary_priority = { add = @never_primary_score }
-# }
+c_merchant_starting_agusan_panay = {
+	color = { 100 100 100 }
+	capital = c_PHI_panay # Yusseter: c_akean
+	
+	ai_primary_priority = { add = @never_primary_score }
+}
 c_merchant_starting_dukasin_pula = {
 	color = { 100 100 100 }
 	capital = c_pula

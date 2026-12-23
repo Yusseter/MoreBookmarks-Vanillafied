@@ -204942,19 +204942,19 @@ e_tibet = { # Localized as Tibet
 					color = { 41 64 102 }
 
 				}
-				b_rongzhag = { # Localized as Rongzhag
-					province = 9333
+#				b_rongzhag = { # Localized as Rongzhag # Yusseter
+#					province = 9333
 
-					color = { 41 64 102 }
+#					color = { 41 64 102 }
 
-					cultural_names = {
-						name_list_han = cn_danba
-						name_list_han_shu = cn_danba
-						name_list_han_min = cn_danba
-						name_list_han_wu = cn_danba
-						name_list_han_chu = cn_danba
-					}
-				}
+#					cultural_names = {
+#						name_list_han = cn_danba
+#						name_list_han_shu = cn_danba
+#						name_list_han_min = cn_danba
+#						name_list_han_wu = cn_danba
+#						name_list_han_chu = cn_danba
+#					}
+#				}
 			}
 			c_lhagang = { # Localized as Lhagang
 				color = { 146 104 76 }
@@ -205042,6 +205042,19 @@ e_tibet = { # Localized as Tibet
 						name_list_han_min = cn_luhuo
 						name_list_han_wu = cn_luhuo
 						name_list_han_chu = cn_luhuo
+					}
+				}
+				b_rongzhag = { # Localized as Rongzhag # Yusseter: Moved from c_chakla
+					province = 9333
+
+					color = { 41 64 102 }
+
+					cultural_names = {
+						name_list_han = cn_danba
+						name_list_han_shu = cn_danba
+						name_list_han_min = cn_danba
+						name_list_han_wu = cn_danba
+						name_list_han_chu = cn_danba
 					}
 				}
 			}

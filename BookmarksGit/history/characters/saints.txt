@@ -2943,7 +2943,7 @@ MB_saint_bede = {
 			pam_canonize_saint_effect = {
 				CANONIZER = root
 				CANDIDATE = root
-				CONSECRATION_PROVINCE = province:1607 # Hartlepool, for Durham, where his bones were laid beside Cuthbert about 1022
+				CONSECRATION_PROVINCE = province:1608 # Yusseter: province:1607 # Hartlepool, for Durham, where his bones were laid beside Cuthbert about 1022
 				PRESET = yes
 			}
 			religion:christianity_religion = {

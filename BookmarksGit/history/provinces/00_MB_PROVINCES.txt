@@ -312,14 +312,14 @@
 	holding = church_holding
 }
 
-26 = { # Cenannas - Cenannas
+27 = { # Cenannas - Cenannas
 	holding = none
 	807.1.1 = { # Columban monks from Iona found Kells
 		holding = church_holding
 	}
 }
 
-27 = { # Bréifne Uí Raghallaigh - An Cabhán
+26 = { # Bréifne Uí Raghallaigh - An Cabhán
 	culture = irish
 	rite = insular_celtic
 	holding = tribal_holding
@@ -463,14 +463,14 @@
 	}
 }
 
-38 = { # Uí Chennselaig - Inbhear Mór
+39 = { # Uí Chennselaig - Inbhear Mór
 	holding = none
 	1185.1.1 = { # Theobald Walter's castle at Arklow
 		holding = castle_holding
 	}
 }
 
-39 = { # Uí Chennselaig - Fearna
+38 = { # Uí Chennselaig - Fearna
 	holding = church_holding
 	# Saint Máedóc's monastery, the see of Ferns
 }
@@ -13030,7 +13030,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1536 = { # Cambridgeshire - Wisbech
+1537 = { # Cambridgeshire - Wisbech
 	holding = none
 	# Abbey founded in VIIth
 	1087.1.1 = { # Wisbech Castle
@@ -13038,12 +13038,12 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1537 = { # Cambridgeshire - Ely
+1536 = { # Cambridgeshire - Ely
 	holding = church_holding
 	# Abbey founded in VIIth
 }
 
-1538 = { # Bedford - Bedford
+1539 = { # Bedford - Bedford
 	culture = mercian
 	rite = roman_rite
 	holding = castle_holding
@@ -13059,7 +13059,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1539 = { # Bedford - Ampthill
+1540 = { # Bedford - Ampthill
 	holding = none
 	950.1.1 = {
 		holding = city_holding
@@ -13069,7 +13069,7 @@ rite = antiochian_rite #no syriac in CK3
 	# Set as church_holding to have all 3 holding types
 }
 
-1540 = { # Bedford - Higham Ferrers
+1538 = { # Bedford - Higham Ferrers
 	holding = none
 	1100.1.1 = { # Peverel castle at Higham Ferrers
 		holding = castle_holding
@@ -13682,13 +13682,13 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1607 = { # Durham - Hartlepool
+1608 = { # Durham - Hartlepool
 	holding = church_holding
 	# VIIth abbey
 	# 1183
 }
 
-1608 = { # Durham - Auckland
+1607 = { # Durham - Auckland
 	holding = none
 	# VIIth abbey
 	1183.1.1 = { # Hugh de Puiset's manor-castle at Auckland
@@ -13696,7 +13696,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1609 = { # Northumberland - Bamburgh
+1610 = { # Northumberland - Bamburgh
 	culture = northumbrian
 	rite = roman_rite
 	holding = castle_holding
@@ -13708,7 +13708,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1610 = { # Alnwick - Alnwick
+1609 = { # Alnwick - Alnwick
 	culture = northumbrian
 	rite = roman_rite
 	holding = castle_holding
@@ -13865,7 +13865,7 @@ rite = antiochian_rite #no syriac in CK3
 	holding = city_holding
 }
 
-1627 = { # Staffordshire - Stafford
+1628 = { # Staffordshire - Stafford
 	culture = mercian
 	rite = roman_rite
 	holding = castle_holding
@@ -13881,7 +13881,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1628 = { # Staffordshire - Burton
+1627 = { # Staffordshire - Burton
 	holding = none
 	1004.1.1 = { # Wulfric Spot founds Burton Abbey
 		holding = church_holding
@@ -14118,7 +14118,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1650 = { # Gŵyr - Cydweli
+9813 = { # Gŵyr - Cydweli
 	holding = none
 	1106.1.1 = { # Roger of Salisbury's castle at Kidwelly
 		holding = castle_holding
@@ -14200,7 +14200,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1659 = { # Brycheiniog - Aberhonddu
+1660 = { # Brycheiniog - Aberhonddu
 	culture = welsh
 	rite = roman_rite
 	holding = tribal_holding
@@ -14212,7 +14212,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1660 = { # Brycheiniog - Crug Hywel
+1659 = { # Brycheiniog - Crug Hywel
 	holding = none
 	1121.1.1 = { # Robert Turberville raises the motte at Crickhowell
 		holding = castle_holding
@@ -14301,7 +14301,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1670 = { # Perfeddwlad - Dinbych
+1672 = { # Perfeddwlad - Dinbych
 	culture = welsh
 	rite = roman_rite
 	holding = tribal_holding
@@ -14318,7 +14318,7 @@ rite = antiochian_rite #no syriac in CK3
 	holding = church_holding
 }
 
-1672 = { # Perfeddwlad - Rhuddlan
+1670 = { # Perfeddwlad - Rhuddlan
 	holding = none
 	1073.1.1 = { # Robert of Rhuddlan's castle
 		holding = castle_holding
@@ -15045,7 +15045,7 @@ rite = antiochian_rite #no syriac in CK3
 	holding = none
 }
 
-1737 = { # Lanarkshire - Lanark
+1738 = { # Lanarkshire - Lanark
 	culture = cumbrian
 	rite = roman_rite
 	holding = tribal_holding
@@ -15060,7 +15060,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1738 = { # Lanarkshire - Crawford
+1737 = { # Lanarkshire - Crawford
 	holding = none
 	1170.1.1 = { # Crawford castle
 		holding = castle_holding
@@ -16961,7 +16961,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1912 = { # Ávila - Ávila
+1922 = { # Ávila - Ávila
 	culture = visigothic
 	rite = mozarabic_church
 	holding = castle_holding
@@ -17069,7 +17069,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-1922 = { # Salamanca - Alba de Tormes
+1912 = { # Salamanca - Alba de Tormes
 	holding = none
 	1140.1.1 = { # Alfonso VII grants Alba de Tormes its fuero
 		holding = castle_holding
@@ -17869,7 +17869,7 @@ rite = antiochian_rite #no syriac in CK3
 	holding = castle_holding
 }
 
-2005 = { # Narbonne - Narbonne
+9795 = { # Narbonne - Narbonne
 	culture = visigothic
 	rite = carolingian_christianity
 	holding = castle_holding
@@ -18271,7 +18271,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-2046 = { # Bern - Bern
+9679 = { # Bern - Bern
 	culture = swabian
 	rite = carolingian_christianity
 	holding = castle_holding
@@ -22929,7 +22929,7 @@ rite = antiochian_rite #no syriac in CK3
 	holding = castle_holding
 }
 
-2532 = { # Parma - Parma
+2533 = { # Parma - Parma
 	culture = lombard
 	rite = roman_rite
 	holding = castle_holding
@@ -22941,7 +22941,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-2533 = { # Berceto - Berceto (Berceto, the Cisa pass, the upper Val Baganza)
+2532 = { # Berceto - Berceto (Berceto, the Cisa pass, the upper Val Baganza)
 	culture = lombard
 	rite = roman_rite
 	holding = castle_holding
@@ -35385,7 +35385,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-3827 = { # Kanizsa - Kolon (Kolonvár, the old county castle of Zala by the Kis-Balaton, with Hahót)
+3829 = { # Kanizsa - Kolon (Kolonvár, the old county castle of Zala by the Kis-Balaton, with Hahót)
 	culture = dudlebian
 	rite = slavic_west
 	holding = tribal_holding
@@ -35428,7 +35428,7 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-3829 = { # Zala - Zalavár (Mosaburg, Pribina's seat in the Zala marshes and the later county castle, with Keszthely)
+3827 = { # Zala - Zalavár (Mosaburg, Pribina's seat in the Zala marshes and the later county castle, with Keszthely)
 	culture = dudlebian
 	rite = slavic_west
 	holding = tribal_holding
@@ -82004,7 +82004,7 @@ rite = armenian_rite
 	holding = none
 }
 
-9679 = { # Gruyère - Gruyères
+9680 = { # Gruyère - Gruyères
 	culture = arpitan
 	rite = carolingian_christianity
 	holding = castle_holding
@@ -82013,7 +82013,7 @@ rite = armenian_rite
 	}
 }
 
-9680 = { # Bern - Fribourg
+2046 = { # Bern - Fribourg
 	holding = none
 	1157.1.1 = { # Berthold IV of Zähringen founds Fribourg
 		holding = city_holding
@@ -82975,7 +82975,7 @@ rite = armenian_rite
 	}
 }
 
-9795 = { # Narbonne - Sigean
+2005 = { # Narbonne - Sigean
 	holding = castle_holding
 }
 
@@ -83156,7 +83156,7 @@ rite = armenian_rite
 	}
 }
 
-9813 = { # Gŵyr - Abertawe
+1650 = { # Gŵyr - Abertawe
 	culture = welsh
 	rite = roman_rite
 	holding = tribal_holding

@@ -9210,7 +9210,7 @@ e_britannia = { # Localized as Britannia
 				}
 
 				b_bedford = { # Localized as Bedford
-					province = 1538
+					province = 1539
 
 					cultural_names = {
 						name_list_anglo_saxon = cn_bedanford
@@ -9222,13 +9222,13 @@ e_britannia = { # Localized as Britannia
 
 				}
 				b_ampthill = { # Localized as Ampthill
-					province = 1539
+					province = 1540
 
 					color = { 205 20 15 }
 
 				}
 				b_luton = { # Localized as Luton
-					province = 1540
+					province = 1538
 
 					color = { 205 20 15 }
 
@@ -9482,7 +9482,7 @@ e_britannia = { # Localized as Britannia
 				}
 
 				b_bamburgh = { # Localized as Bamburgh
-					province = 1609
+					province = 1610
 
 					color = { 245 0 0 }
 
@@ -9533,7 +9533,7 @@ e_britannia = { # Localized as Britannia
 				color = { 225 30 30 }
 
 				b_lindisfarne = { # Localized as Lindisfarne
-					province = 1610
+					province = 1609
 
 					color = { 225 30 30 }
 
@@ -9585,13 +9585,13 @@ e_britannia = { # Localized as Britannia
 
 				}
 				b_hartlepool = { # Localized as Hartlepool
-					province = 1607
+					province = 1608
 
 					color = { 255 15 15 }
 
 				}
 				b_darlington = { # Localized as Darlington
-					province = 1608
+					province = 1607
 
 					color = { 255 15 15 }
 
@@ -10185,13 +10185,13 @@ e_britannia = { # Localized as Britannia
 
 				}
 				b_papworth = { # Localized as Papworth
-					province = 1536
+					province = 1537
 
 					color = { 205 145 5 }
 
 				}
 				b_ely = { # Localized as Ely
-					province = 1537
+					province = 1536
 
 					color = { 205 145 5 }
 
@@ -10544,13 +10544,13 @@ e_britannia = { # Localized as Britannia
 				color = { 210 90 65 }
 
 				b_stafford = { # Localized as Stafford
-					province = 1627
+					province = 1628
 
 					color = { 210 90 65 }
 
 				}
 				b_wolverhampton = { # Localized as Wolverhampton
-					province = 1628
+					province = 1627
 
 					color = { 210 90 65 }
 
@@ -11746,7 +11746,7 @@ e_britannia = { # Localized as Britannia
 				color = { 125 0 10 }
 
 				b_denbigh = { # Localized as Dinbych
-					province = 1670
+					province = 1672
 
 					color = { 125 0 10 }
 
@@ -11774,7 +11774,7 @@ e_britannia = { # Localized as Britannia
 					}
 				}
 				b_ruthin = { # Localized as Rhuthun
-					province = 1672
+					province = 1670
 
 					color = { 125 0 10 }
 
@@ -11948,7 +11948,7 @@ e_britannia = { # Localized as Britannia
 				}
 
 				b_brecon = { # Localized as Aberhonddu
-					province = 1659
+					province = 1660
 
 					color = { 215 150 115 }
 					cultural_names = {
@@ -11960,7 +11960,7 @@ e_britannia = { # Localized as Britannia
 
 				}
 				b_talgarth = { # Localized as Talgarth
-					province = 1660
+					province = 1659
 
 					color = { 215 150 115 }
 					cultural_names = {
@@ -12203,7 +12203,7 @@ e_britannia = { # Localized as Britannia
 				}
 
 				b_loughor = { # Localized as Loughor
-					province = 9813
+					province = 1650
 
 					color = { 220 190 145 }
 					cultural_names = {
@@ -12216,7 +12216,7 @@ e_britannia = { # Localized as Britannia
 				}
 
 				b_swansea = { # # Localized as Abertawe
-					province = 1650
+					province = 9813
 
 					color = { 220 190 145 }
 
@@ -13340,7 +13340,7 @@ e_britannia = { # Localized as Britannia
 				color = { 195 100 35 }
 
 				b_lanark = { # Localized as Lanark
-					province = 1737
+					province = 1738
 
 					color = { 195 100 35 }
 					cultural_names = {
@@ -13352,7 +13352,7 @@ e_britannia = { # Localized as Britannia
 
 				}
 				b_cadyou = { # Localized as Cadyou
-					province = 1738
+					province = 1737
 
 					color = { 195 100 35 }
 
@@ -14231,7 +14231,7 @@ e_britannia = { # Localized as Britannia
 
 				}
 				b_longford = { # Localized as Longford
-					province = 26
+					province = 27
 
 					color = { 45 120 75 }
 
@@ -16281,7 +16281,7 @@ e_britannia = { # Localized as Britannia
 				}
 
 				b_cavan = { # Localized as An Cabhán
-					province = 27
+					province = 26
 
 					color = { 70 120 140 }
 
@@ -16431,7 +16431,7 @@ e_britannia = { # Localized as Britannia
 
 				}
 				b_ferns = { # Localized as Fearna
-					province = 39
+					province = 38
 
 					color = { 65 210 85 }
 
@@ -16444,7 +16444,7 @@ e_britannia = { # Localized as Britannia
 					}
 				}
 				b_inbhear_mor = { # Localized as Inbhear Mór
-					province = 38
+					province = 39
 
 					color = { 65 210 85 }
 
@@ -58472,7 +58472,7 @@ e_italy = { # Localized as Italia
 				color = { 255 160 195 }
 
 				b_parma = { # Localized as Parma
-					province = 2532
+					province = 2533
 
 					color = { 255 160 195 }
 
@@ -58497,7 +58497,7 @@ e_italy = { # Localized as Italia
 				color = { 200 170 150 }
 
 				b_berceto = { # Localized as Berceto
-					province = 2533
+					province = 2532
 
 					color = { 215 175 205 }
 
@@ -118195,7 +118195,7 @@ e_carpathia = { # Localized as Carpathia
 				}
 
 				b_letenye = { # Localized as Letenye
-					province = 3829
+					province = 3827
 
 					color = { 180 60 80 }
 					cultural_names = {
@@ -118323,7 +118323,7 @@ e_carpathia = { # Localized as Carpathia
 
 				}
 				b_kolon = { # Localized as Kolontár
-					province = 3827
+					province = 3829
 
 					color = { 175 95 55 }
 
@@ -128634,7 +128634,7 @@ e_france = { # Localized as Francia
 				}
 
 				b_narbonne = { # Localized as Narbonne
-					province = 2005
+					province = 9795
 
 					color = { 185 100 155 }
 					cultural_names = {
@@ -128643,7 +128643,7 @@ e_france = { # Localized as Francia
 
 				}
 				b_cruzy = { # Localized as Crusi
-					province = 9795
+					province = 2005
 
 					color = { 185 100 155 }
 
@@ -131394,7 +131394,7 @@ e_france = { # Localized as Francia
 				}
 
 				b_bern = { # Localized as Bern
-					province = 2046
+					province = 9679
 
 					color = { 139 30 10 }
 					cultural_names = {
@@ -131427,7 +131427,7 @@ e_france = { # Localized as Francia
 				}
 
 				b_fribourg = { # Localized as Fribourg
-					province = 9680
+					province = 2046
 
 					color = { 139 30 10 }
 					cultural_names = {
@@ -131456,7 +131456,7 @@ e_france = { # Localized as Francia
 				color = { 117 115 31 }
 
 				b_solothurn = { # Localized as Solothurn
-					province = 9679
+					province = 9680
 
 					color = { 117 115 31 }
 					cultural_names = {
@@ -136775,7 +136775,13 @@ e_spain = { # Localized as Hispania
 				color = { 200 110 50 }
 
 				b_avila = { # Localized as Ávila
-					province = 1912
+					province = 1922
+
+					color = { 200 110 50 }
+
+				}
+				b_laadrada = { # Localized as La Adrada
+					province = 1921
 
 					color = { 200 110 50 }
 
@@ -136803,12 +136809,6 @@ e_spain = { # Localized as Hispania
 
 				}
 			
-				b_laadrada = { # Localized as La Adrada
-					province = 1921
-
-					color = { 200 110 50 }
-
-				}
 			}
 		}
 
@@ -139200,7 +139200,7 @@ e_spain = { # Localized as Hispania
 				}
 
 				b_coracera = { # Localized as Coracera
-					province = 1922
+					province = 1912
 
 					color = { 195 105 25 }
 

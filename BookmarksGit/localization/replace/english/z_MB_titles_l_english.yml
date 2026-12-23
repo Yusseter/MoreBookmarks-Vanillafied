@@ -859,7 +859,8 @@
  b_Goryeo_Yanggwan_Yeongwol: "Yeongwol"
  b_Goryeo_Yanggwan_Yeonsan: "Yeonsan"
  b_Goryeo_Yanggwan_Yesan: "Yesan"
- b_JAV_Kahuripan: "Daha"
+ b_JAV_Kahuripan: "Kahuripan" # Yusseter
+ #b_JAV_Kahuripan: "Daha"
  b_Jiqin_Hari: "Jiqin Hari"
  b_KUDA_MON: "Kuda"
  b_Liao_Changchun: "Chángchūn"
@@ -2562,7 +2563,8 @@
  b_akumi: "Akumi"
  b_akumi_adj: "Akumi"
  b_akureyri: "Akureyri"
- b_akyab: "Rathedaung"
+ b_akyab: "Sittwe" # Yusseter
+ #b_akyab: "Rathedaung"
  b_akzhar: "Aqzhar"
  b_al-abwab: "al-Abwāb" # Al-Abwab -> al-Abwāb
  b_al-aghwat: "al-Aghwāṭ" # al-Aghwat -> al-Aghwāṭ
@@ -3231,8 +3233,10 @@
  b_annabah: "‘Annabah" # Annabah -> ‘Annabah
  b_annan: "Annan"
  b_annecy: "Annecy"
- b_anning: "Zhuōluō"
- b_anning_adj: "Zhuōluō"
+ b_anning: "Anning" # Yusseter
+ #b_anning: "Zhuōluō"
+ b_anning_adj: "Anning" # Yusseter
+ #b_anning_adj: "Zhuōluō"
  b_anning_yn: "Anning"
  b_anning_yn_adj: "Anning"
  b_annonay: "Annonay"
@@ -3426,8 +3430,10 @@
  b_argopuro_adj: "Argopuro"
  b_argos: "Argos"
  b_argu: "Argu"
- b_argun: "Ergüne" # Argun -> Argūn
- b_argun_adj: "Ergüne" # Argun -> Argūn
+ b_argun: "Argun" # Yusseter
+ #b_argun: "Ergüne" # Argun -> Argūn
+ b_argun_adj: "Argun" # Yusseter
+ #b_argun_adj: "Ergüne" # Argun -> Argūn
  b_arguvan: "Abara"
  b_argy-pagi: "Argy-pagi"
  b_argy-pagi_adj: "Argy-pagi"
@@ -3800,7 +3806,8 @@
  b_austratt: "Austrått"
  b_autun: "Autun"
  b_auxerre: "Auxerre"
- b_ava: "Pinya"
+ b_ava: "Ava" # Yusseter
+ #b_ava: "Pinya"
  b_ava_adj: "Ava"
  b_avaj: "Avaj"
  b_avajiq: "Avajiq"
@@ -4527,7 +4534,8 @@
  b_balanga_adj: "Balanga"
  b_balangk: "Balangk"
  b_balangk_adj: "Balangk"
- b_balanjar: "Tarqū" # Tarki under its hill above the Caspian, later the seat of the Shamkhals
+ b_balanjar: "Balanjar" # Yusseter
+ #b_balanjar: "Tarqū" # Tarki under its hill above the Caspian, later the seat of the Shamkhals
  b_balasaghun: "Balāsāghūn" # Balasaghun -> Balasaghūn
  b_balasagun: "Balasagūn" # Balasagun -> Balasagūn
  b_balasane: "Balasane"
@@ -6299,7 +6307,8 @@
  b_buren: "Büren"
  b_burgaikala: "Burgai-Kala" # Burgai-Kala -> Burgai-Kala
  b_burgas: "Pyrgos"
- b_burgasutai: "Róuyuǎn"
+ b_burgasutai: "Burgasutai" # Yusseter
+ #b_burgasutai: "Róuyuǎn"
  b_burgau: "Burgau"
  b_burgelarab: "Burj al-‘Arab" # Burg El-Arab -> Burj al-‘Arab
  b_burgh: "Burgh"
@@ -6426,7 +6435,8 @@
  b_ca_mau_adj: "Cà Mau" # Ca Mau -> Cà Mau
  b_cabaneros: "Cabañeros"
  b_cabanillasdelcampo: "Cabanillas del Campo"
- b_cabarda: "Dzhulat" # Upper Dzhulat on the Terek, held to be the Yas town of Dedyakov taken in 1278
+ b_cabarda: "Cabarda" # Yusseter
+ #b_cabarda: "Dzhulat" # Upper Dzhulat on the Terek, held to be the Yas town of Dedyakov taken in 1278
  b_cabaret: "Cabaret"
  b_cabartei: "Qabarta" # the Kabardian lands on the middle Terek
  b_cabira: "Cabira"
@@ -6586,7 +6596,8 @@
  b_carcastillo: "Carcastillo"
  b_cardiff: "Caerdydd"
  b_cardigan: "Aberteifi"
- b_carguya: "Tipam"
+ b_carguya: "Cārguyā" # Yusseter
+ #b_carguya: "Tipam"
  b_carhaix: "Carhaix"
  b_carig: "Carig"
  b_carig_adj: "Carig"
@@ -6802,7 +6813,8 @@
  b_chakaria_adj: "Chakaria"
  b_chaklym: "Chaklym"
  b_chakpak: "Badūkhkath" # a large fortified town with a Friday mosque and many ribāṭs, the last station on the Isfījāb road before the empty two days to Ṭarāz
- b_chalamtum: "Báiyánggōu"
+ b_chalamtum: "Chalamtum" # Yusseter
+ #b_chalamtum: "Báiyánggōu"
  b_chalandritza: "Chalandritza"
  b_chalap_kerman: "Chalap Kerman"
  b_chalbych: "Chalbych"
@@ -7446,7 +7458,8 @@
  b_cirencester: "Cirencester"
  b_ciridale: "Ciridale"
  b_cistay: "Cistay"
- b_cisterki: "Zmeika"
+ b_cisterki: "Cisterki" # Yusseter
+ #b_cisterki: "Zmeika"
  b_cistierna: "Cistierna"
  b_citadella: "Citadella"
  b_citarumhulu: "Citarum Hulu"
@@ -7803,8 +7816,10 @@
  b_dalby: "Dalby"
  b_dale: "Fjalir"
  b_dalete: "Dalete"
- b_dali: "Yangxiemie"
- b_dali_adj: "Yangxiemie"
+ b_dali: "Dali" # Yusseter
+ #b_dali: "Yangxiemie"
+ b_dali_adj: "Dali" # Yusseter
+ #b_dali_adj: "Yangxiemie"
  b_dalin: "Dalin"
  b_dalin_adj: "Dalin"
  b_dalisandus: "Dalisandus"
@@ -7907,8 +7922,10 @@
  b_antagarh: "Antāgaṛh" # Abujh Maria edge of the Kanker uplands
  b_keskal: "Keskal" # head of the Keskal ghāṭ, by the brick temples of Garh Dhanora
  b_bade_dongar: "Baḍe Ḍoṅgar" # hill station on the Keskal ghāṭ road, later the coronation hill of the Bastar rajas
- b_linji: "Dāntúxiàn"
- b_linji_adj: "Dāntúxiàn"
+ b_linji: "Línjì" # Yusseter
+ #b_linji: "Dāntúxiàn"
+ b_linji_adj: "Línjì" # Yusseter
+ #b_linji_adj: "Dāntúxiàn"
  b_danya: "Danya"
  b_danzhouyichuan_china: "Yíchuānxiàn"
  b_danzhouyichuan_china_adj: "Yíchuānxiàn"
@@ -8155,7 +8172,8 @@
  b_uali: "Uali"
  b_urgha: "Urgha"
  b_ushquyu: "Ushquyu"
- b_yongfeng: "Shùnhuàdù"
+ b_yongfeng: "Yongfeng" # Yusseter
+ #b_yongfeng: "Shùnhuàdù"
  b_dengqen: "Tengchen"
  b_dengzhou_china: "Rángxiàn"
  b_dengzhou_china_adj: "Rángxiàn"
@@ -8805,7 +8823,8 @@
  b_durazzo: "Durrës"
  b_durbuy: "Durbuy"
  b_durdevac: "Đurđevac" # Durdevac -> Đurđevac
- b_durdzukia: "Alkhan-Kala" # the Alan hillfort on the Sunzha
+ b_durdzukia: "Durdzukia" # Yusseter
+ #b_durdzukia: "Alkhan-Kala" # the Alan hillfort on the Sunzha
  b_duren: "Düren"
  b_durga_mandir: "Durga Mandir"
  b_durgas: "Darghash"
@@ -9247,7 +9266,8 @@
  b_ettelbruck: "Ettelbruck"
  b_etyrken: "Etyrken"
  b_etyrken_adj: "Etyrken"
- b_etzeri: "Nizhny Arkhyz" # the town on the Bolshoi Zelenchuk with three churches of the 10th century, seat of the metropolitan of Alania
+ b_etzeri: "Etzeri" # Yusseter
+ #b_etzeri: "Nizhny Arkhyz" # the town on the Bolshoi Zelenchuk with three churches of the 10th century, seat of the metropolitan of Alania
  b_eu: "Eu"
  b_euaissa: "Euaissa"
  b_euchaita: "Euchaneia" # Euchaneia (Çorum)
@@ -11420,8 +11440,10 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_huhu: "Huhu"
  b_huibacheng_china: "Huīfā Chéng"
  b_huibacheng_china_adj: "Huīfā Chéng"
- b_huichuan: "Huìchuān"
- b_huichuan_adj: "Huìchuān"
+ b_huichuan: "Tong'an" # Yusseter
+ #b_huichuan: "Huìchuān"
+ b_huichuan_adj: "Tong'an" # Yusseter
+ #b_huichuan_adj: "Huìchuān"
  b_huidong: "Huidong"
  b_huidong_adj: "Huidong"
  b_huidre: "Huidre"
@@ -12208,8 +12230,10 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_jiamengguan_china_adj: "Jiāméngguān"
  b_jiananzhou_china: "Gàipíng"
  b_jiananzhou_china_adj: "Gàipíngxiàn"
- b_jianchang: "Jiànchāngjūn"
- b_jianchang_adj: "Jiànchāngjūn"
+ b_jianchang: "Jiànchāng" # Yusseter
+ #b_jianchang: "Jiànchāngjūn"
+ b_jianchang_adj: "Jiànchāng" # Yusseter
+ #b_jianchang_adj: "Jiànchāngjūn"
  b_jianchang_yongxiu_china: "Jiànchāng"
  b_jianchang_yongxiu_china_adj: "Jianchang"
  b_jiandi_TEMP: "Jiandi"
@@ -12322,8 +12346,10 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_jingdong_adj: "Jingdong"
  b_jingduo_TEMP: "Jingduo"
  b_jingduo_TEMP_adj: "Jingduo"
- b_jinggu: "Weiyuan"
- b_jinggu_adj: "Weiyuan"
+ b_jinggu: "Jinggu" # Yusseter
+ #b_jinggu: "Weiyuan"
+ b_jinggu_adj: "Jinggu" # Yusseter
+ #b_jinggu_adj: "Weiyuan"
  b_jinggu_china: "Jǐnggǔ"
  b_jinggu_china_adj: "Jǐnggǔ"
  b_jinghai_china: "Jinghai"
@@ -18057,8 +18083,10 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_lishanuan_yingshan_china_adj: "Huángxiànguān"
  b_lishi_china: "Líshíxiàn"
  b_lishi_china_adj: "Líshíxiàn"
- b_lishui: "Waingmaw"
- b_lishui_adj: "Lishui"
+ b_lishui: "Lìshuǐxiàn" # Yusseter
+ #b_lishui: "Waingmaw"
+ b_lishui_adj: "Lìshuǐxiàn" # Yusseter
+ #b_lishui_adj: "Lishui"
  b_lishui_liyang_china: "Lìshuǐxiàn"
  b_lishui_liyang_china_adj: "Lìshuǐxiàn"
  b_lisieux: "Lisieux"
@@ -19128,8 +19156,10 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_manzurka_adj: "Manzurka"
  b_mao_darfur: "Mallīṭ" # Mao-Dārfūr -> Mallīṭ; the Berti country east of Mellit, their later centre; the town is modern
  b_mao_lam: "Mao Lâm"
- b_zhangqiu: "Máoshān"
- b_zhangqiu_adj: "Máoshān"
+ b_zhangqiu: "Zhangqiu" # Yusseter
+ #b_zhangqiu: "Máoshān"
+ b_zhangqiu_adj: "Zhangqiu" # Yusseter
+ #b_zhangqiu_adj: "Máoshān"
  b_maowun: "Maowün"
  b_mapa: "Māpa" # Mapa -> Māpa
  b_mapan: "Mapan"
@@ -19822,7 +19852,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_mingachevir: "Mingachevir"
  b_minganlun_china: "Minganlun"
  b_minganlun_china_adj: "Minganlun"
- b_minggam: "Chángliúshuǐ"
+ b_minggam: "Minggam" # Yusseter
+ #b_minggam: "Chángliúshuǐ"
  b_mingin: "Mingin"
  b_mingin_adj: "Mingin"
  b_mingiu: "Mingiu"
@@ -22656,7 +22687,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_peterborough: "Stamford"
  b_peterhead: "Deer"
  b_petervasara: "Pétervására"
- b_petigoria: "Fust" # the Alan hillfort of Rim-gora above the Podkumok
+ b_petigoria: "Petigoria" # Yusseter
+ #b_petigoria: "Fust" # the Alan hillfort of Rim-gora above the Podkumok
  b_petobriga: "Petobriga"
  b_petra: "Gonio"
  b_petralia: "Petralia"
@@ -23818,8 +23850,10 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  c_boseong: "Boseong"
  c_boseong_adj: "Boseong"
  c_bugur: "Čanbalïq"
- c_burgasutai: "Róuyuǎn"
- c_burgasutai_adj: "Róuyuǎn"
+ c_burgasutai: "Burgasutai" # Yusseter
+ #c_burgasutai: "Róuyuǎn"
+ c_burgasutai_adj: "Burgasutai" # Yusseter
+ #c_burgasutai_adj: "Róuyuǎn"
  c_candrapura: "Candrapura"
  c_candrapura_adj: "Cāndrapurī"
  c_chengzhou_china_adj: "Chéngzhōu"
@@ -25035,7 +25069,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_sambaliung: "Sambaliung"
  b_sambaliung_adj: "Sambaliung"
  b_sambalpur: "Sambalaka" # Ptolemy's diamond-bearing town on the Mahānadī, where Sambalapura later stood
- b_sambalut: "Balanjar" # the first Khazar capital on the Sulak where it leaves the mountains
+ b_sambalut: "Sambalut" # Yusseter
+ #b_sambalut: "Balanjar" # the first Khazar capital on the Sulak where it leaves the mountains
  b_sambas: "Sambas"
  b_sambas_adj: "Sambas"
  b_sambhal: "Sambhala"
@@ -27989,7 +28024,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_tataouine: "Tataouine"
  b_tatarka: "Tatarka"
  b_tatarki: "Tatarki"
- b_tatartopa: "Chegem" # the Alan cemeteries of the Chegem and Nalchik valleys
+ b_tatartopa: "Tatartopa" # Yusseter
+ #b_tatartopa: "Chegem" # the Alan cemeteries of the Chegem and Nalchik valleys
  b_tatau: "Tatau"
  b_tatau_adj: "Tatau"
  b_tatev: "Tatʿew"
@@ -28277,7 +28313,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_tha_wa: "Tha Wa"
  b_thabaung: "Thabaung"
  b_thabaung_adj: "Thabaung"
- b_thabeik_taung: "Buthidaung"
+ b_thabeik_taung: "Thabeik Taung" # Yusseter
+ #b_thabeik_taung: "Buthidaung"
  b_thach_that: "Thạch Thất"
  b_thach_that_adj: "Thạch Thất"
  b_thai_binh: "Trường Châu" # Truong Chau -> Trường Châu
@@ -29624,7 +29661,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_urta_tau: "Ortatau"
  b_urtmoron: "Urtmoron"
  b_urtseki: "Urtseki"
- b_urtu_bulak: "Kǔshuǐ"
+ b_urtu_bulak: "Urtu Bulak" # Yusseter
+ #b_urtu_bulak: "Kǔshuǐ"
  b_urtui: "Urtui"
  b_urtui_adj: "Urtui"
  b_urup: "Urup"
@@ -30589,8 +30627,10 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_weinan_china_adj: "Bàqiáo"
  b_weinheim: "Weinheim"
  b_weinsberg: "Weinsberg"
- b_fengan: "Wèirúshuǐ"
- b_fengan_adj: "Wèirúshuǐ"
+ b_fengan: "Fēng'ān" # Yusseter
+ #b_fengan: "Wèirúshuǐ"
+ b_fengan_adj: "Fēng'ān" # Yusseter
+ #b_fengan_adj: "Wèirúshuǐ"
  b_weishi_china: "Wèishìxiàn"
  b_weishi_china_adj: "Wèishìxiàn"
  b_weissenburg: "Weissenburg"
@@ -30912,7 +30952,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_wuxi_china_adj: "Wúxī"
  b_wuxiu_china: "Wǔxiū"
  b_wuxiu_china_adj: "Wǔxiū"
- b_wuyuan: "Fēng'ān"
+ b_wuyuan: "Wǔyuán" # Yusseter
+ #b_wuyuan: "Fēng'ān"
  b_wuyuan_huizhou_china: "Wùyuánxiàn"
  b_wuyuan_huizhou_china_adj: "Wùyuánxiàn"
  b_wuyuer: "Wuyuer"
@@ -31056,7 +31097,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_xingning_china_adj: "Xīngníngxiàn"
  b_xingongshen_TEMP: "Xingongshen"
  b_xingongshen_TEMP_adj: "Xingongshen"
- b_huile: "Xīngqìng"
+ b_huile: "Huílè" # Yusseter
+ #b_huile: "Xīngqìng"
  b_xingxingxia: "Xīngxīngxiá" # Xingxingxia -> Xīngxīngxiá
  b_xingyang_china: "Xíngyángxiàn"
  b_xingyang_china_adj: "Xíngyángxiàn"
@@ -31085,7 +31127,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_xinzheng_china_adj: "Xīnzhèngxiàn"
  b_xinzhouwuchang_china: "Wǔchāng"
  b_xinzhouwuchang_china_adj: "Wǔchāng"
- b_yaode: "Huílè"
+ b_yaode: "Yàodé" # Yusseter
+ #b_yaode: "Huílè"
  b_xishan: "Xīshān" # Xishan -> Xīshān
  b_xishan_adj: "Xīshān" # Xishan -> Xīshān
  b_xitiantuluoguo_jianzhou_china: "Xitiantuluoguo"
@@ -31121,8 +31164,10 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_xuanzhou_xuancheng_china_adj: "Xuānchéngxiàn"
  b_xuanzhoufanyang_china: "Fànyáng"
  b_xuanzhoufanyang_china_adj: "Fànyáng"
- b_xuchang: "Xǔchāngxiàn"
- b_xuchang_adj: "Xǔchāngxiàn"
+ b_xuchang: "Xūchāngxiàn" # Yusseter
+ #b_xuchang: "Xǔchāngxiàn"
+ b_xuchang_adj: "Xūchāngxiàn" # Yusseter
+ #b_xuchang_adj: "Xǔchāngxiàn"
  b_xuchu: "Xuchu"
  b_xuchu_adj: "Xuchu"
  b_xudutou_TEMP: "Xudutou"
@@ -31904,7 +31949,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  b_zaoula: "Zāwiyah" # Zaoula -> Zāwiyah
  b_zaoyang_china: "Zǎoyángxiàn"
  b_zaoyang_china_adj: "Zǎoyángxiàn"
- b_zapaxi: "Psekups" # the cremation cemeteries at the mouth of the Psekups, used from the 10th to the 13th century
+ b_zapaxi: "Zapaxi" # Yusseter
+ #b_zapaxi: "Psekups" # the cremation cemeteries at the mouth of the Psekups, used from the 10th to the 13th century
  b_zaporzhye: "Zaporzhye"
  b_zaqatala: "Machi"
  b_zaragoza: "Zaragoza"
@@ -35835,7 +35881,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  c_hengshan: "Héngzhōu"
  c_hengshan_china: "Héngzhōu"
  c_hengshan_china_adj: "Héngzhōu"
- c_hengzhou: "Zhēndìng"
+ c_hengzhou: "Héngzhōu" # Yusseter
+ #c_hengzhou: "Zhēndìng"
  c_hengzhou_china: "Zhēndìng"
  c_hengzhou_china_adj: "Zhēndìng"
  c_henzada: "Hinthada"
@@ -39208,8 +39255,10 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  c_nanumba: "Nanumba"
  c_nanumba_adj: "Nanumban"
  c_nanjianzhou: "Nánjiànzhōu"
- c_ucinaa: "Nanzan"
- c_ucinaa_adj: "Nanzan"
+ c_ucinaa: "Ucinaa" # Yusseter
+ #c_ucinaa: "Nanzan"
+ c_ucinaa_adj: "Ucinaa" # Yusseter
+ #c_ucinaa_adj: "Nanzan"
  c_nanzheng: "Xīngyuán"
  c_nanzheng_china: "Xīngyuán"
  c_nanzheng_china_adj: "Xīngyuán"
@@ -39968,7 +40017,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  c_phetchaburi_adj: "Pribpri"
  c_phichai: "Phichai"
  c_phichai_adj: "Phichai"
- c_philan: "Ghumūq"
+ c_philan: "Filan" # Yusseter
+ #c_philan: "Ghumūq"
  c_philippopolis: "Pŭldin"
  c_philippopolis_adj: "Pŭldinian"
  c_philomelium: "Philomēlion"
@@ -42116,8 +42166,10 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  c_tha_khek_adj: "Tha Khek" # Tha Khek -> Thà Khẹk
  c_tha_lo: "Tha Lo"
  c_tha_lo_adj: "Tha Lo"
- c_thabeik_taung: "Mayu"
- c_thabeik_taung_adj: "Mayu"
+ c_thabeik_taung: "Thabeik Taung" # Yusseter
+ #c_thabeik_taung: "Mayu"
+ c_thabeik_taung_adj: "Thabeikian" # Yusseter
+ #c_thabeik_taung_adj: "Mayu"
  c_thai_binh: "Thái Bình"
  c_thai_binh_adj: "Thái Bình"
  c_thai_nguyen: "Thái Nguyên" # Thai Nguyen -> Thái Nguyên
@@ -43838,8 +43890,10 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  c_zibo: "Zīzhōu"
  c_zibo_china: "Zīzhōu"
  c_zibo_china_adj: "Zīzhōu"
- c_zichia: "Psekups" # the Kasog lands between the Psekups and the Pshish on the left bank of the Kuban
- c_zichia_adj: "Psekupsian"
+ c_zichia: "Zichia" # Yusseter
+ #c_zichia: "Psekups" # the Kasog lands between the Psekups and the Pshish on the left bank of the Kuban
+ c_zichia_adj: "Zichian" # Yusseter
+ #c_zichia_adj: "Psekupsian"
  c_zigui: "Guīzhōu"
  c_zigui_china: "Guīzhōu"
  c_zigui_china_adj: "Guīzhōu"
@@ -43998,7 +44052,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  d_alakol_adj: "Alakoli"
  d_alan_band: "Alan Riders"
  d_alan_band_adj: "Alan"
- d_alania: "Western Alania"
+ d_alania: "Alania" # Yusseter
+ #d_alania: "Western Alania"
  d_alania_adj: "Alanian"
  d_alawi: "The Alawi State"
  d_alawi_adj: "Alawi"
@@ -48465,7 +48520,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  d_zhexi: "Zhèxī"
  d_zhexi_china: "Zhèxī"
  d_zhexi_china_adj: "Zhèxī"
- d_zichia: "Zichia"
+ d_zichia: "Circassia" # Yusseter
+ #d_zichia: "Zichia"
  d_ziqing: "Ziqing"
  d_ziqing_china: "Zīqīng"
  d_ziqing_china_adj: "Zīqīng"
@@ -53707,7 +53763,8 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  d_zangke_adj: "Zāngkē"
  c_ca_mau_adj: "Cà Mau"
  c_hai_dong_adj: "Vũ An"
- c_hengzhou_adj: "Zhēndìng"
+ c_hengzhou_adj: "Héngzhōu" # Yusseter
+ #c_hengzhou_adj: "Zhēndìng"
  c_hequ_adj: "Fǔzhōu"
  c_jianchuan_adj: "Ji Cui"
  c_longzhou_adj: "Lǒngzhōu"

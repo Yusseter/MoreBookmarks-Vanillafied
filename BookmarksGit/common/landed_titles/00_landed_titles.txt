@@ -55320,6 +55320,21 @@ e_transcaucasia = { # Localized as Transcaucasia
 
 				b_maghas = { # Localized as Maghas
 					province = 5299
+					cultural_names = {
+						name_list_andalusian = cn_maas
+						name_list_bedouin = cn_maas
+						name_list_omani = cn_maas
+						name_list_hejazi = cn_maas
+						name_list_hilali = cn_maas
+						name_list_egyptian = cn_maas
+						name_list_egyptian_early = cn_maas
+						name_list_levantine = cn_maas
+						name_list_levantine_early = cn_maas
+						name_list_maghrebi = cn_maas
+						name_list_siculo_arabic = cn_maas
+						name_list_yemeni = cn_maas
+						name_list_yemeni_early = cn_maas
+					}
 
 					color = { 85 50 22 }
 
@@ -55392,6 +55407,29 @@ e_transcaucasia = { # Localized as Transcaucasia
 
 			c_don_portage = { # Localized as Terek
 				color = { 100 56 8 }
+				cultural_names = {
+					name_list_persian = cn_bishdagh
+					name_list_persian_early = cn_bishdagh
+					name_list_andalusian = cn_bishdagh
+					name_list_bedouin = cn_bishdagh
+					name_list_omani = cn_bishdagh
+					name_list_hejazi = cn_bishdagh
+					name_list_hilali = cn_bishdagh
+					name_list_egyptian = cn_bishdagh
+					name_list_egyptian_early = cn_bishdagh
+					name_list_levantine = cn_bishdagh
+					name_list_levantine_early = cn_bishdagh
+					name_list_maghrebi = cn_bishdagh
+					name_list_siculo_arabic = cn_bishdagh
+					name_list_yemeni = cn_bishdagh
+					name_list_yemeni_early = cn_bishdagh
+					name_list_old_east_slavic = cn_pyatigorye
+					name_list_russian = cn_pyatigorye
+					name_list_novgorodian = cn_pyatigorye
+					name_list_novgorodian_early = cn_pyatigorye
+					name_list_russian_early = cn_pyatigorye
+					name_list_volhynian = cn_pyatigorye
+				}
 
 				b_petigoria = { # Localized as Petigoria # Yusseter: MPE_5344
 					province = 5344
@@ -55510,10 +55548,18 @@ e_transcaucasia = { # Localized as Transcaucasia
 				}
 				b_dargavs = { # Yusseter: MPE_21419
 					province = 13293
+					cultural_names = {
+						name_list_alan = cn_daergaevs
+					}
+
 					color = { 54 25 8 }
 				}
 				b_alagir = { # Yusseter: MPE_21420
 					province = 13294
+					cultural_names = {
+						name_list_alan = cn_aelaegir
+					}
+
 					color = { 54 25 8 }
 				}
 			}
@@ -55532,6 +55578,14 @@ e_transcaucasia = { # Localized as Transcaucasia
 
 			c_cabardinia = { # Localized as Cabardinia
 				color = { 54 25 8 }
+				cultural_names = {
+					name_list_persian = cn_julat
+					name_list_persian_early = cn_julat
+					name_list_kipchak = cn_tatartup
+					name_list_cuman = cn_tatartup
+					name_list_tatar = cn_tatartup
+				}
+
 				b_cabarda = { # Localized as Cabarda # Yusseter: MPE_21424
 					province = 13296
 					color = { 54 25 8 }
@@ -55604,6 +55658,24 @@ e_transcaucasia = { # Localized as Transcaucasia
 
 				b_khunzakh = { # Yusseter: MPE_21450
 					province = 13322
+					cultural_names = {
+						name_list_andalusian = cn_humraj
+						name_list_bedouin = cn_humraj
+						name_list_omani = cn_humraj
+						name_list_hejazi = cn_humraj
+						name_list_hilali = cn_humraj
+						name_list_egyptian = cn_humraj
+						name_list_egyptian_early = cn_humraj
+						name_list_levantine = cn_humraj
+						name_list_levantine_early = cn_humraj
+						name_list_maghrebi = cn_humraj
+						name_list_siculo_arabic = cn_humraj
+						name_list_yemeni = cn_humraj
+						name_list_yemeni_early = cn_humraj
+						name_list_persian = cn_humraj
+						name_list_persian_early = cn_humraj
+						name_list_georgian = cn_khundzi
+					}
 				
 					color = { 128 40 20 }
 				}
@@ -199293,6 +199365,36 @@ h_india = {					  # Titular, created by special decision only if entire India is
 				}
 	
 				c_eranad = { #Eranadu # Localized as Eranad
+					cultural_names = {
+						name_list_levantine = cn_qaliqut
+						name_list_levantine_early = cn_qaliqut
+						name_list_bedouin = cn_qaliqut
+						name_list_omani = cn_qaliqut
+						name_list_hejazi = cn_qaliqut
+						name_list_hilali = cn_qaliqut
+						name_list_egyptian = cn_qaliqut
+						name_list_egyptian_early = cn_qaliqut
+						name_list_maghrebi = cn_qaliqut
+						name_list_andalusian = cn_qaliqut
+						name_list_siculo_arabic = cn_qaliqut
+						name_list_yemeni = cn_qaliqut
+						name_list_yemeni_early = cn_qaliqut
+						name_list_persian = cn_qaliqut
+						name_list_persian_early = cn_qaliqut
+						name_list_daylamite = cn_qaliqut
+						name_list_mazanderani = cn_qaliqut
+						name_list_tajik = cn_qaliqut
+						name_list_tajik_early = cn_qaliqut
+						name_list_han = cn_gulifo
+						name_list_han_shu = cn_gulifo
+						name_list_han_min = cn_gulifo
+						name_list_han_wu = cn_gulifo
+						name_list_han_chu = cn_gulifo
+						name_list_tamil = cn_kozhikode_tamil
+						name_list_nasrani = cn_kozhikode_tamil
+						name_list_malayali = cn_kozhikode_tamil
+					}
+
 					b_calicut = { # Localized as Calicut
 						province = 1117
 	
@@ -209068,6 +209170,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 			name_list_mohe = cn_sahaliyan
 			name_list_jurchen = cn_sahaliyan
 			name_list_nivkh = cn_ygh_mif
+			name_list_ainu = cn_k_ezo
 		}
 
 		d_sahaliyan = {
@@ -209518,8 +209621,8 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 					province = 10776
 
 					cultural_names = {
-						name_list_yamato = cn_nishi
-						name_list_emishi = cn_nishi
+						name_list_yamato = cn_setana
+						name_list_emishi = cn_setana
 						name_list_yamato_early = cn_setana
 					}
 					
@@ -209995,7 +210098,7 @@ e_andong = { # Localized as Āndōng
         capital = c_BAL_yongcheon
 
 		cultural_names = {
-	        name_list_khitan = cn_dan_gur
+	        name_list_khitan = cn_dongdan
 	        name_list_korean = cn_balhae
 	        name_list_balhae = cn_balhae
 	        name_list_jurchen = cn_dazhen
@@ -211860,8 +211963,8 @@ e_andong = { # Localized as Āndōng
 			capital = c_BAL_solbin
 
 			cultural_names = {
-				name_list_korean = cn_solbin_anwon
-				name_list_balhae = cn_solbin_anwon
+				name_list_korean = cn_jeongni
+				name_list_balhae = cn_jeongni
 				name_list_silla = cn_jeongni
 			}
 
@@ -212886,6 +212989,7 @@ h_china = {
 				color = { 240 170 40 }
 
 				capital = c_yunzhou
+				market_capital = b_licheng # Yusseter
 
 				c_yunzhou = { # Localized as Yùnzhōu # Yusseter: c_yunzhou_liang_china
 					color = { 240 178 64 }
@@ -212989,7 +213093,6 @@ h_china = {
 			d_weibo = {
 				can_be_named_after_dynasty = no
 				color = { 210 220 100 }
-				market_capital = b_licheng # Yusseter
 
 				capital = c_weizhou
 
@@ -218637,6 +218740,14 @@ h_china = {
 					}
 					b_kainan = {
 						province = 11488
+						cultural_names = {
+							name_list_han = cn_yinsheng
+							name_list_han_shu = cn_yinsheng
+							name_list_han_min = cn_yinsheng
+							name_list_han_wu = cn_yinsheng
+							name_list_han_chu = cn_yinsheng
+							name_list_bai = cn_yinsheng
+						}
 
 						color = { 198 201 180 }
 					}
@@ -218831,6 +218942,23 @@ h_china = {
 		disable_regnal_numbers = yes
 	
 		capital = c_thang_long
+		cultural_names = {
+			name_list_english = cn_annam_en
+			name_list_english_early = cn_annam_en
+			name_list_han = cn_annan
+			name_list_han_shu = cn_annan
+			name_list_han_min = cn_annan
+			name_list_han_wu = cn_annan
+			name_list_han_chu = cn_annan
+			name_list_lao = cn_yuan_th
+			name_list_shan = cn_yuan_th
+			name_list_siamese = cn_yuan_th
+			name_list_tai = cn_yuan_th
+			name_list_zhuang = cn_yuan_th
+			name_list_bali = cn_yawana
+			name_list_java = cn_yawana
+			name_list_sunda = cn_yawana
+		}
 	
 		can_create = {
 			rule_title_creation_imperial_power_projection_title_creation_trigger = yes
@@ -218843,7 +218971,7 @@ h_china = {
 			capital = c_thang_long
 
 			cultural_names = {
-				name_list_han = cn_annan
+				name_list_han = cn_jiaozhi
 				name_list_andalusian = cn_luqin
 				name_list_baranis = cn_luqin
 				name_list_bedouin = cn_luqin
@@ -229910,6 +230038,16 @@ e_burma = { # Localized as Tambadipa
 				}
 				b_yawnghwe = {
 					province = 9570
+					cultural_names = {
+						name_list_karen = cn_kambojarattha
+						name_list_palaungic = cn_kambojarattha
+						name_list_palaung = cn_kambojarattha
+						name_list_burmese = cn_nyaungshwe
+						name_list_tai = cn_yong_huai
+						name_list_zhuang = cn_yong_huai
+						name_list_siamese = cn_yong_huai
+						name_list_lao = cn_yong_huai
+					}
 
 					color = { 147 50 146 }
 				}
@@ -229919,6 +230057,9 @@ e_burma = { # Localized as Tambadipa
 
 				b_minbu = { # Localized as Minbu
 					province = 9562
+					cultural_names = {
+						name_list_pyu = cn_sagu
+					}
 
 					color = { 109 98 121 }
 				}
@@ -229943,6 +230084,14 @@ e_burma = { # Localized as Tambadipa
 
 				b_sagaing = {
 					province = 9568
+					cultural_names = {
+						name_list_pyu = cn_nyaunggan
+						name_list_tai = cn_sagaing_tai
+						name_list_zhuang = cn_sagaing_tai
+						name_list_siamese = cn_sagaing_tai
+						name_list_shan = cn_sagaing_tai
+						name_list_lao = cn_sagaing_tai
+					}
 
 					color = { 92 80 99 }
 				}
@@ -229972,6 +230121,9 @@ e_burma = { # Localized as Tambadipa
 				}
 				b_binnaka = {
 					province = 9573
+					cultural_names = {
+						name_list_pyu = cn_binnaka_pyu
+					}
 
 					color = { 154 97 154 }
 				}
@@ -230123,6 +230275,20 @@ e_burma = { # Localized as Tambadipa
 
 				b_sriksetra = { # Localized as Sriksetra
 					province = 9588
+					cultural_names = {
+						name_list_burmese = cn_prome
+						name_list_tai = cn_prome
+						name_list_zhuang = cn_prome
+						name_list_sinhala = cn_sirikhetta
+						name_list_hindustani = cn_sirikhetta
+						name_list_bengali = cn_sirikhetta
+						name_list_mon = cn_sriksetra_mon
+						name_list_han = cn_shilichadaluo
+						name_list_han_shu = cn_shilichadaluo
+						name_list_han_min = cn_shilichadaluo
+						name_list_han_wu = cn_shilichadaluo
+						name_list_han_chu = cn_shilichadaluo
+					}
 
 					color = { 105 65 107 }
 				}
@@ -230133,6 +230299,9 @@ e_burma = { # Localized as Tambadipa
 				}
 				b_thayetmyo = {
 					province = 9590
+					cultural_names = {
+						name_list_pyu = cn_inbe
+					}
 
 					color = { 135 57 131 }
 				}
@@ -230169,6 +230338,9 @@ e_burma = { # Localized as Tambadipa
 				}
 				b_myanaung = {
 					province = 9592
+					cultural_names = {
+						name_list_mon = cn_guhtut
+					}
 
 					color = { 178 67 128 }
 				}
@@ -230194,6 +230366,13 @@ e_burma = { # Localized as Tambadipa
 				}
 				b_mong_pai = {
 					province = 9594
+					cultural_names = {
+						name_list_burmese = cn_mobye
+						name_list_tai = cn_mueang_pai
+						name_list_zhuang = cn_mueang_pai
+						name_list_siamese = cn_mueang_pai
+						name_list_lao = cn_mueang_pai
+					}
 
 					color = { 126 69 121 }
 				}
@@ -230357,6 +230536,7 @@ e_burma = { # Localized as Tambadipa
 			color = { 146 53 164 }
 
 			capital = c_thaton
+			market_capital = b_pegu
 
 			ai_primary_priority = {
 				if = {
@@ -230406,6 +230586,11 @@ e_burma = { # Localized as Tambadipa
 				}
 				b_mawlamyine = {
 					province = 9629
+					cultural_names = {
+						name_list_mon = cn_mot_maluim
+						name_list_tai = cn_morlumlerng
+						name_list_zhuang = cn_morlumlerng
+					}
 
 					color = { 103 49 138 }
 				}
@@ -230459,12 +230644,16 @@ e_burma = { # Localized as Tambadipa
 						name_list_han_shu = cn_baigu
 						name_list_han_wu = cn_baigu
 						name_list_zhuang = cn_phakho
+						name_list_burmese = cn_bago
 					}
 
 					color = { 109 47 146 }
 				}
 				b_tharrawaddy = {
 					province = 9635
+					cultural_names = {
+						name_list_mon = cn_sarawatoi
+					}
 
 					color = { 142 36 160 }
 				}
@@ -230484,6 +230673,11 @@ e_burma = { # Localized as Tambadipa
 
 				b_dagon = {
 					province = 9598
+					cultural_names = {
+						name_list_tai = cn_tagoeng
+						name_list_zhuang = cn_tagoeng
+						name_list_mon = cn_lagun
+					}
 
 					color = { 109 43 124 }
 				}
@@ -230527,6 +230721,9 @@ e_burma = { # Localized as Tambadipa
 				}
 				b_myaungmya = {
 					province = 9633
+					cultural_names = {
+						name_list_mon = cn_ronmra
+					}
 
 					color = { 141 78 154 }
 				}
@@ -230536,7 +230733,6 @@ e_burma = { # Localized as Tambadipa
 					color = { 172 60 201 }
 				}
 			}
-			market_capital = b_pegu
 		}
 	}
 	
@@ -230570,6 +230766,16 @@ e_burma = { # Localized as Tambadipa
 
 				b_mongnai = { # Localized as Mong Nai
 					province = 10970
+					cultural_names = {
+						name_list_palaungic = cn_saturambha
+						name_list_palaung = cn_saturambha
+						name_list_burmese = cn_mone
+						name_list_tai = cn_mueang_nai
+						name_list_zhuang = cn_mueang_nai
+						name_list_siamese = cn_mueang_nai
+						name_list_lao = cn_mueang_nai
+					}
+
 					color = { 99 88 108 }
 				}
 				b_mongnawn = {
@@ -230578,6 +230784,12 @@ e_burma = { # Localized as Tambadipa
 				}
 				b_mawkmai = {
 					province = 10973
+					cultural_names = {
+						name_list_palaungic = cn_lokavadi
+						name_list_palaung = cn_lokavadi
+						name_list_burmese = cn_maukme
+					}
+
 					color = { 149 86 169 }
 				}
 			}
@@ -230598,6 +230810,19 @@ e_burma = { # Localized as Tambadipa
 
 				b_hsenwi = {
 					province = 10976
+					cultural_names = {
+						name_list_han = cn_mubang
+						name_list_han_shu = cn_mubang
+						name_list_han_min = cn_mubang
+						name_list_han_wu = cn_mubang
+						name_list_han_chu = cn_mubang
+						name_list_burmese = cn_theinni
+						name_list_tai = cn_saenwi
+						name_list_zhuang = cn_saenwi
+						name_list_siamese = cn_saenwi
+						name_list_lao = cn_saenwi
+					}
+
 					color = { 121 101 124 }
 				}
 				b_monghsu = {
@@ -230606,6 +230831,19 @@ e_burma = { # Localized as Tambadipa
 				}
 				b_hsipaw = {
 					province = 10975
+					cultural_names = {
+						name_list_han = cn_xibo
+						name_list_han_shu = cn_xibo
+						name_list_han_min = cn_xibo
+						name_list_han_wu = cn_xibo
+						name_list_han_chu = cn_xibo
+						name_list_burmese = cn_thibaw
+						name_list_tai = cn_sipo
+						name_list_zhuang = cn_sipo
+						name_list_siamese = cn_sipo
+						name_list_lao = cn_sipo
+					}
+
 					color = { 151 95 152 }
 				}
 				b_mongmit = {
@@ -230631,10 +230869,22 @@ e_burma = { # Localized as Tambadipa
 				}
 				b_laikha = {
 					province = 10971
+					cultural_names = {
+						name_list_palaungic = cn_hansavadi
+						name_list_palaung = cn_hansavadi
+						name_list_burmese = cn_legya
+					}
+
 					color = { 192 96 200 }
 				}
 				b_mongkung = {
 					province = 10974
+					cultural_names = {
+						name_list_palaungic = cn_langkavadi
+						name_list_palaung = cn_langkavadi
+						name_list_burmese = cn_maingkaing
+					}
+
 					color = { 181 91 174 }
 				}
 			}
@@ -230749,9 +230999,9 @@ e_burma = { # Localized as Tambadipa
 					province = 10989
 				
 					cultural_names = { # Yusseter: REVIEW_ASIL_MOD_CULTURAL_NAMES
-						name_list_yi = cn_lishui
-						name_list_bai = cn_lishui
-						name_list_han = cn_lishui
+						name_list_yi = cn_jinsheng
+						name_list_bai = cn_jinsheng
+						name_list_han = cn_jinsheng
 						name_list_lao = cn_mongkhwan_tai
 						name_list_shan = cn_mongkhwan_tai
 						name_list_siamese = cn_mongkhwan_tai
@@ -230866,6 +231116,14 @@ e_burma = { # Localized as Tambadipa
 				}
 				b_kokang = {
 					province = 11473
+					cultural_names = {
+						name_list_han = cn_guogan
+						name_list_han_shu = cn_guogan
+						name_list_han_min = cn_guogan
+						name_list_han_wu = cn_guogan
+						name_list_han_chu = cn_guogan
+					}
+
 					color = { 158 82 152 }
 				}
 			}
@@ -231076,6 +231334,16 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 
 				b_sukhothai = {
 					province = 10961
+					cultural_names = {
+						name_list_tai = cn_sukothai
+						name_list_zhuang = cn_sukothai
+						name_list_han = cn_suguotai
+						name_list_han_shu = cn_suguotai
+						name_list_han_min = cn_suguotai
+						name_list_han_wu = cn_suguotai
+						name_list_han_chu = cn_suguotai
+					}
+
 					color = { 168 112 6 }
 				}
 				b_si_satchanalai = { # Phichai / Sawangkaburi
@@ -231099,7 +231367,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 			c_lampang = { # Localized as Lampang
 				color = { 210 189 3 }
 				cultural_names = {
-					name_list_tai = b_phayao
+					name_list_tai = cn_lampang
 					name_list_bengali = cn_khelanga
 					name_list_hindustani = cn_khelanga
 					name_list_lanna = cn_lakhon
@@ -231218,6 +231486,15 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				}
 				b_dawei = {
 					province = 10996
+					cultural_names = {
+						name_list_mon = cn_tavoy
+						name_list_tai = cn_thawai
+						name_list_zhuang = cn_thawai
+						name_list_siamese = cn_tawai
+						name_list_shan = cn_tawai
+						name_list_lao = cn_tawai
+					}
+
 					color = { 202 94 8 }
 				}
 				b_ye = {
@@ -232029,6 +232306,46 @@ e_kambuja = { # Localized as Kambujadesa
 	}
 	k_chenla = { # Localized as Isana # Yusseter: k_isana
 		color = { 30 70 60 }
+		cultural_names = {
+			name_list_han = cn_zhenla
+			name_list_han_shu = cn_zhenla
+			name_list_han_min = cn_zhenla
+			name_list_han_wu = cn_zhenla
+			name_list_han_chu = cn_zhenla
+			name_list_vietnamese = cn_chan_lap
+			name_list_english = cn_cambodia_en
+			name_list_english_early = cn_cambodia_en
+			name_list_andalusian = cn_qimar
+			name_list_bedouin = cn_qimar
+			name_list_omani = cn_qimar
+			name_list_hejazi = cn_qimar
+			name_list_hilali = cn_qimar
+			name_list_egyptian = cn_qimar
+			name_list_egyptian_early = cn_qimar
+			name_list_levantine = cn_qimar
+			name_list_levantine_early = cn_qimar
+			name_list_maghrebi = cn_qimar
+			name_list_siculo_arabic = cn_qimar
+			name_list_yemeni = cn_qimar
+			name_list_yemeni_early = cn_qimar
+			name_list_baranis = cn_qimar
+			name_list_masmuda = cn_qimar
+			name_list_sanhaja = cn_qimar
+			name_list_butr = cn_qimar
+			name_list_zanata = cn_qimar
+			name_list_tuareg = cn_qimar
+			name_list_guanches = cn_qimar
+			name_list_persian = cn_qimar
+			name_list_persian_early = cn_qimar
+			name_list_lao = cn_khamen
+			name_list_shan = cn_khamen
+			name_list_siamese = cn_khamen
+			name_list_tai = cn_khamen
+			name_list_zhuang = cn_khamen
+			name_list_bali = cn_kamboja
+			name_list_java = cn_kamboja
+			name_list_sunda = cn_kamboja
+		}
 
 
 		can_create = {
@@ -234058,6 +234375,9 @@ e_goryeo = { # Localized as Goguryeo
 			name_list_han_wu = cn_gaoli_gr
 			name_list_jurchen_early = cn_gaoli_gr
 			name_list_yamato_early = cn_koma
+			name_list_han = cn_gaoli_gr
+			name_list_khitan = cn_gaoli_gr
+			name_list_jurchen = cn_gaoli_gr
 		}
 
 		can_create = {
@@ -238752,6 +239072,7 @@ e_srivijaya = {
 			color = { 29 81 87 }
 
 			capital = c_MAL_patani
+			market_capital = b_THAI_Chaiya # Yusseter
 			cultural_names = {
 				name_list_han = cn_langyaxiu
 				name_list_han_shu = cn_langyaxiu
@@ -239072,7 +239393,6 @@ e_srivijaya = {
 			c_BOR_sukadana = { # Localized as Sukadana # Yusseter: c_sukadana
 				color = { 8 122 110 }
 
-			market_capital = b_THAI_Chaiya # Yusseter
 				b_BOR_Sukadana = {
 					province = 11125
 

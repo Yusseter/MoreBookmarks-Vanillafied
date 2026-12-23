@@ -5333,13 +5333,13 @@ chakla_to_qiongzhou_road = { # Yusseter
 	tier = 0
 	provinces = {
 		9330 #DARZEDO
-		10210 #BEILU_2
-		10199 #NUOZUO
-		10215 #RONGJING
-		10214 #YANDAO
-		10211 #BAIZHANG_1
-		10320 #HUOJING
-		10220 #LINQIONG
+		12277 #BEILU_2
+		12269 #NUOZUO
+		12282 #RONGJING
+		12281 #YANDAO
+		12278 #BAIZHANG_1
+		12534 #HUOJING
+		12287 #LINQIONG
 	}
 }
 
@@ -7902,7 +7902,7 @@ ezhou_to_jiangling_road = { # Yusseter
 		10459 #RIVER_YANGTZE
 		8978 #HANYANG
 		13006 #YUSHA
-		10022 #JIANGLING
+		12093 #JIANGLING
 	}
 }
 
@@ -8936,6 +8936,7 @@ goalpara_to_bikrampur_road = { # Yusseter
 		20151 #EGARASINDHUR
 		20147 #BELAVA
 		1324 #SUVARNAGRAM
+		1319 #BIKRAMPUR
 		834 #CHANDPUR
 		1318 #DEVAPARVATA
 		829 #CANDRANATHA
@@ -11849,8 +11850,8 @@ jiangling_to_xiangyang_road = {
 jiangling_to_yongzhou_road = { # Yusseter
 	tier = 0
 	provinces = {
-		10022 #JIANGLING
-		10029 #JIANLI
+		12093 #JIANGLING
+		12099 #JIANLI
 		10460 #RIVER_YANGTZE
 		12984 #LINXIANG
 		10399 #BALING
@@ -13969,8 +13970,10 @@ khortytsia_to_tana_road = {
 	provinces = {
 		557 #KHORTYTSIA
 		5324 #DONETSK
+		12798 #MARIUPOL # Yusseter
 		5280 #MARIUPOL
 		563 #TAGANROG
+		12883 #TAGANROG # Yusseter
 		596 #TANA
 	}
 }
@@ -18800,8 +18803,11 @@ odessa_to_khortytsia_road = {
 	provinces = {
 		543 #OKACHIV
 		542 #OLBIA_ETEL
+		12787 #HYPANIS # Yusseter
 		5269 #KHERSON
+		12792 #BURGUN_YEDISAN # Yusseter
 		5272 #BERYSLAV
+		12791 #SAKSAGAN # Yusseter
 		5273 #NIKOPOL
 		5274 #DNIPRO
 		8563 #RIVER_DNIEPER
@@ -20757,6 +20763,7 @@ samar_to_khortytsia_road = {
 	tier = 0
 	provinces = {
 		556 #SAMAR
+		12793 #IGREN # Yusseter
 		557 #KHORTYTSIA
 	}
 }
@@ -21064,7 +21071,9 @@ sarysyn_to_tana_road = {
 	provinces = {
 		595 #SARYSYN
 		5291 #SIYAHTEPE
+		594 #KAZARKI # Yusseter
 		5290 #GOLDEN_HILLS
+		12882 #TYN # Yusseter
 		596 #TANA
 	}
 }
@@ -21265,6 +21274,8 @@ shazhou_to_kara_khoja_road = { # Yusseter
 		9618 #CHALAMTUM
 		7458 #HAMI
 		7457 #YIDU
+		21184 #TOYUQ
+		21183 #MURTUQ
 		1446 #KARA_KHOJA
 	}
 }
@@ -23636,10 +23647,13 @@ tmutarakan_to_tana_road = {
 	tier = 0
 	provinces = {
 		598 #TMUTARAKAN
+		12925 #UTASH # Yusseter
 		5335 #KUBAN
+		12987 #USPA # Yusseter
 		5336 #SOLENY
 		5337 #CHELBASKA
 		599 #YASENI
+		13134 #CHUBUR # Yusseter
 		597 #AZOV
 		596 #TANA
 	}
@@ -23725,6 +23739,8 @@ tongcheng_to_kara_khoja_road = { # Yusseter
 		9618 #CHALAMTUM
 		7458 #HAMI
 		7457 #YIDU
+		21184 #TOYUQ
+		21183 #MURTUQ
 		1446 #KARA_KHOJA
 	}
 }

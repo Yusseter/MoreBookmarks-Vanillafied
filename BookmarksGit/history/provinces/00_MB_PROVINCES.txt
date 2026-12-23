@@ -51372,13 +51372,13 @@ rite = antiochian_rite #no syriac in CK3
 	holding = none
 }
 
-5276 = {	#Kerkinitis	AKA Yevpatoria
-	holding = none
-	#holding = city_holding
-	1187.1.1 = {
-		holding = city_holding
-		}
-}
+#5276 = {	#Kerkinitis	AKA Yevpatoria # Yusseter
+#	holding = none
+#	#holding = city_holding
+#	1187.1.1 = {
+#		holding = city_holding
+#		}
+#}
 
 5277 = { # Aqmescit - Or Qapi
 	holding = herder_holding
@@ -51409,17 +51409,19 @@ rite = antiochian_rite #no syriac in CK3
 	holding = none
 }
 
-5279 = {	#Kyzyl Jar	AKA Melitopol
-	holding = none
-}
+# Yusseter 0
+#5279 = {	#Kyzyl Jar	AKA Melitopol
+#	holding = none
+#}
 
-5280 = {	#Mariupol
-	holding = none
-}
+#5280 = {	#Mariupol
+#	holding = none
+#}
 
-5281 = {	#Kutur-Ogly	AKA Berdyansk
-	holding = none
-}
+#5281 = {	#Kutur-Ogly	AKA Berdyansk
+#	holding = none
+#}
+# Yusseter 1
 
 5282 = {	#Karlivka
 	holding = none
@@ -51745,9 +51747,9 @@ rite = antiochian_rite #no syriac in CK3
 	holding = none
 }
 
-5321 = {	#Pokrovsk
-	holding = none
-}
+#5321 = {	#Pokrovsk # Yusseter
+#	holding = none
+#}
 
 5322 = {	#Tor	AKA Sloviansk
 	holding = none
@@ -51882,9 +51884,9 @@ rite = antiochian_rite #no syriac in CK3
 	}
 }
 
-5344 = {	#Majar
-	holding = none
-}
+#5344 = {	#Majar # Yusseter
+#	holding = none
+#}
 
 5345 = {	#Chyorny Yar
 	holding = none
@@ -77746,6 +77748,10 @@ rite = armenian_rite
 	}
 }
 
+9301 = { # b_karub # Yusseter
+	holding = city_holding
+}
+
 9302 = { # Chamdo - Chamdo
 	culture = sumpa
 	rite = old_bon
@@ -85739,6 +85745,10 @@ rite = armenian_rite
 	}
 }
 
+10453 = { # b_xingshan # Yusseter
+	holding = church_holding
+}
+
 10454 = {	# BAOJING 1
 	holding = church_holding
 }
@@ -87262,8 +87272,8 @@ rite = armenian_rite
 
 10719 = { # IWAKI
 	culture = oshu
-	culture = oshu
 	rite = pundarika
+	holding = castle_holding
 }
 
 10720 = { # SHIRAKAWA
@@ -88623,6 +88633,10 @@ rite = armenian_rite
 	}
 }
 
+10910 = { # b_sri_thep # Yusseter
+	holding = city_holding
+}
+
 10911 = { # Yusseter #b_nakhon_pathom
 	culture = mon
 	rite = ramanna
@@ -88866,6 +88880,10 @@ rite = armenian_rite
 	holding = none
 }
 
+10943 = { # b_surin # Yusseter
+	holding = city_holding
+}
+
 10944 = {
 	holding = none
 }
@@ -89038,6 +89056,10 @@ rite = armenian_rite
 
 10967 = { #b_muang_souy
 	holding = church_holding
+}
+
+10968 = { # b_chan_sen # Yusseter
+	holding = city_holding
 }
 
 10969 = { #b_uthai_thani
@@ -90959,6 +90981,13 @@ rite = armenian_rite
 	holding = church_holding
 }
 
+11329 = { # b_mong_yang # Yusseter
+	holding = none
+	1066.1.1 = {
+		holding = castle_holding
+	}
+}
+
 11330 = {	#b_JAV_Pakuan_Pajajaran
 	culture = sunda
 	rite = kasaiwan # Yusseter
@@ -91646,6 +91675,10 @@ rite = armenian_rite
 	1000.1.1 = {
 		culture = goryeo
 	}
+}
+
+11454 = { # b_muli # Yusseter
+	holding = city_holding
 }
 
 11455 = { # b_Goryeo_Gyoju_Girin
@@ -95275,6 +95308,10 @@ rite = armenian_rite
 	holding = city_holding
 }
 
+12039 = { # b_Goryeo_Tamna_WestTamna # Yusseter
+	holding = city_holding
+}
+
 12041 = { # b_Goryeo_Gyeongsang_Janggi
 	holding = none
 }
@@ -98268,8 +98305,19 @@ rite = armenian_rite
 	holding = none
 }
 
+12542 = { # b_muang_fuang # Yusseter
+	holding = none
+	1066.1.1 = {
+		holding = city_holding
+	}
+}
+
 12543 = { #b_muang_khoun
 	holding = none
+}
+
+12544 = { # b_lincang # Yusseter
+	holding = city_holding
 }
 
 12545 = {	# TRA LAN
@@ -100149,6 +100197,10 @@ rite = armenian_rite
 	851.1.1 = {
 		rite = dhyana
 	}
+}
+
+12777 = { # b_Goryeo_Donggye_Uiju # Yusseter
+	holding = castle_holding
 }
 
 12783 = { # b_Goryeo_Donggye_Deungju

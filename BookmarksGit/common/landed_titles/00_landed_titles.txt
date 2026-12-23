@@ -212569,7 +212569,7 @@ h_china = {
 
 
 				can_be_named_after_dynasty = no # Yusseter
-				market_capital = b_licheng # Yusseter: b_qizhou_licheng_china
+				#market_capital = b_qizhou_licheng_china # Yusseter
 
 				c_qingzhou = { # Localized as Qīngzhōu # Yusseter: c_qingzhou_qi_china
 					color = { 213 125 29 }
@@ -212989,6 +212989,7 @@ h_china = {
 			d_weibo = {
 				can_be_named_after_dynasty = no
 				color = { 210 220 100 }
+				market_capital = b_licheng # Yusseter
 
 				capital = c_weizhou
 
@@ -230535,6 +230536,7 @@ e_burma = { # Localized as Tambadipa
 					color = { 172 60 201 }
 				}
 			}
+			market_capital = b_pegu
 		}
 	}
 	
@@ -239070,6 +239072,7 @@ e_srivijaya = {
 			c_BOR_sukadana = { # Localized as Sukadana # Yusseter: c_sukadana
 				color = { 8 122 110 }
 
+			market_capital = b_THAI_Chaiya # Yusseter
 				b_BOR_Sukadana = {
 					province = 11125
 

@@ -80859,7 +80859,7 @@ rite = armenian_rite
 }
 
 9558 = {	# Taungbyon
-	holding = none
+	holding = city_holding # Yusseter: none
 	
 	# History
 	1056.1.1 = {
@@ -80916,7 +80916,7 @@ rite = armenian_rite
 }
 
 9563 = {	# Salin
-	holding = none
+	holding = city_holding # Yusseter: none
 	
 	# History
 	1056.1.1 = {
@@ -86094,7 +86094,7 @@ rite = armenian_rite
 }
 
 10520 = {	# AMABE
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = city_holding
 	}
@@ -86293,7 +86293,7 @@ rite = armenian_rite
 }
 
 10557 = {	# KAGOSHIMA
-	holding = none
+	holding = church_holding # Yusseter: none
 	1178.1.1 = {
 		holding = castle_holding
 	}
@@ -86364,7 +86364,7 @@ rite = armenian_rite
 }
 
 10571 = {	# KUGA
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = city_holding
 	}
@@ -86410,7 +86410,7 @@ rite = armenian_rite
 }
 
 10578 = {	# MITSUGI
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = city_holding
 	}
@@ -86445,7 +86445,7 @@ rite = armenian_rite
 }
 
 10587 = {	# OKU
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = city_holding
 	}
@@ -86618,7 +86618,7 @@ rite = armenian_rite
 }
 
 10618 = {	# KUMANO
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = church_holding
 	}
@@ -86656,7 +86656,7 @@ rite = armenian_rite
 }
 
 10624 = {	# SHIMANE
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = city_holding
 	}
@@ -86799,7 +86799,7 @@ rite = armenian_rite
 }
 
 10651 = { # KAMBARA
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = city_holding
 	}
@@ -86872,7 +86872,7 @@ rite = armenian_rite
 }
 
 10663 = { # SAKU
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = castle_holding
 	}
@@ -86887,7 +86887,7 @@ rite = armenian_rite
 }
 
 10666 = { # UTSUNOMIYA
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = castle_holding
 	}
@@ -86922,7 +86922,7 @@ rite = armenian_rite
 }
 
 10671 = { # NITTA
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = castle_holding
 	}
@@ -86942,7 +86942,7 @@ rite = armenian_rite
 }
 
 10674 = { # FUGESHI
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = city_holding
 	}
@@ -87046,7 +87046,7 @@ rite = armenian_rite
 }
 
 10683 = { # KOMA
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = castle_holding
 	}
@@ -87221,7 +87221,7 @@ rite = armenian_rite
 }
 
 10708 = { # YURI / AKUMI
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = city_holding
 	}
@@ -87283,7 +87283,7 @@ rite = armenian_rite
 }
 
 10720 = { # SHIRAKAWA
-	holding = none
+	holding = city_holding # Yusseter: none
 	1066.1.1 = {
 		holding = city_holding
 	}
@@ -87307,7 +87307,7 @@ rite = armenian_rite
 }
 
 10724 = { # NAKA
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = city_holding
 	}
@@ -87416,7 +87416,7 @@ rite = armenian_rite
 }
 
 10744 = { # KANI
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = castle_holding
 	}
@@ -87512,7 +87512,7 @@ rite = armenian_rite
 }
 
 10758 = { # SHIMA
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = city_holding
 	}
@@ -87624,7 +87624,7 @@ rite = armenian_rite
 }
 
 10773 = { # MOMUNOFU/MOTOYOSHI
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = city_holding
 	}
@@ -88814,7 +88814,7 @@ rite = armenian_rite
 }
 
 10932 = {
-	holding = none
+	holding = city_holding # Yusseter: none
 }
 
 10933 = {
@@ -91360,7 +91360,7 @@ rite = armenian_rite
 }
 
 11403 = {	#b_MAL_Muar
-	holding = none
+	holding = city_holding # Yusseter: none
 	1066.1.1 = {
 		holding = city_holding
 	}
@@ -91446,7 +91446,7 @@ rite = armenian_rite
 }
 
 11418 = {	#b_MAL_Bujang
-	holding = none
+	holding = city_holding # Yusseter: none
 	1066.1.1 = {
 		holding = city_holding
 	}
@@ -93265,6 +93265,9 @@ rite = armenian_rite
 
 11747 = {	#Yongji
 	holding = none
+	1178.1.1 = { # Yusseter
+		holding = church_holding
+	}
 }
 
 11748 = {	#Quliuan
@@ -93273,6 +93276,9 @@ rite = armenian_rite
 
 11749 = {	#Fuyunan
 	holding = none
+	1066.1.1 = { # Yusseter
+		holding = city_holding
+	}
 }
 
 11750 = {	#Beichang
@@ -93577,7 +93583,7 @@ rite = armenian_rite
 }
 
 11784 = {	#Tangzhou
-	holding = none
+	holding = city_holding # Yusseter: none
 }
 
 11785 = {	#Shenyang
@@ -93609,7 +93615,7 @@ rite = armenian_rite
 }
 
 11786 = {	#Liaoyang
-	holding = none
+	holding = church_holding # Yusseter: none
 }
 
 11787 = {	#Haizhou
@@ -93621,7 +93627,7 @@ rite = armenian_rite
 }
 
 11789 = {	#Tongzhou
-	holding = none
+	holding = city_holding # Yusseter: none
 }
 
 11790 = { # Yusseter	#Zhenzhou
@@ -93685,7 +93691,7 @@ rite = armenian_rite
 }
 
 11795 = {	#Kaizhou
-	holding = none
+	holding = church_holding # Yusseter: none
 }
 
 11796 = {	#Dandong
@@ -93697,7 +93703,7 @@ rite = armenian_rite
 }
 
 11798 = {	#Xiyuan
-	holding = none
+	holding = city_holding # Yusseter: none
 }
 
 11799 = {	#Guidezhou
@@ -93733,7 +93739,7 @@ rite = armenian_rite
 }
 
 11800 = {	#Fengcheng
-	holding = none
+	holding = church_holding # Yusseter: none
 }
 
 11801 = {	#Kuandianzi
@@ -93861,10 +93867,16 @@ rite = armenian_rite
 
 11810 = {	#Moedu
 	holding = none
+	1178.1.1 = { # Yusseter
+		holding = city_holding
+	}
 }
 
 11811 = {	#Ximoan
 	holding = none
+	1178.1.1 = { # Yusseter
+		holding = church_holding
+	}
 }
 
 11812 = {	#Ningjiang
@@ -93902,6 +93914,9 @@ rite = armenian_rite
 
 11814 = {	#Gaozhou
 	holding = none
+	1178.1.1 = { # Yusseter
+		holding = city_holding
+	}
 }
 
 11815 = {	#Xitielian
@@ -93952,6 +93967,9 @@ rite = armenian_rite
 
 11820 = {	#Suping
 	holding = none
+	1178.1.1 = { # Yusseter
+		holding = city_holding
+	}
 }
 
 11821 = {	#Suzhou
@@ -94741,6 +94759,9 @@ rite = armenian_rite
 
 11929 = {	#Nanmoan
 	holding = none
+	1178.1.1 = { # Yusseter
+		holding = church_holding
+	}
 }
 
 11941 = { # b_Goryeo_Gyoju_Pyeonggang

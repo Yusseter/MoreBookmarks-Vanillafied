@@ -119,6 +119,8 @@ river_provinces = RANGE { 3231 3252 }
 river_provinces = LIST { 3253 3254 }
 river_provinces = LIST { 8586 8587 }
 river_provinces = LIST { 8558 8559 }
+river_provinces = RANGE { 13439 13443 } # Weser # Yusseter
+river_provinces = LIST { 13445 } # Oder # Yusseter
 
 #Russian rivers
 river_provinces = LIST { 8561 8562 }
@@ -377,7 +379,12 @@ impassable_mountains = RANGE { 12922 12922 }
 impassable_mountains = RANGE { 13365 13421 }
 impassable_mountains = RANGE { 13423 13425 }
 impassable_mountains = RANGE { 13428 13429 }
-impassable_mountains = RANGE { 13431 13449 }
+# Yusseter 0
+impassable_mountains = RANGE { 13431 13438 }
+impassable_mountains = LIST { 13444 }
+impassable_mountains = RANGE { 13446 13449 }
+#impassable_mountains = RANGE { 13431 13449 }
+# Yusseter 1
 impassable_mountains = RANGE { 13451 13467 }
 impassable_mountains = RANGE { 13469 13495 }
 impassable_mountains = RANGE { 13497 13501 }

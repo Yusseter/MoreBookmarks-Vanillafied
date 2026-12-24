@@ -29718,19 +29718,19 @@ MB_set_de_jure = {
 
 		#Titles that never have a de_jure//other stuff for all Bookmarks
 
-		if = {
-			limit = {
-				game_start_date >= 750.1.1 # Yusseter: 769.1.1
-			}
+#		if = { # Yusseter
+#			limit = {
+#				game_start_date >= 750.1.1 # Yusseter: 769.1.1
+#			}
 
-			#title:k_papal_states = { set_de_jure_liege_title = title:e_italy }
+#			#title:k_papal_states = { set_de_jure_liege_title = title:e_italy }
 
-			#title:k_liuqiu = { set_de_jure_liege_title = title:e_kalimantan } # I don't want China conquering it # Yusseter
+#			#title:k_liuqiu = { set_de_jure_liege_title = title:e_kalimantan } # I don't want China conquering it # Yusseter
 
-			title:c_yamashiro = { set_de_jure_liege_title = title:d_tenno }
+#			title:c_yamashiro = { set_de_jure_liege_title = title:d_tenno }
 
 
-		}
+#		}
 
 		#769 Setup
 
@@ -29821,6 +29821,16 @@ MB_set_de_jure = {
 		# The Italian republic de jure changes are dated de_jure_liege entries in the title history now
 	}
 
+}
+
+MB_set_de_jure_after_lobby = { # Yusseter: The game places the market of d_kinai at b_kyo before this on_action, while c_yamashiro is still in the duchy.
+	trigger = {
+		game_start_date >= 750.1.1
+	}
+
+	effect = {
+		title:c_yamashiro = { set_de_jure_liege_title = title:d_tenno }
+	}
 }
 
 set_global_variablesMB = {

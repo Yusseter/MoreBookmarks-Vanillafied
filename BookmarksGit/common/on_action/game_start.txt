@@ -3259,6 +3259,7 @@ on_game_start_after_lobby = {
 		MB_contracts								# Setup contracts for themata, marches, palatinates, and other contracts like levies, taxes, and title revocation
 		#MB_set_noble_families						# Setup for admin government noble families
 		MB_set_legitimacy							# Setup legitimacy
+		MB_set_de_jure_after_lobby					# Setup de_jure changes that have to wait for the markets # Yusseter
 	#
 	#	#set_global_variablesMB
 	#	#on_yearly_assign_culture_faith				# In MB_on_actions - Related to RoA minority system

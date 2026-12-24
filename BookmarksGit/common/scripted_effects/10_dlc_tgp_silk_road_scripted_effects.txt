@@ -3421,8 +3421,10 @@ tgp_silk_road_refresh_road_modifier_effect = {
 # Keep in sync with the roads in silk_road_road_modifiers and silk_road_branch_road_modifiers
 tgp_silk_road_refresh_road_modifiers_effect = {
 	# Chang'an to Dunhuang
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10132 TO = 10430 } # fengxiang_to_jingzhao_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10132 TO = 12357 } # fengxiang_to_qinzhou_1_road
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 12206 TO = 10430 } # Yusseter
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 10132 TO = 10430 } # fengxiang_to_jingzhao_road
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 12206 TO = 12357 } # Yusseter
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 10132 TO = 12357 } # fengxiang_to_qinzhou_1_road
 	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9418 TO = 12357 } # xiningzhou_to_qinzhou_1_road
 	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9521 TO = 9418 } # liangzhou_to_xiningzhou_road
 	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9513 TO = 9521 } # ganzhou_to_liangzhou_road
@@ -3468,33 +3470,59 @@ tgp_silk_road_refresh_road_modifiers_effect = {
 	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9303 TO = 9302 } # lhatok_to_qamdo_road
 	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9343 TO = 9303 } # dege_to_lhatok_road
 	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9330 TO = 9343 } # chakla_to_dege_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9330 TO = 10220 } # chakla_to_qiongzhou_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10220 TO = 10216 } # qiongzhou_to_chengdu_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9718 TO = 10216 } # tongchuan_to_chengdu_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9718 TO = 13107 } # tongchuan_to_lizhou_2_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 13107 TO = 9767 } # lizhou_2_to_xingyuan_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9767 TO = 10430 } # xingyuan_to_jingzhao_road
+	# Yusseter 0
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9330 TO = 12287 }
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 12287 TO = 12283 }
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 8528 TO = 12283 }
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 8528 TO = 13107 }
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 13107 TO = 8788 }
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 8788 TO = 10430 }
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 9330 TO = 10220 } # chakla_to_qiongzhou_road
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 10220 TO = 10216 } # qiongzhou_to_chengdu_road
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 9718 TO = 10216 } # tongchuan_to_chengdu_road
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 9718 TO = 13107 } # tongchuan_to_lizhou_2_road
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 13107 TO = 9767 } # lizhou_2_to_xingyuan_road
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 9767 TO = 10430 } # xingyuan_to_jingzhao_road
+	# Yusseter 1
 	# Beijing to Chang'an
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9710 TO = 9702 } # hejian_to_youzhou_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10187 TO = 9710 } # zhenzhou_to_hejian_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10187 TO = 10358 } # zhenzhou_to_weizhou_road
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 7096 TO = 7074 } # Yusseter
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 9710 TO = 9702 } # hejian_to_youzhou_road
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 12257 TO = 7096 } # Yusseter
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 10187 TO = 9710 } # zhenzhou_to_hejian_road
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 12257 TO = 10358 } # Yusseter
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 10187 TO = 10358 } # zhenzhou_to_weizhou_road
 	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10358 TO = 8877 } # weizhou_to_yunzhou_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 8877 TO = 9819 } # yunzhou_to_huazhou_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9822 TO = 9819 } # bianzhou_to_huazhou_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9780 TO = 9819 } # henan_to_huazhou_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9780 TO = 10259 } # henan_to_shanzhou_2_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10259 TO = 10430 } # shanzhou_2_to_jingzhao_road
+	# Yusseter 0
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 8877 TO = 10469 }
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10472 TO = 10469 }
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 8801 TO = 10469 }
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 8801 TO = 12326 }
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 12326 TO = 10430 }
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 8877 TO = 9819 } # yunzhou_to_huazhou_road
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 9822 TO = 9819 } # bianzhou_to_huazhou_road
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 9780 TO = 9819 } # henan_to_huazhou_road
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 9780 TO = 10259 } # henan_to_shanzhou_2_road
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 10259 TO = 10430 } # shanzhou_2_to_jingzhao_road
+	# Yusseter 1
 	# Suzhou to Kaifeng
 	tgp_silk_road_refresh_road_modifier_effect = { FROM = 8933 TO = 10331 } # yangzhou_to_jiangning_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 8933 TO = 10249 } # yangzhou_to_shouzhou_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9822 TO = 10249 } # bianzhou_to_shouzhou_road
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 8933 TO = 12316 } # Yusseter
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 8933 TO = 10249 } # yangzhou_to_shouzhou_road
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10472 TO = 12316 } # Yusseter
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 9822 TO = 10249 } # bianzhou_to_shouzhou_road
 	# Nanhai to Chengdu
 	tgp_silk_road_refresh_road_modifier_effect = { FROM = 12989 TO = 8892 } # tanzhou_to_guangzhou_1_road
 	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10395 TO = 12989 } # ezhou_to_tanzhou_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10395 TO = 10022 } # ezhou_to_jiangling_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10022 TO = 9763 } # jiangling_to_kuizhou_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9763 TO = 9734 } # kuizhou_to_suining_road
-	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9734 TO = 10216 } # suining_to_chengdu_road
+	# Yusseter 0
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10395 TO = 12093 }
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 12093 TO = 8784 }
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 8784 TO = 8755 }
+	tgp_silk_road_refresh_road_modifier_effect = { FROM = 8755 TO = 12283 }
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 10395 TO = 10022 } # ezhou_to_jiangling_road
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 10022 TO = 9763 } # jiangling_to_kuizhou_road
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 9763 TO = 9734 } # kuizhou_to_suining_road
+	#tgp_silk_road_refresh_road_modifier_effect = { FROM = 9734 TO = 10216 } # suining_to_chengdu_road
+	# Yusseter 1
 	# Dali to Lhatok
 	tgp_silk_road_refresh_road_modifier_effect = { FROM = 10869 TO = 10875 } # dali_to_jianchuan_road
 	tgp_silk_road_refresh_road_modifier_effect = { FROM = 9323 TO = 10875 } # batang_to_jianchuan_road

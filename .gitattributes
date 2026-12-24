@@ -46,6 +46,7 @@ BookmarksGit/**/*.heightmap text !eol
 *.anim binary
 *.mesh binary
 *.dat binary
+*.splnet binary
 *.psd binary
 *.pdf binary
 *.exe binary

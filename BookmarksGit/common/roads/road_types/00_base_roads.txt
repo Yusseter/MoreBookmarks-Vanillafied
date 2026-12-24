@@ -2242,12 +2242,10 @@ baghdad_to_kufa_road = {
 
 baghdad_to_rahba_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		4828 #BAGHDAD
 		4829 #AL-ANBAR
 		4831 #AR-RABB
-		4885 #HADITHAT-ANA
-		4884 #SUKAYR_AL-ABBAS
 		4889 #AL-RAHBA
 	}
 }
@@ -2565,11 +2563,11 @@ bal_east_amnok_to_bal_yongcheon_road = {
 
 bal_east_amnok_to_jangjeong_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11806 #LIAO_XIJING
 		11805 #LIAO_HUANZHOU
 		12454 #FIC_EMAN_BAO
-		9887 #GORYEO_BUKGYE_JANGJEONG
+		11955 #GORYEO_BUKGYE_JANGJEONG
 	}
 }
 
@@ -2655,26 +2653,26 @@ bal_namhae_to_bal_solbin_road = {
 
 bal_namhae_to_myeongju_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11842 #LIAO_NANJING
-		9868 #GORYEO_DONGGYE_YEJU
-		9864 #GORYEO_DONGGYE_HEUPGOK
-		9863 #GORYEO_DONGGYE_TONGCHEON
-		9862 #GORYEO_DONGGYE_GOSEONG
-		9861 #GORYEO_DONGGYE_GANSEONG
-		9860 #GORYEO_DONGGYE_INGNYEONG
-		9858 #GORYEO_DONGGYE_MYEONGJU
+		10878 #GORYEO_DONGGYE_YEJU
+		10778 #GORYEO_DONGGYE_HEUPGOK
+		10759 #GORYEO_DONGGYE_TONGCHEON
+		10745 #GORYEO_DONGGYE_GOSEONG
+		10728 #GORYEO_DONGGYE_GANSEONG
+		10723 #GORYEO_DONGGYE_INGNYEONG
+		12773 #GORYEO_DONGGYE_MYEONGJU
 	}
 }
 
 bal_namhae_to_seogyeong_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11842 #LIAO_NANJING
-		9867 #GORYEO_DONGGYE_HWAJU
-		9903 #GORYEO_BUKGYE_YANGAM
-		9902 #GORYEO_BUKGYE_SEONGJU
-		9899 #GORYEO_BUKGYE_SEOGYEONG
+		12785 #GORYEO_DONGGYE_HWAJU
+		11971 #GORYEO_BUKGYE_YANGAM
+		11970 #GORYEO_BUKGYE_SEONGJU
+		11967 #GORYEO_BUKGYE_SEOGYEONG
 	}
 }
 
@@ -3172,41 +3170,41 @@ bargajan_to_ulan_ude_road = {
 
 barkam_to_chengdu_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9463 #BARKAM
 		9457 #CHOQU
-		10321 #TONGHUA
-		9713 #WENSHAN
-		10318 #DAOJIANG
-		10218 #WENJIANG
-		10216 #CHENGDU
+		12535 #TONGHUA
+		7115 #WENSHAN
+		12453 #DAOJIANG
+		12285 #WENJIANG
+		12283 #CHENGDU
 	}
 }
 
 barkam_to_lizhou_2_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9463 #BARKAM
 		9457 #CHOQU
-		10321 #TONGHUA
-		9713 #WENSHAN
-		9714 #MIANZHU
-		9716 #DEYANG
-		9717 #WEICHENG
-		9779 #PUAN
-		9773 #JIAMENG
+		12535 #TONGHUA
+		7115 #WENSHAN
+		7269 #MIANZHU
+		7787 #DEYANG
+		8338 #WEICHENG
+		8800 #PUAN
+		8794 #JIAMENG
 		13107 #MIANGU
 	}
 }
 
 barkam_to_qiongzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9463 #BARKAM
 		9457 #CHOQU
-		10321 #TONGHUA
-		9713 #WENSHAN
-		10220 #LINQIONG
+		12535 #TONGHUA
+		7115 #WENSHAN
+		12287 #LINQIONG
 	}
 }
 
@@ -3416,45 +3414,45 @@ batang_to_rima_road = {
 
 bazhou_to_kuizhou_road = {
 	tier = 0
-	provinces = {
-		9770 #HUACHENG
+	provinces = { # Yusseter
+		8791 #HUACHENG
 		13106 #QIZHANG
-		9738 #GUIREN
-		9752 #DONGBA
+		8759 #GUIREN
+		8773 #DONGBA
 		13048 #DONGXIANG
-		9748 #BAQU
-		9750 #KAIJIANG
-		9764 #YUNAN
-		9763 #FENGJIE
+		8769 #BAQU
+		8771 #KAIJIANG
+		8785 #YUNAN
+		8784 #FENGJIE
 	}
 }
 
 bazhou_to_lizhou_2_road = {
 	tier = 0
-	provinces = {
-		9770 #HUACHENG
-		9772 #JIACHUAN
+	provinces = { # Yusseter
+		8791 #HUACHENG
+		8793 #JIACHUAN
 		13107 #MIANGU
 	}
 }
 
 bazhou_to_suining_road = {
 	tier = 0
-	provinces = {
-		9770 #HUACHENG
-		9740 #LANGZHONG
+	provinces = { # Yusseter
+		8791 #HUACHENG
+		8761 #LANGZHONG
 		10406 #NANBU
-		9720 #TONGQUAN
-		9734 #FANGYI
+		8742 #TONGQUAN
+		8755 #FANGYI
 	}
 }
 
 bazhou_to_xingyuan_road = {
 	tier = 1
-	provinces = {
-		9770 #HUACHENG
-		9771 #NANJIANG
-		9767 #NANZHENG
+	provinces = { # Yusseter
+		8791 #HUACHENG
+		8792 #NANJIANG
+		8788 #NANZHENG
 	}
 }
 
@@ -3904,46 +3902,46 @@ bhakkar_to_panjgur_road = {
 
 bianzhou_to_huazhou_road = {
 	tier = 1
-	provinces = {
-		9822 #KAIFENG
-		9823 #FENGQIU
+	provinces = { # Yusseter
+		10472 #KAIFENG
+		10474 #FENGQIU
 		13031 #LINGCHANG
-		9819 #BAIMA
+		10469 #BAIMA
 	}
 }
 
 bianzhou_to_shouzhou_road = {
 	tier = 0
-	provinces = {
-		9822 #KAIFENG
-		9824 #YONGQIU
-		9813 #TAIKANG
-		9811 #SONGCHENG
-		9801 #QIAO
-		9804 #CHENGFU
-		9805 #MENGCHENG
+	provinces = { # Yusseter
+		10472 #KAIFENG
+		10475 #YONGQIU
+		9532 #TAIKANG
+		9391 #SONGCHENG
+		9268 #QIAO
+		9274 #CHENGFU
+		9291 #MENGCHENG
 		10377 #XIACAI
-		10249 #SHOUCHUN
+		12316 #SHOUCHUN
 	}
 }
 
 bianzhou_to_xuzhou_1_road = {
 	tier = 0
-	provinces = {
-		9822 #KAIFENG
-		9824 #YONGQIU
-		9812 #XIANGYI
-		9808 #XIAYI
+	provinces = { # Yusseter
+		10472 #KAIFENG
+		10475 #YONGQIU
+		9401 #XIANGYI
+		9364 #XIAYI
 		13121 #XIAO
-		9688 #PENGCHENG
+		1482 #PENGCHENG
 	}
 }
 
 bianzhou_to_yanzhou_road = {
 	tier = 0
-	provinces = {
-		9822 #KAIFENG
-		9825 #CHENLIU
+	provinces = { # Yusseter
+		10472 #KAIFENG
+		10476 #CHENLIU
 		8890 #YUANJU
 		8889 #NANHUA
 		8882 #JUYE
@@ -3953,18 +3951,18 @@ bianzhou_to_yanzhou_road = {
 
 bianzhou_to_yingchuan_road = {
 	tier = 0
-	provinces = {
-		9822 #KAIFENG
-		9795 #FUGOU
+	provinces = { # Yusseter
+		10472 #KAIFENG
+		9218 #FUGOU
 		10441 #CHANGSHE
 	}
 }
 
 bianzhou_to_yunzhou_road = {
 	tier = 0
-	provinces = {
-		9822 #KAIFENG
-		9825 #CHENLIU
+	provinces = { # Yusseter
+		10472 #KAIFENG
+		10476 #CHENLIU
 		8890 #YUANJU
 		8889 #NANHUA
 		13119 #LEIZE
@@ -4073,67 +4071,67 @@ bilma_to_ain_galakka_road = {
 
 binzhou_to_fengxiang_road = {
 	tier = 0
-	provinces = {
-		10124 #XINPING
-		10133 #PURUN
-		10132 #TIANXING
+	provinces = { # Yusseter
+		12198 #XINPING
+		12207 #PURUN
+		12206 #TIANXING
 	}
 }
 
 binzhou_to_fuzhou_5_road = {
 	tier = 0
-	provinces = {
-		10124 #XINPING
-		10125 #SANSHUI
-		10122 #XIANGLE
+	provinces = { # Yusseter
+		12198 #XINPING
+		12199 #SANSHUI
+		12196 #XIANGLE
 		10137 #ZHILUO
-		10135 #LUOJIAO
+		12208 #LUOJIAO
 	}
 }
 
 binzhou_to_jingzhao_road = {
 	tier = 0
-	provinces = {
-		10124 #XINPING
-		10151 #LIQUAN
+	provinces = { # Yusseter
+		12198 #XINPING
+		12221 #LIQUAN
 		10430 #CHANGAN
 	}
 }
 
 binzhou_to_jingzhou_road = {
 	tier = 0
-	provinces = {
-		10124 #XINPING
+	provinces = { # Yusseter
+		12198 #XINPING
 		13084 #YILU
-		10126 #BAODING
+		12200 #BAODING
 	}
 }
 
 binzhou_to_lingzhou_road = {
 	tier = 0
-	provinces = {
-		10124 #XINPING
-		10125 #SANSHUI
-		10122 #XIANGLE
-		10119 #ANHUA
-		10117 #HUAIAN_2
-		10094 #WENCHI_2
+	provinces = { # Yusseter
+		12198 #XINPING
+		12199 #SANSHUI
+		12196 #XIANGLE
+		12193 #ANHUA
+		12191 #HUAIAN_2
+		12163 #WENCHI_2
 		13089 #YAODE
-		10088 #HUILE
+		12157 #HUILE
 	}
 }
 
 binzhou_to_xiazhou_road = {
 	tier = 0
-	provinces = {
-		10124 #XINPING
-		10125 #SANSHUI
-		10122 #XIANGLE
-		10121 #HUACHI
-		10143 #FUZHENG
-		10144 #JINMING
-		10101 #NINGSHUO
-		10099 #SHUOFANG
+	provinces = { # Yusseter
+		12198 #XINPING
+		12199 #SANSHUI
+		12196 #XIANGLE
+		12195 #HUACHI
+		12213 #FUZHENG
+		12214 #JINMING
+		12171 #NINGSHUO
+		12168 #SHUOFANG
 	}
 }
 
@@ -4979,19 +4977,19 @@ canasha_to_sukhothai_road = {
 
 cangzhou_to_hejian_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8891 #QINGCHI
-		9712 #SHUCHENG
-		9710 #HEJIAN
+		7114 #SHUCHENG
+		7096 #HEJIAN
 	}
 }
 
 cangzhou_to_qingzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8891 #QINGCHI
-		10299 #WUDI
-		10302 #BOHAI
+		12388 #WUDI
+		12397 #BOHAI
 		11933 #RIVER_YELLOW
 		8862 #LINZI
 		8859 #SHOUGUANG
@@ -5004,10 +5002,10 @@ cangzhou_to_qingzhou_road = {
 
 cangzhou_to_weizhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8891 #QINGCHI
-		10301 #DONGGUANG
-		10300 #ANDE
+		12390 #DONGGUANG
+		12389 #ANDE
 		10417 #PINGYUAN
 		10363 #GAOTANG
 		10362 #LIAOCHENG
@@ -5017,21 +5015,21 @@ cangzhou_to_weizhou_road = {
 
 cangzhou_to_youzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8891 #QINGCHI
-		10298 #LUCHENG
+		12385 #LUCHENG
 		10428 #YONGQING_2
-		9705 #ANCI
-		9702 #JI
+		7087 #ANCI
+		7074 #JI
 	}
 }
 
 cangzhou_to_yunzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8891 #QINGCHI
-		10301 #DONGGUANG
-		10300 #ANDE
+		12390 #DONGGUANG
+		12389 #ANDE
 		10417 #PINGYUAN
 		8877 #LICHENG
 	}
@@ -5039,14 +5037,14 @@ cangzhou_to_yunzhou_road = {
 
 cangzhou_to_zhenzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8891 #QINGCHI
-		9712 #SHUCHENG
-		9711 #LESHOU
-		10312 #RAOYANG
-		10313 #LUZE
-		10315 #PINGJI
-		10187 #ZHENDING
+		7114 #SHUCHENG
+		7106 #LESHOU
+		12447 #RAOYANG
+		12448 #LUZE
+		12450 #PINGJI
+		12257 #ZHENDING
 	}
 }
 
@@ -5646,11 +5644,11 @@ chikuzen_to_aki_road = {
 
 chikuzen_to_satsuma_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10529 #HAKATA
 		10528 #DAZAIFU
 		10533 #MII
-		10551 #KIKUCHI
+		12536 #KIKUCHI
 		10555 #YATSUSHIRO_HIGO
 		10559 #IZUMI_SATSUMA
 	}
@@ -5827,44 +5825,44 @@ chuna_to_krasnoyarsk_road = {
 
 chungju_to_gwangju_road = {
 	tier = 0
-	provinces = {
-		9933 #GORYEO_YANGGWAN_CHUNGJU
-		9948 #GORYEO_YANGGWAN_ANSEONG
-		9947 #GORYEO_YANGGWAN_JUKJU
-		9939 #GORYEO_YANGGWAN_GWANGJU
+	provinces = { # Yusseter
+		12002 #GORYEO_YANGGWAN_CHUNGJU
+		12017 #GORYEO_YANGGWAN_ANSEONG
+		12016 #GORYEO_YANGGWAN_JUKJU
+		12008 #GORYEO_YANGGWAN_GWANGJU
 	}
 }
 
 chungju_to_gyeongju_road = {
 	tier = 0
-	provinces = {
-		9933 #GORYEO_YANGGWAN_CHUNGJU
-		9935 #GORYEO_YANGGWAN_JANGYEON
-		9984 #GORYEO_GYEONGSANG_SANGJU
-		9985 #GORYEO_GYEONGSANG_DAIN
-		9993 #GORYEO_GYEONGSANG_YEONGJU
-		9973 #GORYEO_GYEONGSANG_GYEONGJU
+	provinces = { # Yusseter
+		12002 #GORYEO_YANGGWAN_CHUNGJU
+		12004 #GORYEO_YANGGWAN_JANGYEON
+		12055 #GORYEO_GYEONGSANG_SANGJU
+		12056 #GORYEO_GYEONGSANG_DAIN
+		12064 #GORYEO_GYEONGSANG_YEONGJU
+		12044 #GORYEO_GYEONGSANG_GYEONGJU
 	}
 }
 
 chungju_to_jeonju_road = {
 	tier = 0
-	provinces = {
-		9933 #GORYEO_YANGGWAN_CHUNGJU
-		9934 #GORYEO_YANGGWAN_GOEJU
-		9936 #GORYEO_YANGGWAN_CHEONGJU
-		9938 #GORYEO_YANGGWAN_YEONSAN
+	provinces = { # Yusseter
+		12002 #GORYEO_YANGGWAN_CHUNGJU
+		12003 #GORYEO_YANGGWAN_GOEJU
+		12005 #GORYEO_YANGGWAN_CHEONGJU
+		12007 #GORYEO_YANGGWAN_YEONSAN
 		9953 #GORYEO_JEOLLA_JEONJU
 	}
 }
 
 chungju_to_myeongju_road = {
 	tier = 0
-	provinces = {
-		9933 #GORYEO_YANGGWAN_CHUNGJU
-		9926 #GORYEO_YANGGWAN_WONJU
-		9871 #GORYEO_GYOJU_GIRIN
-		9858 #GORYEO_DONGGYE_MYEONGJU
+	provinces = { # Yusseter
+		12002 #GORYEO_YANGGWAN_CHUNGJU
+		11994 #GORYEO_YANGGWAN_WONJU
+		11455 #GORYEO_GYOJU_GIRIN
+		12773 #GORYEO_DONGGYE_MYEONGJU
 	}
 }
 
@@ -5961,12 +5959,12 @@ cologne_to_trier_road = {
 
 como_to_verona_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		2477 #COMO
 		2481 #MONZA
 		2492 #CREMA
-		8762 #CHIARI
-		13294 #MARMIROLO
+		2494 #CHIARI
+		15800 #MARMIROLO
 		2501 #VERONA
 	}
 }
@@ -6111,11 +6109,10 @@ cozhelhoma_to_nagchu_road = {
 
 cozhelhoma_to_nagormo_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		9261 #COZHELHOMA
 		9262 #GARCO
 		9263 #DORSOIDONG
-		9365 #DOKECORING
 		9366 #DOKECORING_QANGCO
 		9368 #AQENGANGGYAI
 		9392 #BOKALIK
@@ -6133,14 +6130,11 @@ cozhelhoma_to_nyima_road = {
 
 cozhelhoma_to_tsaparang_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		9261 #COZHELHOMA
-		9214 #SINYA
 		9222 #GYAGOG
 		9217 #LADOI
 		9066 #COQEN
-		9073 #BARMA
-		9072 #RINGTOR
 		9070 #CUONACO
 		9055 #KYUNGLUNG
 		9053 #THOLING
@@ -6208,11 +6202,11 @@ dahlak_to_danakil_road = {
 
 daizhou_to_datong_2_road = {
 	tier = 0
-	provinces = {
-		10079 #YANMEN
+	provinces = { # Yusseter
+		12148 #YANMEN
 		10429 #MAYI
 		13068 #HUAIREN_2
-		10059 #YUNZHONG
+		12129 #YUNZHONG
 	}
 }
 
@@ -7122,33 +7116,33 @@ dijon_to_trier_road = {
 
 dingzhou_to_datong_2_road = {
 	tier = 0
-	provinces = {
-		10085 #ANXI
-		10084 #WANGDU
-		10082 #YI
+	provinces = { # Yusseter
+		12154 #ANXI
+		12153 #WANGDU
+		12151 #YI
 		13128 #DINGAN_2
 		13127 #SHUNSHENG
-		10062 #YONGNING
-		10059 #YUNZHONG
+		12131 #YONGNING
+		12129 #YUNZHONG
 	}
 }
 
 dingzhou_to_hejian_road = {
 	tier = 0
-	provinces = {
-		10085 #ANXI
-		9710 #HEJIAN
+	provinces = { # Yusseter
+		12154 #ANXI
+		7096 #HEJIAN
 	}
 }
 
 dingzhou_to_youzhou_road = {
 	tier = 0
-	provinces = {
-		10085 #ANXI
-		9708 #QINGYUAN
-		10083 #RONGCHENG
-		9703 #FANYANG
-		9702 #JI
+	provinces = { # Yusseter
+		12154 #ANXI
+		7092 #QINGYUAN
+		12152 #RONGCHENG
+		7077 #FANYANG
+		7074 #JI
 	}
 }
 
@@ -7908,14 +7902,14 @@ ezhou_to_jiangling_road = { # Yusseter
 
 ezhou_to_shouzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10395 #JIANGXIA
 		8973 #HUANGGANG
 		8974 #MACHENG
-		10254 #YINCHENG_1
-		10251 #LUAN
+		12321 #YINCHENG_1
+		12318 #LUAN
 		13010 #ANFENG
-		10249 #SHOUCHUN
+		12316 #SHOUCHUN
 	}
 }
 
@@ -7933,7 +7927,7 @@ ezhou_to_tanzhou_road = { # Yusseter
 
 ezhou_to_xiangyang_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10395 #JIANGXIA
 		10459 #RIVER_YANGTZE
 		8973 #HUANGGANG
@@ -7941,10 +7935,10 @@ ezhou_to_xiangyang_road = {
 		13013 #XIAOCHANG
 		8982 #YINGSHAN
 		13062 #GUANGHUA
-		10034 #SUI
-		10035 #TANGCHENG
-		10036 #ZAOYANG
-		10043 #XIANGYANG
+		12104 #SUI
+		12105 #TANGCHENG
+		12106 #ZAOYANG
+		12113 #XIANGYANG
 	}
 }
 
@@ -8004,27 +7998,27 @@ feher_to_campulung_road = {
 
 fengxiang_to_jingzhao_road = {
 	tier = 1
-	provinces = {
-		10132 #TIANXING
-		10151 #LIQUAN
+	provinces = { # Yusseter
+		12206 #TIANXING
+		12221 #LIQUAN
 		10430 #CHANGAN
 	}
 }
 
 fengxiang_to_jingzhou_road = {
 	tier = 0
-	provinces = {
-		10132 #TIANXING
-		10133 #PURUN
-		10126 #BAODING
+	provinces = { # Yusseter
+		12206 #TIANXING
+		12207 #PURUN
+		12200 #BAODING
 	}
 }
 
 fengxiang_to_qinzhou_1_road = {
 	tier = 1
-	provinces = {
-		10132 #TIANXING
-		10131 #WUSHAN
+	provinces = { # Yusseter
+		12206 #TIANXING
+		12205 #WUSHAN
 		12356 #QINGSHUI
 		12357 #CHENGJI
 	}
@@ -8032,21 +8026,21 @@ fengxiang_to_qinzhou_1_road = {
 
 fengxiang_to_xingqing_road = {
 	tier = 0
-	provinces = {
-		10132 #TIANXING
-		10267 #LIANGQUAN
+	provinces = { # Yusseter
+		12206 #TIANXING
+		12334 #LIANGQUAN
 		12339 #CHANGJU
-		10269 #SHUNZHENG
+		12336 #SHUNZHENG
 	}
 }
 
 fengxiang_to_xingyuan_road = {
 	tier = 1
-	provinces = {
-		10132 #TIANXING
+	provinces = { # Yusseter
+		12206 #TIANXING
 		10134 #MEI
 		13064 #CHENGGU
-		9767 #NANZHENG
+		8788 #NANZHENG
 	}
 }
 
@@ -8284,13 +8278,13 @@ futa_jalon_to_temne_road = {
 
 fuzhou_1_to_yuezhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10432 #MIN
 		8824 #LIANJIANG
 		8823 #NINGDE
 		10336 #CHANGXI
 		12969 #HENGYANG
-		10292 #ANGU
+		12379 #ANGU
 		8835 #QINGTIAN
 		8833 #LISHUI_1
 		12968 #JINYUN
@@ -8303,35 +8297,35 @@ fuzhou_1_to_yuezhou_road = {
 
 fuzhou_5_to_hezhong_road = {
 	tier = 0
-	provinces = {
-		10135 #LUOJIAO
-		10136 #LUOCHUAN
+	provinces = { # Yusseter
+		12208 #LUOJIAO
+		12209 #LUOCHUAN
 		10139 #FUCHENG
-		10153 #PINGYI
+		12223 #PINGYI
 		10403 #HEDONG
 	}
 }
 
 fuzhou_5_to_jingzhao_road = {
 	tier = 0
-	provinces = {
-		10135 #LUOJIAO
+	provinces = { # Yusseter
+		12208 #LUOJIAO
 		10138 #ZHONGBU
-		10152 #CHENGCHENG
-		10145 #FUPING
-		10150 #JINGYANG
+		12222 #CHENGCHENG
+		12215 #FUPING
+		12220 #JINGYANG
 		10430 #CHANGAN
 	}
 }
 
 fuzhou_5_to_xiazhou_road = {
 	tier = 0
-	provinces = {
-		10135 #LUOJIAO
-		10143 #FUZHENG
-		10144 #JINMING
-		10101 #NINGSHUO
-		10099 #SHUOFANG
+	provinces = { # Yusseter
+		12208 #LUOJIAO
+		12213 #FUZHENG
+		12214 #JINMING
+		12171 #NINGSHUO
+		12168 #SHUOFANG
 	}
 }
 
@@ -8452,30 +8446,30 @@ gacka_to_zagreb_road = {
 
 gaeseong_to_gwangju_road = {
 	tier = 0
-	provinces = {
-		9906 #GORYEO_GAESEONG_GAESEONG
-		9925 #GORYEO_YANGGWAN_YANGJU
-		9939 #GORYEO_YANGGWAN_GWANGJU
+	provinces = { # Yusseter
+		11974 #GORYEO_GAESEONG_GAESEONG
+		11993 #GORYEO_YANGGWAN_YANGJU
+		12008 #GORYEO_YANGGWAN_GWANGJU
 	}
 }
 
 gaeseong_to_gyoju_road = {
 	tier = 0
-	provinces = {
-		9906 #GORYEO_GAESEONG_GAESEONG
-		9907 #GORYEO_GAESEONG_CHUILJEON
-		9878 #GORYEO_GYOJU_ANHYEOP
-		9876 #GORYEO_GYOJU_PYEONGGANG
-		9873 #GORYEO_GYOJU_GYOJU
+	provinces = { # Yusseter
+		11974 #GORYEO_GAESEONG_GAESEONG
+		11975 #GORYEO_GAESEONG_CHUILJEON
+		11946 #GORYEO_GYOJU_ANHYEOP
+		11941 #GORYEO_GYOJU_PYEONGGANG
+		11457 #GORYEO_GYOJU_GYOJU
 	}
 }
 
 gaeseong_to_haeju_road = {
 	tier = 0
-	provinces = {
-		9906 #GORYEO_GAESEONG_GAESEONG
-		9921 #GORYEO_SEOHAE_YEOMJU
-		9919 #GORYEO_SEOHAE_HAEJU
+	provinces = { # Yusseter
+		11974 #GORYEO_GAESEONG_GAESEONG
+		11989 #GORYEO_SEOHAE_YEOMJU
+		11987 #GORYEO_SEOHAE_HAEJU
 	}
 }
 
@@ -8567,12 +8561,12 @@ gao_to_tirakka_road = {
 
 gaozhou_to_guangzhou_1_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8910 #DIANBAI
 		8918 #LUOSHUI
 		8919 #YANGCHUN
-		10295 #ENPING
-		10294 #XINHUI
+		12382 #ENPING
+		12381 #XINHUI
 		8923 #PINGXING
 		12546 #RIVER_PEARL
 		8892 #NANHAI
@@ -8581,24 +8575,24 @@ gaozhou_to_guangzhou_1_road = {
 
 gaozhou_to_rongzhou_2_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8910 #DIANBAI
-		10233 #LONGHUA
+		12300 #LONGHUA
 		13020 #LUCHUAN_1
-		10235 #BEILIU
-		10237 #PUNING_1
+		12302 #BEILIU
+		12304 #PUNING_1
 	}
 }
 
 gaozhou_to_yazhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8910 #DIANBAI
 		8914 #SHILONG
 		8912 #LIANJIANG_1
 		10425 #SUIXI
-		9803 #HAIKANG
-		9802 #XUWEN
+		9273 #HAIKANG
+		9272 #XUWEN
 		12930 #SHECHENG
 	}
 }
@@ -9012,12 +9006,12 @@ gobi_dorngovi_to_tiande_road = {
 
 gobi_dorngovi_to_yongxing_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		12555 #GOBI_MIGGAN
 		12556 #GOBI_SISHAJIANG
 		12395 #GUANSHAN
 		12394 #JIUSHIJIUQUAN
-		10061 #BAISHUI
+		12130 #BAISHUI
 		13080 #HUAIAN
 		12401 #YONGXING
 	}
@@ -9339,13 +9333,13 @@ grodno_to_yatvyagi_road = {
 
 guangzhou_1_to_rongzhou_2_road = {
 	tier = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		8923 #PINGXING
 		8922 #YONGSHUN
 		8929 #JINSHUI_1
-		10238 #CENXI
-		10237 #PUNING_1
+		12305 #CENXI
+		12304 #PUNING_1
 	}
 }
 
@@ -9438,58 +9432,58 @@ guidimaka_to_silla_road = {
 
 guizhou_1_to_juzhou_road = {
 	tier = 0
-	provinces = {
-		10056 #LINGUI
-		10057 #LIDING
-		10243 #RONGSHUI
+	provinces = { # Yusseter
+		12126 #LINGUI
+		12127 #LIDING
+		12310 #RONGSHUI
 		10392 #LESHAN_2
-		10241 #GUSHU
+		12308 #GUSHU
 		13102 #YINGJIANG
 		10410 #DUSHANG
-		10290 #PINGAN
+		12377 #PINGAN
 	}
 }
 
 guizhou_1_to_siyuan_road = {
 	tier = 1
-	provinces = {
-		10056 #LINGUI
-		10057 #LIDING
-		10242 #WUYANG_1
+	provinces = { # Yusseter
+		12126 #LINGUI
+		12127 #LIDING
+		12309 #WUYANG_1
 		10389 #LONGSHUI
 		10390 #YIMENG
 		13092 #SHUANGCHENG
 		13093 #GUILE
-		10190 #SIYUAN
+		12260 #SIYUAN
 	}
 }
 
 guizhou_1_to_yongzhou_1_road = {
 	tier = 0
-	provinces = {
-		10056 #LINGUI
-		10057 #LIDING
+	provinces = { # Yusseter
+		12126 #LINGUI
+		12127 #LIDING
 		10393 #LONGCHENG_1
-		10244 #MAPING
-		10285 #LAIBIN
-		10282 #LINGFANG
-		9784 #XUANHUA
+		12311 #MAPING
+		12372 #LAIBIN
+		12369 #LINGFANG
+		9051 #XUANHUA
 	}
 }
 
 guizhou_1_to_yongzhou_road = {
 	tier = 1
-	provinces = {
-		10056 #LINGUI
+	provinces = { # Yusseter
+		12126 #LINGUI
 		8957 #XIANGYUAN_1
 	}
 }
 
 guizhou_1_to_zhaozhou_1_road = {
 	tier = 0
-	provinces = {
-		10056 #LINGUI
-		10055 #LINGCHUAN
+	provinces = { # Yusseter
+		12126 #LINGUI
+		12125 #LINGCHUAN
 		13141 #GUANYANG
 		8960 #JIANGHUA
 		10426 #PINGLE
@@ -9647,35 +9641,35 @@ gurma_to_wagadugu_road = {
 
 gwangju_to_gyoju_road = {
 	tier = 0
-	provinces = {
-		9939 #GORYEO_YANGGWAN_GWANGJU
-		9924 #GORYEO_YANGGWAN_GYEONJU
-		9879 #GORYEO_GYOJU_DONGJU
-		9876 #GORYEO_GYOJU_PYEONGGANG
-		9873 #GORYEO_GYOJU_GYOJU
+	provinces = { # Yusseter
+		12008 #GORYEO_YANGGWAN_GWANGJU
+		11992 #GORYEO_YANGGWAN_GYEONJU
+		11947 #GORYEO_GYOJU_DONGJU
+		11941 #GORYEO_GYOJU_PYEONGGANG
+		11457 #GORYEO_GYOJU_GYOJU
 	}
 }
 
 gyeongju_to_jeonju_road = {
 	tier = 0
-	provinces = {
-		9973 #GORYEO_GYEONGSANG_GYEONGJU
-		9976 #GORYEO_GYEONGSANG_MILSEONG
-		9994 #GORYEO_GYEONGSANG_YEONGSAN
-		9989 #GORYEO_GYEONGSANG_GYEONGSANBU
-		9988 #GORYEO_GYEONGSANG_GEOCHANG
-		9960 #GORYEO_JEOLLA_JINAN
+	provinces = { # Yusseter
+		12044 #GORYEO_GYEONGSANG_GYEONGJU
+		12047 #GORYEO_GYEONGSANG_MILSEONG
+		12065 #GORYEO_GYEONGSANG_YEONGSAN
+		12060 #GORYEO_GYEONGSANG_GYEONGSANBU
+		12059 #GORYEO_GYEONGSANG_GEOCHANG
+		12028 #GORYEO_JEOLLA_JINAN
 		9953 #GORYEO_JEOLLA_JEONJU
 	}
 }
 
 gyeongju_to_jinju_road = {
 	tier = 0
-	provinces = {
-		9973 #GORYEO_GYEONGSANG_GYEONGJU
-		9976 #GORYEO_GYEONGSANG_MILSEONG
-		9995 #GORYEO_GYEONGSANG_GUEMJU
-		9981 #GORYEO_GYEONGSANG_JINJU
+	provinces = { # Yusseter
+		12044 #GORYEO_GYEONGSANG_GYEONGJU
+		12047 #GORYEO_GYEONGSANG_MILSEONG
+		12066 #GORYEO_GYEONGSANG_GUEMJU
+		12052 #GORYEO_GYEONGSANG_JINJU
 	}
 }
 
@@ -9743,9 +9737,9 @@ hadramawt_to_jawf-al-yamani_road = {
 
 hadramawt_to_mahra_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		6306 #SHIBAM
-		6305 #INAT
+		17676 #INAT
 		6304 #BARHUT
 		6312 #ASH-SHIHR
 	}
@@ -9778,14 +9772,14 @@ hai_dong_to_lam_tay_road = {
 
 hai_dong_to_siyuan_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10847 #HAI_DONG
 		10848 #LAN_SONG
 		10850 #NUNG
 		10851 #QUANG_NGUYEN
 		11468 #SIGANG
-		9838 #DONGJIAN
-		10190 #SIYUAN
+		10521 #DONGJIAN
+		12260 #SIYUAN
 	}
 }
 
@@ -9816,10 +9810,10 @@ hai_dong_to_tonghai_road = {
 
 hai_dong_to_yongzhou_1_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10847 #HAI_DONG
-		9783 #RUHE
-		9784 #XUANHUA
+		9049 #RUHE
+		9051 #XUANHUA
 	}
 }
 
@@ -10194,12 +10188,12 @@ hedmork_to_vingulmork_road = {
 
 hejian_to_youzhou_road = {
 	tier = 1 # late_tang_south_north_route
-	provinces = {
-		9710 #HEJIAN
-		9706 #MO
-		9704 #GUAN
-		9705 #ANCI
-		9702 #JI
+	provinces = { # Yusseter
+		7096 #HEJIAN
+		7088 #MO
+		7078 #GUAN
+		7087 #ANCI
+		7074 #JI
 	}
 }
 
@@ -10268,42 +10262,42 @@ helenopontus_to_trebizond_road = {
 
 henan_to_huaizhou_road = {
 	tier = 0
-	provinces = {
-		9780 #LUOYANG
+	provinces = { # Yusseter
+		8801 #LUOYANG
 		10405 #HEYANG
 	}
 }
 
 henan_to_huazhou_road = {
 	tier = 0
-	provinces = {
-		9780 #LUOYANG
-		9782 #YANSHI
+	provinces = { # Yusseter
+		8801 #LUOYANG
+		8971 #YANSHI
 		13033 #XINGYANG
-		9820 #YANGWU
+		10470 #YANGWU
 		13032 #SUANZAO
 		13031 #LINGCHANG
-		9819 #BAIMA
+		10469 #BAIMA
 	}
 }
 
 henan_to_shanzhou_2_road = {
 	tier = 1
-	provinces = {
-		9780 #LUOYANG
-		10259 #SHAN
+	provinces = { # Yusseter
+		8801 #LUOYANG
+		12326 #SHAN
 	}
 }
 
 henan_to_xiangyang_road = {
 	tier = 0
-	provinces = {
-		9780 #LUOYANG
-		9787 #YIQUE
-		9790 #LIANG
-		10041 #NANYANG
-		10040 #RANG
-		10043 #XIANGYANG
+	provinces = { # Yusseter
+		8801 #LUOYANG
+		9063 #YIQUE
+		9188 #LIANG
+		12111 #NANYANG
+		12110 #RANG
+		12113 #XIANGYANG
 	}
 }
 
@@ -10363,48 +10357,48 @@ herat_to_zaranj_road = {
 
 hezhong_to_jingzhao_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10403 #HEDONG
-		10153 #PINGYI
+		12223 #PINGYI
 		10419 #XIAGUI
-		10150 #JINGYANG
+		12220 #JINGYANG
 		10430 #CHANGAN
 	}
 }
 
 hezhong_to_longde_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10403 #HEDONG
 		10404 #ANYI
 		10402 #WENXI
-		10304 #QUWO
-		10171 #JISHI
+		12400 #QUWO
+		12241 #JISHI
 		13041 #SHANGDANG
 	}
 }
 
 hezhong_to_shanzhou_2_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10403 #HEDONG
-		10309 #PINGLU
+		12444 #PINGLU
 		11940 #RIVER_YELLOW
-		10259 #SHAN
+		12326 #SHAN
 	}
 }
 
 hezhong_to_xiazhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10403 #HEDONG
 		13039 #HEYANG_1
-		10154 #YICHUAN
-		10155 #YUNYAN
-		10141 #FUSHI
-		10144 #JINMING
-		10101 #NINGSHUO
-		10099 #SHUOFANG
+		12224 #YICHUAN
+		12225 #YUNYAN
+		12211 #FUSHI
+		12214 #JINMING
+		12171 #NINGSHUO
+		12168 #SHUOFANG
 	}
 }
 
@@ -10542,14 +10536,14 @@ homs_to_palmyra_road = {
 
 hongzhou_to_jian_an_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8990 #NANCHANG
 		13098 #FENGCHENG
-		9673 #CHONGREN
+		413 #CHONGREN
 		13100 #JINXI
-		9675 #NANFENG
-		10263 #JIANNING
-		10260 #SHAOWU
+		455 #NANFENG
+		12330 #JIANNING
+		12327 #SHAOWU
 		8819 #JIANYANG
 		8818 #JIANAN
 	}
@@ -10557,10 +10551,10 @@ hongzhou_to_jian_an_road = {
 
 hongzhou_to_qianzhou_road = {
 	tier = 1 # late_tang_south_north_route
-	provinces = {
+	provinces = { # Yusseter
 		8990 #NANCHANG
 		13098 #FENGCHENG
-		9673 #CHONGREN
+		413 #CHONGREN
 		13100 #JINXI
 		12947 #QIANHUA
 		9543 #YUDU
@@ -10668,48 +10662,48 @@ hormuz_to_nizwa_road = {
 
 huaizhou_to_hezhong_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10405 #HEYANG
-		10303 #YUAN
-		10309 #PINGLU
+		12399 #YUAN
+		12444 #PINGLU
 		10403 #HEDONG
 	}
 }
 
 huaizhou_to_huazhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10405 #HEYANG
-		10159 #HENEI
+		12229 #HENEI
 		11938 #RIVER_YELLOW
 		13033 #XINGYANG
-		9820 #YANGWU
+		10470 #YANGWU
 		13032 #SUANZAO
 		13031 #LINGCHANG
-		9819 #BAIMA
+		10469 #BAIMA
 	}
 }
 
 huaizhou_to_longde_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10405 #HEYANG
-		10156 #JINCHENG_2
-		10158 #GAOPING
+		12226 #JINCHENG_2
+		12228 #GAOPING
 		13041 #SHANGDANG
 	}
 }
 
 huaizhou_to_xingzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10405 #HEYANG
-		10159 #HENEI
+		12229 #HENEI
 		10356 #JI_2
 		10355 #WEI
 		10353 #ANYANG
-		10180 #FUYANG
-		10182 #LONGGANG
+		12251 #FUYANG
+		12253 #LONGGANG
 	}
 }
 
@@ -10725,16 +10719,16 @@ huichuan_to_jianchuan_road = {
 
 huichuan_to_qiongzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10868 #HUICHUAN_1
 		10883 #NUODAN
 		10880 #HUMU
-		10201 #JINGCHUAN
-		10227 #YIBIN
-		10221 #LONGYOU
-		10319 #TONGYI
-		10317 #PUJIANG
-		10220 #LINQIONG
+		12271 #JINGCHUAN
+		12294 #YIBIN
+		12288 #LONGYOU
+		12486 #TONGYI
+		12452 #PUJIANG
+		12287 #LINQIONG
 	}
 }
 
@@ -10749,20 +10743,20 @@ huichuan_to_shanchan_road = {
 
 huichuan_to_yinzhou_1_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10868 #HUICHUAN_1
 		10883 #NUODAN
 		10880 #HUMU
 		13060 #XUNLU
-		10197 #YINZHOU
+		12267 #YINZHOU
 	}
 }
 
 huizhou_1_to_guangzhou_1_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
-		10293 #DONGGUAN
+		12380 #DONGGUAN
 		8892 #NANHAI
 	}
 }
@@ -10799,7 +10793,7 @@ huizhou_1_to_qianzhou_road = {
 
 huizhou_1_to_quanzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		8896 #HAIFENG
 		12997 #LUAN_2
@@ -10808,7 +10802,7 @@ huizhou_1_to_quanzhou_road = {
 		8894 #HAIYANG
 		8805 #ZHANGPU
 		12952 #CHANGTAI
-		3222 #HUICHUAN_2
+		383 #HUICHUAN_2
 		8802 #JINJIANG
 	}
 }
@@ -11673,22 +11667,22 @@ jenne_to_yatenga_road = {
 
 jeonju_to_jinju_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9953 #GORYEO_JEOLLA_JEONJU
-		9962 #GORYEO_JEOLLA_IMSIL
-		9961 #GORYEO_JEOLLA_NAMWON
-		9963 #GORYEO_JEOLLA_SEUNGPYEONG
-		9980 #GORYEO_GYEONGSANG_HADONG
-		9981 #GORYEO_GYEONGSANG_JINJU
+		12031 #GORYEO_JEOLLA_IMSIL
+		12030 #GORYEO_JEOLLA_NAMWON
+		12032 #GORYEO_JEOLLA_SEUNGPYEONG
+		12051 #GORYEO_GYEONGSANG_HADONG
+		12052 #GORYEO_GYEONGSANG_JINJU
 	}
 }
 
 jeonju_to_naju_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9953 #GORYEO_JEOLLA_JEONJU
-		9952 #GORYEO_JEOLLA_GANGSEONG
-		9949 #GORYEO_JEOLLA_NAJU
+		12021 #GORYEO_JEOLLA_GANGSEONG
+		12018 #GORYEO_JEOLLA_NAJU
 	}
 }
 
@@ -11725,10 +11719,10 @@ jian_an_to_fuzhou_1_road = {
 
 jian_an_to_qianzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8818 #JIANAN
 		8819 #JIANYANG
-		10260 #SHAOWU
+		12327 #SHAOWU
 		8817 #JIANGLE
 		8812 #NINGHUA
 		13108 #RUIJIN
@@ -11794,56 +11788,56 @@ jianchuan_to_yongchang_yongchang_road = {
 
 jiangling_to_kuizhou_road = {
 	tier = 0
-	provinces = {
-		10022 #JIANGLING
+	provinces = { # Yusseter
+		12093 #JIANGLING
 		13008 #ZHIJIANG
-		10020 #YILING
-		10015 #ZIGUI
-		10014 #BADONG
-		9761 #WUSHAN_1
-		9763 #FENGJIE
+		12091 #YILING
+		12086 #ZIGUI
+		12085 #BADONG
+		8782 #WUSHAN_1
+		8784 #FENGJIE
 	}
 }
 
 jiangling_to_luxi_road = {
 	tier = 0
-	provinces = {
-		10022 #JIANGLING
-		10029 #JIANLI
+	provinces = { # Yusseter
+		12093 #JIANGLING
+		12099 #JIANLI
 		10460 #RIVER_YANGTZE
 		10323 #HUARONG
 		13054 #ANXIANG
-		10028 #WULING
+		12098 #WULING
 		13022 #TAOYUAN
-		10001 #CHIPENG
-		9852 #YUANLING
+		12072 #CHIPENG
+		10681 #YUANLING
 	}
 }
 
 jiangling_to_qianzhou_1_road = {
 	tier = 0
-	provinces = {
-		10022 #JIANGLING
+	provinces = { # Yusseter
+		12093 #JIANGLING
 		13008 #ZHIJIANG
 		10461 #RIVER_YANGTZE
-		10024 #GONGAN
-		10025 #CILI
+		12095 #GONGAN
+		12096 #CILI
 		13146 #ANFU
 		13145 #SHANXI
-		9836 #DAXIANG
-		9828 #PENGSHUI
+		10486 #DAXIANG
+		10479 #PENGSHUI
 	}
 }
 
 jiangling_to_xiangyang_road = {
 	tier = 0
-	provinces = {
-		10022 #JIANGLING
-		10023 #DANGYANG
+	provinces = { # Yusseter
+		12093 #JIANGLING
+		12094 #DANGYANG
 		13007 #JINGMEN
-		10044 #LEXIANG
-		10037 #YICHENG
-		10043 #XIANGYANG
+		12114 #LEXIANG
+		12107 #YICHENG
+		12113 #XIANGYANG
 	}
 }
 
@@ -11941,72 +11935,72 @@ jinghiz_to_semey_road = {
 
 jingzhou_to_lingzhou_road = {
 	tier = 0
-	provinces = {
-		10126 #BAODING
-		10127 #LINJING
-		10116 #FANGQU
-		10094 #WENCHI_2
+	provinces = { # Yusseter
+		12200 #BAODING
+		12201 #LINJING
+		12190 #FANGQU
+		12163 #WENCHI_2
 		13089 #YAODE
-		10088 #HUILE
+		12157 #HUILE
 	}
 }
 
 jinju_to_naju_road = {
 	tier = 0
-	provinces = {
-		9981 #GORYEO_GYEONGSANG_JINJU
-		9980 #GORYEO_GYEONGSANG_HADONG
-		9963 #GORYEO_JEOLLA_SEUNGPYEONG
-		9964 #GORYEO_JEOLLA_BOSEONG
-		9967 #GORYEO_JEOLLA_HAEYANG
-		9949 #GORYEO_JEOLLA_NAJU
+	provinces = { # Yusseter
+		12052 #GORYEO_GYEONGSANG_JINJU
+		12051 #GORYEO_GYEONGSANG_HADONG
+		12032 #GORYEO_JEOLLA_SEUNGPYEONG
+		12033 #GORYEO_JEOLLA_BOSEONG
+		12037 #GORYEO_JEOLLA_HAEYANG
+		12018 #GORYEO_JEOLLA_NAJU
 	}
 }
 
 jinzhou_1_to_jingzhao_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		13065 #XICHENG
 		13063 #XUNYANG_2
-		10053 #QIANYUAN_1
+		12123 #QIANYUAN_1
 		10430 #CHANGAN
 	}
 }
 
 jinzhou_1_to_shanzhou_2_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		13065 #XICHENG
 		13063 #XUNYANG_2
-		10053 #QIANYUAN_1
-		10051 #SHANGLUO
-		10257 #HONGNONG
-		9789 #LINGBAO
-		10259 #SHAN
+		12123 #QIANYUAN_1
+		12121 #SHANGLUO
+		12324 #HONGNONG
+		9073 #LINGBAO
+		12326 #SHAN
 	}
 }
 
 jinzhou_1_to_xiangyang_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		13065 #XICHENG
 		13061 #SHANGYONG
-		10018 #ZHUSHAN
-		10017 #FANGLING
-		10016 #YONGQING
+		12089 #ZHUSHAN
+		12088 #FANGLING
+		12087 #YONGQING
 		13027 #NANZHANG
-		10043 #XIANGYANG
+		12113 #XIANGYANG
 	}
 }
 
 jinzhou_1_to_xingyuan_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		13065 #XICHENG
-		10049 #ANKANG
-		9765 #XIXIANG
-		9766 #XINGDAO
-		9767 #NANZHENG
+		12119 #ANKANG
+		8786 #XIXIANG
+		8787 #XINGDAO
+		8788 #NANZHENG
 	}
 }
 
@@ -12068,13 +12062,13 @@ jone_to_barkam_road = {
 
 jone_to_lizhou_2_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9443 #JONE
 		12362 #HEZHENG
 		12364 #HUAIDAO
 		12361 #SHANGLU
-		10264 #JIANGLI
-		9774 #JINGGU
+		12331 #JIANGLI
+		8795 #JINGGU
 		13107 #MIANGU
 	}
 }
@@ -12308,10 +12302,9 @@ kaffa_to_sharka_road = {
 
 kagar_to_nyima_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		9199 #KAGAR
 		9206 #QUOG
-		9205 #GOINGYIBUG
 		9222 #GYAGOG
 		9215 #NYIMA
 	}
@@ -12319,13 +12312,12 @@ kagar_to_nyima_road = {
 
 kagar_to_purang_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		9199 #KAGAR
 		9206 #QUOG
 		9203 #RUSAR
 		9084 #GYESARCO
 		9074 #LUNGGAR
-		9072 #RINGTOR
 		9071 #ARGOGCO
 		9069 #HOR
 		9068 #TEGLAKAR
@@ -14150,12 +14142,12 @@ kiev_to_volodymyr_road = {
 
 kirinyaga_to_marsabit_road = {
 	tier = 0
-	provinces = {
-		12805 #KIRINYAGA
-		12804 #MERU
-		12782 #MTO_ATHI
-		12779 #MTO_TANA
-		12808 #GARISSA
+	provinces = { # Yusseter
+		14692 #KIRINYAGA
+		14691 #MERU
+		14672 #MTO_ATHI
+		14669 #MTO_TANA
+		14695 #GARISSA
 		8488 #LAGH_BOGAL
 		8489 #MARSABIT
 	}
@@ -14163,25 +14155,25 @@ kirinyaga_to_marsabit_road = {
 
 kirinyaga_to_mombasa_road = {
 	tier = 0
-	provinces = {
-		12805 #KIRINYAGA
-		12806 #KAMBU
-		12785 #SAGHASA
-		12784 #MTWAPA
-		12786 #MOMBASA
+	provinces = { # Yusseter
+		14692 #KIRINYAGA
+		14693 #KAMBU
+		14675 #SAGHASA
+		14674 #MTWAPA
+		14676 #MOMBASA
 	}
 }
 
 kirinyaga_to_pate_road = {
 	tier = 0
-	provinces = {
-		12805 #KIRINYAGA
-		12804 #MERU
-		12782 #MTO_ATHI
-		12779 #MTO_TANA
-		12797 #WITU
-		12775 #KIANGWE
-		12773 #PATE_ISLAND
+	provinces = { # Yusseter
+		14692 #KIRINYAGA
+		14691 #MERU
+		14672 #MTO_ATHI
+		14669 #MTO_TANA
+		14687 #WITU
+		14665 #KIANGWE
+		14663 #PATE_ISLAND
 	}
 }
 
@@ -14629,26 +14621,26 @@ kufa_to_wasit_road = {
 
 kuizhou_to_qianzhou_1_road = {
 	tier = 0
-	provinces = {
-		9763 #FENGJIE
+	provinces = { # Yusseter
+		8784 #FENGJIE
 		10447 #LICHUAN
-		9758 #NANBIN
-		10007 #WULONG
-		9828 #PENGSHUI
+		8779 #NANBIN
+		12078 #WULONG
+		10479 #PENGSHUI
 	}
 }
 
 kuizhou_to_suining_road = {
 	tier = 1
-	provinces = {
-		9763 #FENGJIE
+	provinces = { # Yusseter
+		8784 #FENGJIE
 		10447 #LICHUAN
-		9754 #WUNING_1
-		9756 #LIANGSHAN
-		9745 #LINSHUI
-		9737 #HANCHU
-		9739 #NANCHONG
-		9734 #FANGYI
+		8775 #WUNING_1
+		8777 #LIANGSHAN
+		8766 #LINSHUI
+		8758 #HANCHU
+		8760 #NANCHONG
+		8755 #FANGYI
 	}
 }
 
@@ -15227,13 +15219,13 @@ lancashire_to_northumberland_road = {
 
 langshan_to_lingzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9537 #WULUHAI
 		9539 #DENGKOU
 		12961 #HELAN
 		13095 #SHENGWEI
 		13096 #LINHE
-		10088 #HUILE
+		12157 #HUILE
 	}
 }
 
@@ -15249,15 +15241,15 @@ langshan_to_tiande_road = {
 
 langshan_to_xiazhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9537 #WULUHAI
 		9539 #DENGKOU
 		12961 #HELAN
 		13095 #SHENGWEI
 		13096 #LINHE
-		10098 #GUIREN_2
-		10097 #HUAIDE_2
-		10099 #SHUOFANG
+		12167 #GUIREN_2
+		12166 #HUAIDE_2
+		12168 #SHUOFANG
 	}
 }
 
@@ -15317,12 +15309,11 @@ leh_to_rutog_road = {
 
 leh_to_tsaparang_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		9002 #LEH
 		9003 #SHEY
 		9008 #CHUSUL
 		9006 #DEMCHOK
-		9051 #TRASHIGANG
 		9052 #TSAPARANG
 	}
 }
@@ -15440,10 +15431,9 @@ leon_to_porto_road = {
 
 lhasa_to_nagchu_road = {
 	tier = 1
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		9238 #POTALA
 		9242 #LHUNZHUB
-		9244 #RETING
 		9256 #LHOMAR
 		9255 #NAGCHU
 	}
@@ -15512,7 +15502,7 @@ lhatok_to_qamdo_road = {
 
 liangzhou_to_lingzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9521 #GUZANG
 		9533 #CHAGANBULAGE
 		9535 #CHAOGETUHURE
@@ -15520,7 +15510,7 @@ liangzhou_to_lingzhou_road = {
 		12959 #FENGAN
 		13086 #XIASHI
 		13140 #ANLE
-		10088 #HUILE
+		12157 #HUILE
 	}
 }
 
@@ -15556,17 +15546,17 @@ liangzhou_to_zhenfan_road = {
 
 liao_chaoyang_to_youzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11759 #LIAO_CHAOYANG
 		11760 #LIAO_LIPING
 		12424 #CIRLZJ_YUHEJING
 		12421 #CIRLZJ_LONGTAN
 		13018 #ANXI_2
-		9695 #SHICHENG_2
-		9697 #YUYANG
-		9698 #SANHE
-		9699 #HUAIROU
-		9702 #JI
+		5801 #SHICHENG_2
+		5997 #YUYANG
+		6305 #SANHE
+		6604 #HUAIROU
+		7074 #JI
 	}
 }
 
@@ -15594,13 +15584,13 @@ liao_dading_to_lxj_huanzhou_road = {
 
 liao_dading_to_youzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11721 #LIAO_DADING
 		12425 #CIRLZJ_LUEXIATING
 		12418 #CIRLZJ_XINGHUA
 		12176 #YANLE
 		12174 #MIYUN
-		9702 #JI
+		7074 #JI
 	}
 }
 
@@ -15678,14 +15668,14 @@ liao_linhuang_to_sw_zhongcheziguo_road = {
 
 liao_shenyang_to_jangjeong_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11792 #LIAO_SUNING
 		11791 #LIAO_FUPING
 		11794 #LIAO_DIEZHOU
 		11795 #LIAO_KAIZHOU
 		11796 #LIAO_DANDONG
 		12454 #FIC_EMAN_BAO
-		9887 #GORYEO_BUKGYE_JANGJEONG
+		11955 #GORYEO_BUKGYE_JANGJEONG
 	}
 }
 
@@ -15793,18 +15783,18 @@ lingtsang_to_qumarleb_road = {
 
 lingzhou_to_xiazhou_road = {
 	tier = 0
-	provinces = {
-		10088 #HUILE
-		10092 #BAICHI
-		10097 #HUAIDE_2
-		10099 #SHUOFANG
+	provinces = { # Yusseter
+		12157 #HUILE
+		12161 #BAICHI
+		12166 #HUAIDE_2
+		12168 #SHUOFANG
 	}
 }
 
 lingzhou_to_zhenfan_road = {
 	tier = 0
-	provinces = {
-		10088 #HUILE
+	provinces = { # Yusseter
+		12157 #HUILE
 		13140 #ANLE
 		13086 #XIASHI
 		12959 #FENGAN
@@ -15828,12 +15818,12 @@ lisboa_to_coimbra_road = {
 
 lizhou_2_to_qinzhou_1_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		13107 #MIANGU
-		9774 #JINGGU
-		10264 #JIANGLI
-		10265 #TONGGU
-		10268 #HECHI
+		8795 #JINGGU
+		12331 #JIANGLI
+		12332 #TONGGU
+		12335 #HECHI
 		12356 #QINGSHUI
 		12357 #CHENGJI
 	}
@@ -15841,24 +15831,24 @@ lizhou_2_to_qinzhou_1_road = {
 
 lizhou_2_to_suining_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		13107 #MIANGU
-		9773 #JIAMENG
-		9741 #CANGXI
-		9740 #LANGZHONG
+		8794 #JIAMENG
+		8762 #CANGXI
+		8761 #LANGZHONG
 		10406 #NANBU
-		9720 #TONGQUAN
-		9734 #FANGYI
+		8742 #TONGQUAN
+		8755 #FANGYI
 	}
 }
 
 lizhou_2_to_xingyuan_road = {
 	tier = 1
-	provinces = {
+	provinces = { # Yusseter
 		13107 #MIANGU
-		9769 #SANQUAN
-		9768 #XI
-		9767 #NANZHENG
+		8790 #SANQUAN
+		8789 #XI
+		8788 #NANZHENG
 	}
 }
 
@@ -15904,11 +15894,11 @@ lombardia_to_monferrato_road = {
 
 lombardia_to_verona_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		2482 #MILANO
 		2492 #CREMA
-		8762 #CHIARI
-		13294 #MARMIROLO
+		2494 #CHIARI
+		15800 #MARMIROLO
 		2501 #VERONA
 	}
 }
@@ -16143,12 +16133,12 @@ luneburg_to_brandenburg_road = {
 
 luodian_to_juzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10424 #SHIAN
-		10230 #PUNING
+		12297 #PUNING
 		13151 #QINGLAN
-		10193 #SHICHENG
-		10290 #PINGAN
+		12263 #SHICHENG
+		12377 #PINGAN
 	}
 }
 
@@ -16176,22 +16166,22 @@ luodian_to_sie_road = {
 
 luodian_to_siyuan_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10424 #SHIAN
-		10191 #YANCHUAN_1
+		12261 #YANCHUAN_1
 		13153 #JIANGZHOU
-		10190 #SIYUAN
+		12260 #SIYUAN
 	}
 }
 
 luodian_to_yinzhou_1_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10424 #SHIAN
 		10415 #DONGAN_2
-		10201 #JINGCHUAN
-		10200 #KAIBIAN
-		10197 #YINZHOU
+		12271 #JINGCHUAN
+		12270 #KAIBIAN
+		12267 #YINZHOU
 	}
 }
 
@@ -16227,24 +16217,24 @@ luxembourg_to_trier_road = {
 
 luxi_to_juzhou_road = {
 	tier = 0
-	provinces = {
-		9852 #YUANLING
-		9834 #ZHAOYU
-		9833 #LUYANG
-		10000 #ESHAN
+	provinces = { # Yusseter
+		10681 #YUANLING
+		10484 #ZHAOYU
+		10483 #LUYANG
+		12071 #ESHAN
 		10409 #WEIXI
 		10407 #ZIJIANG
-		10290 #PINGAN
+		12377 #PINGAN
 	}
 }
 
 lxj_yunneizhou_to_datong_2_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		12391 #CIRLXJ_ZHENWU
 		12387 #XUANDE
 		13067 #WUZHOU
-		10059 #YUNZHONG
+		12129 #YUNZHONG
 	}
 }
 
@@ -17584,15 +17574,15 @@ momauk_to_yongchang_yongchang_road = {
 
 mombasa_to_pate_road = {
 	tier = 0
-	provinces = {
-		12786 #MOMBASA
-		12784 #MTWAPA
-		12796 #MTO_GALANA
-		12782 #MTO_ATHI
-		12779 #MTO_TANA
-		12797 #WITU
-		12775 #KIANGWE
-		12773 #PATE_ISLAND
+	provinces = { # Yusseter
+		14676 #MOMBASA
+		14674 #MTWAPA
+		14686 #MTO_GALANA
+		14672 #MTO_ATHI
+		14669 #MTO_TANA
+		14687 #WITU
+		14665 #KIANGWE
+		14663 #PATE_ISLAND
 	}
 }
 
@@ -17968,36 +17958,36 @@ murzuk_to_syrte_road = {
 
 myeongju_to_gwangju_road = {
 	tier = 0
-	provinces = {
-		9858 #GORYEO_DONGGYE_MYEONGJU
-		9871 #GORYEO_GYOJU_GIRIN
-		9926 #GORYEO_YANGGWAN_WONJU
-		9929 #GORYEO_YANGGWAN_CHEONYEONG
-		9947 #GORYEO_YANGGWAN_JUKJU
-		9939 #GORYEO_YANGGWAN_GWANGJU
+	provinces = { # Yusseter
+		12773 #GORYEO_DONGGYE_MYEONGJU
+		11455 #GORYEO_GYOJU_GIRIN
+		11994 #GORYEO_YANGGWAN_WONJU
+		11997 #GORYEO_YANGGWAN_CHEONYEONG
+		12016 #GORYEO_YANGGWAN_JUKJU
+		12008 #GORYEO_YANGGWAN_GWANGJU
 	}
 }
 
 myeongju_to_gyeongju_road = {
 	tier = 0
-	provinces = {
-		9858 #GORYEO_DONGGYE_MYEONGJU
-		9859 #GORYEO_DONGGYE_SAMCHEOK
-		9971 #GORYEO_GYEONGSANG_ULJIN
-		9972 #GORYEO_GYEONGSANG_YEJU
-		9973 #GORYEO_GYEONGSANG_GYEONGJU
+	provinces = { # Yusseter
+		12773 #GORYEO_DONGGYE_MYEONGJU
+		10715 #GORYEO_DONGGYE_SAMCHEOK
+		12042 #GORYEO_GYEONGSANG_ULJIN
+		12043 #GORYEO_GYEONGSANG_YEJU
+		12044 #GORYEO_GYEONGSANG_GYEONGJU
 	}
 }
 
 myeongju_to_gyoju_road = {
 	tier = 0
-	provinces = {
-		9858 #GORYEO_DONGGYE_MYEONGJU
-		9860 #GORYEO_DONGGYE_INGNYEONG
-		9861 #GORYEO_DONGGYE_GANSEONG
-		9862 #GORYEO_DONGGYE_GOSEONG
-		9863 #GORYEO_DONGGYE_TONGCHEON
-		9873 #GORYEO_GYOJU_GYOJU
+	provinces = { # Yusseter
+		12773 #GORYEO_DONGGYE_MYEONGJU
+		10723 #GORYEO_DONGGYE_INGNYEONG
+		10728 #GORYEO_DONGGYE_GANSEONG
+		10745 #GORYEO_DONGGYE_GOSEONG
+		10759 #GORYEO_DONGGYE_TONGCHEON
+		11457 #GORYEO_GYOJU_GYOJU
 	}
 }
 
@@ -18061,26 +18051,23 @@ nagauda_to_mandavyapura_road = {
 
 nagchu_to_nyima_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		9255 #NAGCHU
 		9256 #LHOMAR
 		9254 #BALLA
 		9253 #PUKPA
 		9213 #SHYUNGME
-		9214 #SINYA
 		9215 #NYIMA
 	}
 }
 
 nagchu_to_nyingchi_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		9255 #NAGCHU
 		9257 #TAKSAR
 		9269 #LINGTI
 		9270 #LHARI
-		9273 #GONGBO
-		9274 #PAGSUM
 		9275 #NYINGCHI
 	}
 }
@@ -18699,12 +18686,10 @@ nupe_to_oyo_road = {
 
 nyima_to_purang_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		9215 #NYIMA
 		9217 #LADOI
 		9066 #COQEN
-		9073 #BARMA
-		9072 #RINGTOR
 		9071 #ARGOGCO
 		9069 #HOR
 		9068 #TEGLAKAR
@@ -18713,10 +18698,8 @@ nyima_to_purang_road = {
 
 nyima_to_xigaze_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		9215 #NYIMA
-		9214 #SINYA
-		9212 #XAINZA
 		9211 #QINGTU
 		9207 #TONGMOIN
 		9194 #XIGAZE
@@ -19114,10 +19097,10 @@ passau_to_salzburg_road = {
 
 pate_to_jubba_road = {
 	tier = 0
-	provinces = {
-		12773 #PATE_ISLAND
-		12774 #KIUNGA
-		12772 #HOOSINGO
+	provinces = { # Yusseter
+		14663 #PATE_ISLAND
+		14664 #KIUNGA
+		14662 #HOOSINGO
 		8482 #LOWER_JUBBA
 		8459 #BARDHERE
 	}
@@ -19125,10 +19108,10 @@ pate_to_jubba_road = {
 
 pate_to_marsabit_road = {
 	tier = 0
-	provinces = {
-		12773 #PATE_ISLAND
-		12775 #KIANGWE
-		12777 #EWASO_NGIRO
+	provinces = { # Yusseter
+		14663 #PATE_ISLAND
+		14665 #KIANGWE
+		14667 #EWASO_NGIRO
 		8486 #LOWER_KUTULO
 		8488 #LAGH_BOGAL
 		8489 #MARSABIT
@@ -19148,11 +19131,10 @@ peaccam_to_biton_road = {
 
 peaccam_to_kakisalmi_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		425 #GIEMPA
-		8786 #KUUSAMA
+		10123 #KUUSAMA
 		419 #KITKA
-		455 #TIIKSJARVI
 		453 #KUUSEMA
 		219 #KEM
 		452 #TUNGUT
@@ -19175,14 +19157,11 @@ peaccam_to_oulu_road = {
 
 peaccam_to_ter_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land or part of a neighbour here are left out.
 		425 #GIEMPA
 		388 #KEMIJAVRI
-		418 #KOULAJAVRI
-		8787 #KADDLHUTT
-		8792 #CASCARENA
-		8791 #VARSIGA
-		8790 #PELIZA
+		409 #KADDLHUTT
+		414 #VARSIGA
 		417 #SOSNEVKE
 	}
 }
@@ -19770,36 +19749,36 @@ qatif_to_sharaf_road = {
 
 qianzhou_1_to_juzhou_road = {
 	tier = 0
-	provinces = {
-		9828 #PENGSHUI
-		9830 #WUCHUAN
-		9835 #CHANGFENG
-		10000 #ESHAN
+	provinces = { # Yusseter
+		10479 #PENGSHUI
+		10480 #WUCHUAN
+		10485 #CHANGFENG
+		12071 #ESHAN
 		10409 #WEIXI
 		10407 #ZIJIANG
-		10290 #PINGAN
+		12377 #PINGAN
 	}
 }
 
 qianzhou_1_to_luxi_road = {
 	tier = 0
-	provinces = {
-		9828 #PENGSHUI
-		9836 #DAXIANG
+	provinces = { # Yusseter
+		10479 #PENGSHUI
+		10486 #DAXIANG
 		13149 #HUIXI
-		9852 #YUANLING
+		10681 #YUANLING
 	}
 }
 
 qianzhou_1_to_suining_road = {
 	tier = 0
-	provinces = {
-		9828 #PENGSHUI
-		10007 #WULONG
-		10008 #LEWEN
+	provinces = { # Yusseter
+		10479 #PENGSHUI
+		12078 #WULONG
+		12079 #LEWEN
 		10446 #BA
-		9739 #NANCHONG
-		9734 #FANGYI
+		8760 #NANCHONG
+		8755 #FANGYI
 	}
 }
 
@@ -19824,7 +19803,7 @@ qilin_to_xining_road = {
 
 qinzhou_1_to_lingzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		12357 #CHENGJI
 		12355 #LONGCHENG_2
 		12353 #HUICHUAN
@@ -19832,67 +19811,67 @@ qinzhou_1_to_lingzhou_road = {
 		12351 #ROULANG
 		12962 #WULAN
 		13087 #WEIJING
-		10091 #MINGSHA
+		12160 #MINGSHA
 		13140 #ANLE
-		10088 #HUILE
+		12157 #HUILE
 	}
 }
 
 qinzhou_1_to_xingqing_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		12357 #CHENGJI
 		12356 #QINGSHUI
-		10268 #HECHI
+		12335 #HECHI
 		12339 #CHANGJU
-		10269 #SHUNZHENG
+		12336 #SHUNZHENG
 	}
 }
 
 qinzhou_1_to_xingyuan_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		12357 #CHENGJI
 		12356 #QINGSHUI
-		10131 #WUSHAN
-		10267 #LIANGQUAN
+		12205 #WUSHAN
+		12334 #LIANGQUAN
 		10134 #MEI
 		13064 #CHENGGU
-		9767 #NANZHENG
+		8788 #NANZHENG
 	}
 }
 
 qiongzhou_to_chengdu_road = {
 	tier = 0
-	provinces = {
-		10220 #LINQIONG
-		10218 #WENJIANG
-		10216 #CHENGDU
+	provinces = { # Yusseter
+		12287 #LINQIONG
+		12285 #WENJIANG
+		12283 #CHENGDU
 	}
 }
 
 qiongzhou_to_suining_road = {
 	tier = 0
-	provinces = {
-		10220 #LINQIONG
-		10218 #WENJIANG
-		10217 #XINFAN
-		9721 #JINSHUI
+	provinces = { # Yusseter
+		12287 #LINQIONG
+		12285 #WENJIANG
+		12284 #XINFAN
+		8743 #JINSHUI
 		12958 #YANGAN
 		13019 #ANJU
-		9734 #FANGYI
+		8755 #FANGYI
 	}
 }
 
 qiongzhou_to_yinzhou_1_road = {
 	tier = 0
-	provinces = {
-		10220 #LINQIONG
-		10317 #PUJIANG
-		10319 #TONGYI
-		10221 #LONGYOU
-		10223 #SUISHAN
-		10197 #YINZHOU
+	provinces = { # Yusseter
+		12287 #LINQIONG
+		12452 #PUJIANG
+		12486 #TONGYI
+		12288 #LONGYOU
+		12290 #SUISHAN
+		12267 #YINZHOU
 	}
 }
 
@@ -19924,10 +19903,9 @@ quanzhou_to_fuzhou_1_road = {
 
 qumarleb_to_fuqi_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		9385 #QUMARLEB
 		9386 #MATO
-		9401 #NGORING
 		9403 #TUULAIN
 		9405 #CAKHA
 		9406 #FUQI
@@ -20468,15 +20446,15 @@ reggio_calabria_to_palermo_road = {
 
 reggio_calabria_to_salerno_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		2627 #REGGIO_CALABRIA
-		8751 #TROPEA
+		10129 #TROPEA
 		2626 #SQUILLUCE
 		2628 #COSENZA
-		8752 #BELVEDERE
+		10130 #BELVEDERE
 		2613 #MARATEA
-		8754 #POLICASTRO
-		13310 #AGROPOLI
+		17216 #POLICASTRO
+		15234 #AGROPOLI
 		2612 #SALERNO
 	}
 }
@@ -20645,13 +20623,13 @@ roma_to_spoleto_road = {
 
 rongzhou_2_to_yongzhou_1_road = {
 	tier = 0
-	provinces = {
-		10237 #PUNING_1
+	provinces = { # Yusseter
+		12304 #PUNING_1
 		8917 #XINGYE
-		9785 #NINGPU
-		10284 #YONGDING
-		9781 #WUYAUN_1
-		9784 #XUANHUA
+		9057 #NINGPU
+		12371 #YONGDING
+		8840 #WUYAUN_1
+		9051 #XUANHUA
 	}
 }
 
@@ -21129,101 +21107,101 @@ selenga_to_ulan_ude_road = {
 
 seogyeong_to_gaeseong_road = {
 	tier = 0
-	provinces = {
-		9899 #GORYEO_BUKGYE_SEOGYEONG
-		9912 #GORYEO_SEOHAE_HWANGJU
-		9915 #GORYEO_SEOHAE_DONGJU
-		9922 #GORYEO_SEOHAE_PYEONGJU
-		9906 #GORYEO_GAESEONG_GAESEONG
+	provinces = { # Yusseter
+		11967 #GORYEO_BUKGYE_SEOGYEONG
+		11980 #GORYEO_SEOHAE_HWANGJU
+		11983 #GORYEO_SEOHAE_DONGJU
+		11990 #GORYEO_SEOHAE_PYEONGJU
+		11974 #GORYEO_GAESEONG_GAESEONG
 	}
 }
 
 seogyeong_to_gyoju_road = {
 	tier = 0
-	provinces = {
-		9899 #GORYEO_BUKGYE_SEOGYEONG
-		9912 #GORYEO_SEOHAE_HWANGJU
-		9915 #GORYEO_SEOHAE_DONGJU
-		9910 #GORYEO_SEOHAE_SINEUN
-		9877 #GORYEO_GYOJU_ICHEON
-		9876 #GORYEO_GYOJU_PYEONGGANG
-		9873 #GORYEO_GYOJU_GYOJU
+	provinces = { # Yusseter
+		11967 #GORYEO_BUKGYE_SEOGYEONG
+		11980 #GORYEO_SEOHAE_HWANGJU
+		11983 #GORYEO_SEOHAE_DONGJU
+		11978 #GORYEO_SEOHAE_SINEUN
+		11943 #GORYEO_GYOJU_ICHEON
+		11941 #GORYEO_GYOJU_PYEONGGANG
+		11457 #GORYEO_GYOJU_GYOJU
 	}
 }
 
 seogyeong_to_haeju_road = {
 	tier = 0
-	provinces = {
-		9899 #GORYEO_BUKGYE_SEOGYEONG
-		9912 #GORYEO_SEOHAE_HWANGJU
-		9914 #GORYEO_SEOHAE_BONGJU
-		9919 #GORYEO_SEOHAE_HAEJU
+	provinces = { # Yusseter
+		11967 #GORYEO_BUKGYE_SEOGYEONG
+		11980 #GORYEO_SEOHAE_HWANGJU
+		11982 #GORYEO_SEOHAE_BONGJU
+		11987 #GORYEO_SEOHAE_HAEJU
 	}
 }
 
 seogyeong_to_jangjeong_road = {
 	tier = 0
-	provinces = {
-		9899 #GORYEO_BUKGYE_SEOGYEONG
-		9900 #GORYEO_BUKGYE_TONGHAE
-		9895 #GORYEO_BUKGYE_SUKJU
-		9896 #GORYEO_BUKGYE_WIJU
-		9887 #GORYEO_BUKGYE_JANGJEONG
+	provinces = { # Yusseter
+		11967 #GORYEO_BUKGYE_SEOGYEONG
+		11968 #GORYEO_BUKGYE_TONGHAE
+		11963 #GORYEO_BUKGYE_SUKJU
+		11964 #GORYEO_BUKGYE_WIJU
+		11955 #GORYEO_BUKGYE_JANGJEONG
 	}
 }
 
 seogyeong_to_myeongju_road = {
 	tier = 0
-	provinces = {
-		9899 #GORYEO_BUKGYE_SEOGYEONG
-		9912 #GORYEO_SEOHAE_HWANGJU
-		9915 #GORYEO_SEOHAE_DONGJU
-		9910 #GORYEO_SEOHAE_SINEUN
-		9905 #GORYEO_GAESEONG_TOSAN
-		9907 #GORYEO_GAESEONG_CHUILJEON
-		9924 #GORYEO_YANGGWAN_GYEONJU
-		9928 #GORYEO_YANGGWAN_YANGGEUN
-		9929 #GORYEO_YANGGWAN_CHEONYEONG
-		9926 #GORYEO_YANGGWAN_WONJU
-		9871 #GORYEO_GYOJU_GIRIN
-		9858 #GORYEO_DONGGYE_MYEONGJU
+	provinces = { # Yusseter
+		11967 #GORYEO_BUKGYE_SEOGYEONG
+		11980 #GORYEO_SEOHAE_HWANGJU
+		11983 #GORYEO_SEOHAE_DONGJU
+		11978 #GORYEO_SEOHAE_SINEUN
+		11973 #GORYEO_GAESEONG_TOSAN
+		11975 #GORYEO_GAESEONG_CHUILJEON
+		11992 #GORYEO_YANGGWAN_GYEONJU
+		11996 #GORYEO_YANGGWAN_YANGGEUN
+		11997 #GORYEO_YANGGWAN_CHEONYEONG
+		11994 #GORYEO_YANGGWAN_WONJU
+		11455 #GORYEO_GYOJU_GIRIN
+		12773 #GORYEO_DONGGYE_MYEONGJU
 	}
 }
 
 shanchan_to_siyuan_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10873 #TUODONG
 		10445 #QUE
 		10448 #SHIZONG
 		10449 #TEMO
-		10190 #SIYUAN
+		12260 #SIYUAN
 	}
 }
 
 shanzhou_2_to_jingzhao_road = {
 	tier = 1 # late_tang_south_north_route
-	provinces = {
-		10259 #SHAN
-		9789 #LINGBAO
-		10257 #HONGNONG
+	provinces = { # Yusseter
+		12326 #SHAN
+		9073 #LINGBAO
+		12324 #HONGNONG
 		10418 #HUAYIN
 		13038 #ZHENG
-		10149 #LANTIAN
+		12219 #LANTIAN
 		10430 #CHANGAN
 	}
 }
 
 shanzhou_2_to_xiangyang_road = {
 	tier = 0
-	provinces = {
-		10259 #SHAN
-		9788 #FUCHANG
-		9787 #YIQUE
-		9790 #LIANG
-		10041 #NANYANG
-		10040 #RANG
-		10043 #XIANGYANG
+	provinces = { # Yusseter
+		12326 #SHAN
+		9072 #FUCHANG
+		9063 #YIQUE
+		9188 #LIANG
+		12111 #NANYANG
+		12110 #RANG
+		12113 #XIANGYANG
 	}
 }
 
@@ -21450,8 +21428,8 @@ shiraz_to_yazd_road = {
 
 shouzhou_to_xuanzhou_road = {
 	tier = 0
-	provinces = {
-		10249 #SHOUCHUN
+	provinces = { # Yusseter
+		12316 #SHOUCHUN
 		8941 #SHEN
 		8939 #HANSHAN
 		10339 #NANLING
@@ -21461,12 +21439,12 @@ shouzhou_to_xuanzhou_road = {
 
 shouzhou_to_xuzhou_1_road = {
 	tier = 0
-	provinces = {
-		10249 #SHOUCHUN
+	provinces = { # Yusseter
+		12316 #SHOUCHUN
 		10377 #XIACAI
-		9692 #QI
-		9691 #FULI
-		9688 #PENGCHENG
+		4239 #QI
+		4061 #FULI
+		1482 #PENGCHENG
 	}
 }
 
@@ -21540,51 +21518,51 @@ sidamo_to_sharka_road = {
 
 sie_to_juzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10203 #SIE
 		13057 #YUJING
-		10206 #QUSHUI_1
-		10205 #ZHEYUAN
-		10011 #YELANG
-		10012 #ZUNYI
-		10289 #BINHUA_1
-		10290 #PINGAN
+		12274 #QUSHUI_1
+		12273 #ZHEYUAN
+		12082 #YELANG
+		12083 #ZUNYI
+		12376 #BINHUA_1
+		12377 #PINGAN
 	}
 }
 
 sie_to_qianzhou_1_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10203 #SIE
 		13057 #YUJING
 		10413 #HEJIANG
-		10209 #JIANGJIN
+		12276 #JIANGJIN
 		12955 #BINHUA
-		10006 #FULING
-		10007 #WULONG
-		9828 #PENGSHUI
+		12077 #FULING
+		12078 #WULONG
+		10479 #PENGSHUI
 	}
 }
 
 sie_to_suining_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10203 #SIE
-		9731 #MIANSHUI
-		9730 #LUCHUAN
-		9732 #JINGNAN
-		9735 #SUINING_1
-		9734 #FANGYI
+		8752 #MIANSHUI
+		8751 #LUCHUAN
+		8753 #JINGNAN
+		8756 #SUINING_1
+		8755 #FANGYI
 	}
 }
 
 sie_to_yinzhou_1_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10203 #SIE
-		9731 #MIANSHUI
-		10227 #YIBIN
-		10197 #YINZHOU
+		8752 #MIANSHUI
+		12294 #YIBIN
+		12267 #YINZHOU
 	}
 }
 
@@ -21754,25 +21732,25 @@ simenas_to_uskes_road = {
 
 siyuan_to_juzhou_road = {
 	tier = 0
-	provinces = {
-		10190 #SIYUAN
+	provinces = { # Yusseter
+		12260 #SIYUAN
 		13153 #JIANGZHOU
-		10192 #QINGXI_2
-		10194 #XUNZHOU
-		10290 #PINGAN
+		12262 #QINGXI_2
+		12264 #XUNZHOU
+		12377 #PINGAN
 	}
 }
 
 siyuan_to_yongzhou_1_road = {
 	tier = 0
-	provinces = {
-		10190 #SIYUAN
+	provinces = { # Yusseter
+		12260 #SIYUAN
 		13093 #GUILE
 		13092 #SHUANGCHENG
-		10188 #SHUKUN
+		12258 #SHUKUN
 		13090 #GONGRAO
-		9840 #LANGNING
-		9784 #XUANHUA
+		10537 #LANGNING
+		9051 #XUANHUA
 	}
 }
 
@@ -22211,11 +22189,11 @@ suceava_to_marmaros_road = {
 
 suining_to_chengdu_road = {
 	tier = 1
-	provinces = {
-		9734 #FANGYI
+	provinces = { # Yusseter
+		8755 #FANGYI
 		13019 #ANJU
 		12958 #YANGAN
-		10216 #CHENGDU
+		12283 #CHENGDU
 	}
 }
 
@@ -22769,39 +22747,39 @@ tahert_to_tlemcen_road = {
 
 taiyuan_to_daizhou_road = {
 	tier = 0
-	provinces = {
-		10073 #TAIYUAN
-		10077 #YANGQU
-		10080 #XIURONG
-		10081 #TANGLIN
+	provinces = { # Yusseter
+		12142 #TAIYUAN
+		12146 #YANGQU
+		12149 #XIURONG
+		12150 #TANGLIN
 		13069 #GUO
-		10079 #YANMEN
+		12148 #YANMEN
 	}
 }
 
 taiyuan_to_datong_2_road = {
 	tier = 0
-	provinces = {
-		10073 #TAIYUAN
-		10077 #YANGQU
-		10080 #XIURONG
-		10081 #TANGLIN
+	provinces = { # Yusseter
+		12142 #TAIYUAN
+		12146 #YANGQU
+		12149 #XIURONG
+		12150 #TANGLIN
 		13069 #GUO
 		10429 #MAYI
 		13068 #HUAIREN_2
-		10059 #YUNZHONG
+		12129 #YUNZHONG
 	}
 }
 
 taiyuan_to_hezhong_road = {
 	tier = 0
-	provinces = {
-		10073 #TAIYUAN
-		10170 #PINGYAO
-		10175 #LINGSHI
-		10172 #HUOYI
+	provinces = { # Yusseter
+		12142 #TAIYUAN
+		12240 #PINGYAO
+		12245 #LINGSHI
+		12242 #HUOYI
 		12247 #LINFEN
-		10304 #QUWO
+		12400 #QUWO
 		10402 #WENXI
 		10404 #ANYI
 		10403 #HEDONG
@@ -22810,22 +22788,22 @@ taiyuan_to_hezhong_road = {
 
 taiyuan_to_longde_road = {
 	tier = 0
-	provinces = {
-		10073 #TAIYUAN
-		10170 #PINGYAO
-		10168 #MIANSHANG
-		10167 #QINYUAN
+	provinces = { # Yusseter
+		12142 #TAIYUAN
+		12240 #PINGYAO
+		12238 #MIANSHANG
+		12237 #QINYUAN
 		13041 #SHANGDANG
 	}
 }
 
 taiyuan_to_lxj_yunneizhou_road = {
 	tier = 0
-	provinces = {
-		10073 #TAIYUAN
-		10077 #YANGQU
-		10080 #XIURONG
-		10081 #TANGLIN
+	provinces = { # Yusseter
+		12142 #TAIYUAN
+		12146 #YANGQU
+		12149 #XIURONG
+		12150 #TANGLIN
 		13069 #GUO
 		13044 #SHANYANG
 		12391 #CIRLXJ_ZHENWU
@@ -22834,15 +22812,15 @@ taiyuan_to_lxj_yunneizhou_road = {
 
 taiyuan_to_xiazhou_road = {
 	tier = 0
-	provinces = {
-		10073 #TAIYUAN
-		10170 #PINGYAO
-		10169 #XIHE
-		10069 #LISHI
-		10072 #DINGHU
+	provinces = { # Yusseter
+		12142 #TAIYUAN
+		12240 #PINGYAO
+		12239 #XIHE
+		12138 #LISHI
+		12141 #DINGHU
 		13071 #YANFU
-		10107 #LONGQUAN
-		10099 #SHUOFANG
+		12181 #LONGQUAN
+		12168 #SHUOFANG
 	}
 }
 
@@ -23129,11 +23107,11 @@ tanzhou_to_yongzhou_road = {
 
 tanzhou_to_zhaozhou_1_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		12989 #CHANGSHA
 		13137 #HENGSHAN
 		8970 #HENGYANG_1
-		13035 #CHANGNING
+		12772 #CHANGNING
 		13142 #PINGYANG
 		12992 #LANSHAN
 		10426 #PINGLE
@@ -23634,7 +23612,10 @@ tmutarakan_to_sarkel_road = {
 	tier = 1
 	provinces = {
 		598 #TMUTARAKAN
+		12925 #UTASH # Yusseter
 		5335 #KUBAN
+		12987 #USPA # Yusseter
+		13158 #KUBAN # Yusseter
 		5289 #PAPAGIA
 		5338 #TIKHON
 		5340 #YERGOLYK
@@ -23772,32 +23753,32 @@ tongcheng_to_tovkhon_road = {
 
 tongchuan_to_chengdu_road = {
 	tier = 1
-	provinces = {
-		9718 #QI_1
-		9715 #LUO
-		9721 #JINSHUI
-		10216 #CHENGDU
+	provinces = { # Yusseter
+		8528 #QI_1
+		7513 #LUO
+		8743 #JINSHUI
+		12283 #CHENGDU
 	}
 }
 
 tongchuan_to_lizhou_2_road = {
 	tier = 1
-	provinces = {
-		9718 #QI_1
-		9717 #WEICHENG
-		9779 #PUAN
-		9773 #JIAMENG
+	provinces = { # Yusseter
+		8528 #QI_1
+		8338 #WEICHENG
+		8800 #PUAN
+		8794 #JIAMENG
 		13107 #MIANGU
 	}
 }
 
 tongchuan_to_suining_road = {
 	tier = 0
-	provinces = {
-		9718 #QI_1
-		9719 #YANTING
-		9720 #TONGQUAN
-		9734 #FANGYI
+	provinces = { # Yusseter
+		8528 #QI_1
+		8741 #YANTING
+		8742 #TONGQUAN
+		8755 #FANGYI
 	}
 }
 
@@ -23811,12 +23792,12 @@ tonghai_to_shanchan_road = {
 
 tonghai_to_siyuan_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10891 #TONGHAI
 		10467 #MILE
 		10450 #HAMI_2
 		10449 #TEMO
-		10190 #SIYUAN
+		12260 #SIYUAN
 	}
 }
 
@@ -24064,13 +24045,11 @@ tripuri_to_rayapura_road = {
 
 tsaparang_to_nyima_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		9052 #TSAPARANG
 		9053 #THOLING
 		9055 #KYUNGLUNG
 		9070 #CUONACO
-		9072 #RINGTOR
-		9073 #BARMA
 		9066 #COQEN
 		9217 #LADOI
 		9215 #NYIMA
@@ -24089,9 +24068,8 @@ tsaparang_to_purang_road = {
 
 tsaparang_to_rutog_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter: Places that are impassable land here are left out.
 		9052 #TSAPARANG
-		9051 #TRASHIGANG
 		9038 #RISUM
 		9037 #RUTOG
 	}
@@ -25130,11 +25108,11 @@ warwickshire_to_north_riding_road = {
 
 weizhou_to_xingzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10358 #YUANCHENG
 		10354 #LINZHANG
-		10179 #HANDAN
-		10182 #LONGGANG
+		12250 #HANDAN
+		12253 #LONGGANG
 	}
 }
 
@@ -25206,11 +25184,11 @@ wurzburg_to_ulm_road = {
 
 xiazhou_to_lxj_yunneizhou_road = {
 	tier = 0
-	provinces = {
-		10099 #SHUOFANG
-		10100 #DEJING
-		10105 #ZHENXIANG
-		10103 #LINZHOU_YINCHENG
+	provinces = { # Yusseter
+		12168 #SHUOFANG
+		12169 #DEJING
+		12179 #ZHENXIANG
+		12175 #LINZHOU_YINCHENG
 		13139 #XIAZHOU_DEJING_EAST
 		13045 #NINGYUAN_2
 		12386 #CIRLXJ_DONGSHENGZHOU
@@ -25232,38 +25210,38 @@ xigaze_to_zetang_road = {
 
 xingqing_to_xingyuan_road = {
 	tier = 0
-	provinces = {
-		10269 #SHUNZHENG
-		9768 #XI
-		9767 #NANZHENG
+	provinces = { # Yusseter
+		12336 #SHUNZHENG
+		8789 #XI
+		8788 #NANZHENG
 	}
 }
 
 xingyuan_to_jingzhao_road = {
 	tier = 1
-	provinces = {
-		9767 #NANZHENG
+	provinces = { # Yusseter
+		8788 #NANZHENG
 		13064 #CHENGGU
 		10134 #MEI
-		10148 #ZHOUZHI
+		12218 #ZHOUZHI
 		10430 #CHANGAN
 	}
 }
 
 xingzhou_to_longde_road = {
 	tier = 0
-	provinces = {
-		10182 #LONGGANG
-		10180 #FUYANG
+	provinces = { # Yusseter
+		12253 #LONGGANG
+		12251 #FUYANG
 		10353 #ANYANG
-		10160 #LUCHENG_1
+		12230 #LUCHENG_1
 		13041 #SHANGDANG
 	}
 }
 
 xiningzhou_to_lingzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9418 #HUANGSHUI
 		9416 #MIAOCHUAN
 		9526 #YUNJIE
@@ -25273,9 +25251,9 @@ xiningzhou_to_lingzhou_road = {
 		12351 #ROULANG
 		12962 #WULAN
 		13087 #WEIJING
-		10091 #MINGSHA
+		12160 #MINGSHA
 		13140 #ANLE
-		10088 #HUILE
+		12157 #HUILE
 	}
 }
 
@@ -25347,9 +25325,9 @@ xuanzhou_to_yuezhou_road = {
 
 xuzhou_1_to_yanzhou_road = {
 	tier = 0
-	provinces = {
-		9688 #PENGCHENG
-		9686 #TENG
+	provinces = { # Yusseter
+		1482 #PENGCHENG
+		1480 #TENG
 		13004 #ZOU
 		8881 #XIAQIU
 	}
@@ -25461,25 +25439,25 @@ yangzhou_to_jiangning_road = {
 
 yangzhou_to_shouzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8933 #JIANGDU
 		8935 #LIUHE
 		8936 #QINGLIU
 		8937 #QUANJIAO
 		8941 #SHEN
-		10249 #SHOUCHUN
+		12316 #SHOUCHUN
 	}
 }
 
 yangzhou_to_xuzhou_1_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8933 #JIANGDU
 		8934 #TIANCHANG
 		8949 #XUYI
 		13115 #XUCHENG
-		9687 #XIAPI
-		9688 #PENGCHENG
+		1481 #XIAPI
+		1482 #PENGCHENG
 	}
 }
 
@@ -25567,10 +25545,10 @@ yaroslavl_to_vologda_road = {
 
 yingchuan_to_ezhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10441 #CHANGSHE
 		10376 #XIPING
-		9797 #RUYANG
+		9252 #RUYANG
 		8983 #YIYANG
 		8984 #ZHONGSHAN
 		8975 #HUANGPI
@@ -25581,49 +25559,49 @@ yingchuan_to_ezhou_road = {
 
 yingchuan_to_henan_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10441 #CHANGSHE
-		9794 #YANGZHAI
-		9786 #DENGFENG
-		9782 #YANSHI
-		9780 #LUOYANG
+		9214 #YANGZHAI
+		9059 #DENGFENG
+		8971 #YANSHI
+		8801 #LUOYANG
 	}
 }
 
 yingchuan_to_huazhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10441 #CHANGSHE
-		9795 #FUGOU
-		9824 #YONGQIU
-		9825 #CHENLIU
-		9823 #FENGQIU
+		9218 #FUGOU
+		10475 #YONGQIU
+		10476 #CHENLIU
+		10474 #FENGQIU
 		13031 #LINGCHANG
-		9819 #BAIMA
+		10469 #BAIMA
 	}
 }
 
 yingchuan_to_shouzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10441 #CHANGSHE
-		9818 #XIANGCHENG_1
-		9800 #SHENQIU
-		9798 #RUYIN
+		10468 #XIANGCHENG_1
+		9267 #SHENQIU
+		9264 #RUYIN
 		13010 #ANFENG
-		10249 #SHOUCHUN
+		12316 #SHOUCHUN
 	}
 }
 
 yingchuan_to_xiangyang_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10441 #CHANGSHE
-		9796 #WUYANG
-		10038 #FANGCHENG
-		10039 #BEIYANG
-		10036 #ZAOYANG
-		10043 #XIANGYANG
+		9244 #WUYANG
+		12108 #FANGCHENG
+		12109 #BEIYANG
+		12106 #ZAOYANG
+		12113 #XIANGYANG
 	}
 }
 
@@ -25638,10 +25616,10 @@ yinsheng_to_yongchang_yongchang_road = {
 
 yinzhou_1_to_shanchan_road = {
 	tier = 0
-	provinces = {
-		10197 #YINZHOU
-		10200 #KAIBIAN
-		10201 #JINGCHUAN
+	provinces = { # Yusseter
+		12267 #YINZHOU
+		12270 #KAIBIAN
+		12271 #JINGCHUAN
 		10415 #DONGAN_2
 		10437 #LULU
 		11475 #SHICHENG_1
@@ -25652,24 +25630,24 @@ yinzhou_1_to_shanchan_road = {
 
 yinzhou_1_to_suining_road = {
 	tier = 0
-	provinces = {
-		10197 #YINZHOU
-		10227 #YIBIN
-		10222 #QIANWEI
-		9728 #XUCHUAN
-		9729 #GONGJING
-		9724 #PANSHI
-		9722 #ANYUE
-		9734 #FANGYI
+	provinces = { # Yusseter
+		12267 #YINZHOU
+		12294 #YIBIN
+		12289 #QIANWEI
+		8749 #XUCHUAN
+		8750 #GONGJING
+		8745 #PANSHI
+		8744 #ANYUE
+		8755 #FANGYI
 	}
 }
 
 yongxing_to_datong_2_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		12401 #YONGXING
 		13080 #HUAIAN
-		10059 #YUNZHONG
+		12129 #YUNZHONG
 	}
 }
 
@@ -25687,10 +25665,10 @@ yongxing_to_lxj_huanzhou_road = {
 
 yongxing_to_lxj_yunneizhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		12401 #YONGXING
 		13080 #HUAIAN
-		10061 #BAISHUI
+		12130 #BAISHUI
 		12387 #XUANDE
 		12391 #CIRLXJ_ZHENWU
 	}
@@ -25698,37 +25676,37 @@ yongxing_to_lxj_yunneizhou_road = {
 
 yongxing_to_youzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		12401 #YONGXING
 		12403 #HUAIRONG
 		12172 #CHANGPING
-		9702 #JI
+		7074 #JI
 	}
 }
 
 yongzhou_to_luxi_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8957 #XIANGYUAN_1
 		8956 #LINGLING
 		8955 #QIYANG
 		8952 #SHAOYANG
 		12991 #XINHUA
 		13148 #XUANGU
-		9857 #XUPU
-		9852 #YUANLING
+		10713 #XUPU
+		10681 #YUANLING
 	}
 }
 
 youzhou_to_datong_2_road = {
 	tier = 0
-	provinces = {
-		9702 #JI
+	provinces = { # Yusseter
+		7074 #JI
 		12172 #CHANGPING
 		12403 #HUAIRONG
 		13127 #SHUNSHENG
-		10062 #YONGNING
-		10059 #YUNZHONG
+		12131 #YONGNING
+		12129 #YUNZHONG
 	}
 }
 
@@ -25761,13 +25739,13 @@ yunyang_to_hongzhou_road = {
 
 yunyang_to_jian_an_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8986 #XUNYANG
 		13014 #HUKOU
 		8989 #POYANG
-		9684 #LEPING_1
+		1068 #LEPING_1
 		13016 #DEXING
-		9679 #SHANGRAO
+		622 #SHANGRAO
 		12996 #YANSHAN
 		8844 #CHONGAN
 		8819 #JIANYANG
@@ -25777,7 +25755,7 @@ yunyang_to_jian_an_road = {
 
 yunyang_to_shouzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8986 #XUNYANG
 		10458 #RIVER_YANGTZE
 		13014 #HUKOU
@@ -25787,16 +25765,16 @@ yunyang_to_shouzhou_road = {
 		8943 #TONGCHENG
 		13002 #SHUCHENG_1
 		13010 #ANFENG
-		10249 #SHOUCHUN
+		12316 #SHOUCHUN
 	}
 }
 
 yunyang_to_xuanzhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8986 #XUNYANG
 		13014 #HUKOU
-		9685 #PENGZE
+		1479 #PENGZE
 		10366 #ZHIDE
 		10373 #SHIDAI
 		10372 #JING
@@ -25806,10 +25784,10 @@ yunyang_to_xuanzhou_road = {
 
 yunyang_to_yuezhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8986 #XUNYANG
 		13014 #HUKOU
-		9685 #PENGZE
+		1479 #PENGZE
 		10366 #ZHIDE
 		10367 #QIMEN
 		10371 #XIUNING
@@ -25823,13 +25801,13 @@ yunyang_to_yuezhou_road = {
 
 yunzhou_to_huazhou_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		8877 #LICHENG
 		8874 #CHANGQING
 		8883 #XUCHANG
 		8885 #JUANCHENG
 		8886 #PUYANG
-		9819 #BAIMA
+		10469 #BAIMA
 	}
 }
 
@@ -26022,12 +26000,12 @@ zemigalians_to_vidzeme_road = {
 
 zhaozhou_1_to_guangzhou_1_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10426 #PINGLE
-		10273 #FUCHUAN_1
-		10274 #CANGWU
+		12341 #FUCHUAN_1
+		12342 #CANGWU
 		12548 #RIVER_PEARL
-		10278 #RONGCHENG_1
+		12346 #RONGCHENG_1
 		8926 #JINKANG
 		8922 #YONGSHUN
 		8923 #PINGXING
@@ -26038,27 +26016,27 @@ zhaozhou_1_to_guangzhou_1_road = {
 
 zhaozhou_1_to_rongzhou_2_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10426 #PINGLE
-		10277 #LONGPIMG
+		12345 #LONGPIMG
 		10387 #PINGNAN
 		10388 #WULIN
-		10237 #PUNING_1
+		12304 #PUNING_1
 	}
 }
 
 zhaozhou_1_to_yongzhou_1_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10426 #PINGLE
-		10277 #LONGPIMG
+		12345 #LONGPIMG
 		10387 #PINGNAN
 		10388 #WULIN
 		8917 #XINGYE
-		9785 #NINGPU
-		10284 #YONGDING
-		9781 #WUYAUN_1
-		9784 #XUANHUA
+		9057 #NINGPU
+		12371 #YONGDING
+		8840 #WUYAUN_1
+		9051 #XUANHUA
 	}
 }
 
@@ -26075,61 +26053,61 @@ zhaozhou_1_to_yongzhou_road = {
 
 zhenzhou_to_daizhou_road = {
 	tier = 0
-	provinces = {
-		10187 #ZHENDING
-		10086 #LINGSHOU
+	provinces = { # Yusseter
+		12257 #ZHENDING
+		12155 #LINGSHOU
 		13070 #WUTAI
-		10078 #FANSHI
-		10079 #YANMEN
+		12147 #FANSHI
+		12148 #YANMEN
 	}
 }
 
 zhenzhou_to_datong_2_road = {
 	tier = 0
-	provinces = {
-		10187 #ZHENDING
-		10086 #LINGSHOU
+	provinces = { # Yusseter
+		12257 #ZHENDING
+		12155 #LINGSHOU
 		13111 #HENGSHAN_2
-		10064 #JINCHENG
-		10059 #YUNZHONG
+		12133 #JINCHENG
+		12129 #YUNZHONG
 	}
 }
 
 zhenzhou_to_dingzhou_road = {
 	tier = 0
-	provinces = {
-		10187 #ZHENDING
-		10085 #ANXI
+	provinces = { # Yusseter
+		12257 #ZHENDING
+		12154 #ANXI
 	}
 }
 
 zhenzhou_to_hejian_road = {
 	tier = 0
-	provinces = {
-		10187 #ZHENDING
-		10315 #PINGJI
-		10313 #LUZE
-		10312 #RAOYANG
-		9710 #HEJIAN
+	provinces = { # Yusseter
+		12257 #ZHENDING
+		12450 #PINGJI
+		12448 #LUZE
+		12447 #RAOYANG
+		7096 #HEJIAN
 	}
 }
 
 zhenzhou_to_taiyuan_road = {
 	tier = 0
-	provinces = {
-		10187 #ZHENDING
-		10087 #HUOLU
-		10076 #SHOUYANG
-		10073 #TAIYUAN
+	provinces = { # Yusseter
+		12257 #ZHENDING
+		12156 #HUOLU
+		12145 #SHOUYANG
+		12142 #TAIYUAN
 	}
 }
 
 zhenzhou_to_weizhou_road = {
 	tier = 0
-	provinces = {
-		10187 #ZHENDING
-		10315 #PINGJI
-		10183 #JULU
+	provinces = { # Yusseter
+		12257 #ZHENDING
+		12450 #PINGJI
+		12254 #JULU
 		10364 #GUANTAO
 		10358 #YUANCHENG
 	}
@@ -26137,11 +26115,11 @@ zhenzhou_to_weizhou_road = {
 
 zhenzhou_to_xingzhou_road = {
 	tier = 0
-	provinces = {
-		10187 #ZHENDING
-		10087 #HUOLU
-		10185 #ZANHUANG
-		10182 #LONGGANG
+	provinces = { # Yusseter
+		12257 #ZHENDING
+		12156 #HUOLU
+		12256 #ZANHUANG
+		12253 #LONGGANG
 	}
 }
 

@@ -55718,24 +55718,6 @@ e_transcaucasia = { # Localized as Transcaucasia
 
 #				}
 			}
-		
-			c_didoeti = { # Localized as Didoeti
-				color = { 92 86 104 }
-
-				b_kidero = { # Localized as Kidero
-					province = 17481
-
-					color = { 92 86 104 }
-
-				}
-
-				b_bezhta = { # Localized as Bezhta
-					province = 17482
-
-					color = { 92 86 104 }
-
-				}
-			}
 		}
 	}
 
@@ -55873,6 +55855,24 @@ e_transcaucasia = { # Localized as Transcaucasia
 					province = 17464
 
 					color = { 221 203 156 }
+
+				}
+			}
+
+			c_didoeti = { # Localized as Didoeti # Yusseter: Moved from d_simsir
+				color = { 92 86 104 }
+
+				b_kidero = { # Localized as Kidero
+					province = 17481
+
+					color = { 92 86 104 }
+
+				}
+
+				b_bezhta = { # Localized as Bezhta
+					province = 17482
+
+					color = { 92 86 104 }
 
 				}
 			}

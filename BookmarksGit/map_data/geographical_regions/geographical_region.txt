@@ -571,7 +571,7 @@ world_steppe_west = {
 		d_volga_bulgaria d_bashkiria d_sakmara d_voronezh d_mordvinia d_saran d_chuvashia d_khopyor d_tambov d_uraltau d_aqtobe d_jalmat d_bugurslan d_vogulia
 	}
 	counties = { # Yusseter
-		c_avaria c_balanjar c_darginia
+		c_avaria c_balanjar c_darginia c_didoeti
 	}
 }
 world_steppe_central = {
@@ -1030,7 +1030,7 @@ material_wood_maple = {
 	}
 	counties = { # Yusseter
 		c_rukhaj c_nay_i_laman c_panjway c_zamindawar c_tall c_uruzgan
-		c_avaria c_balanjar c_darginia
+		c_avaria c_balanjar c_darginia c_didoeti
 	}
 }
 
@@ -2771,7 +2771,7 @@ world_horse_buildings_in_hills_and_mountains = {
 		c_gardman c_odishi c_adrianopolis
 	
 		c_aydhab c_samshvilde c_tavush # Yusseter
-		c_avaria c_balanjar c_darginia c_huizhou c_peshe c_wulan
+		c_avaria c_balanjar c_darginia c_didoeti c_huizhou c_peshe c_wulan
 	}
 }
 
@@ -2959,7 +2959,7 @@ special_mongol_empire_conquest_region_prio_3 = {
 		d_ossetia d_simsir # Yusseter
 	}
 	counties = { # Yusseter
-		c_avaria c_balanjar c_darginia
+		c_avaria c_balanjar c_darginia c_didoeti
 	}
 }
 
@@ -3182,7 +3182,7 @@ special_mongol_empire_golden_horde_region = {
 		d_ossetia d_simsir # Yusseter
 	}
 	counties = { # Yusseter
-		c_avaria c_balanjar c_darginia
+		c_avaria c_balanjar c_darginia c_didoeti
 	}
 }
 
@@ -3199,7 +3199,7 @@ golden_horde_de_jure_region = {
 		d_ossetia d_simsir # Yusseter
 	}
 	counties = { # Yusseter
-		c_avaria c_balanjar c_darginia c_peshe
+		c_avaria c_balanjar c_darginia c_didoeti c_peshe
 	}
 }
 
@@ -4168,7 +4168,7 @@ ghw_region_crimea = {
 		d_ossetia d_simsir # Yusseter
 	}
 	counties = { # Yusseter
-		c_avaria c_balanjar c_darginia
+		c_avaria c_balanjar c_darginia c_didoeti
 	}
 }
 ghw_region_poland_bohemia_bavaria = {
@@ -5452,7 +5452,7 @@ tgp_silk_road_transcaspia_region = {
 	}
 	counties = {
 		c_itil c_saqsin # Caspian Steppe
-		c_avaria c_balanjar c_darginia # Yusseter
+		c_avaria c_balanjar c_darginia c_didoeti # Yusseter
 	}
 }
 
@@ -9837,7 +9837,7 @@ dlc_mpo_steppe_western_steppe = {
 		c_szabolcs c_hewes c_jaszsag c_kulso_szolnok c_giurgiu c_teleorman c_bucuresti c_calarasi c_buzau c_braila c_preslav c_cherven_bg c_lovech c_ugocsa c_kukullo c_segesvar c_medgyes c_szeben c_szaszsebes c_aranyos c_kolozs c_csik c_maros c_sepsi c_kezd # Yusseter
 	
 		c_kolomyia c_sniatin # Yusseter
-		c_avaria c_balanjar c_darginia # Yusseter
+		c_avaria c_balanjar c_darginia c_didoeti # Yusseter
 	}
 }
 

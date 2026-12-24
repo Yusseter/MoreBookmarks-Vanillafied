@@ -525,7 +525,7 @@ trade_good_horses = {
 		c_muscat
 		c_samiran
 		c_shirvan
-		c_maskat
+		#c_maskat # Yusseter
 		c_don_portage
 		c_artaani
 
@@ -15840,6 +15840,7 @@ trade_good_stone = {
 		c_zichia # Yusseter
 		c_cabardinia # Yusseter
 		c_derbent # Yusseter
+		c_maskat # Yusseter: c_shabaran
 		# Other regions
 
 
@@ -20980,6 +20981,7 @@ trade_good_wool = {
 		c_utik
 		c_albania
 		c_shirvan
+		c_maskat # Yusseter: c_shabaran
 		c_lakz_east
 		c_lakz_west
 		c_genoa

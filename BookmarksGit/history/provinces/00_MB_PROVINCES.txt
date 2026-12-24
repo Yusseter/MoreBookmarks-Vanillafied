@@ -73789,7 +73789,7 @@ rite = armenian_rite
 }
 
 8851 = {	# HUANG
-	holding = none
+	holding = city_holding # Yusseter: none
 }
 
 8852 = {	# CHANGYANG
@@ -87601,7 +87601,7 @@ rite = armenian_rite
 }
 
 10768 = { # CHIBA
-	holding = none
+	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = castle_holding
 	}
@@ -90108,6 +90108,7 @@ rite = armenian_rite
 }
 
 11144 = {	#b_BOR_Kutai_Loman
+	holding = city_holding # Yusseter
 	1066.1.1 = {
 		holding = city_holding
 	}
@@ -93649,7 +93650,7 @@ rite = armenian_rite
 }
 
 11792 = {	#Suning
-	holding = none
+	holding = city_holding # Yusseter: none
 }
 
 11793 = {	#Biliujiang

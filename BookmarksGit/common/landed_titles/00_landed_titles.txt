@@ -210523,6 +210523,7 @@ e_andong = { # Localized as Āndōng
 			}
 
 			capital = c_LIAO_shenyang
+			market_capital = b_Liao_Suning # Yusseter
 
 			c_LIAO_shenyang = { # Localized as Liáoyáng # Yusseter: c_liaodong_china
 				color = { 10 175 90 }
@@ -212672,6 +212673,7 @@ h_china = {
 
 
 				can_be_named_after_dynasty = no # Yusseter
+				market_capital = b_huang # Yusseter
 				#market_capital = b_qizhou_licheng_china # Yusseter
 
 				c_qingzhou = { # Localized as Qīngzhōu # Yusseter: c_qingzhou_qi_china
@@ -213577,6 +213579,7 @@ h_china = {
 				color = { 160 110 50 }
 
 				capital = c_hezhong
+				market_capital = b_hezhongfu_hexi # Yusseter: The roads of the duchy end here.
 
 				c_hezhong = { # Localized as Hézhōng # Yusseter: c_puzhou_china
 					color = { 169 125 73 }
@@ -214964,6 +214967,7 @@ h_china = {
 				color = { 190 190 180 }
 
 				capital = c_jingzhou
+				market_capital = b_baoding # Yusseter: The roads of the duchy end here.
 
 				c_jingzhou = { # Localized as Jīngzhōu # Yusseter: c_jingzhou_xia_china
 					color = { 196 196 187 }
@@ -215139,6 +215143,7 @@ h_china = {
 				color = { 80 50 110  }
 
 				capital = c_xuanzhou
+				market_capital = b_xuancheng # Yusseter: The roads of the duchy end here.
 
 				c_xuanzhou = { # Localized as Xuánzhōu # Yusseter: c_xuanzhou_china
 					color = { 99 73 125 }
@@ -215762,6 +215767,7 @@ h_china = {
 				color = { 150 122 190 }
 
 				capital = c_yangzhou
+				market_capital = b_jiangdu # Yusseter: The roads of the duchy end here.
 
 				c_yangzhou = { # Localized as Yángzhōu # Yusseter: c_yangzhou_china
 					color = { 161 136 196 }
@@ -216963,6 +216969,7 @@ h_china = {
 				color = { 255 69 37 }
 
 				capital = c_yongzhou
+				market_capital = b_xiangyuan_1 # Yusseter
 
 				c_yongzhou = { # Localized as Yǒngzhōu # Yusseter: c_yongzhou_hunan_china
 					color = { 253 89 61 }
@@ -217566,6 +217573,7 @@ h_china = {
 				color = { 150 208 227 }
 
 				capital = c_tongchuan
+				market_capital = b_qi_1 # Yusseter: The roads of the duchy end here.
 
 				c_tongchuan = { # Localized as Zǐzhōu # Yusseter: c_zizhou_dongchuan_china
 					color = { 123 181 201 }
@@ -219074,6 +219082,7 @@ h_china = {
 				color = { 22 126 182 }
 
 				capital = c_nghe_an
+				market_capital = b_nam_dinh # Yusseter
 
 				cultural_names = {
 					name_list_han = cn_jiuzhen
@@ -222018,6 +222027,7 @@ h_china = {
 				color = { 70 58 34 }
 
 				capital = c_tiande
+				market_capital = b_tiande # Yusseter: The roads of the duchy end here.
 
 				c_tiande = { # Localized as Tiāndé # Yusseter: c_tiandejun_china
 					color = { 90 80 59 }
@@ -224582,6 +224592,7 @@ e_japan = { # Localized as Nippon
 			color = { 68 18 14 }
 
 			capital = c_yamato # Yusseter: c_yamashiro
+			market_capital = b_kyo # Yusseter: The roads of the duchy end here.
 
 			can_create = {
 				japan_government_japan_duchy_restriction_trigger = yes
@@ -231180,6 +231191,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 			color = { 255 81 5 }
 
 			capital = c_lop_buri
+			market_capital = b_nakhon_pathom # Yusseter
 
 			cultural_names = {
 				name_list_tai = cn_lopburi
@@ -232090,6 +232102,8 @@ e_kambuja = { # Localized as Kambujadesa
 				name_list_han_wu = cn_shui_zhenla
 				name_list_han_chu = cn_shui_zhenla
 			}
+
+			market_capital = b_vyadhapura # Yusseter
 
 			c_binh_long = { # Localized as Prey Rodum # Yusseter: c_prey_rodum
 				color = { 0 61 143 }
@@ -239230,6 +239244,7 @@ e_srivijaya = {
 			color = { 2 79 156 }
 
 			capital = c_MAL_pahang
+			market_capital = b_MAL_Tumasik # Yusseter
 
 			c_MAL_pahang = { # Localized as Pekan # Yusseter: c_pekan
 				color = { 21 87 110 }
@@ -239755,7 +239770,8 @@ e_srivijaya = {
 				name_list_sunda = cn_tanjung_kutei
 				name_list_bali = cn_tanjung_kutei
 			}
-			market_capital = b_BOR_Muara_Kaman # Yusseter: b_muara_kaman
+			market_capital = b_BOR_Kutai_Loman # Yusseter
+			#market_capital = b_BOR_Muara_Kaman # Yusseter: b_muara_kaman
 
 			c_BOR_martapura = { # Localized as Kutai # Yusseter: c_samarenda
 				color = { 12 57 69 }

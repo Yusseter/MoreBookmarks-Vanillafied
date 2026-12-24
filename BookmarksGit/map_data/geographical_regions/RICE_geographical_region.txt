@@ -165,6 +165,7 @@ RICE_former_tang_western_region = {
 	}
 	counties = {
 		c_huaiyuan
+		c_lingzhou c_lxj_fengzhou # Yusseter
 	}
 }
 
@@ -191,6 +192,7 @@ RICE_dunhuang_region = {
 		c_chamil c_huaiyuan #c_beshbalik c_kara_khoja
 	
 		c_charkliq c_dunhuang c_luobupo c_kumtag # Yusseter
+		c_lingzhou c_lxj_fengzhou # Yusseter
 	}
 
 }
@@ -274,6 +276,9 @@ RICE_northern_europe_region = {
 		d_alencon d_blois d_nevers d_archreims d_artois d_flanders d_limousin
 	
 		d_nantes d_lille # Yusseter
+	}
+	counties = { # Yusseter
+		c_peshe
 	}
 }
 
@@ -363,6 +368,9 @@ RICE_west_asia_region = {
 RICE_south_asia_region = {
 	regions = {
 		world_india world_burma
+	}
+	counties = { # Yusseter
+		c_THAI_tenasserim c_moeng_laem c_thanbyuzayat c_yongchang_jingmadian
 	}
 }
 
@@ -660,6 +668,9 @@ RICE_indian_ocean = {
 		world_middle_east_arabia
 		world_middle_east_persia
 	}
+	counties = { # Yusseter
+		c_THAI_tenasserim c_moeng_laem c_thanbyuzayat c_yongchang_jingmadian
+	}
 }
 
 
@@ -716,6 +727,11 @@ RICE_ivory_center_europe_region = {
 		d_pechera d_jugra d_samoyad # Yusseter
 	
 		d_gajny d_sovkar d_kalmez d_vyatka d_inva d_osa d_cilma d_izva d_shchugor d_ylydz d_pechora_jyv d_kolva d_adzva # Yusseter
+		d_ossetia d_simsir # Yusseter
+	}
+	counties = { # Yusseter
+		c_peshe
+		c_avaria c_balanjar c_darginia
 	}
 }
 
@@ -892,6 +908,7 @@ RICE_basic_terton_region = {
 	}
 	counties = {
 		c_huaiyuan
+		c_lingzhou c_lxj_fengzhou # Yusseter
 	}
 }
 
@@ -1010,6 +1027,10 @@ RICE_volga_dnieper_trade_region = {
 		d_orhei d_pechera d_jugra d_samoyad d_vym d_sysola d_udora # Yusseter
 	
 		d_gajny d_sovkar d_kalmez d_vyatka d_inva d_osa d_cilma d_izva d_shchugor d_ylydz d_pechora_jyv d_kolva d_adzva d_luza d_kulom # Yusseter
+		d_ossetia d_simsir # Yusseter
+	}
+	counties = { # Yusseter
+		c_avaria c_balanjar c_darginia c_peshe
 	}
 }
 

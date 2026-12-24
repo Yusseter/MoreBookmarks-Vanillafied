@@ -120,6 +120,9 @@ world_asia_china_shuofang = {
 		#Xia
 		d_xiasui d_xinan d_shuofang
 	}
+	counties = { # Yusseter
+		c_hequ
+	}
 }
 
 #For MB_game_start. Not referenced elsewhere
@@ -127,6 +130,9 @@ world_asia_china_liao = {
 	duchies = {
 		d_liaoxi d_BAL_buyeo d_LIAO_dongjing d_BAL_amnok_jangryeong
 		d_SW_sushenguo
+	}
+	counties = { # Yusseter
+		c_BAL_east_jangryeong c_BAL_namhae
 	}
 }
 
@@ -138,12 +144,18 @@ world_asia_china_qin = {
 		#West Qi
 		d_fengxiang d_jingyuan d_qincheng
 	}
+	counties = { # Yusseter
+		c_huizhou c_lanzhou_1 c_wulan
+	}
 }
 
 #For MB_game_start. Not referenced elsewhere
 world_manchuria = {
 	duchies = {
 		d_em_tataria d_EM_yujuelu d_EM_wajiezi d_em_wuguguo d_gobi_dadaels d_gobi_shatuoguo d_gobi_ongi d_murin_china d_teriqan_china  d_EM_onon d_khiyat_china d_SW_heicheziguo d_LIAO_zhongjing d_LIAO_linhuang d_hejes_china d_yanyun_yuyi d_LIAO_shangjing d_sanggan d_tiande d_BAL_parhae d_BAL_moe_su d_SW_sushenguo d_BAL_southern_balhae d_BAL_hoewon d_eman_nivkhia d_eman_amar d_eman_samagero d_eman_boli d_eman_sikhotebei d_eman_bureya d_BAL_yeojintang d_BAL_anwon d_BAL_dongpyeong d_BAL_cheolli d_SW_ruzheguo d_SW_puyudao d_SW_lingxiguo d_SW_qingxingan d_SW_dashiweiguo d_BAL_buyeo d_LIAO_dongjing d_liaoxi d_BAL_amnok_jangryeong
+	}
+	counties = { # Yusseter
+		c_BAL_east_jangryeong c_BAL_northyongwon c_BAL_southyongwon c_BAL_west_hyeondeok c_BAL_xinzhou c_lxj_yunneizhou c_qingshan
 	}
 }
 
@@ -153,6 +165,9 @@ world_luodian = {
 		d_luoshi d_luodian d_xiyuan
 		#k_qianzhong_china #Technically southern China but the majority of this region is tribal peoples. Used for disabling the adopt_chinese_government_decision decision
 		d_qianzhong d_bozhou_qian_china d_zangke d_wuxi
+	}
+	counties = { # Yusseter
+		c_fuzhou_4 c_qingyuan c_tianzhou c_zuining
 	}
 }
 
@@ -303,7 +318,7 @@ world_europe_east = {
 	}
 }
 world_asia_minor = {
-	duchies = {
+	duchies = { # Yusseter
 		#Anatolia
 		d_aegean_islands d_ephese d_opsikion d_cilicia d_seleucia d_cibyrrhaeot d_anatolia d_thracesia d_optimatoi d_bucellaria d_paphlagonia d_armeniac d_sebasteia d_elbistan d_coloneia d_charsianon d_cappadocia d_chaldia d_mentese
 		#Armenia
@@ -311,11 +326,14 @@ world_asia_minor = {
 		#Georgia
 		d_tao-klarjeti d_abkhazia d_imeretia d_hereti d_kakheti d_racha d_kartli d_georgia
 		#Azerbaijan
-		d_shirvan d_derbent d_albania
+		d_shirvan d_albania
 	
 		d_archipelago d_neokastra d_mylasa d_amaseia d_ayrarat d_mingrelia d_meshketi # Yusseter
 	
 		d_hellespontos d_lycaonia d_pisidia d_xlat # Yusseter
+	}
+	counties = { # Yusseter
+		c_derbent c_maskut c_lezgin c_lakz_east c_lakz_west
 	}
 }
 world_middle_east_jerusalem = {
@@ -552,6 +570,9 @@ world_steppe_west = {
 		#Volga Bulgaria
 		d_volga_bulgaria d_bashkiria d_sakmara d_voronezh d_mordvinia d_saran d_chuvashia d_khopyor d_tambov d_uraltau d_aqtobe d_jalmat d_bugurslan d_vogulia
 	}
+	counties = { # Yusseter
+		c_avaria c_balanjar c_darginia
+	}
 }
 world_steppe_central = {
 	duchies = {
@@ -695,7 +716,7 @@ world_asia_north_east = {
 		d_bohai_longyuan d_sumo_china
 	}
 	counties = { # Yusseter
-		c_lxj_yunneizhou c_qingshan c_rouyuan c_jiushijiuquan c_huaian
+		c_lxj_yunneizhou c_qingshan c_rouyuan c_jiushijiuquan
 	}
 }
 world_asia_sakhalin_hokkaido = {
@@ -767,6 +788,7 @@ world_asia_thailand = {
 	}
 	counties = { # Yusseter
 		c_nan_asia
+		c_chiang_khaeng c_ngoenyang
 	}
 }
 world_asia_malaysia = {
@@ -804,6 +826,9 @@ world_asia_sulawesi_maluku = {
 		# Moluccas
 		d_SuMa_maluku d_SuMa_halmahera
 	}
+	counties = { # Yusseter
+		c_kepala_burung c_papua_selatan c_sran
+	}
 }
 
 world_asia_indonesia = {
@@ -827,6 +852,7 @@ world_asia_china = {
 	}
 	counties = { # Yusseter
 		c_fuzhou c_linzhou c_shengzhou c_yongchang_yongchang c_yongxing
+		c_huaian
 	}
 	# Yusseter: No current title counterpart: k_weichu k_dian k_tay_bac
 }
@@ -1004,6 +1030,7 @@ material_wood_maple = {
 	}
 	counties = { # Yusseter
 		c_rukhaj c_nay_i_laman c_panjway c_zamindawar c_tall c_uruzgan
+		c_avaria c_balanjar c_darginia
 	}
 }
 
@@ -2242,9 +2269,9 @@ custom_south_slavia = {
 }
 
 custom_greater_armenia = {
-	duchies = {
+	duchies = { # Yusseter
 		#Armenia-proper
-		d_vaspurakan d_taron d_mesopotamia d_melitene d_dzopk d_greater_armenia d_artsakh d_suenik d_shirvan d_derbent d_albania d_georgia d_tao-klarjeti
+		d_vaspurakan d_taron d_mesopotamia d_melitene d_dzopk d_greater_armenia d_artsakh d_suenik d_shirvan d_albania d_georgia d_tao-klarjeti
 		#Atropatene
 		d_azerbaijan d_norshirakan
 		#Sophene
@@ -2263,6 +2290,7 @@ custom_greater_armenia = {
 	}
 	counties = { # Yusseter
 		c_samshvilde c_shabakhtan c_hadithat_mawsil c_aqr
+		c_derbent c_maskut c_lezgin c_lakz_east c_lakz_west
 	}
 }
 
@@ -2730,6 +2758,7 @@ world_horse_buildings_in_hills_and_mountains = {
 		d_neokastra d_mylasa d_amaseia d_ayrarat d_lutsk d_peremyshl d_kalisz d_czersk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_leczyca d_pomerelia d_pagania d_cetina d_dubica d_krbava d_modrus d_zavrsje d_donjikraji d_polimlje d_nis d_sredets d_pecs d_pozsony d_zolyom d_szepes d_szeben d_szekelyfold d_szatmar d_orhei # Yusseter
 	
 		d_hellespontos d_lycaonia d_pisidia d_binban d_uch d_bhera d_dipalpur d_jud d_baran d_samana d_bayana d_katehar d_gopadri d_obdor d_vojkar d_ljapin d_kunovat d_kasum d_nadym d_jamal d_pur d_ustyurt d_farab d_fitri d_maqs d_karsa d_qadarif d_sawakin d_badi d_qataa d_terebovl d_zvenigorod d_xlat d_khetaka d_godraha d_valabhi d_kaccha d_kanthadurga d_khandillapura d_ranastambhapura d_vairata d_naddula d_jabalipura d_arbuda d_citrakuta d_kota d_vagada d_bhumilka # Yusseter
+		d_ossetia d_simsir # Yusseter
 	}
 	regions = {
 		world_africa_north world_africa_sahara world_steppe_east world_steppe_tarim world_middle_east_persia world_middle_east_arabia world_europe_west_iberia
@@ -2742,6 +2771,7 @@ world_horse_buildings_in_hills_and_mountains = {
 		c_gardman c_odishi c_adrianopolis
 	
 		c_aydhab c_samshvilde c_tavush # Yusseter
+		c_avaria c_balanjar c_darginia c_huizhou c_peshe c_wulan
 	}
 }
 
@@ -2863,12 +2893,15 @@ special_mongol_empire_conquest_region_prio_1 = {
 	
 		d_aqsu d_yarkand d_qumul d_changbaliq
 	}
+	counties = { # Yusseter
+		c_lxj_yunneizhou c_qingshan
+	}
 }
 
 # Bactria + Daylam
 
 special_mongol_empire_conquest_region_prio_2 = {
-	duchies = {
+	duchies = { # Yusseter
 		# k_syr_darya
 		d_syr_darya d_chah d_muyunkum d_talas_alatau
 		# k_oghuz_il
@@ -2880,7 +2913,7 @@ special_mongol_empire_conquest_region_prio_2 = {
 		# k_kabulistan
 		d_kabul d_zabulistan
 		# k_daylam
-		d_daylam d_tabaristan d_gurgan d_azerbaijan d_norshirakan d_shirvan d_derbent d_albania
+		d_daylam d_tabaristan d_gurgan d_azerbaijan d_norshirakan d_shirvan d_albania
 
 		# Jurchenia
 		d_BAL_parhae d_BAL_moe_su d_SW_sushenguo d_BAL_southern_balhae d_BAL_hoewon d_eman_nivkhia d_eman_amar d_eman_samagero d_eman_boli d_eman_sikhotebei d_eman_bureya d_BAL_yeojintang d_BAL_anwon d_BAL_dongpyeong d_BAL_cheolli d_SW_ruzheguo d_SW_puyudao d_SW_lingxiguo d_SW_qingxingan d_SW_dashiweiguo d_BAL_buyeo d_LIAO_dongjing d_liaoxi d_BAL_amnok_jangryeong
@@ -2892,6 +2925,7 @@ special_mongol_empire_conquest_region_prio_2 = {
 	}
 	counties = { # Yusseter
 		c_rukhaj c_nay_i_laman c_panjway c_zamindawar c_tall c_uruzgan
+		c_derbent c_maskut c_lezgin c_lakz_east c_lakz_west c_BAL_east_jangryeong c_BAL_northyongwon c_BAL_southyongwon c_BAL_west_hyeondeok c_BAL_xinzhou
 	}
 }
 
@@ -2924,6 +2958,9 @@ special_mongol_empire_conquest_region_prio_3 = {
 		d_xlat # Yusseter
 		d_ossetia d_simsir # Yusseter
 	}
+	counties = { # Yusseter
+		c_avaria c_balanjar c_darginia
+	}
 }
 
 # Persia + Western Steppes + Tibet
@@ -2952,6 +2989,9 @@ special_mongol_empire_conquest_region_prio_4 = {
 		d_orhei # Yusseter
 	
 		d_shapur d_turan c_jabal_kufs c_riqan d_bampur d_lur_buzurg d_lur_kuchik d_hulwan d_arrajan d_istakhr d_darabjird d_sirjan d_bam d_mosul d_hakkari # Yusseter
+	}
+	counties = { # Yusseter
+		c_haozhou c_lanzhou_1
 	}
 }
 
@@ -2982,6 +3022,7 @@ special_mongol_empire_conquest_region_prio_5 = {
 	}
 	counties = { # Yusseter
 		c_guizhou
+		c_fengzhou c_xingqing c_yinzhou_1
 	}
 }
 
@@ -3140,6 +3181,9 @@ special_mongol_empire_golden_horde_region = {
 		d_obdor d_vojkar d_ljapin d_kunovat d_kasum d_nadym d_jamal d_pur d_gajny d_sovkar d_kalmez d_vyatka d_inva d_osa d_cilma d_izva d_shchugor d_ylydz d_pechora_jyv d_kolva d_adzva d_luza d_kulom d_ustyurt # Yusseter
 		d_ossetia d_simsir # Yusseter
 	}
+	counties = { # Yusseter
+		c_avaria c_balanjar c_darginia
+	}
 }
 
 golden_horde_de_jure_region = {
@@ -3152,6 +3196,10 @@ golden_horde_de_jure_region = {
 		d_kurgan d_mugodzhar_hills d_atyrau d_manatau d_turgay d_kokturgay d_aral_karakum d_qyzylsaryarka d_kush-murun d_tobol-ishim d_atbasar d_saryarka d_kazakh d_kentarlau d_karkaraly d_karabas d_tokumbay d_betpa d_semey d_jinghiz d_degelen
 	
 		d_ustyurt d_syr_darya # Yusseter
+		d_ossetia d_simsir # Yusseter
+	}
+	counties = { # Yusseter
+		c_avaria c_balanjar c_darginia c_peshe
 	}
 }
 
@@ -3275,6 +3323,9 @@ special_mongol_empire_great_yuan_region = {
 	#	#k_pagan
 	#	d_muang_sua d_sipsongpanna d_yongchang d_mongnai d_tengchong
 	#}
+	counties = { # Yusseter
+		c_nandian
+	}
 }
 
 great_yuan_de_jure_region = {
@@ -3299,6 +3350,9 @@ blue_horde_de_jure_region = {
 special_mongol_empire_omnod_dalai_khanate_region = {
 	regions = {
 		world_asia_southeast_islands
+	}
+	counties = { # Yusseter
+		c_riau
 	}
 }
 
@@ -3635,11 +3689,14 @@ ghw_region_persia = {
 	}
 }
 ghw_region_kurdistan = {
-	duchies = {
+	duchies = { # Yusseter
 		#Daylam
-		d_daylam d_tabaristan d_gurgan d_azerbaijan d_norshirakan d_shirvan d_derbent d_albania
+		d_daylam d_tabaristan d_gurgan d_azerbaijan d_norshirakan d_shirvan d_albania
 	
 		d_qazwin d_ruyan d_ardabil d_maragha d_mugan # Yusseter
+	}
+	counties = { # Yusseter
+		c_derbent c_maskut c_lezgin c_lakz_east c_lakz_west
 	}
 }
 ghw_region_southern_middle_east = {
@@ -4109,6 +4166,9 @@ ghw_region_crimea = {
 		#Caucasus
 		d_khazaria d_azov d_alania d_cherson d_tmutarakan d_zichia d_ciscaucasia
 		d_ossetia d_simsir # Yusseter
+	}
+	counties = { # Yusseter
+		c_avaria c_balanjar c_darginia
 	}
 }
 ghw_region_poland_bohemia_bavaria = {
@@ -5166,6 +5226,9 @@ dlc_mpo_steppe_north_china_expansion = {
 	duchies = { # Yusseter
 		d_yunshuo
 	}
+	counties = { # Yusseter
+		c_fengxiang c_longzhou_2
+	}
 }
 
 dlc_mpo_steppe_central_china_expansion = {
@@ -5389,17 +5452,17 @@ tgp_silk_road_transcaspia_region = {
 	}
 	counties = {
 		c_itil c_saqsin # Caspian Steppe
+		c_avaria c_balanjar c_darginia # Yusseter
 	}
 }
 
 tgp_silk_road_occident_region = {
-	kingdoms = {
+	kingdoms = { # Yusseter
 		k_nikaea
 		k_anatolia
 		k_pontus
 		k_armenia
 		k_georgia
-		k_shirvan
 		k_cyprus
 		k_cilician
 		k_antioch
@@ -5408,9 +5471,11 @@ tgp_silk_road_occident_region = {
 		d_thrace d_aegean_islands
 	
 		d_archipelago # Yusseter
+		d_shirvan d_albania # Yusseter
 	}
 	counties = { # Yusseter
 		c_ainos c_apros c_kalliopolis
+		c_derbent c_maskut c_lezgin c_lakz_east c_lakz_west
 	}
 }
 
@@ -5838,7 +5903,7 @@ dlc_tgp_silk_road_route_central_asia = {
 
 dlc_tgp_silk_road_route_transcaspia = {
 
-	counties = {
+	counties = { # Yusseter
 	# Chah (connected to Khojand) to Racha
 		c_chah # Chah -- To Central Asia Route
 		c_otrar
@@ -5886,6 +5951,7 @@ dlc_tgp_silk_road_route_transcaspia = {
 		
 	
 		c_ilaq c_isfijab c_kanjida c_suzak c_sarly_tam c_hazarasp c_sam # Yusseter
+		c_abdzakh c_alania c_anket c_balanjar c_besinada c_digoria c_durdzukia c_gumik c_iron c_kemirgho c_maikop c_ossetia c_peshe c_shapsug c_simsir c_skhimar c_tapanta c_ubykh
 	}
 }
 
@@ -5962,6 +6028,7 @@ dlc_tgp_silk_road_route_occident = {
 		c_basileion c_golacha c_lampron c_mamistra # Yusseter
 	
 		c_takveri c_argveti c_tori c_kukheti c_dvaleti c_mtskheta c_ksani c_samshvilde c_mesothynia c_dablai c_misthia c_nyssa c_sebastopolis c_basean c_arsharunik c_hanzit c_harim c_shirvan c_vayots_dzor c_gegharkunik c_nakhchavan c_kumayri c_aragatsotn c_aliovit # Yusseter
+		c_lezgin c_maskut # Yusseter
 	}
 }
 
@@ -6858,12 +6925,13 @@ black_sea_coast_region = {
 	duchies = {
 		d_crimea d_azov
 	}
-	counties = {
+	counties = { # Yusseter
 		c_oleshye c_kherson c_odessa c_cetatea_alba c_chilia c_constanta c_mesembria c_burgas c_brysis c_byzantion c_bithynia c_tarsos c_honorias c_paphlagonia c_sinope c_helenopontus c_cerasus c_trebizond c_acampse c_guria c_odishi c_abkhazia c_zichia c_tana c_khortytsia
 	
 		c_isaccea c_varna # Yusseter
 	
 		c_tskhumi c_bedia c_mesothynia c_dablai c_ionopolis c_limnia c_oinaion c_jiqeti # Yusseter
+		c_kalka c_kamyan c_kyzyl_yar c_peshe c_shapsug c_taganrog c_tokmak c_ubykh
 	}
 	generate_prosperity_modifiers = yes
 }
@@ -6923,6 +6991,9 @@ mpo_region_permafrost = {
 		d_pechera d_jugra d_samoyad # Yusseter
 	
 		d_obdor d_vojkar d_ljapin d_kunovat d_kasum d_nadym d_jamal d_pur d_inva d_osa d_cilma d_izva d_shchugor d_ylydz d_pechora_jyv d_kolva d_adzva d_gajny d_sovkar # Yusseter
+	}
+	counties = { # Yusseter
+		c_kymyl_tey
 	}
 }
 
@@ -7198,6 +7269,9 @@ tgp_china_tributary_region = {
 		d_tamna
 	}
 	# Yusseter: No current title counterpart: k_tay_bac k_weichu k_dian k_laos
+	counties = { # Yusseter
+		c_nandian
+	}
 }
 
 #These regions are used to define name choices when declaring a new dynasty
@@ -9236,6 +9310,7 @@ et_769_china_region = {
 et_1282_tangut_region = {
 	counties = { # Yusseter: Use the curated county counterparts, including same-name collisions.
 		c_iliq c_ghulja c_kash c_huaiyuan c_lingzhou c_xiazhou c_yinzhou c_suizhou c_xiongzhou c_wuyuan c_weizhou_3 c_quye c_linzhou c_youzhou_2 c_langshan c_keyimen c_ganzhou c_linze c_gaotai c_jinta c_suzhou_mbp c_yumen c_zhenfan c_tengger c_alxa c_liangzhou c_fanhe c_baishan c_zhanyin c_guangwu c_qilin c_yalong c_guazhou c_changma c_hongliuyuan c_shazhou c_yumenguan c_subei c_yijinai c_wentugaole c_heihe c_mazongshan c_aksay c_haltang 
+		c_hequ c_lxj_fengzhou
 	}
 }
 
@@ -9644,6 +9719,7 @@ custom_southeast_asia_plague = {
 	}
 	counties = {
 		c_ratanakiri c_stung_treng c_binh_long c_kracheh_nokor c_pleiku c_hsenwi c_mongnai
+		c_deqen c_jianchang_1 # Yusseter
 	}
 }
 
@@ -9667,6 +9743,7 @@ custom_northern_plague = {
 	}
 	counties = { # Yusseter
 		c_namdalfylki c_sysma c_paijala
+		c_BAL_west_hyeondeok c_BAL_xinzhou
 	}
 }
 
@@ -9760,6 +9837,7 @@ dlc_mpo_steppe_western_steppe = {
 		c_szabolcs c_hewes c_jaszsag c_kulso_szolnok c_giurgiu c_teleorman c_bucuresti c_calarasi c_buzau c_braila c_preslav c_cherven_bg c_lovech c_ugocsa c_kukullo c_segesvar c_medgyes c_szeben c_szaszsebes c_aranyos c_kolozs c_csik c_maros c_sepsi c_kezd # Yusseter
 	
 		c_kolomyia c_sniatin # Yusseter
+		c_avaria c_balanjar c_darginia # Yusseter
 	}
 }
 
@@ -9782,6 +9860,7 @@ dlc_mpo_steppe_southern_steppe = {
 		c_karran c_shughnan c_khuttal c_wakhsh c_chaghaniyan c_herat c_badghis c_bakharz c_cuonaco c_gegyai c_gerze
 	
 		c_darwaz c_rushan c_parghar c_qubadhiyan c_tirmidh c_karukh c_obeh c_kanj c_khwaf c_bushanj c_west-tokharestan # Yusseter
+		c_lanzhou c_shizhou # Yusseter
 	}
 }
 
@@ -9829,6 +9908,9 @@ custom_meritocratic_lands = {
 		d_tengchong
 	}
 	# Yusseter: No current title counterpart: k_weichu k_dian k_tay_bac
+	counties = { # Yusseter
+		c_deqen c_jingzhou_2 c_linzhou c_quzhou_1 c_yongchang_yongchang
+	}
 }
 
 custom_qocho = {
@@ -10475,6 +10557,7 @@ gdp_monsoon_traders_region = {
 	}
 	counties = { # Yusseter
 		c_luristan c_ahvaz c_huwayza c_idhaj c_askar_mukram c_narmashir
+		c_THAI_tenasserim c_thanbyuzayat
 	}
 }
 
@@ -10670,6 +10753,9 @@ world_africa_sahara_west = {
 world_asia_cambodia = { # Yusseter: Native eastern membership follows vanilla 1.21.
 	duchies = {
 		d_angkor d_vyadhapura d_ratanakiri d_angkor_borey
+	}
+	counties = { # Yusseter
+		c_prea_vihear
 	}
 }
 

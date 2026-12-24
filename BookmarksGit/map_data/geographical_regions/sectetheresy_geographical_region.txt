@@ -126,6 +126,7 @@ armenia_heresy_region = {
 		c_theodosiopolis c_sper c_dzopk
 	
 		c_basean c_karin c_maragha c_mayanij c_anjarud # Yusseter
+		c_peshe
 	}
 }
 
@@ -737,6 +738,7 @@ antioch_pentarch_region = {
 		c_huaiyuan
 	
 		c_samshvilde c_mandestan c_rishahr c_tawwaj c_irahistan c_siraf c_maragha c_mayanij c_anjarud c_nariz c_fasa c_rukhaj c_nay_i_laman c_panjway c_zamindawar c_tall c_uruzgan c_narmashir c_charkliq c_dunhuang c_luobupo c_cherchen c_kumtag # Yusseter
+		c_lingzhou c_lxj_fengzhou # Yusseter
 	}
 }
 
@@ -978,6 +980,7 @@ constantinople_pentarch_region = {
 		c_gardman
 	
 		c_tavush # Yusseter
+		c_avaria c_balanjar c_darginia
 	}
 }
 

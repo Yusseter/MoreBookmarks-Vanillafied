@@ -466,6 +466,9 @@ ce_special_russian_culture_region = {
 	
 		d_terebovl d_zvenigorod d_dorogichin # Yusseter
 	}
+	counties = { # Yusseter
+		c_peshe
+	}
 }
 
 ce_custom_wallachia = {
@@ -576,11 +579,11 @@ ce_khwarazm_region = {
 }
 
 custom_transcaucasia = {
-	duchies = {
+	duchies = { # Yusseter
 		#Georgia
 		d_tao-klarjeti d_georgia d_abkhazia
 		#Armenia
- d_vaspurakan d_greater_armenia d_artsakh d_suenik d_albania d_taron d_imeretia d_kartli d_hereti d_kakheti d_racha d_derbent
+ d_vaspurakan d_greater_armenia d_artsakh d_suenik d_albania d_taron d_imeretia d_kartli d_hereti d_kakheti d_racha
 		#Shirvan
 		d_shirvan
 	
@@ -592,6 +595,7 @@ custom_transcaucasia = {
 		c_theodosiopolis c_sper c_dzopk
 	
 		c_basean c_karin # Yusseter
+		c_derbent c_maskut c_lezgin c_lakz_east c_lakz_west
 	}
 }
 

@@ -88,6 +88,9 @@ tgp_gui_region = {
 # EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 		d_guiguan d_yongguan
 	}
+	counties = { # Yusseter
+		c_gongzhou c_wuzhou_1 c_zhaozhou_1
+	}
 }
 tgp_guo_region = {
 	duchies = {
@@ -210,6 +213,9 @@ tgp_qi_region = {
 	duchies = {
 		d_ziqing
 	}
+	counties = { # Yusseter
+		c_qizhou
+	}
 }
 tgp_qi_guannei_region = {
 	duchies = {
@@ -310,6 +316,9 @@ tgp_xia_region = {
 tgp_xiang_region = {
 	duchies = {
 		d_hunan
+	}
+	counties = { # Yusseter
+		c_shaozhou
 	}
 }
 tgp_xing_region = {

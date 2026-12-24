@@ -142,12 +142,13 @@ dniester_river_region = { # Dniester River
 	}
 }
 dnieper_river_region = { # Dnieper River
-	counties = {
+	counties = { # Yusseter
 		c_kherson c_oleshye c_lower_dniepr c_khortytsia c_dnipro c_samar c_hradyzk c_cherkassy c_voin c_kiev c_pereyaslavl c_chornobyl c_chernigov c_babruysk c_roslavl c_orsha c_smolensk c_gnezdovo c_gomel c_vyazma 
 	
 		c_korsun c_priluk c_drutsk c_rzheva # Yusseter
 	
 		c_khorol c_lubno c_vasilev c_korsun_ros c_kanev c_volodarev c_oster c_pesochen c_sakov c_lyubech c_unenezh c_vsevolozh c_rechitsa c_zarub c_krechjut c_jelnja c_mogilev c_dorogobuzh c_kasplja c_verzhavsk c_fominsk # Yusseter
+		c_kalka c_kamyan c_kyzyl_yar c_tokmak
 	}
 }
 daugava_river_region = { # Daugava River
@@ -182,6 +183,7 @@ volga_river_region = { # Volga River
 don_river_region = { # Don River
 	counties = {
 		c_voronezh c_karatayak c_oskol c_khopyor c_kazanskaya c_golden_hills c_sarkel c_tana c_azov
+		c_taganrog # Yusseter
 	}
 }
 guadiana_river_region = { # Guadiana River
@@ -309,6 +311,9 @@ north_china_earthquake_region = {
 		d_LIAO_zhongjing
 		d_yunshuo # Yusseter
 	}
+	counties = { # Yusseter
+		c_fengxiang c_longzhou_2
+	}
 }
 # Fujian and Guangdong, pretty small so make a much lower chance and basic severity (different from islands min=2)
 south_china_coastaline_earthquake_region = {
@@ -342,6 +347,9 @@ north_pacific_earthquake_region = {
 world_asia_southeast_islands_weak_earthquake_region = {
 	kingdoms = {
 		k_tanjungnagara
+	}
+	counties = { # Yusseter
+		c_PHI_south_palawan c_PHI_taytay
 	}
 }
 world_asia_north_east_and_korea_weak_earthquake_region = {

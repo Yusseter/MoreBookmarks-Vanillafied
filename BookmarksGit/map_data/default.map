@@ -370,14 +370,11 @@ impassable_mountains = LIST { 12794 12809 14196 14197 }
 
 # TECH PLACEHOLDER PROVINCES BEGIN
 # Added from final preserve_old_ids staging. Only IDs not already impassable in default.map are included.
-impassable_mountains = RANGE { 12774 12776 }
-impassable_mountains = RANGE { 12778 12779 }
 impassable_mountains = RANGE { 13314 13314 }
 impassable_mountains = RANGE { 13355 13355 }
 impassable_mountains = RANGE { 13359 13362 }
 impassable_mountains = RANGE { 12922 12922 }
 impassable_mountains = RANGE { 13365 13421 }
-impassable_mountains = RANGE { 13423 13425 }
 impassable_mountains = RANGE { 13428 13429 }
 # Yusseter 0
 impassable_mountains = RANGE { 13431 13438 }
@@ -411,20 +408,49 @@ impassable_mountains = RANGE { 13924 13934 }
 impassable_mountains = RANGE { 13946 13951 }
 impassable_mountains = RANGE { 13953 14032 }
 impassable_mountains = RANGE { 14036 14038 }
-impassable_mountains = RANGE { 14040 14080 }
 impassable_mountains = RANGE { 14082 14087 }
 impassable_mountains = RANGE { 14089 14090 }
 impassable_mountains = RANGE { 14106 14109 }
 impassable_mountains = RANGE { 14117 14164 }
 impassable_mountains = RANGE { 14167 14195 }
 impassable_mountains = RANGE { 14204 14302 }
-impassable_mountains = RANGE { 14304 14308 }
 impassable_mountains = RANGE { 14310 14362 }
 impassable_mountains = RANGE { 14364 14366 }
-impassable_mountains = RANGE { 14368 14369 }
 impassable_mountains = RANGE { 14371 14408 }
 impassable_mountains = RANGE { 14413 14622 }
-impassable_mountains = LIST { 12784 12786 13616 13875 14034 14095 14198 }
+impassable_mountains = LIST { 13616 13875 14034 14095 14198 }
+# Yusseter 0
+impassable_mountains = RANGE { 13515 13518 }
+impassable_mountains = RANGE { 13522 13524 }
+impassable_mountains = RANGE { 13530 13536 }
+impassable_mountains = RANGE { 13539 13546 }
+impassable_mountains = RANGE { 13559 13565 }
+impassable_mountains = RANGE { 13840 13841 }
+impassable_mountains = RANGE { 14101 14102 }
+impassable_mountains = RANGE { 14623 14627 }
+impassable_mountains = RANGE { 14643 14660 }
+impassable_mountains = RANGE { 17119 17120 }
+impassable_mountains = RANGE { 17130 17135 }
+impassable_mountains = RANGE { 17445 17446 }
+impassable_mountains = RANGE { 17453 17456 }
+impassable_mountains = RANGE { 17465 17480 }
+impassable_mountains = RANGE { 18292 18349 }
+impassable_mountains = RANGE { 18363 18397 }
+impassable_mountains = RANGE { 19994 20004 }
+impassable_mountains = RANGE { 20167 20169 }
+impassable_mountains = RANGE { 20171 20174 }
+impassable_mountains = RANGE { 20215 20216 }
+impassable_mountains = RANGE { 20220 20225 }
+impassable_mountains = RANGE { 20232 20234 }
+impassable_mountains = RANGE { 20256 20263 }
+impassable_mountains = RANGE { 20265 20266 }
+impassable_mountains = RANGE { 21194 21195 }
+impassable_mountains = RANGE { 21197 21201 }
+impassable_mountains = RANGE { 21208 21209 }
+impassable_mountains = RANGE { 21308 21393 }
+impassable_mountains = LIST { 3222 9834 13344 13427 13468 13502 13505 13507 13512 13572 13617 13639 13801 13867 13874 13876 13880 13885 13894 13909 13915 13918 13923 13944 13952 14035 14097 14104 17868 20211 20270 21180 }
+impassable_mountains = LIST { 21204 }
+# Yusseter 1
 # TECH PLACEHOLDER PROVINCES END
 
 

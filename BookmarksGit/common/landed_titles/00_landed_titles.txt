@@ -95719,10 +95719,10 @@ e_kirghiz_khanate = { # Localized as Enesay
 			
 			disable_regnal_numbers = yes
 
-			c_kitoi = { # Localized as Kitoi
+			c_kitoi = { # Localized as Kitoï
 				color = { 31 17 78 }
 
-				b_kitoi = { # Localized as Kitoi
+				b_kitoi = { # Localized as Kitoï
 					province = 7768
 
 					color = { 40 30 30 }
@@ -96207,16 +96207,16 @@ e_kirghiz_khanate = { # Localized as Enesay
 
 				}
 			}
-			c_monkh_saridag = { # Localized as Monkh Saridag
+			c_monkh_saridag = { # Localized as Mönkh Saridag
 				color = { 15 14 84 }
 
-				b_monkh_saridag = { # Localized as Monkh Saridag
+				b_monkh_saridag = { # Localized as Mönkh Saridag
 					province = 7689
 
 					color = { 120 140 140 }
 
 				}
-				b_khurel_uul = { # Localized as Khurel Uul
+				b_khurel_uul = { # Localized as Khürel Uul
 					province = 7688
 
 					color = { 120 140 140 }
@@ -96742,7 +96742,7 @@ e_kirghiz_khanate = { # Localized as Enesay
 					color = { 70 95 120 }
 
 				}
-				b_chonoshud = { # Localized as Chonoshud
+				b_chonoshud = { # Localized as Chonoshüd
 					province = 7716
 
 					color = { 70 95 120 }
@@ -96820,7 +96820,7 @@ e_kirghiz_khanate = { # Localized as Enesay
 						name_list_russian_early = cn_lena
 					}
 				}
-				b_kutukan_ondort = { # Localized as Kutukan Ondort
+				b_kutukan_ondort = { # Localized as Kutukan Öndört
 					province = 7730
 
 					color = { 55 60 70 }
@@ -96902,7 +96902,7 @@ e_kirghiz_khanate = { # Localized as Enesay
 
 				}
 			}
-			c_uulynkhol = { # Localized as Uulynkhol
+			c_uulynkhol = { # Localized as Uulynkhöl
 				color = { 20 37 79 }
 
 				b_nogoon_naluu = { # Localized as Nogoon Naluu
@@ -97098,7 +97098,7 @@ e_mongolia = { # Localized as Mongolia
 					color = { 15 90 25 }
 
 				}
-				b_khogno_khan = { # Localized as Khogno Khan
+				b_khogno_khan = { # Localized as Khögnö Khan
 					province = 7521
 
 					color = { 15 90 25 }
@@ -97201,7 +97201,7 @@ e_mongolia = { # Localized as Mongolia
 			}
 		}
 
-		d_ogrash = { # Localized as Ogrash
+		d_ogrash = { # Localized as Ögräsh
 			color = { 20 96 191 }
 
 			capital = c_ulaanbaatar
@@ -97759,13 +97759,13 @@ e_mongolia = { # Localized as Mongolia
 					color = { 50 120 180 }
 
 				}
-				b_shilmuustoi = { # Localized as Shilmuustoi
+				b_shilmuustoi = { # Localized as Shilmüüstoi
 					province = 7701
 
 					color = { 50 120 180 }
 
 				}
-				b_zuunbaykal = { # Localized as Zuunbaykal
+				b_zuunbaykal = { # Localized as Züünbaykal
 					province = 7702
 
 					color = { 50 120 180 }
@@ -97849,10 +97849,10 @@ e_mongolia = { # Localized as Mongolia
 			
 			disable_regnal_numbers = yes
 
-			c_khokhoo = { # Localized as Khokhoo
+			c_khokhoo = { # Localized as Khökhöö
 				color = { 124 184 231 }
 
-				b_khokhoo = { # Localized as Khokhoo
+				b_khokhoo = { # Localized as Khökhöö
 					province = 7547
 
 					color = { 35 90 45 }
@@ -203820,7 +203820,7 @@ e_tibet = { # Localized as Tibet
 				}
 			}
 			c_lenggu = { # Localized as Lenggu
-				color = { 171 90 65 }
+				color = { 222 9 66 }
 
 				b_lenggu = { # Localized as Lenggu
 					province = 9324
@@ -203885,7 +203885,7 @@ e_tibet = { # Localized as Tibet
 		}
 		}
 		c_golag = { # Localized as Golag
-			color = { 72 84 1 }
+			color = { 72 84 20 }
 	
 		b_golag = { # Localized as Golag
 			province = 9176
@@ -203909,7 +203909,7 @@ e_tibet = { # Localized as Tibet
 		b_goyu = { # Localized as Goyü
 			province = 9178
 	
-			color = { 72 84 1 }
+			color = { 72 84 20 }
 	
 		}
 		}
@@ -204850,7 +204850,7 @@ e_tibet = { # Localized as Tibet
 				}
 			}
 			c_quqen = { #Jinchuan # Localized as Quqên
-				color = { 72 29 0 }
+				color = { 75 12 8 }
 
 				cultural_names = {
 					name_list_han = cn_jinchuan
@@ -204906,7 +204906,7 @@ e_tibet = { # Localized as Tibet
 				b_trashingling = { #Li/Pauxugv # Localized as Trashingling
 					province = 9465
 
-					color = { 90 36 0 }
+					color = { 10 75 155 }
 
 					cultural_names = {
 						name_list_han = cn_zagunao
@@ -204978,7 +204978,7 @@ e_tibet = { # Localized as Tibet
 #				}
 			}
 			c_lhagang = { # Localized as Lhagang
-				color = { 146 104 76 }
+				color = { 123 20 20 }
 
 				cultural_names = {
 					name_list_han = cn_tagong
@@ -205004,7 +205004,7 @@ e_tibet = { # Localized as Tibet
 				b_gyezil = { # Localized as Gyézil
 					province = 9328
 
-					color = { 110 73 0 }
+					color = { 50 115 125 }
 
 					cultural_names = {
 						name_list_han = cn_jiulong
@@ -205556,7 +205556,7 @@ e_tibet = { # Localized as Tibet
 				}
 			}
 			c_tewo = { #Diebu # Localized as Têwo
-				color = { 90 12 0 }
+				color = { 122 20 20 }
 
 				cultural_names = {
 					name_list_han = cn_diebu
@@ -205582,7 +205582,7 @@ e_tibet = { # Localized as Tibet
 				b_zhugqu = { #Zhouqu # Localized as Zhugqu
 					province = 9445
 
-					color = { 90 36 0 }
+					color = { 45 80 90 }
 
 					cultural_names = {
 						name_list_han = cn_zhouqu
@@ -207862,7 +207862,7 @@ e_qixi = { # Localized as Qixi
 
 
 			c_burgasutai = {
-				color = { 20 184 107 }
+				color = { 210 105 135 }
 
 				b_burgasutai = { # Localized as Róuyuǎn
 					province = 9620
@@ -209422,7 +209422,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 						name_list_yamato_early = cn_b_soya
 					}
 					
-					color = { 85 95 145 }
+					color = { 77 153 149 }
 				}
 				b_nay_or = {
 					province = 10796
@@ -209479,7 +209479,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 		}
 
 		d_sum = { # Localized as Minami Ezo
-			color = { 80 50 23 }
+			color = { 229 53 52 }
 			
 			capital = c_uskes
 
@@ -209545,7 +209545,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 						name_list_yamato_early = cn_setana
 					}
 					
-					color = { 0 20 115 }
+					color = { 30 40 90 }
 				}
 			}
 			c_ioci = { # Localized as Kushani # Yusseter: c_shiribeshi
@@ -209566,7 +209566,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 						name_list_emishi = cn_yoichi
 					}
 					
-					color = { 30 40 90 }
+					color = { 0 20 115 }
 				}
 				b_setanay = {
 					province = 10780
@@ -209741,7 +209741,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 			market_capital = b_tsugaru
 
 			c_korehari = { # Localized as Taga
-				color = { 35 10 95 }
+				color = { 198 85 68 }
 
 				cultural_names = {
 					name_list_yamato = cn_taga
@@ -209750,7 +209750,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 				b_taga = { # Localized as Taga
 					province = 10699
 					
-					color = { 35 10 95 }
+					color = { 59 101 96 }
 				}
 				b_korehari = {
 					province = 10698
@@ -209764,7 +209764,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 				b_kesen = {
 					province = 10770
 					
-					color = { 35 10 95 }
+					color = { 92 139 50 }
 				}
 				b_momunofu = {
 					province = 10773
@@ -209778,7 +209778,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 			}
 
 			c_iwase = { # Localized as Iwase
-				color = { 70 40 150 }
+				color = { 229 25 64 }
 
 				b_adachi = {
 					province = 10716
@@ -209793,22 +209793,22 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 				b_aizu = {
 					province = 10712
 					
-					color = { 70 40 150 }
+					color = { 173 171 78 }
 				}
 				b_iwase = { # Localized as Iwase
 					province = 10717
 					
-					color = { 70 40 150 }
+					color = { 153 171 98 }
 				}
 			}
 
 			c_isawa = { # Localized as Isawa
-				color = { 55 40 130 }
+				color = { 212 59 12 }
 
 				b_isawa = { # Localized as Isawa
 					province = 10697
 					
-					color = { 55 40 130 }
+					color = { 42 179 112 }
 				}
 				b_nukanobu = {
 					province = 10692
@@ -209817,7 +209817,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 						name_list_yamato = cn_kunohe
 					}
 					
-					color = { 55 40 130 }
+					color = { 0 105 46 }
 				}
 				b_kuriyagawa = {
 					province = 10693
@@ -209827,17 +209827,17 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 				b_hei = {
 					province = 10694
 					
-					color = { 55 40 130 }
+					color = { 92 139 50 }
 				}
 			}
 
 			c_tsugaru = { # Localized as Tsugaru
-				color = { 63 69 176 }
+				color = { 0 65 46 }
 
 				b_tsugaru = { # Localized as Tsugaru
 					province = 10700
 					
-					color = { 63 69 176 }
+					color = { 0 65 46 }
 				}
 				b_tsumo = {
 					province = 10702
@@ -209869,22 +209869,22 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 			}
 
 			c_iwaki = { # Localized as Iwaki
-				color = { 70 30 125 }
+				color = { 0 154 141 }
 
 				b_iwaki = { # Localized as Iwaki
 					province = 10719
 					
-					color = { 70 30 125 }
+					color = { 0 154 141 }
 				}
 				b_shirakawa = {
 					province = 10720
 					
-					color = { 70 30 125 }
+					color = { 153 171 98 }
 				}
 				b_namekata = { # Localized as Namekata
 					province = 10718
 					
-					color = { 70 30 125 }
+					color = { 0 154 141 }
 				}
 			}
 		}
@@ -209908,7 +209908,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 			can_be_named_after_dynasty = no
 
 			c_nushiro = { # Localized as Akita
-				color = { 40 30 195 }
+				color = { 254 71 65 }
 
 				cultural_names = {
 					name_list_yamato = cn_akita
@@ -209957,7 +209957,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 						name_list_yamato = cn_akumi
 					}
 					
-					color = { 40 30 195 }
+					color = { 57 82 79 }
 				}
 			}
 
@@ -209971,7 +209971,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 				b_okitama = {
 					province = 10711
 					
-					color = { 5 0 125 }
+					color = { 91 106 145 }
 				}
 				b_tokisara = {
 					province = 10709
@@ -209985,7 +209985,7 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 				b_mogami = {
 					province = 10710
 					
-					color = { 5 0 125 }
+					color = { 91 106 145 }
 				}
 			}
 		}
@@ -210012,7 +210012,7 @@ e_andong = { # Localized as Āndōng
     }
 
     k_balhae = {
-        color = { 95 105 170 }
+        color = { 238 195 123 }
     
         capital = c_BAL_yongcheon
 
@@ -211548,7 +211548,7 @@ e_andong = { # Localized as Āndōng
 
 	
 	k_luzhen = {
-		color = { 180 50 140 }
+		color = { 254 230 153 }
 
 		capital = c_BAL_dongpyeong_yizhou
 		
@@ -212231,7 +212231,7 @@ h_china = {
 
 		k_henan = {
 			can_be_named_after_dynasty = no
-			color = { 255 250 5 }
+			color = { 182 155 35 }
 
 			capital = c_henan
 
@@ -212290,14 +212290,14 @@ h_china = {
 				}
 			}
 			d_biansong = { # Localized as Biànsòng
-				color = { 255 250 0 }
+				color = { 246 187 20 }
 				capital = c_bianzhou
 
 
 				can_be_named_after_dynasty = no
 
 				c_bianzhou = { # Localized as Biànzhōu
-					color = { 253 249 29 }
+					color = { 254 194 20 }
 
 					b_kaifeng = {
 						province = 10472
@@ -212574,7 +212574,7 @@ h_china = {
 					b_zhongshan = {
 						province = 8984
 
-						color = { 233 182 34 }
+						color = { 180 130 50 }
 					}
 				}
 			}
@@ -212723,7 +212723,7 @@ h_china = {
 					b_qianfeng = {
 						province = 8879
 
-						color = { 241 172 44 }
+						color = { 222 122 53 }
 					}
 					b_fuqu = {
 						province = 8880
@@ -212918,7 +212918,7 @@ h_china = {
 					b_xuchang = {
 						province = 8883
 
-						color = { 240 185 85 }
+						color = { 216 238 24 }
 					}
 					b_donge = {
 						province = 8884
@@ -212980,7 +212980,7 @@ h_china = {
 					}
 				}
 				c_caozhou = { # Localized as Cáozhōu
-					color = { 230 143 45 }
+					color = { 212 204 20 }
 
 					b_jiyin = {
 						province = 8888
@@ -213066,7 +213066,7 @@ h_china = {
 					b_wucheng = {
 						province = 10360
 
-						color = { 173 218 80 }
+						color = { 145 55 100 }
 					}
 				}
 			}
@@ -213183,7 +213183,7 @@ h_china = {
 					b_xindu = {
 						province = 12445
 
-						color = { 146 169 58 }
+						color = { 205 83 71 }
 					}
 					b_wuyi = {
 						province = 12446
@@ -213241,7 +213241,7 @@ h_china = {
 					b_ande = {
 						province = 12389
 
-						color = { 208 215 131 }
+						color = { 18 44 169 }
 					}
 					b_dongguang = {
 						province = 12390
@@ -213891,7 +213891,7 @@ h_china = {
 					b_mo = {
 						province = 7088
 
-						color = { 131 76 69 }
+						color = { 47 93 183 }
 					}
 					b_wenan = {
 						province = 7093
@@ -214000,7 +214000,7 @@ h_china = {
 					b_jincheng = {
 						province = 12133
 
-						color = { 73 51 37 }
+						color = { 185 255 208 }
 					}
 					b_huanyuan = {
 						province = 13110
@@ -214019,7 +214019,7 @@ h_china = {
 					b_yongning = {
 						province = 12131
 
-						color = { 115 98 80 }
+						color = { 117 85 66 }
 					}
 					b_shunsheng = {
 						province = 13127
@@ -214436,7 +214436,7 @@ h_china = {
 					b_qingshui_china = { # Localized as Qīngshuǐxiàn
 						province = 12356
 
-						color = { 167 169 170 }
+						color = { 123 148 227 }
 					}
 					b_shanggui = {
 						province = 12358
@@ -214460,7 +214460,7 @@ h_china = {
 					b_weiyuan = {
 						province = 12354
 
-						color = { 143 144 146 }
+						color = { 220 110 28 }
 					}
 				}
 				c_chengzhou = {
@@ -214567,7 +214567,7 @@ h_china = {
 				can_be_named_after_dynasty = no
 
 				c_jingzhao = { # Localized as Jīngzhào
-					color = { 240 231 240 }
+					color = { 124 196 20 }
 
 					b_changan = {
 						province = 10430
@@ -214913,7 +214913,7 @@ h_china = {
 					b_pinggao = {
 						province = 12187
 
-						color = { 177 176 169 }
+						color = { 96 128 224 }
 					}
 					b_baiquan = {
 						province = 12189
@@ -214972,7 +214972,7 @@ h_china = {
 				color = { 182 70 110  }
 
 				c_jiangning = { # Localized as Jiāngníngfǔ
-					color = { 189 90 125 }
+					color = { 20 213 20 }
 
 					b_jiangning = {
 						province = 10331
@@ -214992,7 +214992,7 @@ h_china = {
 					b_lishui = {
 						province = 10338
 
-						color = { 179 93 133 }
+						color = { 144 103 178 }
 					}
 				}
 				c_runzhou = { # Localized as Rùnzhōu # Yusseter: c_runzhou_china
@@ -215044,7 +215044,7 @@ h_china = {
 					b_wu = {
 						province = 10326
 
-						color = { 180 93 135 }
+						color = { 243 82 7 }
 					}
 					b_kunshang = {
 						province = 10324
@@ -215164,12 +215164,12 @@ h_china = {
 		}
 		k_liangzhe = {
 			can_be_named_after_dynasty = no
-			color = { 120 30 120 }
+			color = { 207 173 50 }
 
 			capital = c_hangzhou
 
 			d_zhexi = { #浙西/镇海 # Localized as Zhèxī
-				color = { 120 30 120 }
+				color = { 254 238 131 }
 
 				capital = c_hangzhou
 
@@ -215201,7 +215201,7 @@ h_china = {
 					}
 				}
 				c_xiuzhou = { #秀州 # Localized as Xiùzhōu
-					color = { 108 27 108 }
+					color = { 221 207 86 }
 
 					b_jiaxing = {
 						province = 10328
@@ -215298,7 +215298,7 @@ h_china = {
 					b_mao = {
 						province = 8825
 
-						color = { 85 37 77 }
+						color = { 40 250 80 }
 					}
 					b_xiangshan = {
 						province = 10421
@@ -215569,7 +215569,7 @@ h_china = {
 				}
 			}
 			d_jianning = { # Localized as Jiànníng
-				color = { 25 40 100 }
+				color = { 225 150 65 }
 
 				capital = c_jian_an
 
@@ -215694,7 +215694,7 @@ h_china = {
 					b_jiangdu = {
 						province = 8933
 
-						color = { 170 148 201 }
+						color = { 242 97 2 }
 					}
 					b_tianchang = {
 						province = 8934
@@ -215928,7 +215928,7 @@ h_china = {
 		}
 		k_jiangxi = {
 			can_be_named_after_dynasty = no
-			color = { 200 130 120 }
+			color = { 189 254 44 }
 
 			capital = c_hongzhou
 
@@ -215956,7 +215956,7 @@ h_china = {
 					b_jianchang = {
 						province = 13042
 
-						color = { 223 145 124 }
+						color = { 145 227 66 }
 					}
 					b_fengcheng = {
 						province = 13098
@@ -216061,7 +216061,7 @@ h_china = {
 					b_luling = {
 						province = 9536
 
-						color = { 185 121 113 }
+						color = { 187 18 87 }
 					}
 					b_anfu_2 = {
 						province = 10436
@@ -216295,7 +216295,7 @@ h_china = {
 					b_gucheng = {
 						province = 12115
 
-						color = { 221 51 50 }
+						color = { 110 215 230 }
 					}
 					b_lexiang = {
 						province = 12114
@@ -216488,7 +216488,7 @@ h_china = {
 					}
 				}
 				c_hanyang = { # Localized as Hànyángxiàn
-					color = { 178 19 37 }
+					color = { 211 75 47 }
 
 					b_hanyang = {
 						province = 8978
@@ -216613,7 +216613,7 @@ h_china = {
 					b_yuanjiang = {
 						province = 13021
 
-						color = { 200 18 24 }
+						color = { 106 182 29 }
 					}
 				}
 			}
@@ -216689,7 +216689,7 @@ h_china = {
 					b_changjiang = {
 						province = 10400
 
-						color = { 91 6 7 }
+						color = { 198 55 85 }
 					}
 					b_linxiang = {
 						province = 12984
@@ -216749,7 +216749,7 @@ h_china = {
 		}
 		k_hunan = {
 			can_be_named_after_dynasty = no
-			color = { 250 100 40 }
+			color = { 194 165 38 }
 
 			capital = c_tanzhou
 
@@ -216808,7 +216808,7 @@ h_china = {
 					b_changning = {
 						province = 12772
 
-						color = { 216 88 50 }
+						color = { 161 95 95 }
 					}
 					b_leiyang = {
 						province = 8968
@@ -216885,7 +216885,7 @@ h_china = {
 				}
 			}
 			d_lingling = { #Mainly to break up the rather large Hunan duchy # Localized as Línglíng
-				color = { 255 69 37 }
+				color = { 120 175 20 }
 
 				capital = c_yongzhou
 				market_capital = b_xiangyuan_1 # Yusseter
@@ -217015,7 +217015,7 @@ h_china = {
 				can_be_named_after_dynasty = no
 
 				c_chengdu = { # Localized as Chéngdū
-					color = { 178 45 178 }
+					color = { 133 254 58 }
 
 					b_chengdu = {
 						province = 12283
@@ -217178,7 +217178,7 @@ h_china = {
 					b_qianwei = {
 						province = 12289
 
-						color = { 77 201 217 }
+						color = { 153 245 111 }
 					}
 				}
 				c_hanyuan = { # Localized as Lízhōu # Yusseter: c_lizhou_shu_china
@@ -217440,7 +217440,7 @@ h_china = {
 					b_qujiang = {
 						province = 8765
 
-						color = { 90 151 197 }
+						color = { 106 162 129 }
 					}
 				}
 				c_tongzhou_1 = { # Localized as Dázhōu # Yusseter: c_dazhou_ba_china
@@ -217489,7 +217489,7 @@ h_china = {
 			capital = c_tongchuan
 
 			d_dongchuan = {
-				color = { 150 208 227 }
+				color = { 200 185 245 }
 
 				capital = c_tongchuan
 				market_capital = b_qi_1 # Yusseter: The roads of the duchy end here.
@@ -217695,13 +217695,13 @@ h_china = {
 					b_yibin = {
 						province = 12294
 
-						color = { 28 72 73 }
+						color = { 153 245 111 }
 					}
 				}
 			}
 		}
 		k_kuizhou = { 				# Kuizhou		-- # Localized as Kuízhōu
-			color = { 26 73 82 }
+			color = { 254 225 104 }
 
 			capital = c_kuizhou
 
@@ -217867,7 +217867,7 @@ h_china = {
 					b_siqiong = {
 						province = 10481
 
-						color = { 2 173 159 }
+						color = { 135 96 32 }
 					}
 					b_fuchuan = {
 						province = 10482
@@ -217943,7 +217943,7 @@ h_china = {
 					b_suiyang = {
 						province = 12074
 
-						color = { 3 204 150 }
+						color = { 200 190 150 }
 					}
 					b_yangchuan = {
 						province = 12075
@@ -218099,12 +218099,12 @@ h_china = {
 			capital = c_luodian
 
 			d_luodian = { # Localized as Luodian
-				color = { 17 209 110 }
+				color = { 138 135 136 }
 
 				capital = c_luodian
 
 				c_luodian = { # Localized as Luodiàn
-					color = { 25 117 174 }
+					color = { 157 143 133 }
 
 					b_shian = {
 						province = 10424
@@ -218305,7 +218305,7 @@ h_china = {
 
 					b_zhuti = {
 						province = 10882
-						color = { 5 232 67 }
+						color = { 180 185 82 }
 					}
 					b_dongan_2 = {
 						province = 10415
@@ -218334,7 +218334,7 @@ h_china = {
 					b_shiniu = {
 						province = 12375
 
-						color = { 11 70 2 }
+						color = { 140 28 28 }
 					}
 					b_shicheng = {
 						province = 12263
@@ -218481,7 +218481,7 @@ h_china = {
 
 	k_dali = {
 			disable_regnal_numbers = yes
-			color = { 240 240 220 }
+			color = { 254 227 254 }
 
 			capital = c_dali
 
@@ -218506,7 +218506,7 @@ h_china = {
 					b_yunnan = {
 						province = 11490
 
-						color = { 158 252 239 }
+						color = { 227 227 227 }
 					}
 				}
 				c_nongdong = {
@@ -218607,15 +218607,15 @@ h_china = {
 					b_songwai = {
 						province = 10887
 
-						color = { 206 253 144 }
+						color = { 105 247 66 }
 					}
 				}
 			}
 			d_huichuan = { # Localized as Huìchuān
-				color = { 208 255 255 }
+				color = { 240 188 245 }
 
 				c_huichuan = { # Localized as Huìchuān
-					color = { 212 253 253 }
+					color = { 254 208 254 }
 
 					b_huichuan_1 = {
 						province = 10868
@@ -218658,7 +218658,7 @@ h_china = {
 						name_list_han = cn_yinsheng
 						name_list_bai = cn_yinsheng
 					}
-					color = { 223 227 202 }
+					color = { 254 229 254 }
 
 					b_menggu = {
 						province = 11476
@@ -218676,7 +218676,7 @@ h_china = {
 							name_list_bai = cn_yinsheng
 						}
 
-						color = { 198 201 180 }
+						color = { 201 172 39 }
 					}
 					b_hepu = {
 						province = 10905
@@ -218727,7 +218727,7 @@ h_china = {
 				}
 			}
 			d_tuodong = { # Localized as Tuodong
-				color = { 255 192 232 }
+				color = { 254 198 215 }
 
 				c_shanchan = { # Localized as Tuodong # Yusseter: c_tuodong
 					color = { 253 198 233 }
@@ -218749,7 +218749,7 @@ h_china = {
 					}
 				}
 				c_shicheng = {
-					color = { 226 170 206 }
+					color = { 223 201 227 }
 
 					b_shicheng_1 = {
 						province = 11475
@@ -218759,7 +218759,7 @@ h_china = {
 					b_yushi = {
 						province = 10444
 
-						color = { 201 151 183 }
+						color = { 84 119 65 }
 					}
 					b_shizong = {
 						province = 10448
@@ -218768,7 +218768,7 @@ h_china = {
 					}
 				}
 				c_dongchuan = { # Localized as Dōngchuān
-					color = { 255 178 218 }
+					color = { 254 253 254 }
 
 					b_bipan = {
 						province = 10872
@@ -218785,15 +218785,15 @@ h_china = {
 				}
 			}
 			d_tonghai = { # Localized as Tōnghǎi
-				color = { 255 214 146 }
+				color = { 254 221 254 }
 
 				c_tonghai = { # Localized as Tōnghǎi
-					color = { 253 217 157 }
+					color = { 237 222 254 }
 
 					b_tonghai = {
 						province = 10891
 
-						color = { 251 220 167 }
+						color = { 106 182 29 }
 					}
 					b_xie = {
 						province = 11489
@@ -218827,7 +218827,7 @@ h_china = {
 					b_mile = {
 						province = 10467
 
-						color = { 227 198 120 }
+						color = { 152 129 200 }
 					}
 				}
 				c_muze = { # Localized as Goje # Yusseter: c_goje
@@ -218893,7 +218893,7 @@ h_china = {
 
 		k_viet = {
 			can_be_named_after_dynasty = no
-			color = { 20 110 140 }
+			color = { 142 20 20 }
 
 			capital = c_thang_long
 
@@ -218928,7 +218928,7 @@ h_china = {
 			}
 
 			d_hai_dong = { # Localized as Hải Đông
-				color = { 15 92 127 }
+				color = { 116 20 20 }
 
 				capital = c_hai_dong
 
@@ -218978,7 +218978,7 @@ h_china = {
 					b_vi_long = {
 						province = 10853
 
-						color = { 15 53 125 }
+						color = { 36 129 166 }
 					}
 					b_thuong_nguyen = {
 						province = 10854
@@ -218998,7 +218998,7 @@ h_china = {
 				}
 			}
 			d_nghe_an = { # Localized as Cửu Chân
-				color = { 22 126 182 }
+				color = { 135 20 20 }
 
 				capital = c_nghe_an
 				market_capital = b_nam_dinh # Yusseter
@@ -219030,7 +219030,7 @@ h_china = {
 							name_list_han = cn_huaihuan
 						}
 
-						color = { 18 84 176 }
+						color = { 114 158 89 }
 					}
 					b_nghe_an_2 = {
 						province = 12509
@@ -219088,7 +219088,7 @@ h_china = {
 							name_list_han = cn_jiuzhen
 						}
 
-						color = { 21 101 167 }
+						color = { 133 179 105 }
 					}
 					b_lam_son = {
 						province = 11492
@@ -219111,7 +219111,7 @@ h_china = {
 				}
 			}
 			d_lam_tay = { # Localized as Sơn Tây
-				color = { 17 138 119 }
+				color = { 181 20 20 }
 
 				capital = c_lam_tay
 
@@ -219185,7 +219185,7 @@ h_china = {
 				}
 			}
 			d_thang_long = { # Localized as Thăng Long
-				color = { 13 74 188 }
+				color = { 161 20 5 }
 
 				capital = c_thang_long
 
@@ -219207,7 +219207,7 @@ h_china = {
 							name_list_han = cn_longbian
 						}
 
-						color = { 13 104 132 }
+						color = { 87 72 19 }
 					}
 					b_ha_bac = {
 						province = 10857
@@ -219267,7 +219267,7 @@ h_china = {
 		}
 
 		k_champa = { # Localized as Champa
-			color = { 104 63 176 }
+			color = { 165 60 35 }
 			capital = c_indrapura
 			cultural_names = {
 				name_list_english = cn_champa_en
@@ -219306,7 +219306,7 @@ h_china = {
 			}
 
 			d_indrapura = { # Localized as Amaravati
-				color = { 74 60 148 }
+				color = { 254 51 56 }
 						
 				cultural_names = {
 					name_list_vietnamese = cn_dong_duong
@@ -219315,7 +219315,7 @@ h_china = {
 				}
 				
 				c_indrapura = { # Localized as Indrapura
-					color = { 56 41 163 }
+					color = { 254 20 14 }
 						
 					cultural_names = {
 						name_list_vietnamese = cn_dong_duong
@@ -219354,11 +219354,11 @@ h_china = {
 					}
 				}
 				c_simhapura = { # Localized as Simhapura
-					color = { 90 69 151 }
+					color = { 254 20 28 }
 
 					b_simhapura = { # Localized as Simhapura
 						province = 10828
-						color = { 95 58 171 }
+						color = { 135 65 38 }
 					}
 					b_tan_xuyen = {
 						province = 11464
@@ -219397,14 +219397,14 @@ h_china = {
 				}
 			}
 			d_vijaya = { # Localized as Vijaya
-				color = { 113 57 183 }
+				color = { 243 80 38 }
 						
 				cultural_names = {
 					name_list_vietnamese = cn_do_ban
 				}
 
 				c_vijaya = { # Localized as Vijaya
-					color = { 142 38 189 }
+					color = { 254 20 20 }
 						
 					cultural_names = {
 						name_list_vietnamese = cn_do_ban
@@ -219412,7 +219412,7 @@ h_china = {
 
 					b_vijaya = { # Localized as Vijaya
 						province = 10827
-						color = { 167 39 134 }
+						color = { 196 27 22 }
 						
 						cultural_names = {
 							name_list_vietnamese = cn_do_ban
@@ -219435,7 +219435,7 @@ h_china = {
 					}
 				}
 				c_kauthara = {
-					color = { 112 64 174 }
+					color = { 254 20 20 }
 
 					b_kauthara = {
 						province = 10826
@@ -219457,7 +219457,7 @@ h_china = {
 				capital = c_panduranga
 
 				c_panduranga = {
-					color = { 148 63 149 }
+					color = { 254 20 21 }
 
 					b_panduranga = {
 						province = 10825
@@ -219465,7 +219465,7 @@ h_china = {
 					}
 					b_malithit = {
 						province = 10834
-						color = { 96 66 182 }
+						color = { 110 91 61 }
 					}
 					b_binh_tuy = {
 						province = 10921
@@ -219477,7 +219477,7 @@ h_china = {
 
 					b_baigaur = { # Localized as Baigaur
 						province = 10835
-						color = { 0 104 171 }
+						color = { 254 20 20 }
 					}
 					b_go_cong = {
 						province = 10917
@@ -219533,7 +219533,7 @@ h_china = {
 				}
 
 				c_guangzhou_1 = { # Localized as Guǎngzhōu
-					color = { 29 134 48 }
+					color = { 181 183 20 }
 
 					b_nanhai = {
 						province = 8892
@@ -219581,7 +219581,7 @@ h_china = {
 					}
 				}
 				c_yingde = { # # Localized as Yīngzhōu
-					color = { 1 118 55 }
+					color = { 55 95 130 }
 
 					b_zhenyang = {
 						province = 8902
@@ -219624,7 +219624,7 @@ h_china = {
 					b_xinxing = {
 						province = 8921
 
-						color = { 2 85 16 }
+						color = { 94 170 227 }
 					}
 					b_pingxing = {
 						province = 8923
@@ -219822,7 +219822,7 @@ h_china = {
 					}
 				}
 				c_dongguan = { #东莞 # Localized as Dōngguǎn
-					color = { 122 218 14 }
+					color = { 55 123 130 }
 
 					b_dongguan = {
 						province = 12380
@@ -219944,7 +219944,7 @@ h_china = {
 				capital = c_yazhou
 
 				c_yazhou = {
-					color = { 44 175 66 }
+					color = { 233 254 20 }
 
 					b_shecheng = {
 						province = 12930
@@ -220035,7 +220035,7 @@ h_china = {
 					b_chengmai = {
 						province = 12943
 
-						color = { 108 154 125 }
+						color = { 198 55 85 }
 					}
 				}
 			}
@@ -220702,7 +220702,7 @@ h_china = {
 		}
 
 	    	k_khitan = { # Localized as Khitan # Yusseter: k_khitan_china
-			color = { 20 59 184 }
+			color = { 115 135 30 }
 
 			capital = c_LIAO_linhuang
 
@@ -221571,7 +221571,7 @@ h_china = {
 					b_huile = {
 						province = 12157
 
-						color = { 107 83 81 }
+						color = { 84 69 176 }
 					}
 					b_lingwu = {
 						province = 12159
@@ -221581,7 +221581,7 @@ h_china = {
 					b_yaode = {
 						province = 13089
 
-						color = { 90 62 56 }
+						color = { 110 105 215 }
 					}
 					b_anle = {
 						province = 13140
@@ -221649,7 +221649,7 @@ h_china = {
 					b_wulan = {
 						province = 12962
 
-						color = { 81 59 58 }
+						color = { 70 235 185 }
 					}
 					b_roulang = {
 						province = 12351
@@ -221659,7 +221659,7 @@ h_china = {
 					b_shatuo = {
 						province = 9534
 
-						color = { 60 34 31 }
+						color = { 150 140 90 }
 					}
 				}
 				c_xiongzhou = { # Localized as Gāolán # Yusseter: c_gaolan_china
@@ -221668,12 +221668,12 @@ h_china = {
 					b_mingsha = { # Localized as Míngshāxiàn
 						province = 12160
 
-						color = { 121 100 97 }
+						color = { 177 247 71 }
 					}
 					b_fengan = { # Localized as Wèirúshuǐ
 						province = 12959
 
-						color = { 94 72 71 }
+						color = { 177 247 71 }
 					}
 					b_xiashi = {
 						province = 13086
@@ -221697,7 +221697,7 @@ h_china = {
 					b_huairong_2 = {
 						province = 12348
 
-						color = { 50 27 26 }
+						color = { 70 235 185 }
 					}
 					b_tiandu = {
 						province = 12349
@@ -221747,7 +221747,7 @@ h_china = {
 					b_longquan = {
 						province = 12181
 
-						color = { 66 69 81 }
+						color = { 116 245 254 }
 					}
 					b_suide = {
 						province = 10431
@@ -221865,7 +221865,7 @@ h_china = {
 				}
 
 				c_langshan = { # Localized as Fēngzhōu
-					color = { 80 82 60 }
+					color = { 27 66 88 }
 
 					cultural_names = { # Yusseter: REVIEW_ASIL_MOD_CULTURAL_NAMES
 						name_list_kirghiz = cn_uraqai
@@ -221892,7 +221892,7 @@ h_china = {
 					b_helan = {
 						province = 12961
 
-						color = { 77 81 57 }
+						color = { 90 125 215 }
 					}
 				}
 				c_keyimen = { # Localized as Lóubóbèi # Yusseter: c_wuda
@@ -221913,7 +221913,7 @@ h_china = {
 					b_zhongcun = { # Localized as Lóubóbèi
 						province = 9540
 
-						color = { 75 77 59 }
+						color = { 90 125 215 }
 					}
 					b_wuliji = { # Localized as Wūlìjí
 						province = 9541
@@ -221927,7 +221927,7 @@ h_china = {
 					b_hequ = {
 						province = 12974
 
-						color = { 77 81 59 }
+						color = { 80 212 60 }
 					}
 					b_yuduole = {
 						province = 12975
@@ -221937,7 +221937,7 @@ h_china = {
 					b_shengwei = {
 						province = 13095
 
-						color = { 52 59 32 }
+						color = { 80 212 60 }
 					}
 				}
 			}
@@ -221968,7 +221968,7 @@ h_china = {
 					b_jiuyuan = {
 						province = 9538
 
-						color = { 85 74 57 }
+						color = { 73 96 173 }
 					}
 					b_yongfeng = {
 						province = 12973
@@ -221986,7 +221986,7 @@ h_china = {
 		}
 
 		k_xia = { # Minya/Minyak # Localized as Héxī
-			color = { 33 63 120 }
+			color = { 55 55 50 }
 			capital = c_ganzhou
 			can_be_named_after_dynasty = no
 			cultural_names = {
@@ -222237,12 +222237,12 @@ h_china = {
 					b_chaganbulage = { # Localized as Chágànbùlāgé
 						province = 9533
 
-						color = { 69 66 59 }
+						color = { 115 115 255 }
 					}
 					b_chaogetuhure = { # Localized as Chāogétúhūrè
 						province = 9535
 
-						color = { 42 39 33 }
+						color = { 115 115 255 }
 					}
 				}
 				c_alxa = { # Localized as Ālàshāi
@@ -224491,7 +224491,7 @@ e_japan = { # Localized as Nippon
 	}
 
 	k_yamato = { #倭王権 # Localized as Nippon
-		color = { 96 3 6 }
+		color = { 134 20 4 }
 
 		capital = c_yamato # Yusseter: c_yamashiro
 		can_be_named_after_dynasty = no
@@ -224530,7 +224530,7 @@ e_japan = { # Localized as Nippon
 				b_kyo = { # Localized as Heian-Kyō
 					province = 10603
 					
-					color = { 84 9 11 }
+					color = { 217 51 63 }
 				}
 				b_uji = {
 					province = 10604
@@ -224565,7 +224565,7 @@ e_japan = { # Localized as Nippon
 				b_yoshino = { # Localized as Yoshino
 					province = 10613
 					
-					color = { 62 31 28 }
+					color = { 206 82 66 }
 				}
 				b_kofuku_ji = {
 					province = 10609
@@ -224590,7 +224590,7 @@ e_japan = { # Localized as Nippon
 				b_kawachi = { # Localized as Kawachi
 					province = 10606
 					
-					color = { 149 43 44 }
+					color = { 241 144 114 }
 				}
 				b_otori = {
 					province = 10601
@@ -224600,7 +224600,7 @@ e_japan = { # Localized as Nippon
 				b_izumi = {
 					province = 10602
 					
-					color = { 160 5 5 }
+					color = { 223 113 99 }
 				}
 			}
 		}
@@ -224627,7 +224627,7 @@ e_japan = { # Localized as Nippon
 				b_iyo = { # Localized as Iyo
 					province = 10506
 					
-					color = { 82 23 22 }
+					color = { 246 173 73 }
 				}
 				b_ishizuchi = {
 					province = 10507
@@ -224647,7 +224647,7 @@ e_japan = { # Localized as Nippon
 				b_uwa = { # Localized as Uwajima
 					province = 10510
 					
-					color = { 134 60 51 }
+					color = { 246 173 73 }
 				}
 			}
 
@@ -224712,7 +224712,7 @@ e_japan = { # Localized as Nippon
 				b_aki = {
 					province = 10503
 					
-					color = { 37 19 18 }
+					color = { 252 200 0 }
 				}
 				b_takaoka = {
 					province = 10504
@@ -224722,7 +224722,7 @@ e_japan = { # Localized as Nippon
 				b_hata = { # Localized as Hata
 					province = 10505
 					
-					color = { 161 70 60 }
+					color = { 219 132 73 }
 				}
 			}
 
@@ -224732,7 +224732,7 @@ e_japan = { # Localized as Nippon
 				b_nagusa = { # Localized as Kii
 					province = 10614
 					
-					color = { 120 28 21 }
+					color = { 187 85 72 }
 				}
 				b_kongobu_ji = {
 					province = 10615
@@ -224747,7 +224747,7 @@ e_japan = { # Localized as Nippon
 				b_muro = { # Localized as Tanabe
 					province = 10617
 					
-					color = { 175 25 11 }
+					color = { 187 85 72 }
 				}
 				b_kumano = {
 					province = 10618
@@ -224762,7 +224762,7 @@ e_japan = { # Localized as Nippon
 				b_awaji = { # Localized as Awaji
 					province = 10608
 					
-					color = { 140 86 89 }
+					color = { 236 109 81 }
 				}
 			}
 		}
@@ -224789,12 +224789,12 @@ e_japan = { # Localized as Nippon
 				b_kuwada = { # Localized as Tanba
 					province = 10638
 					
-					color = { 250 61 76 }
+					color = { 180 138 118 }
 				}
 				b_funai = { # Localized as Funai
 					province = 10640
 					
-					color = { 120 51 61 }
+					color = { 180 138 118 }
 				}
 				b_hikami = {
 					province = 10639
@@ -224909,7 +224909,7 @@ e_japan = { # Localized as Nippon
 				b_mino = {
 					province = 10620
 					
-					color = { 117 53 66 }
+					color = { 204 126 177 }
 				}
 				b_ochi = {
 					province = 10622
@@ -224934,7 +224934,7 @@ e_japan = { # Localized as Nippon
 				b_hino = { # Localized as Hino
 					province = 10629
 					
-					color = { 165 49 58 }
+					color = { 191 120 58 }
 				}
 			}
 
@@ -224944,7 +224944,7 @@ e_japan = { # Localized as Nippon
 				b_oki = { # Localized as Oki
 					province = 10641
 					
-					color = { 223 28 45 }
+					color = { 216 163 115 }
 				}
 			}
 		}
@@ -224996,7 +224996,7 @@ e_japan = { # Localized as Nippon
 				b_yasuna = {
 					province = 10579
 					
-					color = { 44 20 21 }
+					color = { 235 216 66 }
 				}
 				b_mitsugi = {
 					province = 10578
@@ -225026,17 +225026,17 @@ e_japan = { # Localized as Nippon
 				b_asa = {
 					province = 10567
 					
-					color = { 88 80 81 }
+					color = { 230 180 34 }
 				}
 				b_otsu = {
 					province = 10569
 					
-					color = { 73 55 57 }
+					color = { 208 87 107 }
 				}
 				b_abu = {
 					province = 10568
 					
-					color = { 20 15 16 }
+					color = { 230 180 34 }
 				}
 			}
 
@@ -225051,7 +225051,7 @@ e_japan = { # Localized as Nippon
 				b_tsuno = {
 					province = 10573
 					
-					color = { 100 82 84 }
+					color = { 247 193 20 }
 				}
 				b_kumage = {
 					province = 10572
@@ -225088,17 +225088,17 @@ e_japan = { # Localized as Nippon
 				b_shikama = { # Localized as Harima
 					province = 10594
 					
-					color = { 172 146 145 }
+					color = { 248 184 98 }
 				}
 				b_ibo = { # Localized as Ibo
 					province = 10593
 					
-					color = { 89 64 65 }
+					color = { 248 184 98 }
 				}
 				b_akashi = { # Localized as Akashi
 					province = 10595
 					
-					color = { 226 145 148 }
+					color = { 248 184 98 }
 				}
 				b_shiso = {
 					province = 10596
@@ -225143,7 +225143,7 @@ e_japan = { # Localized as Nippon
 				b_oku = { # Localized as Oku
 					province = 10587
 					
-					color = { 248 216 222 }
+					color = { 251 210 107 }
 				}
 			}
 
@@ -225153,7 +225153,7 @@ e_japan = { # Localized as Nippon
 				b_tomata = { # Localized as Mimasaka
 					province = 10592
 					
-					color = { 127 88 84 }
+					color = { 243 152 0 }
 				}
 				b_mashima = {
 					province = 10590
@@ -225207,12 +225207,12 @@ e_japan = { # Localized as Nippon
 				b_katori = { # Localized as Katori
 					province = 10769
 
-					color = { 246 62 153 }
+					color = { 157 137 108 }
 				}
 				b_chiba = { # Localized as Chiba
 					province = 10768
 
-					color = { 244 162 199 }
+					color = { 157 137 108 }
 				}
 				b_inba = {
 					province = 10721
@@ -225227,7 +225227,7 @@ e_japan = { # Localized as Nippon
 				b_ibaraki = { # Localized as Ibaraki
 					province = 10722
 
-					color = { 161 40 85 }
+					color = { 110 121 85 }
 				}
 				b_kashima_hitachi = {
 					province = 10772
@@ -225257,12 +225257,12 @@ e_japan = { # Localized as Nippon
 				b_ichihara = { # Localized as Kazusa
 					province = 10761
 
-					color = { 71 15 36  }
+					color = { 203 185 148 }
 				}
 				b_awa = {
 					province = 10760
 
-					color = { 143 89 104  }
+					color = { 237 109 61 }
 				}
 				b_ichinomiya = {
 					province = 10762
@@ -225297,7 +225297,7 @@ e_japan = { # Localized as Nippon
 				b_shioya = { # Localized as Shioya
 					province = 10669
 
-					color = { 144 80 110 }
+					color = { 73 74 65 }
 				}
 			}
 		}
@@ -225335,17 +225335,17 @@ e_japan = { # Localized as Nippon
 				b_toshima = { # Localized as Edo
 					province = 10730
 
-					color = { 123 92 101 }
+					color = { 216 163 115 }
 				}
 				b_iruma = { # Localized as Iruma
 					province = 10727
 
-					color = { 116 16 38 }
+					color = { 216 163 115 }
 				}
 				b_chichibu = { # Localized as Chichibu
 					province = 10729
 
-					color = { 72 7 23 }
+					color = { 216 163 115 }
 				}
 			}
 
@@ -225355,7 +225355,7 @@ e_japan = { # Localized as Nippon
 				b_kamakura = { # Localized as Kamakura
 					province = 10765
 
-					color = { 144 113 120 }
+					color = { 187 85 53 }
 				}
 				b_hakone = {
 					province = 10766
@@ -225365,7 +225365,7 @@ e_japan = { # Localized as Nippon
 				b_osumi = {
 					province = 10684
 
-					color = { 197 113 143 }
+					color = { 0 123 237 }
 				}
 			}
 
@@ -225390,7 +225390,7 @@ e_japan = { # Localized as Nippon
 				b_gunma = { # Localized as Umayabashi
 					province = 10672
 
-					color = { 28 14 18 }
+					color = { 173 125 76 }
 				}
 				b_tone = {
 					province = 10670
@@ -225405,7 +225405,7 @@ e_japan = { # Localized as Nippon
 				b_agatsuma = { # Localized as Agatsuma
 					province = 10673
 
-					color = { 44 27 28 }
+					color = { 173 125 76 }
 				}
 			}
 		}
@@ -225442,7 +225442,7 @@ e_japan = { # Localized as Nippon
 				b_iga = {
 					province = 10738
 
-					color = { 94 67 79 }
+					color = { 171 105 83 }
 				}
 				b_mie = {
 					province = 10755
@@ -225452,7 +225452,7 @@ e_japan = { # Localized as Nippon
 				b_shima = {
 					province = 10758
 
-					color = { 128 61 88 }
+					color = { 196 163 191 }
 				}
 			}
 
@@ -225462,7 +225462,7 @@ e_japan = { # Localized as Nippon
 				b_nakashima = { # Localized as Owari
 					province = 10754
 
-					color = { 117 2 44 }
+					color = { 157 91 139 }
 				}
 				b_atsuta = {
 					province = 10752
@@ -225482,7 +225482,7 @@ e_japan = { # Localized as Nippon
 				b_atsumi = { # Localized as Toyohara
 					province = 10748
 
-					color = { 208 67 131 }
+					color = { 165 154 202 }
 				}
 				b_nukata = {
 					province = 10750
@@ -225492,7 +225492,7 @@ e_japan = { # Localized as Nippon
 				b_shitara = { # Localized as Shitara
 					province = 10749
 
-					color = { 213 145 169 }
+					color = { 165 154 202 }
 				}
 				b_kamo_mikawa = {
 					province = 10751
@@ -225574,12 +225574,12 @@ e_japan = { # Localized as Nippon
 				b_inukami = { # Localized as Inukami
 					province = 10741
 
-					color = { 249 200 221 }
+					color = { 208 87 107 }
 				}
 				b_azai = { # Localized as Azai
 					province = 10740
 
-					color = { 130 83 96 }
+					color = { 208 87 107 }
 				}
 			}
 
@@ -225599,7 +225599,7 @@ e_japan = { # Localized as Nippon
 				b_kani = {
 					province = 10744
 
-					color = { 169 120 138 }
+					color = { 210 75 138 }
 				}
 				b_motosu = {
 					province = 10746
@@ -225629,7 +225629,7 @@ e_japan = { # Localized as Nippon
 				b_mashita = { # Localized as Mashita
 					province = 10656
 
-					color = { 246 71 164 }
+					color = { 204 166 191 }
 				}
 			}
 			
@@ -225649,12 +225649,12 @@ e_japan = { # Localized as Nippon
 				b_saku = {
 					province = 10663
 
-					color = { 203 103 148 }
+					color = { 101 49 142 }
 				}
 				b_azumi = {
 					province = 10664
 
-					color = { 119 11 56 }
+					color = { 91 59 152 }
 				}
 			}
 			
@@ -225664,7 +225664,7 @@ e_japan = { # Localized as Nippon
 				b_yatsushiro = {
 					province = 10682
 
-					color = { 40 31 34 }
+					color = { 73 55 89 }
 				}
 				b_tsuru = {
 					province = 10680
@@ -225701,7 +225701,7 @@ e_japan = { # Localized as Nippon
 				b_nyu = { # Localized as Echizen
 					province = 10735
 
-					color = { 202 155 183 }
+					color = { 192 198 201 }
 				}
 				b_ono_echizen = {
 					province = 10733
@@ -225716,12 +225716,12 @@ e_japan = { # Localized as Nippon
 				b_wakasa = {
 					province = 10737
 
-					color = { 84 64 74 }
+					color = { 201 117 134 }
 				}
 				b_sakai = { # Localized as Sakai
 					province = 10734
 
-					color = { 250 169 220 }
+					color = { 192 198 201 }
 				}
 			}
 
@@ -225731,7 +225731,7 @@ e_japan = { # Localized as Nippon
 				b_kubiki = { # Localized as Echigo
 					province = 10652
 
-					color = { 132 76 104 }
+					color = { 56 60 60 }
 				}
 				b_yahiko = {
 					province = 10696
@@ -225746,12 +225746,12 @@ e_japan = { # Localized as Nippon
 				b_iwafune = { # Localized as Iwafune
 					province = 10650
 
-					color = { 88 69 75 }
+					color = { 56 60 60 }
 				}
 				b_sado = {
 					province = 10649
 
-					color = { 51 23 36 }
+					color = { 173 173 173 }
 				}
 				b_uonuma = {
 					province = 10653
@@ -225766,7 +225766,7 @@ e_japan = { # Localized as Nippon
 				b_imizu = { # Localized as Etchū
 					province = 10676
 
-					color = { 144 68 112 }
+					color = { 89 88 87 }
 				}
 				b_tateyama = {
 					province = 10677
@@ -225781,12 +225781,12 @@ e_japan = { # Localized as Nippon
 				b_kashima = {
 					province = 10675
 
-					color = { 231 187 210 }
+					color = { 110 121 85 }
 				}
 				b_fugeshi = { # Localized as Fugeshi
 					province = 10674
 
-					color = { 112 85 99 }
+					color = { 123 124 125 }
 				}
 			}
 
@@ -225796,7 +225796,7 @@ e_japan = { # Localized as Nippon
 				b_enuma = { # Localized as Enuma
 					province = 10679
 
-					color = { 60 34 48 }
+					color = { 148 148 149 }
 				}
 				b_haku = {
 					province = 10678
@@ -225808,7 +225808,7 @@ e_japan = { # Localized as Nippon
 	}
 	
 	k_tsukushi = { #倭王権 # Localized as Tsukushi
-		color = { 210 145 30 }
+		color = { 95 25 25 }
 
 		capital = c_chikuzen
 		can_be_named_after_dynasty = no
@@ -225854,7 +225854,7 @@ e_japan = { # Localized as Nippon
 				b_hakata = { # Localized as Hakata
 					province = 10529
 					
-					color = { 109 86 45 }
+					color = { 132 235 203 }
 				}
 				b_munakata = {
 					province = 10530
@@ -225874,12 +225874,12 @@ e_japan = { # Localized as Nippon
 				b_oita = { # Localized as Bungo
 					province = 10518
 					
-					color = { 85 73 59 }
+					color = { 132 185 153 }
 				}
 				b_amabe = { # Localized as Usuki
 					province = 10520
 					
-					color = { 152 127 78 }
+					color = { 132 185 153 }
 				}
 				b_ono = {
 					province = 10522
@@ -225894,7 +225894,7 @@ e_japan = { # Localized as Nippon
 				b_hita = {
 					province = 10524
 					
-					color = { 36 27 18 }
+					color = { 230 185 15 }
 				}
 			}
 
@@ -225904,7 +225904,7 @@ e_japan = { # Localized as Nippon
 				b_usa = { # Localized as Usa
 					province = 10525
 					
-					color = { 232 169 56 }
+					color = { 182 185 203 }
 				}
 				b_hiko = {
 					province = 10527
@@ -225924,7 +225924,7 @@ e_japan = { # Localized as Nippon
 				b_mii = { # Localized as Chikugo
 					province = 10533
 					
-					color = { 129 76 19 }
+					color = { 157 210 203 }
 				}
 				b_mizuma = {
 					province = 10532
@@ -226001,7 +226001,7 @@ e_japan = { # Localized as Nippon
 				b_kagoshima = { # Localized as Kagoshima
 					province = 10557
 					
-					color = { 210 151 78 }
+					color = { 113 27 20 }
 				}
 				b_isa = {
 					province = 10558
@@ -226016,7 +226016,7 @@ e_japan = { # Localized as Nippon
 				b_mashiki = { # Localized as Mashiki
 					province = 10550
 					
-					color = { 200 111 45 }
+					color = { 50 123 187 }
 				}
 				b_aso_higo = {
 					province = 10552
@@ -226031,7 +226031,7 @@ e_japan = { # Localized as Nippon
 				b_amakusa = { # Localized as Higo
 					province = 12537
 					
-					color = { 250 153 34 }
+					color = { 50 123 187 }
 				}
 				b_yatsushiro_higo = {
 					province = 10555
@@ -226041,7 +226041,7 @@ e_japan = { # Localized as Nippon
 				b_kuma = { # Localized as Kuma
 					province = 10556
 					
-					color = { 129 55 8 }
+					color = { 50 123 187 }
 				}
 			}
 			
@@ -226051,7 +226051,7 @@ e_japan = { # Localized as Nippon
 				b_koyu = { # Localized as Hyūga
 					province = 10540
 					
-					color = { 109 86 44 }
+					color = { 0 173 187 }
 				}
 				b_naka = {
 					province = 10543
@@ -226061,17 +226061,17 @@ e_japan = { # Localized as Nippon
 				b_miyazaki = { # Localized as Miyazaki
 					province = 10542
 					
-					color = { 170 105 33 }
+					color = { 133 68 52 }
 				}
 				b_usuki = { # Localized as Usuki
 					province = 10541
 					
-					color = { 214 172 130 }
+					color = { 0 173 187 }
 				}
 				b_morokata = { # Localized as Morokata
 					province = 10544
 					
-					color = { 249 172 37 }
+					color = { 0 173 187 }
 				}
 			}
 
@@ -226081,7 +226081,7 @@ e_japan = { # Localized as Nippon
 				b_soo = { # Localized as Sō
 					province = 10547
 					
-					color = { 174 127 41 }
+					color = { 0 123 237 }
 				}
 				b_kimotsuki = {
 					province = 10545
@@ -229781,7 +229781,7 @@ e_burma = { # Localized as Tambadipa
 	k_pagan = {
 		can_be_named_after_dynasty = no
 		definite_form = yes
-		color = { 143 70 136 }
+		color = { 200 175 32 }
 		capital = c_pagan
 
 		ai_primary_priority = {
@@ -229833,7 +229833,7 @@ e_burma = { # Localized as Tambadipa
 		}
 
 		d_pagan = { # Localized as Pagan
-			color = { 117 76 123 }
+			color = { 254 117 53 }
 
 			capital = c_pagan #Pagan
 			cultural_names = {
@@ -229851,7 +229851,7 @@ e_burma = { # Localized as Tambadipa
 			}
 
 			c_pagan = { # Localized as Pagan
-				color = { 71 62 77 }
+				color = { 250 90 38 }
 
 				cultural_names = {
 					name_list_pyu = cn_tampa
@@ -229896,12 +229896,12 @@ e_burma = { # Localized as Tambadipa
 						name_list_han_chu = cn_pugan
 					}
 
-					color = { 90 74 107 }
+					color = { 116 10 174 }
 				}
 				b_popa = { # Localized as Popa
 					province = 9551
 
-					color = { 107 73 121 }
+					color = { 120 20 160 }
 					cultural_names = {
 						name_list_sinhala = cn_popa_pali
 						name_list_hindustani = cn_popa_pali
@@ -229916,7 +229916,7 @@ e_burma = { # Localized as Tambadipa
 				b_tantkyitaung = {
 					province = 9553
 
-					color = { 126 109 149 }
+					color = { 116 50 164 }
 				}
 				b_nyaung_u = { # Localized as Nyaung U
 					province = 9552
@@ -229949,17 +229949,17 @@ e_burma = { # Localized as Tambadipa
 				}
 			}
 			c_kyaukse = { # Localized as Kyaukse
-				color = { 135 67 146 }
+				color = { 230 107 26 }
 
 				b_kyaukse = {
 					province = 9559
 
-					color = { 92 65 105 }
+					color = { 106 40 194 }
 				}
 				b_maingmaw = {
 					province = 9560
 
-					color = { 113 63 119 }
+					color = { 96 20 164 }
 				}
 				b_mekkhaya = {
 					province = 9561
@@ -229979,11 +229979,11 @@ e_burma = { # Localized as Tambadipa
 						name_list_lao = cn_yong_huai
 					}
 
-					color = { 147 50 146 }
+					color = { 120 88 13 }
 				}
 			}
 			c_minbu = { # Localized as Minbu
-				color = { 146 115 162 }
+				color = { 254 110 20 }
 
 				b_minbu = { # Localized as Minbu
 					province = 9562
@@ -229991,17 +229991,17 @@ e_burma = { # Localized as Tambadipa
 						name_list_pyu = cn_sagu
 					}
 
-					color = { 109 98 121 }
+					color = { 116 40 204 }
 				}
 				b_salin = {
 					province = 9563
 
-					color = { 195 162 202 }
+					color = { 116 10 174 }
 				}
 				b_ngape = {
 					province = 9564
 
-					color = { 125 93 149 }
+					color = { 96 50 204 }
 				}
 				b_shwesettaw = { # Localized as Shwesettaw
 					province = 9565
@@ -230023,7 +230023,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_lao = cn_sagaing_tai
 					}
 
-					color = { 92 80 99 }
+					color = { 146 0 194 }
 				}
 				b_halin = {
 					province = 9569
@@ -230033,16 +230033,16 @@ e_burma = { # Localized as Tambadipa
 				b_myinmu = {
 					province = 9639
 
-					color = { 147 81 160 }
+					color = { 146 0 194 }
 				}
 			}
 			c_yamethin = { # Localized as Yamethin
-				color = { 76 40 82 }
+				color = { 230 100 38 }
 
 				b_yamethin = {
 					province = 9571
 
-					color = { 94 57 107 }
+					color = { 86 0 194 }
 				}
 				b_peikthanomyo = {
 					province = 9574
@@ -230055,13 +230055,13 @@ e_burma = { # Localized as Tambadipa
 						name_list_pyu = cn_binnaka_pyu
 					}
 
-					color = { 154 97 154 }
+					color = { 96 0 124 }
 				}
 			}
 		}
 
 		d_tagaung  = { # Localized as Tagaung
-			color = { 166 104 167 }
+			color = { 202 188 61 }
 
 			capital = c_takon # Takon
 			cultural_names = {
@@ -230071,7 +230071,7 @@ e_burma = { # Localized as Tambadipa
 			}
 
 			c_takon = { # Localized as Takon
-				color = { 115 97 121 }
+				color = { 218 190 75 }
 				cultural_names = {
 					name_list_sinhala = cn_sankassa
 					name_list_hindustani = cn_sankassa
@@ -230081,7 +230081,7 @@ e_burma = { # Localized as Tambadipa
 				b_takon = { #AKA Tagaung
 					province = 9643
 
-					color = { 73 65 80 }
+					color = { 204 67 190 }
 					cultural_names = {
 						name_list_sinhala = cn_sankassa
 						name_list_hindustani = cn_sankassa
@@ -230091,7 +230091,7 @@ e_burma = { # Localized as Tambadipa
 				b_wuntho = {
 					province = 9644
 
-					color = { 88 67 94 }
+					color = { 211 87 97 }
 				}
 				b_htigyaing = {
 					province = 9645
@@ -230101,16 +230101,16 @@ e_burma = { # Localized as Tambadipa
 				b_myedu = {
 					province = 9646
 
-					color = { 116 65 122 }
+					color = { 154 57 170 }
 				}
 			}
 			c_madaya = { # Localized as Madaya
-				color = { 137 95 136 }
+				color = { 254 254 112 }
 
 				b_madaya = {
 					province = 9640
 
-					color = { 93 78 96 }
+					color = { 136 25 184 }
 				}
 				b_momeik = {
 					province = 9642
@@ -230120,7 +230120,7 @@ e_burma = { # Localized as Tambadipa
 				b_singu = {
 					province = 9641
 
-					color = { 157 80 156 }
+					color = { 146 20 194 }
 				}
 			}
 			c_hanlan = { # Localized as Maukkadaw # Yusseter: c_maukkadaw
@@ -230134,7 +230134,7 @@ e_burma = { # Localized as Tambadipa
 				b_maukkadaw = {
 					province = 9622
 
-					color = { 163 86 163 }
+					color = { 144 47 180 }
 				}
 				b_mingiu = {
 					province = 9623
@@ -230143,7 +230143,7 @@ e_burma = { # Localized as Tambadipa
 				}
 			}
 			c_kale = { # Localized as Kalemyo
-				color = { 168 82 154 }
+				color = { 249 186 97 }
 				cultural_names = {
 					name_list_tai = cn_kale_tai
 					name_list_zhuang = cn_kale_tai
@@ -230155,7 +230155,7 @@ e_burma = { # Localized as Tambadipa
 				b_kale = {
 					province = 9624
 
-					color = { 126 82 127 }
+					color = { 214 87 150 }
 					cultural_names = {
 						name_list_tai = cn_kale_tai
 						name_list_zhuang = cn_kale_tai
@@ -230178,7 +230178,7 @@ e_burma = { # Localized as Tambadipa
 		}
 
 		d_sriksetra = { # Localized as Sriksetra
-			color = { 96 37 79 }
+			color = { 224 166 78 }
 
 			capital = c_sriksetra
 			cultural_names = {
@@ -230189,7 +230189,7 @@ e_burma = { # Localized as Tambadipa
 			}
 
 			c_sriksetra = { # Localized as Śrī Kṣetra
-				color = { 69 39 67 }
+				color = { 246 170 60 }
 				cultural_names = {
 					name_list_sinhala = cn_sirikhetta
 					name_list_hindustani = cn_sirikhetta
@@ -230220,7 +230220,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_han_chu = cn_shilichadaluo
 					}
 
-					color = { 105 65 107 }
+					color = { 150 40 90 }
 				}
 				b_myede = {
 					province = 9589
@@ -230233,7 +230233,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_pyu = cn_inbe
 					}
 
-					color = { 135 57 131 }
+					color = { 136 30 83 }
 				}
 				b_taungdwingyi = {
 					province = 9634
@@ -230272,7 +230272,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_mon = cn_guhtut
 					}
 
-					color = { 178 67 128 }
+					color = { 140 60 70 }
 				}
 			}
 			c_toungoo = {
@@ -230282,12 +230282,12 @@ e_burma = { # Localized as Tambadipa
 					name_list_hindustani = cn_ketumati
 					name_list_sinhala = cn_ketumati
 				}
-				color = { 153 73 148 }
+				color = { 180 130 52 }
 
 				b_toungoo = {
 					province = 9593
 
-					color = { 107 71 112 }
+					color = { 150 90 40 }
 					cultural_names = {
 						name_list_sinhala = cn_ketumati
 						name_list_hindustani = cn_ketumati
@@ -230304,18 +230304,18 @@ e_burma = { # Localized as Tambadipa
 						name_list_lao = cn_mueang_pai
 					}
 
-					color = { 126 69 121 }
+					color = { 240 141 113 }
 				}
 				b_swa = {
 					province = 9595
 
-					color = { 173 58 167 }
+					color = { 160 100 50 }
 				}
 			}
 		}
 
 		d_arakan = { # Localized as Arakan
-			color = { 179 61 120 }
+			color = { 208 139 17 }
 
 			capital = c_vaisali
 			cultural_names = {
@@ -230327,7 +230327,7 @@ e_burma = { # Localized as Tambadipa
 			}
 
 			c_vaisali = { # Localized as Vaiśālī
-				color = { 133 69 117 }
+				color = { 198 135 44 }
 
 				cultural_names = {
 					name_list_burmese = cn_waithali
@@ -230345,7 +230345,7 @@ e_burma = { # Localized as Tambadipa
 				b_launggyet = {
 					province = 9577
 
-					color = { 173 116 149 }
+					color = { 210 17 62 }
 				}
 				b_mrauk_u = {
 					province = 9578
@@ -230365,21 +230365,21 @@ e_burma = { # Localized as Tambadipa
 				b_akyab = {
 					province = 9580
 
-					color = { 148 93 135 }
+					color = { 230 57 52 }
 				}
 			}
 			c_ramu = { # Localized as Ramu
-				color = { 149 62 103 }
+				color = { 179 146 20 }
 
 				b_ramu = {
 					province = 9581
 
-					color = { 108 62 93 }
+					color = { 230 67 42 }
 				}
 				b_dianga = {
 					province = 9582
 
-					color = { 189 107 132 }
+					color = { 230 67 42 }
 				}
 			}
 			c_thabeik_taung = { # Localized as Mayu
@@ -230393,11 +230393,11 @@ e_burma = { # Localized as Tambadipa
 				b_matamuhuri = {
 					province = 9584
 
-					color = { 175 43 106 }
+					color = { 200 37 52 }
 				}
 			}
 			c_sandoway = { # Localized as Sandoway
-				color = { 180 37 84 }
+				color = { 201 125 20 }
             	cultural_names = {
             		name_list_sinhala = cn_dvaravati_arakan
             		name_list_hindustani = cn_dvaravati_arakan
@@ -230407,7 +230407,7 @@ e_burma = { # Localized as Tambadipa
 				b_sandoway = {
 					province = 9585
 
-					color = { 139 51 98 }
+					color = { 230 47 82 }
                 	cultural_names = {
                 		name_list_sinhala = cn_dvaravati_arakan
                 		name_list_hindustani = cn_dvaravati_arakan
@@ -230422,7 +230422,7 @@ e_burma = { # Localized as Tambadipa
 				b_an = {
 					province = 9587
 
-					color = { 200 12 76 }
+					color = { 215 60 110 }
 				}
 			}
 		}
@@ -230476,7 +230476,7 @@ e_burma = { # Localized as Tambadipa
 			}
 
 			c_thaton = { # Localized as Sadhuim
-				color = { 95 59 118 }
+				color = { 213 208 172 }
 
 				cultural_names = {
 					name_list_mon = cn_sadhuim
@@ -230507,7 +230507,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_lao = cn_sathoem
 					}
 
-					color = { 62 51 77 }
+					color = { 76 40 181 }
 				}
 				b_muttina = {
 					province = 9628
@@ -230522,21 +230522,21 @@ e_burma = { # Localized as Tambadipa
 						name_list_zhuang = cn_morlumlerng
 					}
 
-					color = { 103 49 138 }
+					color = { 143 132 177 }
 				}
 				b_taikkala = {
 					province = 9630
 
-					color = { 116 89 152 }
+					color = { 76 40 181 }
 				}
 			}
 			c_sittaung = { # Localized as Sittaung
-				color = { 123 53 134 }
+				color = { 254 132 67 }
 
 				b_sittaung = {
 					province = 9637
 
-					color = { 79 52 93 }
+					color = { 66 40 201 }
 				}
 				b_shwegyin = {
 					province = 9638
@@ -230545,7 +230545,7 @@ e_burma = { # Localized as Tambadipa
 				}
 			}
 			c_pegu = { # Localized as Pegu
-				color = { 160 30 187 }
+				color = { 254 153 83 }
 
 				cultural_names = {
 					name_list_tai = cn_phakho
@@ -230577,7 +230577,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_burmese = cn_bago
 					}
 
-					color = { 109 47 146 }
+					color = { 76 120 241 }
 				}
 				b_tharrawaddy = {
 					province = 9635
@@ -230585,12 +230585,12 @@ e_burma = { # Localized as Tambadipa
 						name_list_mon = cn_sarawatoi
 					}
 
-					color = { 142 36 160 }
+					color = { 76 80 241 }
 				}
 				b_phyu = {
 					province = 9636
 
-					color = { 136 23 174 }
+					color = { 96 100 141 }
 				}
 			}
 			c_dagon = {
@@ -230599,7 +230599,7 @@ e_burma = { # Localized as Tambadipa
 					name_list_zhuang = cn_tagoeng
 					name_list_mon = cn_lagun
 				}
-				color = { 165 31 163 }
+				color = { 218 122 100 }
 
 				b_dagon = {
 					province = 9598
@@ -230609,7 +230609,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_mon = cn_lagun
 					}
 
-					color = { 109 43 124 }
+					color = { 96 110 151 }
 				}
 				b_syriam = {
 					province = 9597
@@ -230619,7 +230619,7 @@ e_burma = { # Localized as Tambadipa
 				b_krapan = {
 					province = 9599
 
-					color = { 144 25 152 }
+					color = { 56 90 151 }
 					cultural_names = {
 						name_list_burmese = cn_dala
 					}
@@ -230627,7 +230627,7 @@ e_burma = { # Localized as Tambadipa
 				b_bogale = {
 					province = 9626
 
-					color = { 166 12 141 }
+					color = { 56 120 151 }
 				}
 			}
 			c_kusumi = { # Localized as Kusima # Yusseter: c_kusima
@@ -230655,7 +230655,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_mon = cn_ronmra
 					}
 
-					color = { 141 78 154 }
+					color = { 45 120 251 }
 				}
 				b_negrais = {
 					province = 9631
@@ -230675,7 +230675,7 @@ e_burma = { # Localized as Tambadipa
 		}
 		
 		d_mongnai = { # Localized as Möngnai
-			color = { 195 136 194 }
+			color = { 216 143 102 }
 			cultural_names = {
 				name_list_burmese = cn_mone
 				name_list_tai = cn_mueang_nai
@@ -230685,7 +230685,7 @@ e_burma = { # Localized as Tambadipa
 			}
 
 			c_mongnai = { # Localized as Möngnai
-				color = { 143 124 149 }
+				color = { 214 124 56 }
 				cultural_names = {
 					name_list_burmese = cn_mone
 					name_list_tai = cn_mueang_nai
@@ -230706,7 +230706,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_lao = cn_mueang_nai
 					}
 
-					color = { 99 88 108 }
+					color = { 212 159 144 }
 				}
 				b_mongnawn = {
 					province = 10972
@@ -230720,11 +230720,11 @@ e_burma = { # Localized as Tambadipa
 						name_list_burmese = cn_maukme
 					}
 
-					color = { 149 86 169 }
+					color = { 116 127 49 }
 				}
 			}
 			c_hsenwi = { # Localized as Hsenwi
-				color = { 165 120 162 }
+				color = { 198 175 166 }
 				cultural_names = {
 					name_list_burmese = cn_theinni
 					name_list_tai = cn_saenwi
@@ -230753,7 +230753,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_lao = cn_saenwi
 					}
 
-					color = { 121 101 124 }
+					color = { 23 153 155 }
 				}
 				b_monghsu = {
 					province = 11486
@@ -230774,7 +230774,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_lao = cn_sipo
 					}
 
-					color = { 151 95 152 }
+					color = { 178 119 128 }
 				}
 				b_mongmit = {
 					province = 11452
@@ -230805,7 +230805,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_burmese = cn_legya
 					}
 
-					color = { 192 96 200 }
+					color = { 189 106 81 }
 				}
 				b_mongkung = {
 					province = 10974
@@ -230815,13 +230815,13 @@ e_burma = { # Localized as Tambadipa
 						name_list_burmese = cn_maingkaing
 					}
 
-					color = { 181 91 174 }
+					color = { 127 97 71 }
 				}
 			}
 		}
 
 		d_yongchang = { # Localized as Yǒngchāng
-			color = { 190 62 195 }
+			color = { 254 239 254 }
 
 			c_yongchang_yongchang = { # Localized as Yǒngchāng # Yusseter: c_yongchang
 				color = { 128 74 149 }
@@ -230908,7 +230908,7 @@ e_burma = { # Localized as Tambadipa
 				}
 			}
 			c_myitkyina = { # Localized as Myitkyina
-				color = { 96 35 86 }
+				color = { 231 168 96 }
 				
 				cultural_names = {
 					name_list_yi = cn_lishui
@@ -230943,7 +230943,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_zhuang = cn_mongkhwan_tai
 					}
 
-					color = { 73 39 74 }
+					color = { 168 103 178 }
 				}
 				b_danai = {
 					province = 10984
@@ -230996,7 +230996,7 @@ e_burma = { # Localized as Tambadipa
 				}
 			}
 			c_putao = { # Localized as Putao
-				color = { 127 20 94 }
+				color = { 254 208 80 }
 				cultural_names = {
 					name_list_tai = cn_hkamti_long
 					name_list_zhuang = cn_hkamti_long
@@ -231007,7 +231007,7 @@ e_burma = { # Localized as Tambadipa
 
 				b_putao = {
 					province = 10979
-					color = { 86 27 80 }
+					color = { 178 163 103 }
 					cultural_names = {
 						name_list_tai = cn_hkamti_long
 						name_list_zhuang = cn_hkamti_long
@@ -231054,7 +231054,7 @@ e_burma = { # Localized as Tambadipa
 						name_list_han_chu = cn_guogan
 					}
 
-					color = { 158 82 152 }
+					color = { 185 232 235 }
 				}
 			}
 		}
@@ -231107,7 +231107,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 		}
 
 		d_lop_buri = { # Localized as Lavapura
-			color = { 255 81 5 }
+			color = { 176 20 97 }
 
 			capital = c_lop_buri
 			market_capital = b_nakhon_pathom # Yusseter
@@ -231159,11 +231159,11 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				}
 			}
 			c_khu_bua = { # Localized as Khu Bua
-				color = { 210 69 6 }
+				color = { 156 20 50 }
 
 				b_khu_bua = {
 					province = 10821
-					color = { 189 63 5 }
+					color = { 79 87 184 }
 				}
 				b_uthai_thani = {
 					province = 10969
@@ -231178,11 +231178,11 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				cultural_names = {
 					name_list_tai = cn_suphannaphum
 				}
-				color = { 187 104 7 }
+				color = { 129 20 15 }
 
 				b_nakhon_pathom = {
 					province = 10911
-					color = { 135 107 9 }
+					color = { 202 97 244 }
 				}
 				b_bangkok = {
 					province = 10950
@@ -231194,13 +231194,13 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				}
 				b_u_thong = {
 					province = 12852
-					color = { 183 120 6 }
+					color = { 202 97 184 }
 				}
 				
 			}
 		}
 		d_sukhothai = { # Localized as Sukhothai
-			color = { 181 154 4 }
+			color = { 215 20 20 }
 
 			capital = c_sukhothai
 
@@ -231215,11 +231215,11 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 			}
 
 			c_chakangrao = { # Localized as Chakangrao
-				color = { 152 147 3 }
+				color = { 197 29 37 }
 
 				b_chakangrao = {
 					province = 12504
-					color = { 113 125 3 }
+					color = { 144 114 219 }
 				}
 				b_kamphaeng_phet = {
 					province = 10955
@@ -231231,15 +231231,15 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				}
 			}
 			c_phetchabun = {
-				color = { 140 195 3 }
+				color = { 180 42 13 }
 
 				b_phetchabun = {
 					province = 10956
-					color = { 148 255 3 }
+					color = { 122 41 115 }
 				}
 				b_phitsanulok = {
 					province = 10953
-					color = { 116 168 3 }
+					color = { 182 144 242 }
 				}
 				b_phichit = {
 					province = 10954
@@ -231251,7 +231251,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				}
 			}
 			c_sukhothai = { # Localized as Sukhothai
-				color = { 206 143 5 }
+				color = { 203 49 20 }
 	
 				cultural_names = {
 					name_list_tai = cn_sukothai
@@ -231275,11 +231275,11 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 						name_list_han_chu = cn_suguotai
 					}
 
-					color = { 168 112 6 }
+					color = { 173 61 173 }
 				}
 				b_si_satchanalai = { # Phichai / Sawangkaburi
 					province = 12854
-					color = { 211 187 6 }
+					color = { 173 61 173 }
 					cultural_names = {
 						name_list_sinhala = cn_sajjanalaya
 						name_list_hindustani = cn_sajjanalaya
@@ -231296,7 +231296,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				}
 			}
 			c_lampang = { # Localized as Lampang
-				color = { 210 189 3 }
+				color = { 0 102 255 }
 				cultural_names = {
 					name_list_tai = cn_lampang
 					name_list_bengali = cn_khelanga
@@ -231310,7 +231310,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				
 				b_lampang = {
 					province = 10952
-					color = { 254 246 2 }
+					color = { 0 102 255 }
 					cultural_names = {
 						name_list_lanna = cn_lakhon
 						name_list_siamese = cn_lampang
@@ -231324,11 +231324,11 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				}
 				b_phayao = { # Phichai / Sawangkaburi
 					province = 12855
-					color = { 255 172 3 }
+					color = { 31 119 147 }
 				}
 				b_phrae = {
 					province = 11448
-					color = { 159 212 4 }
+					color = { 123 176 186 }
 				}
 			}
 		}
@@ -231426,7 +231426,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 						name_list_lao = cn_tawai
 					}
 
-					color = { 202 94 8 }
+					color = { 78 105 189 }
 				}
 				b_ye = {
 					province = 10997
@@ -231443,7 +231443,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				name_list_siamese = cn_lamphun
 				name_list_lao = cn_lamphun
 			}
-			color = { 148 113 4 }
+			color = { 213 20 20 }
 			capital = c_haripunjaya
 
 			c_hlaingbwe = { # Localized as Ban Tak # Yusseter: c_ban_tak
@@ -231451,7 +231451,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 
 				b_hlaingbwe = {
 					province = 11449
-					color = { 90 174 3 }
+					color = { 164 66 245 }
 				}
 				b_mueang_tak = {
 					province = 11447
@@ -231467,7 +231467,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				}
 			}
 			c_haripunjaya = { # Localized as Haripunjaya
-				color = { 97 78 5 }
+				color = { 249 20 8 }
 
 				cultural_names = {
 					name_list_mon = cn_haripunchai
@@ -231490,11 +231490,11 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 						name_list_lao = cn_lamphun
 					}
 
-					color = { 67 64 5 }
+					color = { 76 110 135 }
 				}
 				b_chiang_mai = {
 					province = 11450
-					color = { 103 105 4 }
+					color = { 108 149 212 }
 					cultural_names = {
 						name_list_burmese = cn_zinme
 						name_list_shan = cn_zinme
@@ -231510,11 +231510,11 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				}
 				b_chom_thong = {
 					province = 11495
-					color = { 128 60 4 }
+					color = { 108 149 212 }
 				}
 				b_phrao = {
 					province = 12856
-					color = { 118 61 6 }
+					color = { 208 249 112 }
 				}
 			}
 			c_mae_hong_son = { # Localized as Hot # Yusseter: c_hot
@@ -231657,7 +231657,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				}
 				b_muang_sing = {
 					province = 12541
-					color = { 143 110 3 }
+					color = { 83 107 39 }
 				}
 				b_chiang_tong = { #AKA later Zhengdong
 					province = 11483
@@ -231669,12 +231669,12 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 		d_muang_sua = {
 			cultural_names = {
 			}
-			color = { 185 82 6 }
+			color = { 143 20 20 }
 
 			capital = c_luang_prabang
 
 			c_luang_prabang = { # Localized as Muang Sua
-				color = { 241 107 4 }
+				color = { 147 42 23 }
 
 				cultural_names = {
 					name_list_tai = cn_muang_sua
@@ -231689,7 +231689,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 						name_list_zhuang = cn_muang_sua
 					}
 
-					color = { 181 113 3 }
+					color = { 216 45 45 }
 				}
 				b_sainyabuli = {
 					province = 12503
@@ -231719,7 +231719,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 				}
 				b_pak_beng = {
 					province = 11451
-					color = { 103 114 6 }
+					color = { 183 187 121 }
 				}
 			}
 			c_nan_asia = {
@@ -231727,7 +231727,7 @@ e_suvarnabhumi = { # Localized as Dvāravatī # Yusseter: e_angkor
 
 				b_nan = {
 					province = 12502
-					color = { 244 64 4 }
+					color = { 57 120 205 }
 				}
 				b_muang_thong = {
 					province = 10945
@@ -231870,7 +231870,7 @@ e_brunei = {
 }
 
 e_kambuja = { # Localized as Kambujadesa
-	color = { 41 69 238 }
+	color = { 15 71 171 }
 	capital = c_angkor
 
 
@@ -231967,7 +231967,7 @@ e_kambuja = { # Localized as Kambujadesa
 		}
 
 		d_baigaur = { # Localized as Kottinagara
-			color = { 0 64 198 }
+			color = { 20 65 181 }
 
 			c_ca_mau = { # Localized as Prey Rusey # Yusseter: c_prey_rusey
 				color = { 0 49 167 }
@@ -231977,14 +231977,14 @@ e_kambuja = { # Localized as Kambujadesa
 
 				b_ca_mau = { # Localized as Cà Mau
 					province = 10912
-					color = { 0 42 185 }
+					color = { 40 38 98 }
 					cultural_names = {
 						name_list_vietnamese = cn_ca_mau
 					}
 				}
 				b_soc_trang = { # Localized as Sóc Trăng
 					province = 10913
-					color = { 0 37 122 }
+					color = { 40 38 98 }
 					cultural_names = {
 						name_list_vietnamese = cn_soc_trang
 					}
@@ -232012,7 +232012,7 @@ e_kambuja = { # Localized as Kambujadesa
 			}
 		}
 		d_vyadhapura = { # Localized as Vyadhapura
-			color = { 0 55 107 }
+			color = { 20 55 209 }
 			cultural_names = {
 				name_list_vietnamese = cn_thuy_chan_lap
 				name_list_han = cn_shui_zhenla
@@ -232090,7 +232090,7 @@ e_kambuja = { # Localized as Kambujadesa
 
 				b_angkor = { # Localized as Hariharalaya
 					province = 10816
-					color = { 0 40 158 }
+					color = { 191 103 40 }
 					cultural_names = {
 						name_list_siamese = cn_nakhon_luang
 						name_list_lanna = cn_nakhon_luang
@@ -232107,7 +232107,7 @@ e_kambuja = { # Localized as Kambujadesa
 				}
 			}
 			c_sambhupura = { # Localized as Sambhupura
-				color = { 0 37 124 }
+				color = { 87 101 230 }
 
 				cultural_names = {
 					name_list_khmer = cn_sambor_borei
@@ -232122,7 +232122,7 @@ e_kambuja = { # Localized as Kambujadesa
 						name_list_khmer_upland = cn_sambor_borei
 					}
 
-					color = { 0 29 114 }
+					color = { 74 63 181 }
 				}
 				b_hanchei = {
 					province = 10814
@@ -232130,7 +232130,7 @@ e_kambuja = { # Localized as Kambujadesa
 				}
 				b_preah_khan = {
 					province = 10803
-					color = { 0 36 155 }
+					color = { 174 36 179 }
 				}
 			}
 			c_koh_ker = { # Localized as Īśānapura # Yusseter: c_sambor_prei_kuk
@@ -232200,11 +232200,11 @@ e_kambuja = { # Localized as Kambujadesa
 
 				b_pursat = { # Localized as Pursat
 					province = 10927
-					color = { 0 32 187 }
+					color = { 20 69 214 }
 				}
 				b_kampong_chhnang = {
 					province = 10928
-					color = { 0 51 125 }
+					color = { 183 172 54 }
 				}
 				b_sa_kaeo = {
 					province = 10993
@@ -232224,7 +232224,7 @@ e_kambuja = { # Localized as Kambujadesa
 				}
 				b_rayong = {
 					province = 10934
-					color = { 0 26 118 }
+					color = { 67 62 89 }
 				}
 				b_chachoengsoo = {
 					province = 10992
@@ -232232,7 +232232,7 @@ e_kambuja = { # Localized as Kambujadesa
 				}
 				b_trat = {
 					province = 10951
-					color = { 0 25 220 }
+					color = { 107 101 133 }
 				}
 			}
 		}
@@ -232306,7 +232306,7 @@ e_kambuja = { # Localized as Kambujadesa
 				}
 				b_salavan = {
 					province = 11460
-					color = { 20 51 46 }
+					color = { 144 74 42 }
 				}
 				b_mouang_camphon = {
 					province = 10948
@@ -232334,11 +232334,11 @@ e_kambuja = { # Localized as Kambujadesa
 				}
 			}
 			c_mukdahan = {
-				color = { 34 109 78 }
+				color = { 62 100 154 }
 
 				b_mukdahan = {
 					province = 10941
-					color = { 36 112 58 }
+					color = { 89 198 52 }
 				}
 				b_sakhon_nakhon = {
 					province = 10938
@@ -232403,7 +232403,7 @@ e_kambuja = { # Localized as Kambujadesa
 				}
 				b_lingapura = { #Lingapura & Shrestrapura
 					province = 12538
-					color = { 0 26 226 }
+					color = { 189 40 40 }
 				}
 				b_choam_khsant = {
 					province = 10936
@@ -232411,7 +232411,7 @@ e_kambuja = { # Localized as Kambujadesa
 				}
 				b_si_sa_ket = {
 					province = 10942
-					color = { 0 29 254 }
+					color = { 34 144 138 }
 				}
 			}
 		}
@@ -232461,7 +232461,7 @@ e_kambuja = { # Localized as Kambujadesa
 				}
 				b_pakse = {
 					province = 10949
-					color = { 0 48 113 }
+					color = { 119 58 106 }
 				}
 			}
 			c_pleiku = { # Localized as Kirata # Yusseter: c_dagar
@@ -232507,7 +232507,7 @@ e_kambuja = { # Localized as Kambujadesa
 
 				b_canasapura = { # Localized as Canasapura
 					province = 12512
-					color = { 26 59 62 }
+					color = { 221 104 58 }
 				}
 				b_phimai = { #Bhimapura
 					province = 11442
@@ -232515,7 +232515,7 @@ e_kambuja = { # Localized as Kambujadesa
 				}
 				b_chaiyaphum = {
 					province = 10998
-					color = { 24 67 45 }
+					color = { 204 204 143 }
 				}
 			}
 	
@@ -232552,7 +232552,7 @@ e_kambuja = { # Localized as Kambujadesa
 				}
 				b_nong_bua_lam_phu = {
 					province = 10959
-					color = { 21 46 81 }
+					color = { 131 215 104 }
 				}
 				b_nong_khai = {
 					province = 10947
@@ -232560,7 +232560,7 @@ e_kambuja = { # Localized as Kambujadesa
 				}
 				b_loei = {
 					province = 10944
-					color = { 29 59 85 }
+					color = { 108 48 48 }
 				}
 			}
 	
@@ -232918,7 +232918,7 @@ e_nusantara = { # Created by decision # Yusseter: Localized as Nusantara; the so
 		}
 
 		d_PHI_sandao = { # Localized as Sāndǎo
-			color = { 231 207 26 }
+			color = { 190 209 20 }
 
 			capital = c_PHI_taytay
 
@@ -233203,7 +233203,7 @@ e_nusantara = { # Created by decision # Yusseter: Localized as Nusantara; the so
 			}
 
 			c_PHI_sulu = { # Localized as Sug
-				color = { 244 140 31 }
+				color = { 173 164 92 }
 
 				b_PHI_Matangal = {  #Basilan
 					province = 11085
@@ -233333,7 +233333,7 @@ e_nusantara = { # Created by decision # Yusseter: Localized as Nusantara; the so
 	}
 
 	k_liuqiu = { # Taiwan # Localized as Liúqiú
-		color = { 71 160 60 }
+		color = { 167 207 7 }
 
 		capital = c_hoanya
 
@@ -233343,7 +233343,7 @@ e_nusantara = { # Created by decision # Yusseter: Localized as Nusantara; the so
 		}
 
 		d_liuqiu = { # Localized as Liúqiú
-			color = { 85 149 57 }
+			color = { 164 249 86 }
 
 			cultural_names = { # Yusseter: REVIEW_ASIL_MOD_CULTURAL_NAMES
 				name_list_yamato = cn_ryukyu
@@ -233395,7 +233395,7 @@ e_nusantara = { # Created by decision # Yusseter: Localized as Nusantara; the so
 				}
 			}
 			c_amis = { # Localized as Amis
-				color = { 64 123 69 }
+				color = { 112 197 20 }
 
 				b_taiwan_new_1 = {
 					province = 10463
@@ -233417,7 +233417,7 @@ e_nusantara = { # Created by decision # Yusseter: Localized as Nusantara; the so
 	}
 
 	k_sulawesi = { # Localized as Sulawesi
-		color = { 225 193 110 }
+		color = { 56 187 65 }
 
 		capital = c_SuMa_luwu
 		cultural_names = {
@@ -233426,7 +233426,7 @@ e_nusantara = { # Created by decision # Yusseter: Localized as Nusantara; the so
 		}
 
 		d_SuMa_luwu = { # Localized as Luwu
-			color = { 236 190 85 }
+			color = { 181 225 120 }
 
 			capital = c_SuMa_luwu
 
@@ -233517,7 +233517,7 @@ e_nusantara = { # Created by decision # Yusseter: Localized as Nusantara; the so
 		}
 
 		d_SuMa_konawe = { # Localized as South Bungku
-			color = { 194 127 101 }
+			color = { 20 251 20 }
 
 			capital = c_SuMa_konawe
 			cultural_names = {
@@ -233683,7 +233683,7 @@ e_nusantara = { # Created by decision # Yusseter: Localized as Nusantara; the so
 		}
 
 		d_SuMa_tompotika = { # Localized as Banggai
-			color = { 248 255 84 }
+			color = { 20 213 102 }
 
 			capital = c_SuMa_banggai
         	cultural_names = {
@@ -233760,7 +233760,7 @@ e_nusantara = { # Created by decision # Yusseter: Localized as Nusantara; the so
 	}
 
 	k_maluku = { # Localized as Maluku
-		color = { 160 40 40 }
+		color = { 254 136 20 }
 
 		capital = c_SuMa_ternate
 		cultural_names = {
@@ -233967,7 +233967,7 @@ e_nusantara = { # Created by decision # Yusseter: Localized as Nusantara; the so
 		}
 
 		d_IDO_timor = { # Localized as Atoni # Yusseter: d_atoni
-			color = { 151 51 52 }
+			color = { 151 41 42 }
 
 			capital = c_IDO_sonba_i
 
@@ -234207,13 +234207,13 @@ e_nusantara = { # Created by decision # Yusseter: Localized as Nusantara; the so
 			}
 			
 			c_amami = { # 奄美 # Localized as Amami
-				color = { 0 159 45 }
+				color = { 163 40 27 }
 				can_be_named_after_dynasty = no
 
 				b_amami = {
 					province = 10643
 					
-					color = { 0 142 55 }
+					color = { 208 201 255 }
 				}
 			}
 		}
@@ -237559,7 +237559,7 @@ e_goryeo = { # Localized as Goguryeo
 
 		d_tamna = {
 			can_be_named_after_dynasty = no
-            color = { 45 245 135 }
+            color = { 148 253 254 }
 
             capital = c_tamna
 			cultural_names = {
@@ -237891,7 +237891,7 @@ e_srivijaya = {
 	can_create = {
 		rule_title_creation_imperial_power_projection_title_creation_trigger = yes
 	}
-	color = { 15 105 125 }
+	color = { 245 100 10 }
 
 	capital = c_JAV_mataram
 	cultural_names = {
@@ -237933,7 +237933,7 @@ e_srivijaya = {
 		}
 
 		d_JAV_taruma = { # Localized as Sunda
-			color = { 113 213 250 }
+			color = { 142 24 41 }
 
 			capital = c_JAV_sunda
 			cultural_names = {
@@ -238037,7 +238037,7 @@ e_srivijaya = {
 		}
 	}
 	k_yavakadvipa = {
-		color = { 109 216 219 }
+		color = { 216 76 24 }
 
 		capital = c_JAV_mataram
 		cultural_names = {
@@ -238051,7 +238051,7 @@ e_srivijaya = {
 		}
 
 		d_JAV_mataram = { # Localized as Mataram
-			color = { 125 199 184 }
+			color = { 254 82 40 }
 
 			capital = c_JAV_mataram
 
@@ -238208,7 +238208,7 @@ e_srivijaya = {
 				b_IDO_Bedulu = {
 					province = 11366
 
-					color = { 63 85 80 }
+					color = { 84 42 105 }
 				}
 				b_IDO_Buleleng = {
 					province = 11365
@@ -238223,7 +238223,7 @@ e_srivijaya = {
 			}
 
 			c_JAV_madura = { # Localized as Madura
-				color = { 122 178 217 }
+				color = { 187 73 20 }
 
 				b_JAV_Sampang = {
 					province = 11361
@@ -238253,7 +238253,7 @@ e_srivijaya = {
 				b_IDO_Lombok = {
 					province = 11367
 
-					color = { 50 141 168 }
+					color = { 121 68 148 }
 				}
 				b_IDO_Taliwang = {
 					province = 11368
@@ -238300,7 +238300,7 @@ e_srivijaya = {
 		}
 
 		d_SUM_palembang = { # Localized as Palembang
-			color = { 89 19 18 }
+			color = { 194 20 23 }
 
 			capital = c_SUM_palembang
 			cultural_names = {
@@ -238337,7 +238337,7 @@ e_srivijaya = {
 				b_SUM_Palembang = { # Localized as Palembang
 					province = 11296
 
-					color = { 87 26 22 }
+					color = { 33 120 68 }
 					cultural_names = {
 						name_list_han = cn_jiugang
 						name_list_han_shu = cn_jiugang
@@ -238484,7 +238484,7 @@ e_srivijaya = {
 		}
 
 		d_SUM_jambi = {
-			color = { 139 64 21 }
+			color = { 254 146 84 }
 
 			capital = c_SUM_jambi
 			cultural_names = {
@@ -238614,7 +238614,7 @@ e_srivijaya = {
 		}
 
 		d_SUM_riau = { # Localized as Siak
-			color = { 136 14 11 }
+			color = { 254 188 147 }
 
 			capital = c_SUM_muara_takus
 
@@ -238715,7 +238715,7 @@ e_srivijaya = {
 		}
 
 		d_SUM_aceh = {
-			color = { 116 44 2 }
+			color = { 212 50 14 }
 
 			capital = c_SUM_lambri
 			cultural_names = {
@@ -238864,7 +238864,7 @@ e_srivijaya = {
 		}
 
 		d_SUM_minangkabau = { # Localized as Dharmasaraya
-			color = { 140 9 8 }
+			color = { 242 81 94 }
 
 			capital = c_SUM_minangkabau
 
@@ -238924,7 +238924,7 @@ e_srivijaya = {
 			color = { 136 35 25 }
 
 			c_nias = { # Localized as Nias
-				color = { 121 43 9 }
+				color = { 223 89 62 }
 
 				b_nias = {
 					province = 11251
@@ -238934,7 +238934,7 @@ e_srivijaya = {
 				b_simeulue = {
 					province = 11252
 
-					color = { 128 65 11 }
+					color = { 227 82 82 }
 				}
 			}
 
@@ -238949,12 +238949,12 @@ e_srivijaya = {
 				b_sipura = {
 					province = 12825
 
-					color = { 157 70 38 }
+					color = { 93 163 142 }
 				}
 				b_batu = {
 					province = 12823
 
-					color = { 140 24 2 }
+					color = { 138 182 61 }
 				}
 			}
 		}
@@ -238977,7 +238977,7 @@ e_srivijaya = {
 				}
 			}
 			c_nakkavaram = { # Localized as Nakkavāram
-				color = { 121 34 9 }
+				color = { 199 94 79 }
 
 				b_nakkavaram = {
 					province = 12849
@@ -239285,7 +239285,7 @@ e_srivijaya = {
 	}
 
 	k_tanjungnagara = {	#Borneo
-		color = { 0 29 29 }
+		color = { 254 198 20 }
 
 		capital = c_BOR_sambas
 		cultural_names = {
@@ -239295,7 +239295,7 @@ e_srivijaya = {
 		}
 
 		d_BOR_tanjungpura = { # Localized as Tanjungpura
-			color = { 11 87 70 }
+			color = { 254 242 88 }
 
 			capital = c_BOR_sambas
 
@@ -239381,7 +239381,7 @@ e_srivijaya = {
 		}
 
 		d_BOR_barune = { #Moved from Philippines # Localized as Sandakan
-			color = { 0 104 138 }
+			color = { 232 218 109 }
 
 			capital = c_BOR_brunei
 
@@ -239403,7 +239403,7 @@ e_srivijaya = {
 					name_list_sunda = cn_barune
 					name_list_bali = cn_barune
 				}
-				color = { 17 92 92 }
+				color = { 183 148 87 }
 
 				b_BOR_Brunei = {
 					province = 11102
@@ -239504,7 +239504,7 @@ e_srivijaya = {
 		}
 
 		d_BOR_santubong = { # Localized as Santubong
-			color = { 13 160 102 }
+			color = { 179 174 64 }
 
 			capital = c_BOR_santubong
 
@@ -239590,7 +239590,7 @@ e_srivijaya = {
 		}
 
 		d_BOR_nan_sarunai = { # Localized as Kuripan
-			color = { 0 156 156 }
+			color = { 194 111 20 }
 
 			capital = c_BOR_banjar
 
@@ -239681,7 +239681,7 @@ e_srivijaya = {
 		}
 
 		d_BOR_kutai = { # Localized as Kutai
-			color = { 0 33 60 }
+			color = { 180 102 20 }
 
 			capital = c_BOR_martapura	#AKA Kutai Martadipura # Yusseter
 			cultural_names = {
@@ -239743,7 +239743,7 @@ e_srivijaya = {
 			}
 
 			c_BOR_berau = { # Localized as Berau
-				color = { 0 65 100 }
+				color = { 187 82 20 }
 
 				b_BOR_Tapean = {
 					province = 11152

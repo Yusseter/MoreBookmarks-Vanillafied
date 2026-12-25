@@ -45038,8 +45038,10 @@ b_grancanaria: "Gáldar" # seat of the guanarteme of Gran Canaria, in the fertil
  e_north_sea_article: "the "
  e_nubia: "Nubia"
  e_nubia_adj: "Nubians"
- e_nusantara: "Srivijaya"
- e_nusantara_adj: "Srivijayan"
+ e_nusantara: "Nusantara" # Yusseter
+ #e_nusantara: "Srivijaya"
+ e_nusantara_adj: "Nusantaran" # Yusseter
+ #e_nusantara_adj: "Srivijayan"
  e_ottoman: "Turkish Empire"
  e_ottoman_adj: "Turkish"
  e_ottoman_article: "the "

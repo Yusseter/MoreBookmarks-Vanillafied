@@ -25815,7 +25815,7 @@ set_up_historical_monastic_orders_effect = {
 		}
 		if = {
 			limit = { game_start_date >= 1211.6.16 }
-			title:b_yiyang_1 = { save_scope_as = monastic_barony } # the Shangqing Gong at Longhushan in Guixi # Yusseter: title:b_yiyang_guixi_china
+			title:b_guixi = { save_scope_as = monastic_barony } # the Shangqing Gong at Longhushan in Guixi # Yusseter: title:b_yiyang_guixi_china
 		}
 		else_if = {
 			limit = { game_start_date >= 1204.5.16 }
@@ -25823,14 +25823,14 @@ set_up_historical_monastic_orders_effect = {
 		}
 		else_if = {
 			limit = { game_start_date >= 936.8.7 }
-			title:b_yiyang_1 = { save_scope_as = monastic_barony } # the Shangqing Gong at Longhushan in Guixi # Yusseter: title:b_yiyang_guixi_china
+			title:b_guixi = { save_scope_as = monastic_barony } # the Shangqing Gong at Longhushan in Guixi # Yusseter: title:b_yiyang_guixi_china
 		}
 		else_if = {
 			limit = { game_start_date >= 867.1.1 }
 			title:b_dean = { save_scope_as = monastic_barony } # the Shangqing Gong at Longhushan in Guixi # Yusseter: title:b_pengze_china
 		}
 		else = {
-			title:b_yiyang_1 = { save_scope_as = monastic_barony } # the Shangqing Gong at Longhushan in Guixi # Yusseter: title:b_yiyang_guixi_china
+			title:b_guixi = { save_scope_as = monastic_barony } # the Shangqing Gong at Longhushan in Guixi # Yusseter: title:b_yiyang_guixi_china
 		}
 		if = {
 			limit = { game_start_date >= 1211.6.16 }

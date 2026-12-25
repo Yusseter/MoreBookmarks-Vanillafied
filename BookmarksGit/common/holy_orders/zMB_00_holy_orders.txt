@@ -4363,7 +4363,7 @@ ho_longhushan = {
 			}
 			scope:founder = { has_variable = longhushan_founder }
 			OR = {
-				scope:province.barony ?= title:b_yiyang_1 # Yusseter
+				scope:province.barony ?= title:b_guixi # Yusseter
 				#scope:province.barony ?= title:b_yiyang_guixi_china
 				scope:province.barony ?= title:b_dean # Yusseter
 				#scope:province.barony ?= title:b_pengze_china
@@ -4406,7 +4406,7 @@ ho_longhushan = {
 					has_variable = longhushan_founder
 				}
 				OR = {
-					scope:province.barony ?= title:b_yiyang_1 # Yusseter
+					scope:province.barony ?= title:b_guixi # Yusseter
 					#scope:province.barony ?= title:b_yiyang_guixi_china
 					scope:province.barony ?= title:b_dean # Yusseter
 					#scope:province.barony ?= title:b_pengze_china

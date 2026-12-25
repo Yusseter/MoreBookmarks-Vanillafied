@@ -216274,12 +216274,12 @@ h_china = {
 
 						color = { 178 125 154 }
 					}
-					b_yiyang_1 = {
+					b_guixi = {
 						province = 952
 
 						color = { 201 130 160 }
 					}
-					b_guixi = {
+					b_yiyang_1 = {
 						province = 955
 
 						color = { 190 142 173 }
@@ -232675,7 +232675,7 @@ e_kambuja = { # Localized as Kambujadesa
 
 }
 
-e_nusantara = { # Created by decision # Localized as Srivijaya
+e_nusantara = { # Created by decision # Yusseter: Localized as Nusantara; the source has it only as a titular Srivijaya.
 	color = { 107 160 60 }
 	#color = { 191 3 25 } # Yusseter: From MBP
 

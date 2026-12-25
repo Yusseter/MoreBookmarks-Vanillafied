@@ -12648,8 +12648,10 @@ rite = antiochian_rite #no syriac in CK3
 	holding = city_holding
 }
 
-1480 = {	# TENG
-	holding = city_holding
+1480 = { # Téngzhōu - Téngxiàn # Yusseter: 12874
+	culture = han
+	rite = pundarika
+	holding = castle_holding
 }
 
 1481 = {	# XIAPI
@@ -64234,6 +64236,24 @@ rite = armenian_rite
 	}
 }
 
+14234 = { # Lǐzhōu - Gāoyángxiàn # Yusseter: 14168
+	culture = jilu
+	rite = dhyana
+	holding = castle_holding
+	1150.1.1 = {
+		rite = mantrayana
+	}
+}
+
+14235 = { # Lǐzhōu - Bóyě # Yusseter: 12063
+	culture = han
+	rite = dhyana
+	holding = none
+	1170.1.1 = { # Quanzhen founded in Shandong 1167-1170, did not exist before this
+		rite = quanzhen
+	}
+}
+
 7098 = { # Sarï-su - Belen-Ana (Belyan-Ana mausolea at Telikol; Zafarnama 1391)
 	culture = turkish
 	rite = otuken_yish
@@ -64325,6 +64345,15 @@ rite = armenian_rite
 
 7106 = {	# LESHOU
 	holding = city_holding
+}
+
+14227 = { # Jǐngzhōu - Ānlíngxiàn # Yusseter: 11991
+	culture = jilu
+	rite = vinaya
+	holding = castle_holding
+	1150.1.1 = {
+		rite = dhyana
+	}
 }
 
 7109 = {	#Dzangent
@@ -73275,9 +73304,9 @@ rite = armenian_rite
 	holding = city_holding
 }
 
-8757 = {	# SHIJING
-	culture = han
-	rite = vinaya
+8757 = { # Hézhōu - Shíjìngxiàn # Yusseter: 12335
+	culture = sichuan
+	rite = mantrayana
 	holding = castle_holding
 }
 
@@ -73833,8 +73862,17 @@ rite = armenian_rite
 	holding = church_holding
 }
 
-8849 = {	# WENDENG
-	holding = church_holding
+8849 = { # Nínghǎizhōu - Wéndēngxiàn # Yusseter: 11915
+	culture = qi
+	rite = pundarika
+	holding = castle_holding
+	1170.1.1 = { # Quanzhen founded here: Wang Chongyang converts Ma Yu at Ninghai and teaches in the Kunyu mountains, 1167-1169
+		rite = quanzhen
+	}
+}
+
+14225 = { # Nínghǎizhōu - Wēihǎiwèi # Yusseter: 14155
+	holding = none
 }
 
 8850 = {	# MUPING
@@ -73877,8 +73915,13 @@ rite = armenian_rite
 	# History
 }
 
-8857 = {	# JU
-	holding = none
+8857 = { # Jǔzhōu - Jǔxiàn # Yusseter: 12911
+	culture = qi
+	rite = pundarika
+	holding = castle_holding
+	1140.1.1 = {
+		rite = jingxue
+	}
 }
 
 8858 = {	# ANQIU
@@ -73951,6 +73994,15 @@ rite = armenian_rite
 	}
 }
 
+14223 = { # Bīnzhōu - Pútáixiàn # Yusseter: 14143
+	culture = jilu
+	rite = vinaya
+	holding = castle_holding
+	1150.1.1 = {
+		rite = dhyana
+	}
+}
+
 8873 = {	# SHANGHE
 	holding = church_holding
 }
@@ -73980,24 +74032,39 @@ rite = armenian_rite
 	holding = city_holding
 }
 
-8879 = {	# QIANFENG
-	holding = church_holding
-	special_building_slot = generic_university # Yusseter
-	1038.1.1 = { # Yusseter
+8879 = { # Tàishānzhōu - Qiánfēngxiàn # Yusseter: 11830
+	rite = jingxue
+	culture = jilu
+	holding = castle_holding
+	special_building_slot = generic_university
+	1035.1.1 = { # Sun Fu's Taishan Academy and Shi Jie of Culai, 1030s-40s
+		rite = guwen
+	}
+	1038.1.1 = {
 		special_building = generic_university
+	}
+	1127.1.1 = { # Jin conquest
+		rite = jingxue
+	}
+	1313.1.1 = { # Yuan examinations on Zhu Xi's commentaries
+		rite = daoxue
 	}
 }
 
-8880 = {	# FUQU
-	holding = church_holding
-
-	effect = { # Yusseter
+8880 = { # Qūfù - Qūfù # Yusseter: 12961
+	rite = jingxue
+	culture = han
+	holding = castle_holding # Technically should be a temple but the game obviously does not do familial succession with theocratic titles so best to leave it as feudal
+	effect = {
 		if = {
 			limit = {
 				has_cp8_dlc_trigger = yes
 			}
 			add_special_building = confucius_temple_01
 		}
+	}
+	1313.1.1 = { # Yuan examinations on Zhu Xi's commentaries
+		rite = daoxue
 	}
 }
 
@@ -74016,6 +74083,15 @@ rite = armenian_rite
 	}
 }
 
+14204 = { # Jǐzhōu - Jìníngxiàn # Yusseter: 14159
+	rite = jingxue
+	culture = han
+	holding = castle_holding
+	1313.1.1 = { # Yuan examinations on Zhu Xi's commentaries
+		rite = daoxue
+	}
+}
+
 8882 = {	# JUYE
 	holding = church_holding
 }
@@ -74027,8 +74103,10 @@ rite = armenian_rite
 	# History
 }
 
-8884 = {	# DONGE
-	holding = city_holding
+8884 = { # Jìzhōu - Dōng'ēxiàn # Yusseter: 11826
+	culture = jilu
+	rite = sukhavati
+	holding = castle_holding
 }
 
 8885 = {	# JUANCHENG
@@ -74348,8 +74426,17 @@ rite = armenian_rite
 	holding = none
 }
 
-8931 = {	# RUGAO
-	holding = city_holding
+8931 = { # Tōngzhōu - Lángshānxiàn # Yusseter: 12572
+	culture = jianghuai
+	rite = vinaya
+	holding = castle_holding
+	1150.1.1 = {
+		rite = dhyana
+	}
+}
+
+14209 = { # Tōngzhōu - Chóngmíngxiàn # Yusseter: 14151
+	holding = none
 }
 
 8932 = {	# HAILING
@@ -74446,8 +74533,10 @@ rite = armenian_rite
 	holding = church_holding
 }
 
-8949 = {	# XUYI
-	holding = none
+8949 = { # Xūyí - Xūyíxiàn # Yusseter: 12644
+	culture = jianghuai
+	rite = dhyana
+	holding = castle_holding
 }
 
 8950 = {	# SHANYANG
@@ -75584,9 +75673,29 @@ rite = armenian_rite
 	} # The lower Changtang becomes Tibeticized
 }
 
-9059 = {	# DENGFENG
-	holding = church_holding
-	special_building = shaolin_monastery_01
+9059 = { # Sōngshān - Dēngfēngxiàn # Yusseter: 12803
+	culture = han
+	rite = dhyana
+	holding = castle_holding
+	effect = {
+		if = {
+			limit = {
+				has_cp8_dlc_trigger = yes
+			}
+			add_special_building_slot = dengfeng_observatory_01
+		}
+	}
+	1276.1.1 = { # Guo Shoujing raises the Gaocheng observatory tower for the Shoushi calendar
+		effect = {
+			if = {
+				limit = {
+					has_cp8_dlc_trigger = yes
+				}
+				add_special_building = dengfeng_observatory_01
+			}
+		}
+	}
+	# Songyang Academy
 }
 
 9060 = {
@@ -75627,9 +75736,20 @@ rite = armenian_rite
 	} # The lower Changtang becomes Tibeticized
 }
 
-9063 = {	# YIQUE
-	holding = church_holding # Yusseter: none
+9063 = { # Sōngzhōu - Yīquèxiàn # Yusseter: 12795
+	culture = han
+	rite = dhyana
+	holding = castle_holding
 	special_building = longmen_grottoes_01 # Yusseter
+	1070.1.1 = { # Cheng Yi's Yichuan estate and academy
+		rite = daoxue
+	}
+}
+
+14206 = { # Sōngzhōu - Lùhúnxiàn # Yusseter: 12755
+	rite = tianshi_dao
+	culture = han
+	holding = church_holding
 }
 
 9064 = {
@@ -76879,36 +76999,24 @@ rite = armenian_rite
 	holding = church_holding
 }
 
-9212 = {	# CHANGSHE
-	holding = none
+9212 = { # Xīzhōu - Xīncàixiàn # Yusseter: 12608
+	culture = han
+	rite = maitreya
+	holding = castle_holding
+	1000.1.1 = {
+		rite = dhyana
+	}
 }
 
 9213 = {	# Shyungme
 	holding = none #nomad
 }
 
-9214 = {	# YANGZHAI
-	holding = city_holding
-
-	effect = { # Yusseter
-		if = {
-			limit = {
-				has_cp8_dlc_trigger = yes
-			}
-			add_special_building_slot = dengfeng_observatory_01
-		}
-	}
-
-	1276.1.1 = { # Yusseter
-		effect = {
-			if = {
-				limit = {
-					has_cp8_dlc_trigger = yes
-				}
-				add_special_building = dengfeng_observatory_01
-			}
-		}
-	}
+9214 = { # Sōngshān - Yángdí # Yusseter: 12774
+	rite = tianshi_dao
+	culture = han
+	holding = church_holding
+	special_building = shaolin_monastery_01
 }
 
 9215 = { # Nyima - Nyima
@@ -77228,6 +77336,10 @@ rite = armenian_rite
 	1000.1.1 = {
 		rite = dhyana
 	}
+}
+
+14224 = { # Xīzhōu - Zhèngyáng # Yusseter: 14163
+	holding = none
 }
 
 9253 = { # Baingoin - Pukpa
@@ -77664,8 +77776,13 @@ rite = armenian_rite
 	} #Tibetan culture continues to spread in Kham and Amdo
 }
 
-9291 = {	# MENGCHENG
-	holding = church_holding
+9291 = { # Shòuzhōu - Méngchéngxiàn # Yusseter: 12675
+	culture = han
+	rite = maitreya
+	holding = castle_holding
+	1000.1.1 = {
+		rite = dhyana
+	}
 }
 
 9292 = {	# 9292 - Xamqu
@@ -79178,7 +79295,13 @@ rite = armenian_rite
 	} #Tibetan culture continues to spread in Kham and Amdo
 }
 
-9401 = {	# XIANGYI
+9401 = { # Sùzhōu - Zhèchéngxiàn # Yusseter: 12769
+	culture = han
+	rite = dhyana
+	holding = castle_holding
+}
+
+14222 = { # Sùzhōu - Fúlí # Yusseter: 14161
 	holding = none
 }
 
@@ -84567,8 +84690,14 @@ rite = armenian_rite
 	}
 }
 
-10337 = {	# DANGTU
-	holding = church_holding
+10337 = { # Tàipíngzhōu - Dāngtúxiàn # Yusseter: 12505
+	culture = wu
+	rite = vinaya
+	holding = castle_holding
+}
+
+14210 = { # Tàipíngzhōu - Wúhú # Yusseter: 14121
+	holding = none
 }
 
 10338 = {	# GUANGDE
@@ -84691,8 +84820,13 @@ rite = armenian_rite
 	}
 }
 
-10357 = {	# DUNQIU
-	holding = city_holding
+10357 = { # Chánzhōu - Chányuānxiàn # Yusseter: 12974
+	culture = han
+	rite = dhyana
+	holding = castle_holding
+	923.1.1 = {
+		culture = jin
+	}
 }
 
 10358 = {	# YUANCHENG
@@ -84702,6 +84836,12 @@ rite = armenian_rite
 	923.1.1 = {
 		culture = jin
 	}
+}
+
+14231 = { # Chánzhōu - Chānglèxiàn # Yusseter: 12977
+	rite = tianshi_dao
+	culture = han
+	holding = city_holding
 }
 
 10359 = {	# QINGHE
@@ -84803,6 +84943,10 @@ rite = armenian_rite
 
 10377 = {	# XIACAI
 	holding = church_holding
+}
+
+14221 = { # Shòuzhōu - Fèngtái # Yusseter: 14164
+	holding = none
 }
 
 10378 = {	# PINGYU
@@ -84944,17 +85088,40 @@ rite = armenian_rite
 	}
 }
 
+14228 = { # Xìezhōu - Xièxiàn # Yusseter: 12884
+	culture = han
+	rite = sukhavati
+	holding = castle_holding
+	900.1.1 = {
+		culture = qin
+	}
+}
+
 10404 = {	# ANYI
 	holding = church_holding
 }
 
-10405 = {	# HEYANG
+14229 = { # Xìezhōu - Yīshì # Yusseter: 12903
+	holding = none
+}
+
+14230 = { # Xìezhōu - Xiàxiàn # Yusseter: 12900
+	holding = none
+}
+
+10405 = { # Mèngzhōu - Héyángxiàn # Yusseter: 12885
 	culture = han
-	rite = dhyana
+	rite = shangqing # Wangwu mountain: Sima Chengzhen's Yangtai Abbey (727)
 	holding = castle_holding
 	923.1.1 = {
 		culture = jin
 	}
+}
+
+14207 = { # Mèngzhōu - Wángwū # Yusseter: 12898
+	rite = tianshi_dao
+	culture = han
+	holding = church_holding # Mount Wangwu, the first of the Daoist grotto-heavens.
 }
 
 10406 = {	# NANBU
@@ -86478,12 +86645,32 @@ rite = armenian_rite
 	holding = none
 }
 
-10692 = { # NUKANOBU / KUNOHE
-	holding = none
+10692 = { # Nukanobu - Nukanobu # Yusseter: 13650
+	culture = emishi
+	rite = kamuyism_pagan
+	holding = tribal_holding
+	1124.1.1 = {
+		holding = castle_holding
+	}
+	1150.1.1 = {
+		culture = oshu
+		rite = shinto
+	}
 }
 
 10693 = {
 	holding = none
+}
+
+14216 = { # Shiwa - Shiwa # Yusseter: 13726
+	culture = emishi
+	rite = kamuyism_pagan
+	holding = tribal_holding
+	1100.1.1 = { # Under the Abe, Kiyohara and Ōshū Fujiwara; Tendai of Hiraizumi
+		culture = oshu
+		rite = pundarika
+		holding = castle_holding
+	}
 }
 
 10694 = {
@@ -86597,6 +86784,26 @@ rite = armenian_rite
 	}
 }
 
+14214 = { # Hinai - Hinai # Yusseter: 13843
+	culture = emishi
+	rite = kamuyism_pagan
+	holding = tribal_holding
+	1063.1.1 = {
+		holding = castle_holding
+	}
+	1124.1.1 = {
+		holding = castle_holding
+	}
+	1150.1.1 = {
+		culture = oshu
+		rite = shinto
+	}
+}
+
+14215 = { # Hinai - Kazuno # Yusseter: 13649
+	holding = none
+}
+
 10706 = { # HOTTA / YAMAMOTO
 	holding = none
 }
@@ -86612,27 +86819,42 @@ rite = armenian_rite
 	}
 }
 
-10709 = { # TOKISARA / HAGURO
-	holding = church_holding
-}
-
-10710 = { # MOGAMI
-	holding = none
-}
-
-10711 = { # OKITAMA
+10709 = { # TOKISARA / HAGURO # Yusseter: 13647
 	culture = emishi
 	rite = kamuyism_pagan
-	holding = tribal_holding # Yusseter: castle_holding
-	# History
+	holding = tribal_holding
 	1088.1.1 = {
 		culture = oshu
-		holding = castle_holding # Yusseter
+		holding = castle_holding
 	}
 }
 
-10712 = { # AIZU
-	holding = none
+14208 = { # Tagawa - Tagawa # Yusseter: 13832
+	culture = japanese
+	rite = shugendo # Shugendo mountain: Dewa Sanzan: Haguro, Gassan and Yudono
+	holding = castle_holding
+	1100.1.1 = {
+		culture = oshu
+	}
+}
+
+10710 = { # Mogami - Mogami # Yusseter: 13834
+	culture = japanese
+	rite = shinto
+	holding = castle_holding
+	1100.1.1 = {
+		culture = oshu
+	}
+}
+
+10711 = { # Mogami - Okitama # Yusseter: 13851
+	holding = church_holding
+}
+
+10712 = { # Aizu - Aizu # Yusseter: 13667
+	culture = oshu
+	rite = shinto
+	holding = castle_holding
 }
 
 10713 = {	# XUPU
@@ -91351,8 +91573,10 @@ rite = armenian_rite
 	holding = none
 }
 
-12108 = {	# FANGCHENG
-	holding = city_holding
+12108 = { # Yùzhōu - Fāngchéngxiàn # Yusseter: 12680
+	culture = han
+	rite = dhyana
+	holding = castle_holding
 }
 
 12109 = {	# BIYANG
@@ -91545,6 +91769,15 @@ rite = armenian_rite
 	}
 }
 
+14226 = { # Xiànzhōu - Hútūshānxiàn # Yusseter: 12026
+	culture = han
+	rite = sukhavati
+	holding = castle_holding
+	923.1.1 = {
+		culture = jin
+	}
+}
+
 12138 = {	# LISHI
 	culture = sogdian
 	rite = khurmazta
@@ -91587,8 +91820,13 @@ rite = armenian_rite
 	holding = church_holding
 }
 
-12145 = {	# SHOUYANG
-	holding = city_holding
+12145 = { # Chéngtiānjūn - Shòuyángxiàn # Yusseter: 12016
+	culture = han
+	rite = sukhavati
+	holding = castle_holding
+	923.1.1 = {
+		culture = jin
+	}
 }
 
 12146 = {	# YANGQU
@@ -91660,6 +91898,15 @@ rite = armenian_rite
 	rite = vinaya
 	holding = castle_holding
 	# History
+	1150.1.1 = {
+		rite = mantrayana
+	}
+}
+
+14232 = { # Qízhōu - Shēnzéxiàn # Yusseter: 14173
+	culture = jilu
+	rite = vinaya
+	holding = castle_holding
 	1150.1.1 = {
 		rite = mantrayana
 	}
@@ -92130,8 +92377,16 @@ rite = armenian_rite
 	holding = city_holding
 }
 
-12214 = {	# JINMING
-	holding = church_holding
+12214 = { # Bǎo'ānzhōu - Jīnmíngxiàn # Yusseter: 11891
+	culture = tangut
+	rite = mantrayana
+	holding = castle_holding
+	923.1.1 = {
+		culture = jin
+	}
+	1000.1.1 = {
+		rite = sukhavati
+	}
 }
 
 12215 = {	# FUPING
@@ -92191,6 +92446,27 @@ rite = armenian_rite
 	}
 }
 
+14219 = { # Qiánzhōu - Xiányángxiàn # Yusseter: 12793
+	rite = dhyana
+	culture = han
+	holding = castle_holding
+	900.1.1 = {
+		culture = qin
+	}
+	1170.1.1 = { # Wang Chongyang's birthplace; his tomb and the Chongyang Palace at Liujiang
+		rite = quanzhen
+	}
+}
+
+14220 = { # Qiánzhōu - Wǔgōngxiàn # Yusseter: 12792
+	rite = dhyana
+	culture = han
+	holding = none
+	1140.1.1 = {
+		rite = tianshi_dao
+	}
+}
+
 12222 = {	# BAISHUI
 	holding = church_holding
 }
@@ -92240,8 +92516,13 @@ rite = armenian_rite
 	holding = city_holding
 }
 
-12229 = {	# HENEI
-	holding = city_holding
+12229 = { # HENEI # Yusseter: 12894
+	culture = han
+	rite = dhyana
+	holding = castle_holding
+	923.1.1 = {
+		culture = jin
+	}
 }
 
 12230 = {	# LUCHENG 1
@@ -92520,6 +92801,10 @@ rite = armenian_rite
 	holding = city_holding
 }
 
+14211 = { # Hézhōu - Tóngliángxiàn # Yusseter: 12300
+	holding = none
+}
+
 12276 = {	# JIANGJIN
 	holding = church_holding
 }
@@ -92566,6 +92851,10 @@ rite = armenian_rite
 
 12285 = {	# WENJIANG
 	holding = city_holding
+}
+
+14213 = { # Qīngchéngshān - Jìnyuán # Yusseter: 12384
+	holding = none
 }
 
 12286 = {	# JIULONG
@@ -92800,6 +93089,15 @@ rite = armenian_rite
 	}
 }
 
+14218 = { # Tóngguān - Tóngguānxiàn # Yusseter: 12829
+	culture = han
+	rite = sukhavati
+	holding = castle_holding
+	900.1.1 = {
+		culture = qin
+	}
+}
+
 12325 = {	# LUSHI
 	holding = city_holding
 }
@@ -92987,8 +93285,10 @@ rite = armenian_rite
 	holding = city_holding
 }
 
-12355 = {	# LONGCHENG 2
-	holding = none
+12355 = { # Déshùnzhōu - Lǒngchéngxiàn # Yusseter: 12886
+	culture = liang
+	rite = sukhavati
+	holding = castle_holding
 }
 
 12356 = {	# QINGSHUAI
@@ -93010,6 +93310,10 @@ rite = armenian_rite
 	}
 }
 
+14217 = { # Déshùnzhōu - Jiētíng # Yusseter: 12908
+	holding = none
+}
+
 12358 = {	# SHANGGUI
 	holding = church_holding
 }
@@ -93020,8 +93324,14 @@ rite = armenian_rite
 	holding = castle_holding
 }
 
-12360 = {	# DIDAO
-	holding = city_holding
+12360 = { # Xīzhōu - Dídàoxiàn # Yusseter: 12919
+	culture = amdo
+	rite = lamaism
+	holding = castle_holding
+	1140.1.1 = {
+		rite = pundarika
+		culture = liang
+	}
 }
 
 12361 = {	# SHANGLU
@@ -93164,8 +93474,13 @@ rite = armenian_rite
 	holding = city_holding
 }
 
-12385 = {	# LUCHENG
-	holding = city_holding
+12385 = { # Qīngzhōu - Lǔchéng # Yusseter: 12064
+	culture = jilu
+	rite = vinaya
+	holding = castle_holding
+	1150.1.1 = {
+		rite = dhyana
+	}
 }
 
 12386 = {	# NINGBIAN
@@ -93647,6 +93962,10 @@ rite = armenian_rite
 	holding = church_holding
 }
 
+14233 = { # Qízhōu - Jìnxiàn # Yusseter: 14174
+	holding = none
+}
+
 12450 = {	# PINGJI
 	culture = jilu
 	rite = dhyana
@@ -93663,6 +93982,12 @@ rite = armenian_rite
 
 12453 = {	# DAOJIANG
 	holding = city_holding
+}
+
+14212 = { # Qīngchéngshān - Qīngchéngshān # Yusseter: 12464
+	culture = sichuan
+	rite = tianshi_dao # Mount Qingcheng: Zhang Daoling's mountain; Du Guangting (d. 933)
+	holding = castle_holding
 }
 
 12454 = { # b_FIC_EMan_Bao
@@ -104173,6 +104498,12 @@ rite = armenian_rite
 	holding = city_holding
 }
 
+14205 = { # Jǐzhōu - Fāngyǔ # Yusseter: 12892
+	rite = tianshi_dao
+	culture = han
+	holding = church_holding
+}
+
 13004 = {	# ZOU
 	holding = church_holding # Yusseter: none
 }
@@ -104185,8 +104516,16 @@ rite = armenian_rite
 	holding = none
 }
 
-13007 = {	# JINGMEN
-	holding = church_holding
+13007 = { # Jīngménjūn - Jīngménxiàn # Yusseter: 12466
+	culture = chu
+	rite = pundarika
+	holding = castle_holding
+	700.1.1 = {
+		buildings = { castle_04 }
+	}
+	1000.1.1 = {
+		rite = dhyana
+	}
 }
 
 13008 = {	# ZHIJIANG

@@ -3580,18 +3580,16 @@ ho_shaolin = {
 				scope:founder = { has_variable = monastic_game_start_founder }
 			}
 			scope:founder = { has_variable = shaolin_founder }
-			scope:province.barony ?= title:b_dengfeng # Yusseter
-			#scope:province.barony ?= title:b_yangdi_yuxian_china
+			scope:province.barony ?= title:b_yangzhai # Yusseter: title:b_yangdi_yuxian_china
 		}
 		trigger_else = {
 			scope:founder.rite = rite:dhyana
 			scope:province = {
 				OR = {
-					county = title:c_henan # Yusseter
-					#county = title:c_songshan_china
+					county = title:c_songshan_china
 					county = title:c_henan # Yusseter
 					#county = title:c_luoyang_china
-					#county = title:c_yichuan_china # Yusseter
+					county = title:c_yichuan_china
 					county = title:c_ruzhou # Yusseter
 					#county = title:c_ruzhou_china
 				}
@@ -3606,8 +3604,7 @@ ho_shaolin = {
 		if = {
 			limit = {
 				OR = {
-					scope:province.county ?= title:c_henan # Yusseter
-					#scope:province.county ?= title:c_songshan_china
+					scope:province.county ?= title:c_songshan_china
 				}
 			}
 			multiply = 10
@@ -3619,8 +3616,7 @@ ho_shaolin = {
 					has_variable = monastic_game_start_founder
 					has_variable = shaolin_founder
 				}
-				scope:province.barony ?= title:b_dengfeng # Yusseter
-				#scope:province.barony ?= title:b_yangdi_yuxian_china
+				scope:province.barony ?= title:b_yangzhai # Yusseter: title:b_yangdi_yuxian_china
 			}
 			add = 10000
 		}
@@ -4448,7 +4444,7 @@ ho_quanzhen = {
 			scope:province = {
 				OR = {
 					county = title:c_jingzhao
-					#county = title:c_xianyang_china # Yusseter
+					county = title:c_xianyang_china
 					county = title:c_yaozhou # Yusseter
 					#county = title:c_yaozhou_china
 				}
@@ -4586,10 +4582,10 @@ ho_zhenda = {
 				OR = {
 					county = title:c_cangzhou # Yusseter
 					#county = title:c_cangzhou_china
-					#county = title:c_jingzhou_wei_china # Yusseter
+					county = title:c_jingzhou_wei_china
 					county = title:c_dezhou # Yusseter
 					#county = title:c_dezhou_wei_china
-					#county = title:c_qingzhou_hebei_china # Yusseter
+					county = title:c_qingzhou_hebei_china
 				}
 			}
 		}

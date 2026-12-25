@@ -8746,7 +8746,7 @@ mount_qingcheng = {
 
 mount_tai = {
 	#Foremost of the 5 sacred mountains of China
-	county = c_yanzhou
+	county = c_taishan_china
 	barony = b_qianfeng
 
 	county_holder_character_modifier = {
@@ -8809,7 +8809,7 @@ mount_mian = {
 mount_kunyu = {
 	#Location where the quanzhen school was founded
 	#Curated by emperors and Taoist monks
-	county = c_dengzhou
+	county = c_ninghai_china
 	barony = b_wendeng # Yusseter: b_wendeng_china
 
 	county_holder_character_modifier = {
@@ -9082,7 +9082,7 @@ koya = { # Mount Koya
 }
 
 haguro = { # Mount Haguro
-	county = c_tokisara
+	county = c_mogami
 	barony = b_okitama
 
 	county_holder_character_modifier = {
@@ -9179,8 +9179,8 @@ hachimangu = { # Hachimangu
 # Kusinagara covered elsewhere
 
 shaolin = {
-	county = c_henan
-	barony = b_dengfeng
+	county = c_songshan_china
+	barony = b_dengfeng # Yusseter: b_songshan_dengfeng_china
 
 	county_holder_character_modifier = {
 		prowess = 2
@@ -10534,8 +10534,8 @@ turpan = {
 #####################
 
 qufu = {
-	county = c_yanzhou
-	barony = b_fuqu
+	county = c_kongmeng_china
+	barony = b_fuqu # Yusseter: b_qufu_china
 
 	county_holder_character_modifier = {
 		legitimacy_gain_mult = 0.05

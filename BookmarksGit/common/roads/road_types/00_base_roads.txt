@@ -3197,7 +3197,7 @@ barkam_to_chengdu_road = {
 		12535 #TONGHUA
 		7115 #WENSHAN
 		12453 #DAOJIANG
-		12285 #WENJIANG
+		14213 #SHUZHOU_JINYUAN
 		12283 #CHENGDU
 	}
 }
@@ -3941,7 +3941,7 @@ bianzhou_to_shouzhou_road = {
 		9268 #QIAO
 		9274 #CHENGFU
 		9291 #MENGCHENG
-		10377 #XIACAI
+		14221 #FENGTAI
 		12316 #SHOUCHUN
 	}
 }
@@ -3951,6 +3951,7 @@ bianzhou_to_xuzhou_1_road = {
 	provinces = { # Yusseter
 		10472 #KAIFENG
 		10475 #YONGQIU
+		14222 #FULI
 		9401 #XIANGYI
 		9364 #XIAYI
 		13121 #XIAO
@@ -3966,6 +3967,7 @@ bianzhou_to_yanzhou_road = {
 		8890 #YUANJU
 		8889 #NANHUA
 		8882 #JUYE
+		14204 #JINING
 		8881 #XIAQIU
 	}
 }
@@ -4115,6 +4117,7 @@ binzhou_to_jingzhao_road = {
 	provinces = { # Yusseter
 		12198 #XINPING
 		12221 #LIQUAN
+		14219 #XIANYANG
 		10430 #CHANGAN
 	}
 }
@@ -7174,6 +7177,9 @@ dingzhou_to_hejian_road = {
 	tier = 0
 	provinces = { # Yusseter
 		12154 #ANXI
+		14232 #SHENXE
+		14235 #BOYE_GAOYANG
+		14234 #LIXIAN
 		7096 #HEJIAN
 	}
 }
@@ -7182,6 +7188,7 @@ dingzhou_to_youzhou_road = {
 	tier = 0
 	provinces = { # Yusseter
 		12154 #ANXI
+		14232 #SHENXE
 		7092 #QINGYUAN
 		12152 #RONGCHENG
 		7077 #FANYANG
@@ -7449,7 +7456,7 @@ echizen_to_musashi_road = {
 
 echizen_to_nushiro_road = {
 	tier = 1
-	provinces = {
+	provinces = { # Yusseter
 		10735 #NYU
 		10734 #SAKAI
 		10679 #ENUMA
@@ -7461,7 +7468,10 @@ echizen_to_nushiro_road = {
 		10651 #KAMBARA
 		10650 #IWAFUNE
 		10709 #TOKISARA
+		14208 #TAGAWA
 		10708 #YURI
+		10705 #AGITA
+		14214 #HINAI
 		10705 #AGITA
 	}
 }
@@ -8044,6 +8054,7 @@ fengxiang_to_jingzhao_road = {
 	provinces = { # Yusseter
 		12206 #TIANXING
 		12221 #LIQUAN
+		14219 #XIANYANG
 		10430 #CHANGAN
 	}
 }
@@ -10448,6 +10459,7 @@ hezhong_to_longde_road = {
 	provinces = { # Yusseter
 		10403 #HEDONG
 		10404 #ANYI
+		14229 #YISHI
 		10402 #WENXI
 		12400 #QUWO
 		12241 #JISHI
@@ -10741,6 +10753,7 @@ huaizhou_to_hezhong_road = {
 	tier = 0
 	provinces = { # Yusseter
 		10405 #HEYANG
+		14207 #WANGWU
 		12399 #YUAN
 		12444 #PINGLU
 		10403 #HEDONG
@@ -11985,6 +11998,7 @@ jiangning_to_xuanzhou_road = {
 	provinces = {
 		10331 #JIANGNING
 		10337 #DANGTU
+		14210 #WUHU # Yusseter
 		10340 #XUANCHENG
 	}
 }
@@ -14568,8 +14582,10 @@ korehari_to_echizen_road = {
 	tier = 0
 	provinces = {
 		10700 #TSUGARU
+		14214 #HINAI # Yusseter
 		10705 #AGITA
 		10708 #YURI
+		14208 #TAGAWA # Yusseter
 		10709 #TOKISARA
 		10650 #IWAFUNE
 		10651 #KAMBARA
@@ -14588,6 +14604,7 @@ korehari_to_nushiro_road = {
 	tier = 0
 	provinces = {
 		10700 #TSUGARU
+		14214 #HINAI # Yusseter
 		10705 #AGITA
 	}
 }
@@ -20038,7 +20055,7 @@ qiongzhou_to_chengdu_road = {
 	tier = 0
 	provinces = { # Yusseter
 		12287 #LINQIONG
-		12285 #WENJIANG
+		14213 #SHUZHOU_JINYUAN
 		12283 #CHENGDU
 	}
 }
@@ -20047,7 +20064,7 @@ qiongzhou_to_suining_road = {
 	tier = 0
 	provinces = { # Yusseter
 		12287 #LINQIONG
-		12285 #WENJIANG
+		14213 #SHUZHOU_JINYUAN
 		12284 #XINFAN
 		8743 #JINSHUI
 		12958 #YANGAN
@@ -21380,6 +21397,7 @@ shanzhou_2_to_jingzhao_road = {
 		12326 #SHAN
 		9073 #LINGBAO
 		12324 #HONGNONG
+		14218 #TONGGUAN
 		10418 #HUAYIN
 		13038 #ZHENG
 		12219 #LANTIAN
@@ -21516,7 +21534,7 @@ shelji_to_qayaliq_road = {
 
 shimosa_to_korehari_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10768 #CHIBA
 		10767 #KATSUSHIKA
 		10726 #TSUKUBA
@@ -21527,9 +21545,11 @@ shimosa_to_korehari_road = {
 		10699 #TAGA
 		10698 #KOREHARI
 		10697 #ISAWA
+		14216 #SHIWA
 		10693 #KURIYAGAWA
 		10703 #NISATTAI
-		10705 #AGITA
+		14215 #KAZUNO
+		14214 #HINAI
 		10700 #TSUGARU
 	}
 }
@@ -21636,7 +21656,7 @@ shouzhou_to_xuzhou_1_road = {
 	tier = 0
 	provinces = { # Yusseter
 		12316 #SHOUCHUN
-		10377 #XIACAI
+		14221 #FENGTAI
 		4239 #QI
 		4061 #FULI
 		1482 #PENGCHENG
@@ -22994,6 +23014,7 @@ taiyuan_to_hezhong_road = {
 		12247 #LINFEN
 		12400 #QUWO
 		10402 #WENXI
+		14229 #YISHI
 		10404 #ANYI
 		10403 #HEDONG
 	}
@@ -25559,6 +25580,7 @@ xuzhou_1_to_yanzhou_road = {
 		1482 #PENGCHENG
 		1480 #TENG
 		13004 #ZOU
+		14204 #JINING
 		8881 #XIAQIU
 	}
 }
@@ -25695,6 +25717,8 @@ yanzhou_to_qingzhou_road = {
 	tier = 0
 	provinces = {
 		8881 #XIAQIU
+		14204 #JINING # Yusseter
+		13034 #ZHONGDU # Yusseter
 		8879 #QIANFENG
 		8867 #XINTAI
 		8866 #YISHUI
@@ -25710,6 +25734,7 @@ yanzhou_to_yunzhou_road = {
 	tier = 0
 	provinces = {
 		8881 #XIAQIU
+		14204 #JINING # Yusseter
 		13034 #ZHONGDU
 		8883 #XUCHANG
 		8874 #CHANGQING

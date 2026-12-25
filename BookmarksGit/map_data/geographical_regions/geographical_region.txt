@@ -5510,7 +5510,7 @@ tgp_silk_road_mideast_region = {
 #This is the actual silk road setup. silk_road_arrows in connection_arrows is the graphical aspect
 
 dlc_tgp_silk_road_route_china = {
-	counties = {
+	counties = { # Yusseter
 		#c_gaeseong c_pyeongju c_hwangju c_seogyeong c_taeju c_gwiju c_uiju c_BAL_west_amnok # Yusseter: Exclude the source-only Korean extension.
 	# Bejing to Weizhou, via Kaifeng and Chang'an
 		c_youzhou # Beijing
@@ -5521,6 +5521,7 @@ dlc_tgp_silk_road_route_china = {
 		c_beizhou
 		c_bozhou_1
 		c_weizhou
+		c_chanzhou_china
 		c_puzhou_2
 		c_huazhou
 		c_bianzhou # Kaifeng
@@ -5528,12 +5529,14 @@ dlc_tgp_silk_road_route_china = {
 		c_henan
 		c_shanzhou_2
 		c_guozhou
+		c_tongguan_china
 		c_huayin
 		c_jingzhao # Chang'an
 		c_fengxiang
 		c_longzhou_2
 		c_qinzhou_1
 		c_weizhou_2
+		c_didao_xizhou_china
 	# Chang'an to Chengdu
 		c_yangzhou_1
 		c_xingyuan
@@ -5543,6 +5546,7 @@ dlc_tgp_silk_road_route_china = {
 		c_tongchuan
 		c_hanzhou
 		c_chengdu
+		c_qingchengshan_china
 		c_qiongzhou
 		c_meizhou
 		c_yazhou_2
@@ -5552,6 +5556,7 @@ dlc_tgp_silk_road_route_china = {
 		c_jianyang
 		c_puzhou
 		c_suining
+		c_hezhou_ba_china
 		c_yuzhou_2
 		c_fuzhou_4
 		c_zhongzhou
@@ -5572,6 +5577,7 @@ dlc_tgp_silk_road_route_china = {
 		c_huaining
 		c_songzhou
 		c_bozhou
+		c_shouzhou_song_china
 		c_yingzhou
 		c_haozhou
 		c_chuzhou_2
@@ -6233,9 +6239,11 @@ dlc_tgp_grand_canal_4_region = {
 		c_xiangzhou
 		c_weizhou
 		c_beizhou
+		c_jingzhou_wei_china # Yusseter
 		c_shenzhou_1
 		c_dingzhou
 		c_cangzhou
+		c_qingzhou_hebei_china # Yusseter
 		c_zhuozhou
 		c_yizhou_1
 		c_mozhou
@@ -9267,7 +9275,7 @@ et_1282_tangut_region = {
 
 et_1282_katai_ong_region = {
 	counties = { # Yusseter: Use curated county counterparts; omit source-only counties marked none.
-		c_youzhou c_tanzhou_2 c_guizhou_2 c_yongxing c_LIAO_xianzhou c_LIAO_jinzhou c_LIAO_chaoyang c_lnj_liaoxibei c_lnj_liaoxi c_LIAO_liaozhou c_pinzhou c_jizhou_1 c_hejian c_mozhou c_zhuozhou c_cangzhou c_dezhou c_dizhou c_taiyuan c_liaozhou c_yangcheng c_fenzhou c_daizhou c_xinzhou c_lanzhou c_fuzhou c_shizhou c_shengzhou c_datong_2 c_hongzhou_2 c_shuozhou c_yuzhou c_huaian c_yingzhou_5 c_jiangzhou_2 c_xizhou c_cizhou c_hezhong c_pingyang c_jiushijiuquan c_qingshan c_rouyuan c_tiande c_lxj_yunneizhou c_jingzhao c_henan c_yizhou_1 c_dingzhou c_zhenzhou c_shenzhou_1 c_zhaozhou c_xingzhou c_mingzhou c_beizhou c_longde c_bozhou_1 c_weizhou c_xiangzhou c_weizhou_1 c_zezhou c_huaizhou c_jizhou
+		c_youzhou c_tanzhou_2 c_guizhou_2 c_yongxing c_LIAO_xianzhou c_LIAO_jinzhou c_LIAO_chaoyang c_lnj_liaoxibei c_lnj_liaoxi c_LIAO_liaozhou c_pinzhou c_jizhou_1 c_hejian c_mozhou c_zhuozhou c_cangzhou c_dezhou c_dizhou c_taiyuan c_liaozhou c_yangcheng c_fenzhou c_daizhou c_xinzhou c_lanzhou c_fuzhou c_shizhou c_shengzhou c_datong_2 c_hongzhou_2 c_shuozhou c_yuzhou c_huaian c_yingzhou_5 c_jiangzhou_2 c_xizhou c_cizhou c_hezhong c_pingyang c_jiushijiuquan c_qingshan c_rouyuan c_tiande c_lxj_yunneizhou c_jingzhao c_henan c_yizhou_1 c_dingzhou c_zhenzhou c_shenzhou_1 c_zhaozhou c_xingzhou c_mingzhou c_beizhou c_longde c_bozhou_1 c_weizhou c_xiangzhou c_weizhou_1 c_zezhou c_huaizhou c_jizhou c_mengzhou_china c_binzhou_china c_chengtianjun_china c_xianzhou_china c_jingzhou_wei_china c_qingzhou_hebei_china c_xiezhou_china c_chanzhou_china c_qizhou_hebei_china c_lizhou_hebei_china
 	}
 }
 

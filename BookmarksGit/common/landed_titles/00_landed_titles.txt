@@ -2219,7 +2219,7 @@ d_urartuism = { # Localized as Arewordik High Priesthood
 
 d_confucius = { #衍圣公、太常寺 # Localized as Confucian Duchy
 	color = { 135 134 28 }
-    capital = c_yanzhou
+    capital = c_kongmeng_china
 
 	ai_primary_priority = {
 		if = {
@@ -4394,8 +4394,7 @@ d_lingyin = {
 d_shaolin = {
 	color = { 200 150 30 }
 
-	capital = c_henan # Yusseter
-	#capital = c_songshan_china
+	capital = c_songshan_china
 
 
 
@@ -209845,20 +209844,24 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 					
 					color = { 70 40 150 }
 				}
-				b_yama_iwase = {
-					province = 10714
+				b_iwase = { # Localized as Iwase
+					province = 10717
 					
-					color = { 70 40 150 }
+					color = { 153 171 98 }
 				}
+			}
+			c_aizu = { # Localized as Aizu
+				color = { 221 13 40 }
+
 				b_aizu = {
 					province = 10712
 					
 					color = { 173 171 78 }
 				}
-				b_iwase = { # Localized as Iwase
-					province = 10717
+				b_yama_iwase = {
+					province = 10714
 					
-					color = { 153 171 98 }
+					color = { 70 40 150 }
 				}
 			}
 
@@ -209870,24 +209873,24 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 					
 					color = { 42 179 112 }
 				}
-				b_nukanobu = {
-					province = 10692
-
-					cultural_names = {
-						name_list_yamato = cn_kunohe
-					}
+				b_hei = {
+					province = 10694
 					
-					color = { 0 105 46 }
+					color = { 92 139 50 }
+				}
+			}
+			c_shiwa = { # Localized as Shiwa
+				color = { 203 90 44 }
+
+				b_shiwa = { # Localized as Shiwa
+					province = 14216 # Yusseter: 13726
+
+					color = { 62 169 102 }
 				}
 				b_kuriyagawa = {
 					province = 10693
 					
 					color = { 55 40 130 }
-				}
-				b_hei = {
-					province = 10694
-					
-					color = { 92 139 50 }
 				}
 			}
 
@@ -209916,6 +209919,19 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 					}
 					
 					color = { 63 69 176 }
+				}
+			}
+			c_nukanobu = { # Localized as Nukanobu
+				color = { 0 105 46 }
+
+				b_nukanobu = {
+					province = 10692
+
+					cultural_names = {
+						name_list_yamato = cn_kunohe
+					}
+					
+					color = { 0 105 46 }
 				}
 				b_nisattai = {
 					province = 10703
@@ -210020,6 +210036,20 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 					color = { 57 82 79 }
 				}
 			}
+			c_hinai = { # Localized as Hinai
+				color = { 206 56 16 }
+
+				b_hinai = { # Localized as Hinai
+					province = 14214 # Yusseter: 13843
+
+					color = { 67 72 79 }
+				}
+				b_kazuno = { # Localized as Kazuno
+					province = 14215 # Yusseter: 13649
+
+					color = { 67 72 79 }
+				}
+			}
 
 			c_tokisara = { # Localized as Ogachi
 				color = { 5 0 125 }
@@ -210028,11 +210058,6 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 					name_list_yamato = cn_dewa
 				}
 
-				b_okitama = {
-					province = 10711
-					
-					color = { 91 106 145 }
-				}
 				b_tokisara = {
 					province = 10709
 
@@ -210042,10 +210067,28 @@ e_amur = { # Localized as Sahaliyan # Yusseter: e_tunguse
 					
 					color = { 5 0 125 }
 				}
+			}
+			c_mogami = { # Localized as Mogami
+				color = { 233 20 20 }
+
 				b_mogami = {
 					province = 10710
 					
 					color = { 91 106 145 }
+				}
+				b_okitama = {
+					province = 10711
+					
+					color = { 91 106 145 }
+				}
+			}
+			c_tagawa = { # Localized as Tagawa
+				color = { 206 80 55 }
+
+				b_tagawa = { # Localized as Tagawa
+					province = 14208 # Yusseter: 13832
+
+					color = { 140 150 240 }
 				}
 			}
 		}
@@ -212377,20 +212420,38 @@ h_china = {
 
 						color = { 194 166 28 }
 					}
-					b_fuchang = {
-						province = 9072
+				}
+				c_songshan_china = { # Localized as Sōngshān
+					color = { 99 246 107 }
+	
+					b_dengfeng = {
+						province = 9059
 
-						color = { 219 211 19 }
+						color = { 224 201 73 }
 					}
+					b_yangzhai = {
+						province = 9214
+
+						color = { 243 217 53 }
+					}
+				}
+				c_yichuan_china = { # Localized as Sōngzhōu
+					color = { 114 201 54 }
+	
 					b_yique = {
 						province = 9063
 
 						color = { 208 158 34 }
 					}
-					b_dengfeng = {
-						province = 9059
+					b_luhun_china = { # Localized as Lùhúnxiàn
+						province = 14206 # Yusseter: 12755
+	
+						color = { 223 231 34 }
+					}
+					b_fuchang = {
+						province = 9072
 
-						color = { 224 201 73 }
+						color = { 219 211 19 }
 					}
 				}
 				c_ruzhou = { # Localized as Rǔzhōu # Yusseter: c_ruzhou_china
@@ -212405,11 +212466,6 @@ h_china = {
 						province = 9205
 
 						color = { 170 141 4 }
-					}
-					b_ye_2 = {
-						province = 9202
-
-						color = { 192 183 1 }
 					}
 				}
 			}
@@ -212462,10 +212518,19 @@ h_china = {
 
 						color = { 202 225 1 }
 					}
+				}
+				c_suzhou_song_china = { # Localized as Sùzhōu
+					color = { 225 200 20 }
+					
 					b_xiangyi = {
 						province = 9401
 
 						color = { 216 186 8 }
+					}
+					b_xiangyi_fuli_china = { # Localized as Fúlí
+						province = 14222 # Yusseter: 14161
+	
+						color = { 204 235 34 }
 					}
 				}
 				c_shanzhou = { # Localized as Dānzhōu # Yusseter: c_danzhou_song_china
@@ -212495,15 +212560,24 @@ h_china = {
 
 						color = { 218 186 8 }
 					}
+					b_luyi = {
+						province = 9363
+
+						color = { 235 175 14 }
+					}
+				}
+				c_shouzhou_song_china = { # Localized as Shòuzhōu
+					color = { 200 212 20 }
+					
 					b_mengcheng = {
 						province = 9291
 
 						color = { 246 241 1 }
 					}
-					b_luyi = {
-						province = 9363
-
-						color = { 235 175 14 }
+					b_fengtai_china = { # Localized as Fèngtái
+						province = 14221 # Yusseter: 14164
+	
+						color = { 18 104 28 }
 					}
 				}
 				c_yingzhou = { # Localized as Yǐngzhōu # Yusseter: c_yingzhou_song_china
@@ -212628,11 +212702,6 @@ h_china = {
 
 						color = { 215 173 58 }
 					}
-					b_yangzhai = {
-						province = 9214
-
-						color = { 243 217 53 }
-					}
 					b_wuyang = {
 						province = 9244
 
@@ -212676,10 +212745,19 @@ h_china = {
 
 						color = { 244 242 18 }
 					}
+				}
+				c_xizhou_xincai = { # Localized as Xīzhōu
+					color = { 200 233 97 }
+					
 					b_xincai = {
 						province = 9212
 
 						color = { 233 182 35 }
+					}
+					b_zhengyang = { # Localized as Zhèngyáng
+						province = 14224 # Yusseter: 14163
+	
+						color = { 212 233 43 }
 					}
 				}
 				c_shenzhou = { # Localized as Shēnzhōu # Yusseter: c_shenzhou_china
@@ -212789,15 +212867,24 @@ h_china = {
 
 						color = { 178 75 7 }
 					}
+					b_huang = {
+						province = 8851
+
+						color = { 190 61 11 }
+					}
+				}
+				c_ninghai_china = { # Localized as Nínghǎizhōu
+					color = { 50 225 97 }
+	
 					b_wendeng = {
 						province = 8849
 
 						color = { 201 106 1 }
 					}
-					b_huang = {
-						province = 8851
-
-						color = { 190 61 11 }
+					b_weihaiwei_china = { # Localized as Wēihǎiwèi
+						province = 14225 # Yusseter: 14155
+	
+						color = { 241 117 47 }
 					}
 				}
 				c_laizhou = { # Localized as Láizhōu # Yusseter: c_laizhou_china
@@ -212839,25 +212926,42 @@ h_china = {
 
 						color = { 240 162 77 }
 					}
-					b_laiwu = {
-						province = 8878
-
-						color = { 213 135 50 }
+				}
+				c_jizhou_china = { # Localized as Jǐzhōu
+					color = { 145 185 31 }
+					
+					b_jining_shan_china = { # Localized as Jìníngxiàn
+						province = 14204 # Yusseter: 14159
+	
+						color = { 230 129 61 }
 					}
-					b_qianfeng = {
-						province = 8879
-
-						color = { 222 122 53 }
+					b_jinxiang_fangyu_china = { # Localized as Fāngyǔ
+						province = 14205 # Yusseter: 12892
+	
+						color = { 230 129 61 }
 					}
+				}
+				c_kongmeng_china = { # Localized as Qūfù
+					color = { 190 185 81 }
+	
 					b_fuqu = {
 						province = 8880
 
 						color = { 230 128 60 }
 					}
-					b_zou = {
-						province = 13004
+				}
+				c_taishan_china = { # Localized as Tàishānzhōu
+					color = { 173 154 53 }
+	
+					b_qianfeng = {
+						province = 8879
 
-						color = { 242 173 94 }
+						color = { 222 122 53 }
+					}
+					b_laiwu = {
+						province = 8878
+
+						color = { 213 135 50 }
 					}
 				}
 				c_langya = { # Localized as Yízhōu # Yusseter: c_yizhou_taining_china
@@ -212877,11 +212981,6 @@ h_china = {
 						province = 8868
 
 						color = { 214 144 18 }
-					}
-					b_yishui = {
-						province = 8866
-
-						color = { 203 100 33 }
 					}
 					b_cheng = {
 						province = 8870
@@ -212907,15 +213006,24 @@ h_china = {
 
 						color = { 242 189 8 }
 					}
+					b_anqiu = {
+						province = 8858
+
+						color = { 243 181 65 }
+					}
+				}
+				c_yuzhou_qi_china = { # Localized as Jǔzhōu
+					color = { 100 168 20 }
+					
 					b_ju = {
 						province = 8857
 
 						color = { 231 133 25 }
 					}
-					b_anqiu = {
-						province = 8858
+					b_yishui = {
+						province = 8866
 
-						color = { 243 181 65 }
+						color = { 203 100 33 }
 					}
 				}
 				c_haizhou = { # Localized as Hǎizhōu # Yusseter: c_haizhou_xu_china
@@ -212951,11 +213059,6 @@ h_china = {
 
 						color = { 209 132 61 }
 					}
-					b_teng = {
-						province = 1480
-
-						color = { 182 104 35 }
-					}
 					b_pei = {
 						province = 13120
 
@@ -212965,6 +213068,20 @@ h_china = {
 						province = 13121
 
 						color = { 195 96 41 }
+					}
+				}
+				c_tengzhou_xu_china = { # Localized as Téngzhōu
+					color = { 225 168 84 }
+					
+					b_teng = {
+						province = 1480
+
+						color = { 182 104 35 }
+					}
+					b_zou = {
+						province = 13004
+
+						color = { 242 173 94 }
 					}
 				}
 				c_huaiyang = { # Localized as Pīzhōu # Yusseter: c_huayang_china
@@ -213044,11 +213161,6 @@ h_china = {
 
 						color = { 216 238 24 }
 					}
-					b_donge = {
-						province = 8884
-
-						color = { 213 158 58 }
-					}
 					b_juye = {
 						province = 8882
 
@@ -213058,6 +213170,20 @@ h_china = {
 						province = 13034
 
 						color = { 230 153 68 }
+					}
+				}
+				c_jizhou_liang_china = { # Localized as Jìzhōu
+					color = { 213 219 78 }
+	
+					b_donge = {
+						province = 8884
+
+						color = { 213 158 58 }
+					}
+					b_changqing = {
+						province = 8874
+
+						color = { 203 126 41 }
 					}
 				}
 				c_qizhou = { # Localized as Qízhōu # Yusseter: c_qizhou_qi_china
@@ -213077,11 +213203,6 @@ h_china = {
 						province = 8875
 
 						color = { 214 171 27 }
-					}
-					b_changqing = {
-						province = 8874
-
-						color = { 203 126 41 }
 					}
 				}
 				c_puzhou_2 = { # Localized as Púzhōu # Yusseter: c_puzhou_liang_china
@@ -213149,15 +213270,24 @@ h_china = {
 
 						color = { 216 224 132 }
 					}
+					b_guantao = {
+						province = 10364
+
+						color = { 198 221 107 }
+					}
+				}
+				c_chanzhou_china = { # Localized as Chánzhōu
+					color = { 219 154 20 }
+	
 					b_dunqiu = {
 						province = 10357
 
 						color = { 189 196 105 }
 					}
-					b_guantao = {
-						province = 10364
-
-						color = { 198 221 107 }
+					b_changle_china = { # Localized as Chānglèxiàn
+						province = 14231 # Yusseter: 12977
+	
+						color = { 155 254 86 }
 					}
 				}
 				c_bozhou_1 = { # Localized as Bózhōu # Yusseter: c_bozhou_wei_china
@@ -213348,15 +213478,24 @@ h_china = {
 
 						color = { 232 240 154 }
 					}
+					b_wudi = {
+						province = 12388
+
+						color = { 216 239 132 }
+					}
+				}
+				c_qingzhou_hebei_china = { # Localized as Qīngzhōu
+					color = { 100 175 20 }
+					
 					b_lucheng = {
 						province = 12385
 
 						color = { 205 212 128 }
 					}
-					b_wudi = {
-						province = 12388
+					b_wuqing = {
+						province = 7073
 
-						color = { 216 239 132 }
+						color = { 122 81 40 }
 					}
 				}
 				c_dezhou = { # Localized as Dézhōu # Yusseter: c_dezhou_wei_china
@@ -213367,15 +213506,24 @@ h_china = {
 
 						color = { 18 44 169 }
 					}
-					b_dongguang = {
-						province = 12390
-
-						color = { 182 188 104 }
-					}
 					b_pingyuan = {
 						province = 10417
 
 						color = { 190 211 106 }
+					}
+				}
+				c_jingzhou_wei_china = { # Localized as Jǐngzhōu
+					color = { 185 191 20 }
+					
+					b_anling_china = { # Localized as Ānlíngxiàn
+						province = 14227 # Yusseter: 11991
+	
+						color = { 152 157 48 }
+					}
+					b_dongguang = {
+						province = 12390
+
+						color = { 182 188 104 }
 					}
 				}
 				c_dizhou = { # Localized as Dìzhōu # Yusseter: c_dizhou_china
@@ -213386,15 +213534,24 @@ h_china = {
 
 						color = { 217 239 133 }
 					}
-					b_bohai = {
-						province = 12397
-
-						color = { 190 211 107 }
-					}
 					b_shanghe = {
 						province = 8873
 
 						color = { 195 238 108 }
+					}
+				}
+				c_binzhou_china = { # Localized as Bīnzhōu
+					color = { 225 229 55 }
+					
+					b_dezhou_putai_china = { # Localized as Pútáixiàn
+						province = 14223 # Yusseter: 14143
+	
+						color = { 152 157 48 }
+					}
+					b_bohai = {
+						province = 12397
+
+						color = { 190 211 107 }
 					}
 				}
 			}
@@ -213402,19 +213559,34 @@ h_china = {
 				color = { 200 210 60 }
 
 				capital = c_huaizhou
+				market_capital = b_heyang # Yusseter: The roads of the duchy end here.
 
 				c_huaizhou = { # Localized as Huáizhōu # Yusseter: c_huaizhou_zhou_china
 					color = { 205 213 81 }
 
+					b_henei = {
+						province = 12229
+
+						color = { 182 188 73 }
+					}
+				}
+				c_mengzhou_china = { # Localized as Mèngzhōu
+					color = { 190 169 57 }
+	
 					b_heyang = {
 						province = 10405
 
 						color = { 209 216 100 }
 					}
-					b_henei = {
-						province = 12229
+					b_yuan = {
+						province = 12399
 
-						color = { 182 188 73 }
+						color = { 128 87 42 }
+					}
+					b_wangwu_china = { # Localized as Wángwū
+						province = 14207 # Yusseter: 12898
+	
+						color = { 212 242 22 }
 					}
 				}
 				c_weizhou_1 = { # Localized as Wèizhōu # Yusseter: c_weizhou_ji_china
@@ -213455,6 +213627,15 @@ h_china = {
 
 						color = { 201 170 108 }
 					}
+					b_jiaocheng = {
+						province = 12143
+
+						color = { 186 144 91 }
+					}
+				}
+				c_chengtianjun_china = { # Localized as Chéngtiānjūn
+					color = { 226 254 121 }
+	
 					b_shouyang = {
 						province = 12145
 
@@ -213464,16 +213645,6 @@ h_china = {
 						province = 12144
 
 						color = { 197 172 81 }
-					}
-					b_jiaocheng = {
-						province = 12143
-
-						color = { 186 144 91 }
-					}
-					b_yangqu = {
-						province = 12146
-
-						color = { 207 180 122 }
 					}
 				}
 				c_liaozhou = { # Localized as Liáozhōu # Yusseter: c_yizhou_hedong_china
@@ -213522,6 +213693,20 @@ h_china = {
 						province = 13047
 
 						color = { 181 142 64 }
+					}
+				}
+				c_xianzhou_china = { # Localized as Xiànzhōu
+					color = { 200 230 121 }
+					
+					b_hutushan_china = { # Localized as Hútūshānxiàn
+						province = 14226 # Yusseter: 12026
+	
+						color = { 195 160 160 }
+					}
+					b_yangqu = {
+						province = 12146
+
+						color = { 207 180 122 }
 					}
 				}
 				c_shizhou = { # Localized as Shízhōu # Yusseter: c_shizhou_china
@@ -213632,20 +213817,39 @@ h_china = {
 
 						color = { 177 139 93 }
 					}
-					b_wenxi = {
-						province = 10402
+					b_pinglu = {
+						province = 12444
 
-						color = { 151 111 66 }
+						color = { 159 110 73 }
+					}
+				}
+				c_xiezhou_china = { # Strange such an important zhou wasn't represented in OE while giving the surrounding zhou tons of baronies # Localized as Xìezhōu
+					color = { 200 200 167 }
+					
+					b_xiexian_china = { # Localized as Xièxiàn
+						province = 14228 # Yusseter: 12884
+	
+						color = { 230 185 185 }
 					}
 					b_anyi = {
 						province = 10404
 
 						color = { 170 134 66 }
 					}
-					b_pinglu = {
-						province = 12444
+					b_yishi_china = { # Localized as Yīshì
+						province = 14229 # Yusseter: 12903
+	
+						color = { 230 185 185 }
+					}
+					b_xiaxian_china = { # Localized as Xiàxiàn
+						province = 14230 # Yusseter: 12900
+	
+						color = { 180 186 30 }
+					}
+					b_wenxi = {
+						province = 10402
 
-						color = { 159 110 73 }
+						color = { 151 111 66 }
 					}
 				}
 				c_jiangzhou_2 = { # Localized as Jiàngzhōu # Yusseter: c_jiangzhou_china
@@ -213655,11 +213859,6 @@ h_china = {
 						province = 12443
 
 						color = { 154 115 69 }
-					}
-					b_yuan = {
-						province = 12399
-
-						color = { 128 87 42 }
 					}
 					b_quwo = {
 						province = 12400
@@ -213868,11 +214067,6 @@ h_china = {
 
 						color = { 108 67 42 }
 					}
-					b_wuqing = {
-						province = 7073
-
-						color = { 122 81 40 }
-					}
 					b_zunhua = {
 						province = 12419
 
@@ -213962,6 +214156,20 @@ h_china = {
 						color = { 174 104 81 }
 					}
 				}
+				c_qizhou_hebei_china = { # Localized as Qízhōu
+					color = { 225 162 67 }
+					
+					b_shenxe_china = { # Localized as Shēnzéxiàn
+						province = 14232 # Yusseter: 14173
+	
+						color = { 200 215 200 }
+					}
+					b_jinxian_china = { # Localized as Jìnxiàn
+						province = 14233 # Yusseter: 14174
+	
+						color = { 200 215 200 }
+					}
+				}
 				c_yizhou_1 = { # Localized as Yìzhōu # Yusseter: c_yizhou_yan_china
 					color = { 169 89 64 }
 
@@ -214007,6 +214215,20 @@ h_china = {
 						province = 7114
 
 						color = { 144 84 67 }
+					}
+				}
+				c_lizhou_hebei_china = { # Localized as Lǐzhōu
+					color = { 215 200 1 }
+					
+					b_lixian_gaoyang_china = { # Localized as Gāoyángxiàn
+						province = 14234 # Yusseter: 14168
+	
+						color = { 200 185 185 }
+					}
+					b_boye_gaoyang_china = { # Localized as Bóyě
+						province = 14235 # Yusseter: 12063
+	
+						color = { 200 185 185 }
 					}
 				}
 				c_mozhou = { # Localized as Mòzhōu # Yusseter: c_mozhou_china
@@ -214355,7 +214577,7 @@ h_china = {
 			d_lintao = { # Localized as Xīlán
 				color = { 88 200 20 }
 	
-				capital = c_lanzhou_1
+				capital = c_didao_xizhou_china
 				
 			}
 			
@@ -214488,11 +214710,6 @@ h_china = {
 
 						color = { 134 137 77 }
 					}
-					b_didao = {
-						province = 12360
-
-						color = { 108 109 50 }
-					}
 				}
 			}
 			d_fengxiang = {
@@ -214567,10 +214784,19 @@ h_china = {
 
 						color = { 178 188 192 }
 					}
+				}
+				c_deshun_china = { # Localized as Déshùnzhōu
+					color = { 140 169 20 }
+					
 					b_longcheng_2 = {
 						province = 12355
 
 						color = { 181 183 181 }
+					}
+					b_jieting_china = { # Localized as Jiētíng
+						province = 14217 # Yusseter: 12908
+	
+						color = { 123 148 227 }
 					}
 				}
 				c_weizhou_2 = { # Localized as Wèizhōu # Yusseter: c_weizhou_longxi_china
@@ -214580,6 +214806,15 @@ h_china = {
 						province = 12359
 
 						color = { 169 172 173 }
+					}
+				}
+				c_didao_xizhou_china = { # Localized as Xīzhōu
+					color = { 200 173 254 }
+					
+					b_didao = {
+						province = 12360
+
+						color = { 108 109 50 }
 					}
 					b_weiyuan = {
 						province = 12354
@@ -214698,11 +214933,6 @@ h_china = {
 
 						color = { 240 232 240 }
 					}
-					b_jingyang = {
-						province = 12220
-
-						color = { 213 204 213 }
-					}
 					b_lantian = {
 						province = 12219
 
@@ -214713,12 +214943,31 @@ h_china = {
 
 						color = { 230 230 230 }
 					}
+
+				}
+				c_xianyang_china = { # Localized as Qiánzhōu
+					color = { 172 218 20 }
+	
+					b_xianyang_china = { # Localized as Xiányángxiàn
+						province = 14219 # Yusseter: 12793
+	
+						color = { 119 127 145 }
+					}
 					b_liquan = {
 						province = 12221
 
 						color = { 242 236 242 }
 					}
+					b_wugong_china = { # Localized as Wǔgōngxiàn
+						province = 14220 # Yusseter: 12792
+	
+						color = { 161 157 191 }
+					}
+					b_jingyang = {
+						province = 12220
 
+						color = { 213 204 213 }
+					}
 				}
 				c_huayin = { # Localized as Huázhōu # Yusseter: c_huazhou_pingyi_china
 					color = { 213 203 213 }
@@ -214728,15 +214977,24 @@ h_china = {
 
 						color = { 216 207 216 }
 					}
-					b_huayin = {
-						province = 10418
-
-						color = { 189 180 189 }
-					}
 					b_xiagui = {
 						province = 10419
 
 						color = { 214 191 211 }
+					}
+				}
+				c_tongguan_china = { # Localized as Tóngguān
+					color = { 126 204 78 }
+	
+					b_tongguan_china = { # Localized as Tóngguānxiàn
+						province = 14218 # Yusseter: 12829
+	
+						color = { 77 76 76 }
+					}
+					b_huayin = {
+						province = 10418
+
+						color = { 189 180 189 }
 					}
 				}
 				c_tongzhou = { # Localized as Tóngzhōu # Yusseter: c_tongzhou_pingyi_china
@@ -214950,20 +215208,24 @@ h_china = {
 
 						color = { 108 101 116 }
 					}
-					b_fuzheng = {
-						province = 12213
+					b_yanchuan = {
+						province = 12212
 
-						color = { 81 73 89 }
+						color = { 80 78 89 }
 					}
+				}
+				c_baoan_china = { # Localized as Bǎo'ānzhōu
+					color = { 215 195 88 }
+					
 					b_jinming = {
 						province = 12214
 
 						color = { 91 76 100 }
 					}
-					b_yanchuan = {
-						province = 12212
+					b_fuzheng = {
+						province = 12213
 
-						color = { 80 78 89 }
+						color = { 81 73 89 }
 					}
 					b_baoan = {
 						province = 13124
@@ -215108,11 +215370,6 @@ h_china = {
 
 						color = { 168 80 112 }
 					}
-					b_dangtu = {
-						province = 10337
-
-						color = { 190 80 105 }
-					}
 					b_lishui = {
 						province = 10338
 
@@ -215215,6 +215472,21 @@ h_china = {
 						province = 10339
 
 						color = { 129 109 150 }
+					}
+				}
+				c_taiping = { #太平州 # Localized as Tàipíngzhōu
+					color = { 25 84 100 }
+	
+					b_dangtu = {
+						province = 10337
+
+						color = { 190 80 105 }
+					}
+					b_Wuhu = { # Localized as Wúhú
+						province = 14210 # Yusseter: 14121
+	
+						color = { 25 84 100 }
+						
 					}
 				}
 				c_chizhou = { # Localized as Chízhōu # Yusseter: c_chizhou_china
@@ -215849,10 +216121,19 @@ h_china = {
 
 						color = { 120 96 151 }
 					}
+				}
+				c_nantong_china = { # Localized as Tōngzhōu
+					color = { 75 226 61 }
+					
 					b_jinghai = {
 						province = 8931
 
 						color = { 139 99 170 }
+					}
+					b_chongming_china = { # Localized as Chóngmíngxiàn
+						province = 14209 # Yusseter: 14151
+	
+						color = { 242 97 2 }
 					}
 				}
 				c_chuzhou_1 = { # Localized as Chǔzhōu # Yusseter: c_huaiyin_china
@@ -215873,10 +216154,19 @@ h_china = {
 
 						color = { 165 101 192 }
 					}
+				}
+				c_xuyi_huai_china = { # Localized as Xūyí
+					color = { 20 175 41 }
+					
 					b_xuyi = {
 						province = 8949
 
 						color = { 141 113 181 }
+					}
+					b_zhaoyi = {
+						province = 1488
+
+						color = { 141 56 181 }
 					}
 				}
 				c_chuzhou_2 = { # Localized as Chúzhōu # Yusseter: c_chuzhou_huai_china
@@ -215988,11 +216278,6 @@ h_china = {
 						province = 4058
 
 						color = { 115 59 160 }
-					}
-					b_zhaoyi = {
-						province = 1488
-
-						color = { 141 56 181 }
 					}
 				}
 				c_guangzhou = { # Localized as Guāngzhōu # Yusseter: c_guangzhou_huainan_china
@@ -216565,15 +216850,24 @@ h_china = {
 
 						color = { 226 59 17 }
 					}
+					b_tongbai = {
+						province = 13026
+
+						color = { 245 42 24 }
+					}
+				}
+				c_yuzhou_chu_china = { # Localized as Yùzhōu
+					color = { 180 200 103 }
+					
 					b_fangcheng = {
 						province = 12108
 
 						color = { 255 88 5 }
 					}
-					b_tongbai = {
-						province = 13026
+					b_ye_2 = {
+						province = 9202
 
-						color = { 245 42 24 }
+						color = { 192 183 1 }
 					}
 				}
 			}
@@ -216590,16 +216884,6 @@ h_china = {
 
 						color = { 209 69 85 }
 					}
-					b_dangyang = {
-						province = 12094
-
-						color = { 182 41 58 }
-					}
-					b_jingmen = {
-						province = 13007
-
-						color = { 206 38 37 }
-					}
 					b_zhijiang = {
 						province = 13008
 
@@ -216609,6 +216893,25 @@ h_china = {
 						province = 13005
 
 						color = { 214 88 101 }
+					}
+				}
+				c_jingmen = { #荆门 # Localized as Jīngménjūn
+					color = { 219 84 53 }
+					
+					b_jingmen = {
+						province = 13007
+
+						color = { 206 38 37 }
+					}
+					b_dangyang = {
+						province = 12094
+
+						color = { 182 41 58 }
+					}
+					b_yuanan = {
+						province = 12090
+
+						color = { 169 25 59 }
 					}
 				}
 				c_hanyang = { # Localized as Hànyángxiàn
@@ -216656,11 +216959,6 @@ h_china = {
 						province = 12091
 
 						color = { 196 52 86 }
-					}
-					b_yuanan = {
-						province = 12090
-
-						color = { 169 25 59 }
 					}
 					b_yidu_1 = {
 						province = 12092
@@ -217155,6 +217453,20 @@ h_china = {
 						province = 12284
 
 						color = { 136 45 228 }
+					}
+				}
+				c_qingchengshan_china = { # Localized as Qīngchéngshān
+					color = { 46 240 20 }
+	
+					b_qingchengshan_china = { # Localized as Qīngchéngshān
+						province = 14212 # Yusseter: 12464
+	
+						color = { 152 212 22 }
+					}
+					b_shuzhou_jinyuan_china = { # Localized as Jìnyuán
+						province = 14213 # Yusseter: 12384
+	
+						color = { 152 212 22 }
 					}
 				}
 				c_pengzhou = { # Localized as Péngzhōu # Yusseter: c_pengzhou_china
@@ -217736,10 +218048,19 @@ h_china = {
 
 						color = { 46 116 116 }
 					}
+				}
+				c_hezhou_ba_china = { # Localized as Hézhōu
+					color = { 204 254 164 }
+	
 					b_shijing = {
 						province = 8757
 
 						color = { 44 119 132 }
+					}
+					b_tongliang_china = { # Localized as Tóngliángxiàn
+						province = 14211 # Yusseter: 12300
+	
+						color = { 30 120 25 }
 					}
 				}
 				c_changzhou_1 = { # Localized as Lúzhōu # Yusseter: c_luzhou_dongchuan_china

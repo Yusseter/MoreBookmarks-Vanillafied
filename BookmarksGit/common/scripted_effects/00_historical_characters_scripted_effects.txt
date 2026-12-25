@@ -5609,7 +5609,7 @@
 			NOT = { exists = global_var:hchar_wang_chongyang }
 		}
 		set_global_variable = { name = hchar_wang_chongyang value = yes }
-		title:b_changan = { # Yusseter: title:b_xianyang_china # Vanilla regional fallback for Xianyang, where he was born in 1113
+		title:b_xianyang_china = { # Xianyang, where he was born in 1113
 			save_scope_as = birth_location
 			create_character = {
 				age = 50

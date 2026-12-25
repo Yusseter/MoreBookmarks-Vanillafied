@@ -17871,6 +17871,49 @@
 	1066.1.1 = { change_development_level = 20 }
 	}
 
+	# Yusseter 0
+	# Yusseter: The levels of the source. The duchies and kingdoms of these counties have another series here.
+	c_tengzhou_xu_china = {
+	900.1.1 = { change_development_level = 15 }
+	1050.1.1 = { change_development_level = 22 }
+	}
+
+	c_songshan_china = {
+	800.1.1 = { change_development_level = 13 }
+	1066.1.1 = { change_development_level = 22 }
+	}
+
+	c_yichuan_china = {
+	800.1.1 = { change_development_level = 13 }
+	1066.1.1 = { change_development_level = 22 }
+	}
+
+	c_hezhou_ba_china = {
+	936.1.1 = { change_development_level = 12 }
+	1032.1.1 = { change_development_level = 14 }
+	1066.1.1 = { change_development_level = 14 }
+	}
+
+	c_tongguan_china = {
+	882.12.13 = { change_development_level = 10 }
+	904.1.1 = { change_development_level = 10 }
+	}
+
+	c_suzhou_song_china = {
+	1032.1.1 = { change_development_level = 20 }
+	}
+
+	c_xizhou_xincai = {
+	800.1.1 = { change_development_level = 13 }
+	1066.1.1 = { change_development_level = 22 }
+	}
+
+	c_jizhou_liang_china = {
+	900.1.1 = { change_development_level = 15 }
+	1050.1.1 = { change_development_level = 20 }
+	}
+	# Yusseter 1
+
 	c_LIAO_linhuang = {
 	769.1.1 = { change_development_level = 14 }
 	1000.1.1 = { change_development_level = 22 }

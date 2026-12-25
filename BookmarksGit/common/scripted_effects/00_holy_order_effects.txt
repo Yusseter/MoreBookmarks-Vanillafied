@@ -23358,13 +23358,12 @@ set_up_historical_monastic_orders_effect = {
 		limit = {
 			game_start_date >= 1144.10.1
 		}
-		title:b_dengfeng = { # Yusseter: title:b_yangdi_yuxian_china # Shaolin Si on Mount Song in Dengfeng
+		title:b_yangzhai = { # Yusseter: title:b_yangdi_yuxian_china # Shaolin Si on Mount Song in Dengfeng
 			save_scope_as = monastic_barony
 		}
 		if = {
 			limit = { game_start_date >= 1246.6.13 }
-			title:c_henan.holder = { save_scope_as = game_start_founder } # Yusseter
-			#title:c_songshan_china.holder = { save_scope_as = game_start_founder }
+			title:c_songshan_china.holder = { save_scope_as = game_start_founder }
 		}
 		else = {
 			title:e_andong.holder = { save_scope_as = game_start_founder }

@@ -8701,68 +8701,83 @@ c_isawa = {
 	}
 
 }
-### Yusseter: COMMENTED FOR TESTING
-#c_shiwa = {
-#
-#	#867.1.1 = { change_development_level = 1 }
-#	#1066.1.1 = { change_development_level = 2 }
-#
-#	760.1.1 = {  holder = JapanMB181	}
-#	820.1.1 = {  holder = JapanMB182	}
-#	840.1.1 = {  holder = JapanMB183	}
-#	860.1.1 = {  holder = JapanMB184	}
-#	900.1.1 = {  holder = JapanMB185	}
-#	930.1.1 = {  holder = JapanMB186	}
-#	955.1.1 = {  holder = JapanMB187	}
-#	980.1.1 = {  holder = JapanMB188	}
-#	1005.1.1 = { holder = JapanMB189	}
-#	1040.1.1 = { holder = JapanMB190	}
-#	1070.1.1 = { holder = JapanMB191	}
-#
-#	1100.1.1={
-#		liege="d_hitakami"
-#	}
-#
-#	1106.8.4={
-#		holder=12033050 # Fujiwara Kiyohira
-#	}
-#	1120.1.1={
-#		holder=12033055
-#		government = japan_feudal_government
-#	}
-#
-#	1150.1.1={
-#		holder=12033060 # Abe Taketo
-#	}
-#	1189.10.3={ # Fall of Hiraizumi
-#		holder=10120075 # Minamoto Yoritomo
-#	}
-#	1189.11.15={
-#		holder=10130053 # Kudo Kagemitsu
-#	}
-#	1194.1.1={
-#		holder=10130058 # Kudo Shigemitsu
-#	}
-#	1230.1.1={
-#		holder=12231250 # Kudo Takamitsu
-#	}
-#	1266.1.1={
-#		holder=12231256 # Kudo Tokimitsu
-#	}
-#	1324.1.1={
-#		holder=12231260 # Kudo Sadasuke
-#	}
-#	1331.1.1={
-#		holder=12231265 # Kudo Takakage
-#	}
-#	1333.7.4={
-#		holder=10003206 # Kunohe Taketsura
-#	}
-#	1350.1.1={
-#		holder=10003207 # Kunohe Tsuramoto
-#	}
-#
-#}
+c_shiwa = { # Shiwa
+	760.1.1 = {
+		holder = JapanMB181 # Nukuri
+		government = tribal_government
+	}
+	820.1.1 = {
+		holder = JapanMB182 # Usamudare
+	}
+	840.1.1 = {
+		holder = JapanMB183 # Nohorika
+	}
+	860.1.1 = {
+		holder = JapanMB184 # Kiriho
+	}
+	900.1.1 = {
+		holder = JapanMB185 # Monokute
+	}
+	930.1.1 = {
+		holder = JapanMB186 # Shikorebun
+	}
+	955.1.1 = {
+		holder = JapanMB187 # Wontaraku
+	}
+	980.1.1 = {
+		holder = JapanMB188 # Eraraguru
+	}
+	1005.1.1 = {
+		holder = JapanMB189 # Hontanuki
+	}
+	1040.1.1 = {
+		holder = JapanMB190 # Haruka
+	}
+	1070.1.1 = {
+		holder = JapanMB191 # Gonpa
+	}
+	1100.1.1 = {
+		liege = "d_hitakami" # Yusseter: "d_mutsu"
+	}
+	1100.1.1 = { # 1106.8.4 in history
+		holder = 12033050 # Abe Hideto
+		government = japan_feudal_government
+	}
+	1120.1.1 = {
+		holder = 12033055 # Abe Suketo
+		government = japan_feudal_government
+	}
+	1150.1.1 = {
+		holder = 12033060 # Abe Taketo
+	}
+	1189.10.3 = { # Fall of Hiraizumi
+		holder = japanese_minamoto_seiwa_10 # Minamoto Yoritomo
+	}
+	1189.11.15 = {
+		holder = 10130053 # Kudo Kagemitsu
+	}
+	1194.1.1 = {
+		holder = 10130058 # Kudo Shigemitsu
+	}
+	1230.1.1 = {
+		holder = 12231250 # Kudo Takamitsu
+	}
+	1266.1.1 = {
+		holder = 12231256 # Kudo Tokimitsu
+	}
+	1324.1.1 = {
+		holder = 12231260 # Kudo Sadasuke
+	}
+	1331.1.1 = {
+		holder = 12231265 # Kudo Takakage
+	}
+	1333.7.4 = {
+		holder = 10003206 # Kunohe Taketsura
+	}
+	1350.1.1 = {
+		holder = 10003207 # Kunohe Tsuramoto
+	}
+}
 c_korehari = {
 	#867.1.1 = { change_development_level = 4 }
 	#1066.1.1 = { change_development_level = 8 }
@@ -9034,93 +9049,84 @@ c_iwase = {
 	}
 
 }
-### Yusseter: COMMENTED FOR TESTING
-#c_aizu = {
-#
-#	#867.1.1 = { change_development_level = 1 }
-#	#1066.1.1 = { change_development_level = 2 }
-#
-#	700.1.1={
-#		liege="e_japan"
-#	}
-#
-#
-#	737.5.21={
-#		holder=11000018
-#	}
-#	783.8.27={
-#		holder=11004503
-#	}
-#	822.5.27={
-#		holder=11004595
-#	}
-#	850.1.1={
-#		holder=11041011
-#	}
-#	900.1.1={
-#		holder=11004609
-#	}
-#	936.1.1 = {
-#		government = japan_feudal_government 
-#	}
-#	950.1.1={
-#		holder=11004621
-#	}
-#	981.1.1={
-#		holder=11004665
-#	}
-#	1018.3.3={
-#		holder=11004666
-#	}
-#	1055.1.1={
-#		holder=12060000
-#	}
-#	1070.1.1={
-#		holder=12060005
-#	}
-#	1090.1.1={
-#		holder=12060010
-#		liege="d_hitakami"
-#	}
-#	1110.1.1={
-#		holder=12060015
-#	}
-#	1130.1.1={
-#		holder=12060050
-#	}
-#
-#	1142.1.1={
-#		holder=12060060 # Sato Motoharu
-#	}
-#	1189.9.21={ # Battle of Mountain Atsukashi
-#		holder=10120075 # Minamoto Yoritomo
-#	}
-#	1189.11.15={
-#		holder=12211035 # Sahara Yoshitsura
-#	}
-#	1203.6.27={
-#		holder=12211203 # Sahara Moritsura
-#	}
-#	1233.7.1={
-#		holder=12211224 # Miura Moritoki
-#	}
-#	1248.1.1={
-#		holder=12211223 # Sahara Mitsumori
-#	}
-#	1266.1.1={
-#		holder=12070001 # Ashina Yasumori
-#	}
-#	1295.1.1={
-#		holder=12070005 # Ashina Morimune
-#	}
-#	1320.1.1={
-#		holder=12070010 # Ashina Morikazu
-#	}
-#	1335.9.4={
-#		holder=12070016 # Ashina Naomori
-#	}
-#
-#}
+c_aizu = { # Aizu
+	700.1.1 = {
+		liege = "e_japan"
+	}
+	737.5.21 = {
+		holder = japanese_fujiwara_91 # Fujiwara Hokke Uona
+	}
+	783.8.27 = {
+		holder = japanese_fujiwara_212 # Fujiwara Hokke Fujinari
+	}
+	822.5.27 = {
+		holder = japanese_fujiwara_325 # Fujiwara Hokke Toyosawa
+	}
+	850.1.1 = {
+		holder = japanese_kiyohara_18 # Michio
+	}
+	900.1.1 = {
+		holder = japanese_fujiwara_327 # Fujiwara Hokke Hidesato
+	}
+	936.1.1 = {
+		government = japan_feudal_government
+	}
+	950.1.1 = {
+		holder = japanese_fujiwara_329 # Fujiwara Hokke Chitsune
+	}
+	981.1.1 = {
+		holder = japanese_fujiwara_330 # Fujiwara Hokke Fuminaga
+	}
+	1018.3.3 = {
+		holder = japanese_fujiwara_332 # Fujiwara Hokke Fumiyuki
+	}
+	1055.1.1 = {
+		holder = japanese_sato_4 # Sato Nagayuki
+	}
+	1070.1.1 = {
+		holder = japanese_sato_5 # Sato Kimisuke
+	}
+	1090.1.1 = {
+		holder = japanese_sato_6 # Sato Morokiyo
+		liege = "d_hitakami" # Yusseter: "d_mutsu"
+	}
+	1110.1.1 = {
+		holder = japanese_sato_7 # Sato Morofumi
+	}
+	1130.1.1 = {
+		holder = japanese_sato_8 # Sato Moroharu
+	}
+	1142.1.1 = {
+		holder = japanese_sato_1 # Sato Motoharu
+	}
+	1189.9.21 = { # Battle of Mountain Atsukashi
+		holder = japanese_minamoto_seiwa_10 # Minamoto Yoritomo
+	}
+	1189.11.15 = {
+		holder = japanese_taira_kanmu_164 # Sahara Yoshitsura
+	}
+	1203.6.27 = {
+		holder = japanese_taira_kanmu_528 # Sahara Moritsura
+	}
+	1233.7.1 = {
+		holder = 12211224 # Miura Moritoki
+	}
+	1248.1.1 = {
+		holder = 12211223 # Sahara Mitsumori
+	}
+	1266.1.1 = {
+		holder = 12070001 # Ashina Yasumori
+	}
+	1295.1.1 = {
+		holder = 12070005 # Ashina Morimune
+	}
+	1320.1.1 = {
+		holder = 12070010 # Ashina Morikazu
+	}
+	1335.9.4 = {
+		holder = 12070016 # Ashina Naomori
+	}
+}
 c_tsugaru = {
 	#867.1.1 = { change_development_level = 1 }
 	#1066.1.1 = { change_development_level = 2 }
@@ -9190,62 +9196,76 @@ c_tsugaru = {
 	}
 
 }
-### Yusseter: COMMENTED FOR TESTING
-#c_nukanobu = {
-#	#867.1.1 = { change_development_level = 1 }
-#	#1066.1.1 = { change_development_level = 2 }
-#
-#	760.1.1 = {  holder = JapanMB181	}
-#	820.1.1 = {  holder = JapanMB182	}
-#	840.1.1 = {  holder = JapanMB183	}
-#	860.1.1 = {  holder = JapanMB184	}
-#	900.1.1 = {  holder = JapanMB185	}
-#	930.1.1 = {  holder = JapanMB186	}
-#	955.1.1 = {  holder = JapanMB187	}
-#	980.1.1 = {  holder = JapanMB188	}
-#	1005.1.1 = { holder = JapanMB189	}
-#	1040.1.1 = { holder = JapanMB190	}
-#	1070.1.1 = { holder = JapanMB191	}
-#
-#	1100.1.1={
-#		liege="d_hitakami"
-#	}
-#
-#	1100.1.1={
-#		holder=10120040
-#		government = japan_feudal_government 
-#	}
-#	1106.8.4={
-#		holder=12030000 # Fujiwara Kiyohira
-#	}
-#	1128.8.10={
-#		holder=12030010 # Fujiwara Motohira
-#	}
-#
-#	1155.1.1={
-#		holder=10150108 # Akarogu
-#	}
-#
-#	1171.1.1={
-#		holder=12360502
-#	}
-#	1236.4.25={
-#		holder=12040101
-#	}
-#	1255.2.3={
-#		holder=12040110
-#	}
-#	1280.1.1={
-#		holder=12040122
-#	}
-#	1300.1.1={
-#		holder=12040156 # Nanbu Masanaga
-#	}
-#	1360.1.1={
-#		holder=12040305 # Nanbu Nobumitsu
-#	}
-#
-#}
+c_nukanobu = { # Nukanobu
+	760.1.1 = {
+		holder = JapanMB181 # Nukuri
+		government = tribal_government
+	}
+	820.1.1 = {
+		holder = JapanMB182 # Usamudare
+	}
+	840.1.1 = {
+		holder = JapanMB183 # Nohorika
+	}
+	860.1.1 = {
+		holder = JapanMB184 # Kiriho
+	}
+	900.1.1 = {
+		holder = JapanMB185 # Monokute
+	}
+	930.1.1 = {
+		holder = JapanMB186 # Shikorebun
+	}
+	955.1.1 = {
+		holder = JapanMB187 # Wontaraku
+	}
+	980.1.1 = {
+		holder = JapanMB188 # Eraraguru
+	}
+	1005.1.1 = {
+		holder = JapanMB189 # Hontanuki
+	}
+	1040.1.1 = {
+		holder = JapanMB190 # Haruka
+	}
+	1070.1.1 = {
+		holder = JapanMB191 # Gonpa
+	}
+	1100.1.1 = {
+		liege = "d_hitakami" # Yusseter: "d_mutsu"
+	}
+	1100.1.1 = {
+		holder = japanese_minamoto_seiwa_6 # Minamoto Yoshiie
+		government = japan_feudal_government
+	}
+	1106.8.4 = {
+		holder = japanese_fujiwara_339 # Fujiwara Kiyohira
+	}
+	1128.8.10 = {
+		holder = japanese_fujiwara_492 # Fujiwara Motohira
+	}
+	1155.1.1 = {
+		holder = 10150108 # Akarogu
+	}
+	1171.1.1 = {
+		holder = japanese_minamoto_seiwa_186 # Nanbu Mitsuyuki
+	}
+	1236.4.25 = {
+		holder = 12040101 # Kagami Sanemitsu
+	}
+	1255.2.3 = {
+		holder = 12040110 # Tokizane
+	}
+	1280.1.1 = {
+		holder = 12040122 # Masayuki
+	}
+	1300.1.1 = {
+		holder = 12040156 # Nanbu Masanaga
+	}
+	1360.1.1 = {
+		holder = 12040305 # Nanbu Nobumitsu
+	}
+}
 ### Yusseter: COMMENTED FOR TESTING
 #c_hei = {
 #	#867.1.1 = { change_development_level = 1 }
@@ -9914,244 +9934,264 @@ c_amami = { # Amami
 		holder = 12812021 # Chikama Yukiie
 	}
 }
-### Yusseter: COMMENTED FOR TESTING
-#c_tagawa = {
-#
-#	#867.1.1 = { change_development_level = 1 }
-#	#1066.1.1 = { change_development_level = 2 }
-#
-#	0712.9.23={
-#		liege="e_japan"
-#	}
-#
-#	755.5.21={
-#		holder=11041001
-#	}
-#	810.1.1={
-#		holder=11041003
-#	}
-#	840.1.1={
-#		holder=11041010
-#	}
-#	858.1.13={
-#		holder=11041012
-#	}
-#	870.1.1={
-#		holder=11041013
-#	}
-#	880.1.1={
-#		holder=11041015
-#	}
-#	935.1.1={
-#		holder=11041018
-#		liege="e_japan"
-#		government = japan_feudal_government
-#	}
-#	950.1.1 = {  holder = 11041020	}
-#	990.6.1 = {  holder = 11041023	}
-#	1019.4.7={
-#		holder=11004625
-#	}
-#	1050.1.1={
-#		holder=12782000
-#	}
-#	1070.1.1={
-#		holder=12030000
-#	}
-#	1090.1.1={
-#		liege="d_hitakami"
-#	}
-#	#
-#
-#	1106.8.4={
-#		holder=12030000 # Fujiwara Kiyohira
-#	}
-#	1128.8.10={
-#		holder=12030010 # Fujiwara Motohira
-#	}
-#	1157.4.29={
-#		holder=12030020
-#	}
-#	1180.1.1={
-#		holder=12000100 # Tagawa Yukifumi
-#	}
-#	1189.9.24={
-#		holder=10120075 # Minamoto Yoritomo
-#	}
-#	1189.11.15={
-#		holder=10130546 # Muto Sukeyori
-#	}
-#	1192.1.1={
-#		holder=10130548 # Muto Ujihira
-#	}
-#	1219.1.1={
-#		holder=12010100 # Muto Moriuji
-#	}
-#	1245.1.1={
-#		holder=12010105 # Muto Ujikage
-#	}
-#	1275.1.1={
-#		holder=12010110 # Daihoji Akiuji
-#	}
-#	1305.1.1={
-#		holder=12010115 # Daihoji Nagamori
-#	}
-#	1330.1.1={
-#		holder=12010116 # Daihoji Morouji
-#	}
-#	1335.1.1={
-#		holder=12010120 # Daihoji Ujihira
-#	}
-#	1360.1.1={
-#		holder=12010121 # Daihoji Chikauji
-#	}
-#
-#}
-### Yusseter: COMMENTED FOR TESTING
-#c_mogami = {
-#
-#	#867.1.1 = { change_development_level = 1 }
-#	#1066.1.1 = { change_development_level = 2 }
-#
-#	0712.10.1={
-#		liege="e_japan"
-#	}
-#
-#	755.5.21={
-#		holder=11041001
-#	}
-#	810.1.1={
-#		holder=11041003
-#	}
-#	840.1.1={
-#		holder=11041010
-#	}
-#	858.1.13={
-#		holder=11041012
-#	}
-#	870.1.1={
-#		holder=11041013
-#	}
-#	880.1.1={
-#		holder=11041015
-#	}
-#	935.1.1={
-#		holder=11041018
-#		liege="e_japan"
-#		government = japan_feudal_government
-#	}
-#	950.1.1 = {  holder = 11041020	}
-#	990.6.1 = {  holder = 11041023	}
-#	1019.4.7={
-#		holder=11004625
-#	}
-#	1050.1.1={
-#		holder=12782000
-#	}
-#	1070.1.1={
-#		holder=12030000
-#	}
-#	1090.1.1={
-#		liege="d_hitakami"
-#	}
-#	#
-#
-#	1106.8.4={
-#		holder=12202000
-#	}
-#	1140.1.1={
-#		holder=12202006
-#	}
-#	1200.6.9={
-#		holder=12220002 # Adachi [Osone] Tokinaga
-#	}
-#	1230.1.1={
-#		holder=12220100 # Adachi [Osone] Nagayasu
-#	}
-#	1262.9.26={
-#		holder=12220105 # Adachi [Osone] Nagatsune
-#	}
-#	1278.7.13={
-#		holder=12220108 # Adachi [Osone] Munenaga
-#	}
-#	1285.12.14={
-#		holder=12220055 # Adachi Tokiaki
-#	}
-#	1333.7.4={
-#		holder=12071020 # Yuki Munehiro
-#	}
-#	1339.1.1={
-#		holder=12064010 # Yuki Chikatomo
-#	}
-#	1347.1.1={
-#		holder=12064015 # Yuki Akitomo
-#	}
-#	1356.1.1={
-#		holder=12015000 # Mogami Kaneyori
-#	}
-#
-#}
-### Yusseter: COMMENTED FOR TESTING
-#c_hinai = {
-#	#867.1.1 = { change_development_level = 1 }
-#	#1066.1.1 = { change_development_level = 2 }
-#
-#	760.1.1 = {  holder = JapanMB181	}
-#	820.1.1 = {  holder = JapanMB182	}
-#	840.1.1 = {  holder = JapanMB183	}
-#	860.1.1 = {  holder = JapanMB184	}
-#	900.1.1 = {  holder = JapanMB185	}
-#	930.1.1 = {  holder = JapanMB186	}
-#	955.1.1 = {  holder = JapanMB187	}
-#	980.1.1 = {  holder = JapanMB188	}
-#	1005.1.1 = { holder = JapanMB189	}
-#	1040.1.1 = { holder = JapanMB190	}
-#	1070.1.1 = { holder = JapanMB191	}
-#
-#	1100.1.1={
-#		liege="d_hitakami"
-#	}
-#
-#	1100.1.1={
-#		holder=10120040
-#	}
-#	1106.8.4={
-#		holder=12030000 # Fujiwara Kiyohira
-#		government = japan_feudal_government 
-#	}
-#	1128.8.10={
-#		holder=12030010 # Fujiwara Motohira
-#	}
-#	1157.4.29={
-#		holder=12030020
-#	}
-#
-#	1171.1.1={
-#		holder=10120116 # Kawada Moritsugu
-#	}
-#	1221.1.1={
-#		holder=12365001 # Asari Tomoyoshi
-#	}
-#	1240.1.1={
-#		holder=12365002 # Asari Yoshikuni
-#	}
-#	1265.1.1={
-#		holder=12010000 # Asari Rokuro
-#	}
-#	1290.1.1={
-#		holder=12010001 # Asari Rokuro
-#	}
-#	1315.1.1={
-#		holder=12010002 # Asari Kiyotsura
-#	}
-#	1337.1.1={
-#		liege="d_hitakami"
-#	}
-#	1345.1.1={
-#		holder=12010003 # Asari Joko
-#	}
-#
-#}
+c_tagawa = { # Tagawa
+	712.9.23 = {
+		liege = "e_japan"
+	}
+	755.5.21 = {
+		holder = japanese_kiyohara_6 # Yamato Ogura
+	}
+	755.5.21 = {
+		holder = japanese_kiyohara_6 # Yamato Ogura
+	}
+	810.1.1 = {
+		holder = japanese_kiyohara_41 # Nagamune
+	}
+	868.1.1 = {
+		holder = japanese_kiyohara_19 # Amao
+	}
+	880.1.1 = {
+		holder = japanese_kiyohara_23 # Fusanori
+	}
+	935.1.1 = {
+		government = japan_feudal_government
+	}
+	937.1.1 = {
+		holder = japanese_kiyohara_24 # Fukayabu
+	}
+	940.1.1 = {
+		holder = japanese_kiyohara_25 # Harumitsu
+	}
+	970.1.1 = {
+		holder = japanese_kiyohara_29 # Gensuke
+	}
+	990.1.1 = { # 990.6.1 in history
+		holder = japanese_kiyohara_31 # Tamenari
+	}
+	1019.4.7 = {
+		holder = 11004625 # Fujiwara Hokke Masayori
+	}
+	1050.1.1 = {
+		holder = 11004630 # Fujiwara Hokke Yoritoshi
+	}
+	1070.1.1 = {
+		holder = japanese_fujiwara_339 # Fujiwara Kiyohira
+	}
+	1090.1.1 = {
+		liege = "d_hitakami" # Yusseter: "d_mutsu"
+	}
+	#
+	1106.8.4 = {
+		holder = japanese_fujiwara_339 # Fujiwara Kiyohira
+	}
+	1128.8.10 = {
+		holder = japanese_fujiwara_492 # Fujiwara Motohira
+	}
+	1157.4.29 = {
+		holder = japanese_fujiwara_497 # Oshu Fujiwara Hidehira
+	}
+	1180.1.1 = {
+		holder = 12000100 # Tagawa Yukifumi
+	}
+	1189.9.24 = {
+		holder = japanese_minamoto_seiwa_10 # Minamoto Yoritomo
+	}
+	1189.11.15 = {
+		holder = japanese_muto_4 # Muto Sukeyori
+	}
+	1192.1.1 = {
+		holder = 10130548 # Muto Ujihira
+	}
+	1219.1.1 = {
+		holder = 12010100 # Muto Moriuji
+	}
+	1245.1.1 = {
+		holder = 12010105 # Muto Ujikage
+	}
+	1275.1.1 = {
+		holder = 12010110 # Daihoji Akiuji
+	}
+	1305.1.1 = {
+		holder = 12010115 # Daihoji Nagamori
+	}
+	1330.1.1 = {
+		holder = 12010116 # Daihoji Morouji
+	}
+	1335.1.1 = {
+		holder = 12010120 # Daihoji Ujihira
+	}
+	1360.1.1 = {
+		holder = 12010121 # Daihoji Chikauji
+	}
+}
+c_mogami = { # Mogami
+	712.10.1 = {
+		liege = "e_japan"
+	}
+	755.5.21 = {
+		holder = japanese_kiyohara_6 # Yamato Ogura
+	}
+	810.1.1 = {
+		holder = japanese_kiyohara_41 # Nagamune
+	}
+	868.1.1 = {
+		holder = japanese_kiyohara_19 # Amao
+	}
+	880.1.1 = {
+		holder = japanese_kiyohara_23 # Fusanori
+	}
+	935.1.1 = {
+		government = japan_feudal_government
+	}
+	937.1.1 = {
+		holder = japanese_kiyohara_24 # Fukayabu
+	}
+	940.1.1 = {
+		holder = japanese_kiyohara_25 # Harumitsu
+	}
+	970.1.1 = {
+		holder = japanese_kiyohara_29 # Gensuke
+	}
+	990.1.1 = { # 990.6.1 in history
+		holder = japanese_kiyohara_31 # Tamenari
+	}
+	1019.4.7 = {
+		holder = 11004625 # Fujiwara Hokke Masayori
+	}
+	1050.1.1 = {
+		holder = 11004630 # Fujiwara Hokke Yoritoshi
+	}
+	1070.1.1 = {
+		holder = japanese_fujiwara_339 # Fujiwara Kiyohira
+	}
+	1090.1.1 = {
+		liege = "d_hitakami" # Yusseter: "d_mutsu"
+	}
+	#
+	1106.8.4 = {
+		holder = japanese_adachi_4 # Adachi Kanehiro
+	}
+	1140.1.1 = {
+		holder = japanese_adachi_1 # Adachi Morinaga
+	}
+	1200.6.9 = {
+		holder = japanese_adachi_3 # Adachi [Osone] Tokinaga
+	}
+	1230.1.1 = {
+		holder = 12220100 # Adachi [Osone] Nagayasu
+	}
+	1262.9.26 = {
+		holder = 12220105 # Adachi [Osone] Nagatsune
+	}
+	1278.7.13 = {
+		holder = 12220108 # Adachi [Osone] Munenaga
+	}
+	1285.12.14 = {
+		holder = 12220055 # Adachi Tokiaki
+	}
+	1333.7.4 = {
+		holder = 12071020 # Yuki Munehiro
+	}
+	1339.1.1 = {
+		holder = 12064010 # Yuki Chikatomo
+	}
+	1347.1.1 = {
+		holder = 12064015 # Yuki Akitomo
+	}
+	1356.1.1 = {
+		holder = 12015000 # Mogami Kaneyori
+	}
+}
+c_hinai = { # Hinai
+	760.1.1 = {
+		holder = JapanMB181 # Nukuri
+		government = tribal_government
+	}
+	820.1.1 = {
+		holder = JapanMB182 # Usamudare
+	}
+	840.1.1 = {
+		holder = JapanMB183 # Nohorika
+	}
+	860.1.1 = {
+		holder = JapanMB184 # Kiriho
+	}
+	900.1.1 = {
+		holder = JapanMB185 # Monokute
+	}
+	930.1.1 = {
+		holder = JapanMB186 # Shikorebun
+	}
+	955.1.1 = {
+		holder = JapanMB187 # Wontaraku
+	}
+	980.1.1 = {
+		holder = JapanMB188 # Eraraguru
+	}
+	1005.1.1 = {
+		holder = JapanMB189 # Hontanuki
+	}
+	1040.1.1 = {
+		holder = JapanMB190 # Haruka
+	}
+	1063.1.1 = { # Made chinjufu-shogun after the Zenkunen War; the Kiyohara rule inland Dewa
+		holder = japanese_kiyohara_12 # Kiyohara Takenori
+		liege = e_japan
+		government = japan_feudal_government
+	}
+	1069.1.1 = {
+		holder = japanese_kiyohara_11 # Kiyohara Takesada
+	}
+	1082.1.1 = {
+		holder = japanese_kiyohara_13 # Kiyohara Sanehira
+	}
+	1083.1.1 = {
+		holder = japanese_kiyohara_14 # Kiyohara Iehira
+	}
+	1087.12.1 = { # The Gosannen War destroys the Kiyohara
+		holder = japanese_fujiwara_339 # Fujiwara Kiyohira
+	}
+	1100.1.1 = {
+		liege = "d_hitakami" # Yusseter: "d_mutsu"
+	}
+	1100.1.1 = {
+		holder = japanese_minamoto_seiwa_6 # Minamoto Yoshiie
+	}
+	1106.8.4 = {
+		holder = japanese_fujiwara_339 # Fujiwara Kiyohira
+		government = japan_feudal_government
+	}
+	1128.8.10 = {
+		holder = japanese_fujiwara_492 # Fujiwara Motohira
+	}
+	1157.4.29 = {
+		holder = japanese_fujiwara_497 # Oshu Fujiwara Hidehira
+	}
+	1171.1.1 = {
+		holder = japanese_minamoto_seiwa_447 # Asari Yoshito
+	}
+	1221.1.1 = {
+		holder = japanese_minamoto_seiwa_448 # Asari Tomoyoshi
+	}
+	1240.1.1 = {
+		holder = 12365002 # Asari Yoshikuni
+	}
+	1265.1.1 = {
+		holder = 12010000 # Asari Rokuro
+	}
+	1290.1.1 = {
+		holder = 12010001 # Asari Rokuro
+	}
+	1315.1.1 = {
+		holder = 12010002 # Asari Kiyotsura
+	}
+	1337.1.1 = {
+		liege = "d_hitakami" # Yusseter: "d_mutsu"
+	}
+	1345.1.1 = {
+		holder = 12010003 # Asari Joko
+	}
+}
 
 c_menas = {
 	#867.1.1 = { change_development_level = 1 }

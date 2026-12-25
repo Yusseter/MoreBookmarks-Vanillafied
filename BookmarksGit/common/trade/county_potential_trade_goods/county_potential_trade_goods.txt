@@ -111,6 +111,7 @@ trade_good_medicaments = {
 		c_cairo
 		c_tongzhou
 		c_huayin
+		c_tongguan_china
 		c_tagant
 		c_hodh
 
@@ -167,18 +168,22 @@ trade_good_medicaments = {
 
 
 		c_jingzhao
+		c_xianyang_china
 		c_guizhou_2
 		c_tanzhou_2
 		c_wenzhou
 		c_chengzhou
 		c_lanzhou_1
 		c_minzhou
+		c_didao_xizhou_china
 		c_weizhou_2
 		c_qinzhou_1
+		c_deshun_china
 		c_hezhou_china
 		c_shanzhou_mbp
 		c_danzhou
 		c_yan_an
+		c_baoan_china
 		c_fuzhou_5
 		c_jinzhou
 		c_hangzhou
@@ -305,10 +310,13 @@ trade_good_medicaments = {
 		c_mizhou
 		c_langya
 		c_yanzhou
+		c_jizhou_china
+		c_taishan_china
 		c_dengzhou
 		c_zichuan
 		c_caozhou
 		c_yunzhou
+		c_jizhou_liang_china
 		c_shanzhou_2
 		c_guozhou
 		c_caizhou
@@ -326,6 +334,8 @@ trade_good_medicaments = {
 		c_fenzhou
 		c_liaozhou
 		c_huaizhou
+		c_chanzhou_china
+		c_chengtianjun_china
 		c_zezhou
 		c_longde
 		c_hejian
@@ -346,6 +356,7 @@ trade_good_medicaments = {
 		c_yazhou_2
 		c_yuzhou_2
 		c_puzhou
+		c_hezhou_ba_china
 		c_longzhou
 		c_jianzhou_1
 		c_kangzhou
@@ -364,6 +375,7 @@ trade_good_medicaments = {
 		c_xiangyang
 		c_xiazhou_1
 		c_jiangling
+		c_jingmen
 		c_mingzhou_1
 		c_fengxiang
 		c_guangde
@@ -383,6 +395,7 @@ trade_good_medicaments = {
 		c_BAL_namhae
 		c_yamato
 		c_yanzhou_3
+		c_tagawa
 		c_luodian
 		c_yinsheng
 		c_jianchang_1
@@ -1244,6 +1257,7 @@ trade_good_horses = {
 		c_jiangzhou_2
 		c_jiezhou
 		c_xiangzhou
+		c_xianzhou_china
 		c_weizhou_1
 		c_mingzhou
 		c_xingzhou
@@ -1275,8 +1289,10 @@ trade_good_horses = {
 		c_tokisara
 		c_nushiro
 		c_iwase
+		c_nukanobu
 		c_korehari
 		c_isawa
+		c_shiwa
 		c_juzhou
 		c_shaoqing
 		c_jingzhou_2
@@ -5405,6 +5421,7 @@ trade_good_cattle = {
 
 		c_shanzhou_mbp # Yusseter: c_shanzhou
 		c_kuozhou
+		c_didao_xizhou_china
 		c_LIAO_chaoyang
 
 		c_lingzhou # Yusseter: c_shunzhou
@@ -5796,7 +5813,9 @@ trade_good_copper = {
 		c_xinhzou
 		c_chizhou
 		c_suzhou
+		c_taiping
 		c_jiangzhou_2
+		c_xiezhou_china
 		c_yuzhou
 		c_LIAO_jinzhou
 		c_idoma
@@ -7548,8 +7567,11 @@ trade_good_fish = {
 		c_iwaki
 
 		c_tsugaru
+		c_nukanobu
 		c_nushiro
 		c_tokisara
+		c_tagawa
+		c_hinai
 
 
 
@@ -7871,6 +7893,7 @@ trade_good_fish = {
 		c_topoyo
 		c_mamuju
 		c_toraja
+		c_xianyang_china
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -7906,7 +7929,10 @@ trade_good_fish = {
 		c_BAL_west_amnok
 		c_andamans
 		c_cangzhou
+		c_mengzhou_china
 		c_yunzhou
+		c_ninghai_china
+		c_yuzhou_qi_china
 		c_yingzhou
 		c_chuzhou_1
 		c_dizhou
@@ -7934,6 +7960,7 @@ trade_good_fish = {
 		c_suzhou_2
 		c_taizhou
 		c_taizhou_1
+		c_nantong_china
 		c_zuining
 		c_shanchan
 		c_qingyuan
@@ -9322,6 +9349,7 @@ trade_good_fruit = {
 		c_makassar
 		c_sopeng
 		c_seko
+		c_mengzhou_china
 		# China South
 		c_yongchang
 
@@ -10063,6 +10091,7 @@ trade_good_gold = {
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
 		c_hezhou_china
+		c_yichuan_china
 		c_henan
 		c_laizhou
 		c_yuezhou_1
@@ -11970,8 +11999,10 @@ trade_good_grain = {
 		c_binzhou
 		c_yaozhou
 		c_jingzhao
+		c_xianyang_china
 		c_tongzhou
 		c_huayin
+		c_tongguan_china
 		c_longzhou_2
 		c_fengxiang
 		c_tichitt
@@ -12030,6 +12061,7 @@ trade_good_grain = {
 		c_chengzhou
 		c_lanzhou_1
 		c_minzhou
+		c_didao_xizhou_china
 		c_weizhou_2
 		c_qinzhou_1
 		c_hezhou_china
@@ -12055,17 +12087,23 @@ trade_good_grain = {
 		c_yingzhou_5
 		c_fenzhou
 		c_bozhou
+		c_shouzhou_song_china
 		c_yingzhou
 		c_bozhou_1
 		c_dezhou
+		c_qingzhou_hebei_china
+		c_binzhou_china
 		c_dizhou
 		c_guozhou
 		c_henan
+		c_yichuan_china
 		c_hezhong
+		c_xiezhou_china
 		c_pingyang
 		c_huaining
 		c_shenzhou
 		c_caizhou
+		c_xizhou_xincai
 		c_yingchuan
 		c_huaizhou
 		c_huazhou
@@ -12077,6 +12115,7 @@ trade_good_grain = {
 		c_meizhou
 		c_jizhou_1
 		c_hejian
+		c_lizhou_hebei_china
 		c_lingzhou_1
 		c_kolyvan
 		c_ghulja
@@ -12136,6 +12175,7 @@ trade_good_grain = {
 		c_mingzhou
 		c_mozhou
 		c_cangzhou
+		c_jingzhou_wei_china
 		c_zhuozhou
 		c_puzhou
 		c_puzhou_2
@@ -12146,6 +12186,7 @@ trade_good_grain = {
 		c_hanzhou
 		c_hengzhou
 		c_tangzhou
+		c_yuzhou_chu_china
 		c_dengzhou_1
 		c_yingzhou_2
 		c_fangzhou_1
@@ -12156,21 +12197,27 @@ trade_good_grain = {
 		c_hanyang
 		c_fuzhou_3
 		c_qizhou_1
+		c_jingmen
 		c_shuzhou
 		c_guangzhou
 		c_shouzhou
 		c_liyang_2
 		c_chuzhou_2
 		c_chuzhou_1
+		c_xuyi_huai_china
 		c_taizhou_1
+		c_nantong_china
 		c_yangzhou
 		c_tiande
 		c_haizhou
 		c_mizhou
 		c_langya
 		c_yanzhou
+		c_jizhou_china
+		c_kongmeng_china
 		c_ruzhou
 		c_shanzhou
+		c_suzhou_song_china
 		c_shanzhou_2
 		c_songzhou
 		c_suining
@@ -12179,20 +12226,25 @@ trade_good_grain = {
 		c_tanzhou_2
 		c_tongchuan
 		c_weizhou
+		c_chanzhou_china
 		c_weizhou_1
 		c_xiangzhou
+		c_mengzhou_china
 		c_xingzhou
 		c_xuzhou_1
+		c_tengzhou_xu_china
 		c_haozhou
 		c_huaiyang
 		c_youzhou
 		c_yunzhou
+		c_jizhou_liang_china
 		c_zezhou
 		c_zhenzhou
 		c_shenzhou_1
 		c_jizhou
 		c_zhaozhou
 		c_dingzhou
+		c_qizhou_hebei_china
 		c_yizhou_1
 		c_zhengzhou
 		# Yusseter 1
@@ -12480,6 +12532,7 @@ trade_good_hemp = {
 		c_bungo
 		c_hyuga
 		c_iskar
+		c_mogami
 		c_weiyuan
 		c_wenzhou
 		c_xiangcheng
@@ -12983,6 +13036,7 @@ trade_good_iron = {
 		c_chizhou
 		c_xuanzhou
 		c_xuzhou_1
+		c_taishan_china
 		c_guozhou
 		c_pingyang
 		c_cizhou
@@ -12993,6 +13047,8 @@ trade_good_iron = {
 		c_daizhou
 		c_yangcheng
 		c_taiyuan
+		c_xianzhou_china
+		c_chengtianjun_china
 		c_xingzhou
 		c_yuanzhou
 		c_qizhou_1
@@ -13917,6 +13973,8 @@ trade_good_millet = {
 		c_jingzhou
 		c_yaozhou
 		c_huayin
+		c_tongguan_china
+		c_xianyang_china
 		c_longzhou_2
 		c_sripatha
 		c_prayaga
@@ -14070,16 +14128,22 @@ trade_good_millet = {
 		c_suzhou
 		c_huaiyang
 		c_caozhou
+		c_tengzhou_xu_china
 		c_yunzhou
+		c_jizhou_liang_china
 		c_puzhou_2
 		c_caizhou
 		c_henan
+		c_yichuan_china
+		c_songshan_china
 		c_shenzhou
 		c_cizhou
 		c_zhengzhou
 		c_hezhong
+		c_xiezhou_china
 		c_datong_2
 		c_dingzhou
+		c_qizhou_hebei_china
 		c_fengxiang
 		c_fenzhou
 		c_daizhou
@@ -14088,6 +14152,7 @@ trade_good_millet = {
 		c_fuzhou_5
 		c_guangwu
 		c_hejian
+		c_lizhou_hebei_china
 		c_hequ
 		c_hongzhou_2
 		c_huaining
@@ -14102,8 +14167,10 @@ trade_good_millet = {
 		c_keyimen
 		c_laizhou
 		c_dengzhou
+		c_ninghai_china
 		c_langya
 		c_mizhou
+		c_yuzhou_qi_china
 		c_lanzhou_1
 		c_lingzhou
 		c_linzhou
@@ -14167,6 +14234,8 @@ trade_good_millet = {
 		c_BAL_southyongwon
 		c_mikawa
 		c_tsugaru
+		c_nukanobu
+		c_hinai
 		c_tarayka
 		c_pogibi
 		c_kusunkotan
@@ -14214,6 +14283,7 @@ trade_good_millet = {
 		c_zongzhou
 		c_rongshui
 		c_yingzhou_2
+		c_yuzhou_chu_china
 		c_fangzhou_1
 		c_junzhou
 		c_shangzhou
@@ -14223,12 +14293,14 @@ trade_good_millet = {
 		c_rouyuan
 		c_ruzhou
 		c_songzhou
+		c_suzhou_song_china
 		c_bianzhou
 		c_shanzhou_2
 		c_guozhou
 
 		c_shengzhou
 		c_shenzhou_1
+		c_mengzhou_china
 		c_huaizhou
 		c_shuozhou
 		c_jiangzhou_2
@@ -14238,9 +14310,12 @@ trade_good_millet = {
 		c_suining
 		c_suizhou
 		c_weizhou
+		c_chanzhou_china
 		c_yangcheng
 		c_liaozhou
 		c_taiyuan
+		c_xianzhou_china
+		c_chengtianjun_china
 		c_bozhou_1
 		c_weizhou_3
 		c_wulan
@@ -14252,14 +14327,19 @@ trade_good_millet = {
 		c_xizhou
 		c_xuzhou_1
 		c_yan_an
+		c_baoan_china
 		c_yongxing
 		c_guizhou_2
 		c_tanzhou_2
 		c_youzhou
 		c_chengzhou
 		c_danzhou
+		c_deshun_china
 		c_fangzhou
 		c_yanzhou
+		c_jizhou_china
+		c_kongmeng_china
+		c_taishan_china
 		c_yingchuan
 		c_yingzhou
 		c_yinzhou
@@ -14272,7 +14352,10 @@ trade_good_millet = {
 		c_zhuozhou
 		c_dizhou
 		c_dezhou
+		c_qingzhou_hebei_china
+		c_binzhou_china
 		c_cangzhou
+		c_jingzhou_wei_china
 		# Yusseter 1
 	}
 }
@@ -15480,7 +15563,9 @@ trade_good_rice = {
 		# Retain native eastern county potentials shadowed by this full-file override.
 		c_yingzhou
 		c_bozhou
+		c_shouzhou_song_china
 		c_zhengzhou
+		c_xizhou_xincai
 		c_baizhou
 		c_changzhou
 		c_chaozhou
@@ -15501,6 +15586,7 @@ trade_good_rice = {
 		c_meizhou_1
 		c_chunzhou
 		c_chuzhou_1
+		c_xuyi_huai_china
 		c_chuzhou_2
 		c_duanzhou
 		c_yingde
@@ -15548,6 +15634,7 @@ trade_good_rice = {
 		c_lingzhou_1
 		c_yuzhou_2
 		c_puzhou
+		c_hezhou_ba_china
 		c_suining
 		c_tongchuan
 		c_jianzhou_1
@@ -15559,6 +15646,7 @@ trade_good_rice = {
 		c_zizhou_2
 		c_jianyang
 		c_pengzhou
+		c_qingchengshan_china
 		c_hanzhou
 		c_chengdu
 		c_leizhou
@@ -15577,6 +15665,7 @@ trade_good_rice = {
 		c_jizhou_3
 		c_jian_an
 		c_jiangling
+		c_jingmen
 		c_langzhou
 		c_rongshui
 		c_shukunzhou
@@ -15600,12 +15689,17 @@ trade_good_rice = {
 		c_wenzhou_2
 		c_muze
 		c_tokisara
+		c_tagawa
+		c_mogami
+		c_hinai
 		c_nushiro
 		c_tsugaru
 		c_iwase
+		c_aizu
 		c_iwaki
 		c_korehari
 		c_isawa
+		c_shiwa
 		c_zuining
 		c_wulong
 		c_siyuan
@@ -15635,11 +15729,13 @@ trade_good_rice = {
 		c_sum
 		c_suzhou_2
 		c_taizhou_1
+		c_nantong_china
 		c_tamna
 		c_tanzhou
 		c_wuzhou
 		c_xin_an
 		c_xuanzhou
+		c_taiping
 		c_chizhou
 		c_shezhou
 		c_yongzhou
@@ -15990,13 +16086,18 @@ trade_good_salt = {
 		# Retain native eastern county potentials shadowed by this full-file override.
 		c_haizhou
 		c_mizhou
+		c_yuzhou_qi_china
 		c_dengzhou
+		c_ninghai_china
 		c_laizhou
 		c_weizhou_4
 		c_qingzhou
 		c_fenzhou
+		c_xiezhou_china
 		c_taiyuan
 		c_cangzhou
+		c_qingzhou_hebei_china
+		c_binzhou_china
 		c_lnj_liaoxi
 		c_chengzhou
 		c_weizhou_2
@@ -16011,6 +16112,7 @@ trade_good_salt = {
 		c_yinzhou_1
 		c_yuzhou_2
 		c_puzhou
+		c_hezhou_ba_china
 		c_suining
 		c_tongchuan
 		c_mianzhou
@@ -16020,6 +16122,7 @@ trade_good_salt = {
 		c_zizhou_2
 		c_lingzhou_1
 		c_tsugaru
+		c_nukanobu
 		c_korehari
 		c_buri
 		c_yinsheng
@@ -16061,6 +16164,7 @@ trade_good_salt = {
 		c_dongguan
 		c_zhangzhou
 		c_taizhou_1
+		c_nantong_china
 		c_wenzhou_2
 		c_wuzhou
 		c_xin_an
@@ -16081,10 +16185,14 @@ trade_good_silk = {
 		c_valencia
 		c_murcia
 		c_dezhou
+		c_qingzhou_hebei_china
+		c_binzhou_china
 		c_cangzhou
+		c_jingzhou_wei_china
 		c_zhuozhou
 		c_mozhou
 		c_hejian
+		c_lizhou_hebei_china
 		c_youzhou
 		c_jingzhao
 		c_huayin
@@ -16166,12 +16274,15 @@ trade_good_silk = {
 		c_bozhou_1
 		c_yingzhou
 		c_bozhou
+		c_shouzhou_song_china
 		c_shanzhou
+		c_suzhou_song_china
 		c_songzhou
 		c_bianzhou
 		c_ruzhou
 		c_henan
 		c_caizhou
+		c_xizhou_xincai
 		c_yingchuan
 		c_huaining
 		c_huazhou
@@ -16188,9 +16299,11 @@ trade_good_silk = {
 		c_jizhou
 		c_zhaozhou
 		c_dingzhou
+		c_qizhou_hebei_china
 		c_yizhou_1
 		c_jiangling
 		c_tangzhou
+		c_yuzhou_chu_china
 		c_dengzhou_1
 		c_suizhou_1
 		c_xiangyang
@@ -16217,6 +16330,7 @@ trade_good_silk = {
 		c_mianzhou
 		c_jianyang
 		c_pengzhou
+		c_qingchengshan_china
 		c_hanzhou
 		c_chengdu
 		c_nanan
@@ -16232,8 +16346,10 @@ trade_good_silk = {
 		c_haozhou
 		c_huaiyang
 		c_xuzhou_1
+		c_tengzhou_xu_china
 		c_caozhou
 		c_yunzhou
+		c_jizhou_liang_china
 		c_raozhou
 		c_rongzhou
 		c_runzhou
@@ -16250,6 +16366,7 @@ trade_good_silk = {
 		c_huaizhou
 		c_xiangzhou
 		c_yangzhou
+		c_xuyi_huai_china
 		c_suzhou_2
 		c_xiuzhou
 		c_muzhou
@@ -16261,6 +16378,8 @@ trade_good_silk = {
 		c_zichuan
 		c_haizhou
 		c_yanzhou
+		c_jizhou_china
+		c_kongmeng_china
 		c_qizhou
 		# Yusseter 1
 	}
@@ -16378,9 +16497,11 @@ trade_good_silver = {
 		c_ezhou
 		c_shanzhou_2
 		c_daizhou
+		c_yichuan_china
 		c_weizhou_1
 		c_tanzhou_2
 		c_qinzhou_1
+		c_deshun_china
 		c_wenzhou_2
 		# Yusseter 1
 	}
@@ -17669,6 +17790,7 @@ trade_good_wine = {
 		c_limisol
 		c_nicosia
 		c_taiyuan
+		c_xiezhou_china
 		c_sai
 		c_dongola
 		c_al-buhaira
@@ -20072,6 +20194,7 @@ trade_good_wood = {
 		c_suo
 		c_aki
 		c_tarayka
+		c_aizu
 		c_iga
 
 
@@ -20450,6 +20573,7 @@ trade_good_wood = {
 		c_LIAO_guidezhou
 		c_LIAO_jinzhou
 		c_lanzhou
+		c_songshan_china
 		c_LIAO_liaozhou
 		c_LIAO_yinzhou
 		c_LIAO_zhenzhou
@@ -22865,6 +22989,7 @@ trade_good_wool = {
 
 		c_shanzhou_mbp # Yusseter: c_shanzhou
 		c_hezhou_china
+		c_didao_xizhou_china
 		c_kuozhou
 
 		c_xingqing
@@ -22975,6 +23100,7 @@ trade_good_wool = {
 		c_jingzhou
 		c_qingyang
 		c_jinzhou
+		c_baoan_china
 		c_jinzhou_1
 		c_jiushijiuquan
 		c_jizhou
@@ -23163,9 +23289,11 @@ trade_good_tea = {
 		c_tanzhou
 		c_xiazhou_1
 		c_jiangling
+		c_jingmen
 		c_nanping
 		c_nongdong
 		c_pengzhou
+		c_qingchengshan_china
 		c_puzhou
 		c_qiongbu
 		c_qiongzhou
@@ -23360,8 +23488,10 @@ trade_good_ceramics = {
 		c_zhaozhou
 		c_zhenzhou
 		c_zichuan
+		c_taiping
 		c_ruzhou
 		c_henan
+		c_songshan_china
 		c_pingyang
 		c_xingzhou
 		# Yusseter 1
@@ -23936,6 +24066,7 @@ trade_good_falcons = {
 		c_BAL_fengzhou
 		c_BAL_southyongwon
 		c_pogibi
+		c_shiwa
 		c_malta
 	}
 }

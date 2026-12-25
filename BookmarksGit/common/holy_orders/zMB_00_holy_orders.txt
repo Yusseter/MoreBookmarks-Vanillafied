@@ -5629,8 +5629,7 @@ ho_tendai = {
 				OR = {
 					county = title:c_mino
 					county = title:c_hida
-					county = title:c_ise # Yusseter
-					#county = title:c_shima
+					county = title:c_shima
 					county = title:c_omi
 				}
 			}
@@ -5692,8 +5691,7 @@ ho_hosso = {
 			OR = {
 				scope:province.barony ?= title:b_kofuku_ji # Yusseter
 				#scope:province.barony ?= title:b_uda
-				scope:province.barony ?= title:b_nose # Yusseter
-				#scope:province.barony ?= title:b_hine
+				scope:province.barony ?= title:b_hine
 			}
 		}
 		trigger_else = {
@@ -5703,11 +5701,9 @@ ho_hosso = {
 					county = title:c_yamashiro
 					county = title:c_yamato
 					county = title:c_kawachi
-					county = title:c_kawachi # Yusseter
-					#county = title:c_izumi
+					county = title:c_izumi
 					county = title:c_settsu
-					county = title:c_ise # Yusseter
-					#county = title:c_iga
+					county = title:c_iga
 				}
 			}
 		}
@@ -5735,8 +5731,7 @@ ho_hosso = {
 				OR = {
 					scope:province.barony ?= title:b_kofuku_ji # Yusseter
 					#scope:province.barony ?= title:b_uda
-					scope:province.barony ?= title:b_nose # Yusseter
-					#scope:province.barony ?= title:b_hine
+					scope:province.barony ?= title:b_hine
 				}
 			}
 			add = 10000
@@ -5770,8 +5765,7 @@ ho_shingon = {
 			}
 			scope:founder = { has_variable = shingon_founder }
 			OR = {
-				scope:province.barony ?= title:b_izumi # Yusseter
-				#scope:province.barony ?= title:b_hiraoka
+				scope:province.barony ?= title:b_hiraoka
 				scope:province.barony ?= title:b_uji # Yusseter
 				#scope:province.barony ?= title:b_soraku
 				scope:province.barony ?= title:b_watanabe # Yusseter
@@ -5785,11 +5779,9 @@ ho_shingon = {
 					county = title:c_yamashiro
 					county = title:c_yamato
 					county = title:c_kawachi
-					county = title:c_kawachi # Yusseter
-					#county = title:c_izumi
+					county = title:c_izumi
 					county = title:c_settsu
-					county = title:c_ise # Yusseter
-					#county = title:c_iga
+					county = title:c_iga
 				}
 			}
 		}
@@ -5815,8 +5807,7 @@ ho_shingon = {
 					has_variable = shingon_founder
 				}
 				OR = {
-					scope:province.barony ?= title:b_izumi # Yusseter
-					#scope:province.barony ?= title:b_hiraoka
+					scope:province.barony ?= title:b_hiraoka
 					scope:province.barony ?= title:b_uji # Yusseter
 					#scope:province.barony ?= title:b_soraku
 					scope:province.barony ?= title:b_watanabe # Yusseter
@@ -5858,8 +5849,7 @@ ho_rinzai = {
 				#scope:province.barony ?= title:b_kuraki
 				scope:province.barony ?= title:b_uji # Yusseter
 				#scope:province.barony ?= title:b_soraku
-				scope:province.barony ?= title:b_izumi # Yusseter
-				#scope:province.barony ?= title:b_hiraoka
+				scope:province.barony ?= title:b_hiraoka
 			}
 		}
 		trigger_else = {
@@ -5900,8 +5890,7 @@ ho_rinzai = {
 					#scope:province.barony ?= title:b_kuraki
 					scope:province.barony ?= title:b_uji # Yusseter
 					#scope:province.barony ?= title:b_soraku
-					scope:province.barony ?= title:b_izumi # Yusseter
-					#scope:province.barony ?= title:b_hiraoka
+					scope:province.barony ?= title:b_hiraoka
 				}
 			}
 			add = 10000
@@ -5947,11 +5936,9 @@ ho_jodo = {
 					county = title:c_yamashiro
 					county = title:c_yamato
 					county = title:c_kawachi
-					county = title:c_kawachi # Yusseter
-					#county = title:c_izumi
+					county = title:c_izumi
 					county = title:c_settsu
-					county = title:c_ise # Yusseter
-					#county = title:c_iga
+					county = title:c_iga
 					county = title:c_musashi
 				}
 			}
@@ -6023,11 +6010,9 @@ ho_shinshu = {
 					county = title:c_yamashiro
 					county = title:c_yamato
 					county = title:c_kawachi
-					county = title:c_kawachi # Yusseter
-					#county = title:c_izumi
+					county = title:c_izumi
 					county = title:c_settsu
-					county = title:c_ise # Yusseter
-					#county = title:c_iga
+					county = title:c_iga
 				}
 			}
 		}
@@ -6095,14 +6080,12 @@ ho_soto = {
 			scope:province = {
 				OR = {
 					county = title:c_echizen
-					county = title:c_echizen # Yusseter
-					#county = title:c_wakasa
+					county = title:c_wakasa
 					county = title:c_kaga
 					county = title:c_noto
 					county = title:c_etchu
 					county = title:c_echigo
-					county = title:c_echigo # Yusseter
-					#county = title:c_sado
+					county = title:c_sado
 				}
 			}
 		}
@@ -6234,8 +6217,7 @@ ho_jimon = {
 				OR = {
 					county = title:c_mino
 					county = title:c_hida
-					county = title:c_ise # Yusseter
-					#county = title:c_shima
+					county = title:c_shima
 					county = title:c_omi
 				}
 			}
@@ -6293,8 +6275,7 @@ ho_saidaiji = {
 				scope:founder = { has_variable = monastic_game_start_founder }
 			}
 			scope:founder = { has_variable = saidaiji_founder }
-			scope:province.barony ?= title:b_nose # Yusseter
-			#scope:province.barony ?= title:b_hine
+			scope:province.barony ?= title:b_hine
 		}
 		trigger_else = {
 			scope:founder.rite = rite:vinaya
@@ -6303,11 +6284,9 @@ ho_saidaiji = {
 					county = title:c_yamashiro
 					county = title:c_yamato
 					county = title:c_kawachi
-					county = title:c_kawachi # Yusseter
-					#county = title:c_izumi
+					county = title:c_izumi
 					county = title:c_settsu
-					county = title:c_ise # Yusseter
-					#county = title:c_iga
+					county = title:c_iga
 				}
 			}
 		}
@@ -6332,8 +6311,7 @@ ho_saidaiji = {
 					has_variable = monastic_game_start_founder
 					has_variable = saidaiji_founder
 				}
-				scope:province.barony ?= title:b_nose # Yusseter
-				#scope:province.barony ?= title:b_hine
+				scope:province.barony ?= title:b_hine
 			}
 			add = 10000
 		}
@@ -6443,8 +6421,7 @@ ho_takada = {
 					county = title:c_shimotsuke
 					county = title:c_hitachi
 					county = title:c_kazusa
-					county = title:c_kazusa # Yusseter
-					#county = title:c_awa_so
+					county = title:c_awa_so
 				}
 			}
 		}

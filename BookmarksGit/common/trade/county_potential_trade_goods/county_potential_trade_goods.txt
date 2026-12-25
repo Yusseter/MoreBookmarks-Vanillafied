@@ -5460,6 +5460,7 @@ trade_good_cattle = {
 
 
 		c_hizen
+		c_iki
 		c_echizen
 		c_echigo
 		c_SW_hailar
@@ -7624,7 +7625,9 @@ trade_good_fish = {
 		c_hizen
 
 		c_buzen
+		c_shima
 		c_omi
+		c_wakasa
 
 
 		c_etchu
@@ -7633,6 +7636,7 @@ trade_good_fish = {
 		c_shimosa
 		c_hitachi
 		c_kazusa
+		c_awa_so
 		c_suruga
 
 		c_totomi
@@ -10060,6 +10064,7 @@ trade_good_gold = {
 		c_shangzhou
 		c_tingzhou
 		c_isawa
+		c_sado
 		c_wulong
 		c_tianzhou
 		c_huichuan
@@ -12094,6 +12099,7 @@ trade_good_grain = {
 		c_bingo
 		c_settsu
 		c_kawachi
+		c_izumi
 		c_yamato
 		c_yamashiro
 		c_menas
@@ -14834,7 +14840,9 @@ trade_good_rice = {
 		c_suo
 		c_aki
 		c_settsu
+		c_iga
 		c_kawachi
+		c_izumi
 		c_yamato
 		c_harima
 		c_iyo
@@ -14863,23 +14871,28 @@ trade_good_rice = {
 		c_hizen
 		c_buzen
 		c_tsushima
+		c_iki
 		c_mino
 		c_sagami
 		c_kai
 		c_shinano
 		c_echigo
+		c_sado
 		c_etchu
 		c_noto
 		c_kaga
 		c_echizen
+		c_wakasa
 		c_omi
 		c_hida
+		c_shima
 		c_musashi
 		c_kozuke
 		c_shimosa
 		c_shimotsuke
 		c_hitachi
 		c_kazusa
+		c_awa_so
 		c_suruga
 		c_mikawa
 		c_totomi
@@ -15923,6 +15936,7 @@ trade_good_salt = {
 		c_noto
 		c_kaga
 		c_awaji
+		c_wakasa
 		c_kii
 		# Mainland SE Asia
 		c_viet_thuong
@@ -20047,6 +20061,7 @@ trade_good_wood = {
 		c_suo
 		c_aki
 		c_tarayka
+		c_iga
 
 
 
@@ -23308,6 +23323,7 @@ trade_good_ceramics = {
 		c_harima
 		c_settsu
 		c_yamato
+		c_izumi
 		c_chengdu
 		c_leizhou
 		c_tengzhou
@@ -23722,6 +23738,7 @@ trade_good_pearls = {
 		c_yazhou_1 # Yusseter: c_yazhou
 		c_lianzhou_1 # Yusseter: c_lianzhou_gui_china
 		c_tsushima
+		c_shima
 		c_dongguan
 		c_zhangzhou
 		c_ise

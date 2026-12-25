@@ -85605,6 +85605,12 @@ rite = armenian_rite
 	}
 }
 
+14160 = { # Iki - Iki # Yusseter: 13763
+	culture = kyushu
+	rite = shinto
+	holding = castle_holding
+}
+
 10535 = {	# HENGSHAN 1
 	holding = city_holding
 }
@@ -85944,13 +85950,18 @@ rite = armenian_rite
 	holding = none
 }
 
-10601 = {	# ŌTORI
+10601 = { # Izumi - Sakai # Yusseter: 13792
+	culture = japanese
+	rite = yogacara
 	holding = castle_holding
-	special_building = mozu_tombs
+	806.1.1 = { # Saicho/Kukai return from China; Tendai wins official court recognition, eclipsing Hosso
+		rite = mantrayana
+	}
+	special_building = mozu_tombs # Yusseter
 }
 
-10602 = {	# IZUMI
-	holding = none
+10602 = { # Izumi - Hine # Yusseter: 13790
+	holding = church_holding # The temples of Hine, among them Shippo-ryu-ji on Inunaki-san
 }
 
 10603 = {	# KYO
@@ -85983,6 +85994,10 @@ rite = armenian_rite
 	806.1.1 = {
 		rite = mantrayana
 	}
+}
+
+14161 = { # Kawachi - Hiraoka # Yusseter: 13815
+	holding = church_holding
 }
 
 10608 = {	# AWAJI
@@ -86168,9 +86183,17 @@ rite = armenian_rite
 	holding = castle_holding
 }
 
-10649 = { # SADO
-	holding = none
+10649 = { # Sado - Sado # Yusseter: 13775
+	culture = japanese
+	rite = shinto
+	holding = castle_holding
 	special_building_slot = sado_mines_01
+	1120.1.1 = { # The Nishimikawa placer gold, already in the Konjaku Monogatari
+		special_building = sado_mines_01
+	}
+	1185.1.1 = {
+		culture = togoku
+	}
 }
 
 10650 = { # IWAFUNE
@@ -86737,13 +86760,15 @@ rite = armenian_rite
 	holding = city_holding
 }
 
-10737 = { # MIKATA
+10737 = { # Wakasa - Wakasa # Yusseter: 13660
 	culture = japanese
 	rite = shinto
 	holding = castle_holding
 }
 
-10738 = { # IGA
+10738 = { # Iga - Iga # Yusseter: 13748
+	culture = japanese
+	rite = shinto
 	holding = castle_holding
 }
 
@@ -86874,19 +86899,23 @@ rite = armenian_rite
 	}
 }
 
-10758 = { # SHIMA
-	holding = city_holding # Yusseter: none
-	1178.1.1 = {
-		holding = city_holding
-	}
+10758 = { # Shima - Shima # Yusseter: 13749
+	culture = japanese
+	rite = shinto
+	holding = castle_holding
 }
 
 10759 = { # b_Goryeo_Donggye_Tongcheon
 	holding = city_holding
 }
 
-10760 = { # AWA
-	holding = city_holding
+10760 = { # Awa - Awa # Yusseter: 13844
+	culture = japanese
+	rite = shinto
+	holding = castle_holding
+	1185.1.1 = {
+		culture = togoku
+	}
 }
 
 10761 = { # ICHIHARA

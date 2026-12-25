@@ -4813,8 +4813,7 @@ d_jimon = {
 d_saidaiji = {
 	color = { 170 150 110 }
 
-	capital = c_kawachi # Yusseter
-	#capital = c_izumi
+	capital = c_izumi
 
 
 
@@ -225157,15 +225156,33 @@ e_japan = { # Localized as Nippon
 					
 					color = { 241 144 114 }
 				}
-				b_otori = {
-					province = 10601
-					
-					color = { 69 30 24 }
+				b_hiraoka = { # Localized as Hiraoka
+					province = 14161 # Yusseter: 13815
+
+					color = { 241 144 114 }
 				}
-				b_izumi = {
-					province = 10602
-					
+			}
+			c_izumi = { # Localized as Izumi
+				color = { 165 20 20 }
+
+				b_izumi = { # Localized as Sakai
+					province = 10601 # Yusseter: 13792
+
 					color = { 223 113 99 }
+				}
+				b_hine = { # Localized as Hine
+					province = 10602 # Yusseter: 13790
+
+					color = { 223 113 99 }
+				}
+			}
+			c_iga = { # Localized as Iga
+				color = { 165 20 20 }
+
+				b_iga = { # Localized as Iga
+					province = 10738 # Yusseter: 13748
+
+					color = { 171 105 83 }
 				}
 			}
 		}
@@ -225824,15 +225841,19 @@ e_japan = { # Localized as Nippon
 
 					color = { 203 185 148 }
 				}
-				b_awa = {
-					province = 10760
-
-					color = { 237 109 61 }
-				}
 				b_ichinomiya = {
 					province = 10762
 
 					color = { 139 29 73  }
+				}
+			}
+			c_awa_so = { # Localized as Awa
+				color = { 138 30 20 }
+
+				b_awa_so = { # Localized as Awa
+					province = 10760 # Yusseter: 13844
+
+					color = { 161 164 109 }
 				}
 			}
 			
@@ -226004,20 +226025,10 @@ e_japan = { # Localized as Nippon
 
 					color = { 40 21 29 }
 				}
-				b_iga = {
-					province = 10738
-
-					color = { 171 105 83 }
-				}
 				b_mie = {
 					province = 10755
 
 					color = { 124 5 52 }
-				}
-				b_shima = {
-					province = 10758
-
-					color = { 196 163 191 }
 				}
 			}
 
@@ -226197,6 +226208,15 @@ e_japan = { # Localized as Nippon
 					color = { 204 166 191 }
 				}
 			}
+			c_shima = { # Localized as Shima
+				color = { 111 15 31 }
+
+				b_shima = { # Localized as Shima
+					province = 10758 # Yusseter: 13749
+
+					color = { 196 163 191 }
+				}
+			}
 			
 			c_shinano = { # Localized as Shinano
 				color = { 146 48 97 }
@@ -226278,15 +226298,19 @@ e_japan = { # Localized as Nippon
 
 					color = { 133 113 124 }
 				}
-				b_wakasa = {
-					province = 10737
-
-					color = { 201 117 134 }
-				}
 				b_sakai = { # Localized as Sakai
 					province = 10734
 
 					color = { 192 198 201 }
+				}
+			}
+			c_wakasa = { # Localized as Wakasa
+				color = { 158 20 19 }
+
+				b_wakasa = { # Localized as Wakasa
+					province = 10737 # Yusseter: 13660
+
+					color = { 201 117 134 }
 				}
 			}
 
@@ -226313,15 +226337,19 @@ e_japan = { # Localized as Nippon
 
 					color = { 56 60 60 }
 				}
-				b_sado = {
-					province = 10649
-
-					color = { 173 173 173 }
-				}
 				b_uonuma = {
 					province = 10653
 
 					color = { 137 122 128 }
+				}
+			}
+			c_sado = { # Localized as Sado
+				color = { 83 25 2 }
+
+				b_sado = { # Localized as Sado
+					province = 10649 # Yusseter: 13775
+
+					color = { 173 173 173 }
 				}
 			}
 
@@ -226530,6 +226558,15 @@ e_japan = { # Localized as Nippon
 					province = 10563
 					
 					color = { 34 31 26 }
+				}
+			}
+			c_iki = { # Localized as Iki
+				color = { 198 20 20 }
+
+				b_iki = { # Localized as Iki
+					province = 14160 # Yusseter: 13763
+
+					color = { 82 185 203 }
 				}
 			}
 		}

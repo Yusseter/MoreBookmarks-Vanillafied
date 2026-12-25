@@ -4394,9 +4394,6 @@ d_nadia = {
 		holder = 170285
 		liege = k_bengal
 	}
-	1328.1.1 = {
-		holder = 170286 #Bahram Khan
-	}
 	1337.1.1 = {
 		holder = bengal
 	}
@@ -4767,7 +4764,6 @@ c_saptagrama = {
 		holder = 170285
 	}
 	1328.1.1 = {
-		holder = 170286 #Bahram Khan
 		liege = k_bengal
 	}
 	1330.1.1 = {
@@ -4856,10 +4852,9 @@ c_kumarahatta = { # Kumārahaṭṭa
 		liege = d_suhma
 	}
 	1310.1.1 = {
-		holder = 170285 # Azam Khan
+		holder = 170285 # Izz al-Din Yahya
 	}
 	1328.1.1 = {
-		holder = 170286 # Izzuddin Yahya
 		liege = k_bengal
 	}
 	1330.1.1 = {
@@ -5698,94 +5693,91 @@ c_manbhum = { # Mānbhūm
 }
 
 
-c_tamralipti = {
+c_tamralipti = { # Tamralipti
 	755.1.1 = {
-		holder = 191152 #Adnata
+		holder = 191152 # Adnata
 		liege = d_suhma
 	}
 	800.1.1 = {
-		holder = 191153 #Bhusura
+		holder = 191153 # Bhusura
 	}
 	850.1.1 = {
-		holder = 191154 #Madhavasura
+		holder = 191154 # Madhavasura
 	}
 	880.1.1 = {
-		holder = 191155 #Adityasura
+		holder = 191155 # Adityasura
 	}
 	900.1.1 = {
-		holder = 191156 #Yaminisura
+		holder = 191156 # Yaminisura
 	}
 	940.1.1 = {
-		holder = 191157 #Varendrasura
+		holder = 191157 # Varendrasura
 	}
 	980.1.1 = {
-		holder = 191158 #Anusura
+		holder = 191158 # Anusura
 	}
 	1020.1.1 = {
-		holder = 191159 #Bhanusura
+		holder = 191159 # Bhanusura
 	}
 	1040.1.1 = {
-		holder = 191160 #Ranasura
+		holder = 191160 # Ranasura
 	}
 	1060.1.1 = {
-		holder = 191073	#Jayasimha
+		holder = 191073 # Jayasimha
 	}
 	1065.1.1 = {
-		holder = 191076	#Rudrasikhara
+		holder = 191076 # Rudrasikhara
 		liege = k_bengal
 	}
 	1120.1.1 = {
-		holder = 190021 #Kumarapala Pala
+		holder = 190021 # Kumarapala Pala
 	}
 	1125.1.1 = {
-		holder = 190022 #Gopala III Pala
+		holder = 190022 # Gopala III Pala
 	}
 	1140.1.1 = {
-		holder = 154002 #Vijay Sena
+		holder = 154002 # Vijay Sena
 	}
 	1159.1.1 = {
-		holder = 191551 #Valla Sena
+		holder = 191551 # Dommanapala Khadi
 		liege = d_vanga
 	}
 	1220.1.1 = {
-		holder = 191540
+		holder = 191540 # Madhumathanadeva
 		liege = k_bengal
 	}
 	1220.1.1 = {
-		holder = 191139 #Gobinda
+		holder = 191139 # Gobinda
 	}
 	1235.1.1 = {
-		holder = 170265 #Saifuddin Aibak
+		holder = 170265 # Saifuddin Aibak
 	}
 	1236.1.1 = {
-		holder = 170266 #Awar Khan Aibak
+		holder = 170266 # Awar Khan Aibak
 	}
 	1236.12.1 = {
-		holder = 170267 #Tughral Tughan Khan
+		holder = 170267 # Tughral Tughan Khan
 	}
 	1244.1.1 = {
-		holder = 191140
+		holder = 191140 # Bhim Malla
 		liege = k_orissa
 	}
 	1255.1.1 = {
 		liege = k_bengal
 	}
 	1263.1.1 = {
-		holder = 191141 #Tatar Khan
+		holder = 191141 # Tatar Khan
 	}
 	1291.1.1 = {
-		holder = 170215 #Rukunuddin Kaikaus
+		holder = 170215 # Rukunuddin Kaikaus
 	}
 	1300.1.1 = {
-		holder = 170276 #Shihabudin Bughda
+		holder = 170276 # Shihabudin Bughda
 		liege = d_suhma
 	}
 	1319.1.1 = {
-		holder = 170285
+		holder = 170285 # Izz al-Din Yahya
 		liege = k_bengal
-	}
-	1328.1.1 = {
-		holder = 170286 #Bahram Khan
 	}
 }
 
@@ -5872,11 +5864,8 @@ c_gangasagara = { # Gaṅgāsāgara
 		liege = d_suhma
 	}
 	1319.1.1 = {
-		holder = 170285 # Azam Khan
+		holder = 170285 # Izz al-Din Yahya
 		liege = k_bengal
-	}
-	1328.1.1 = {
-		holder = 170286 # Izzuddin Yahya
 	}
 }
 
@@ -5963,11 +5952,8 @@ c_khadi = { # Khāḍī
 		liege = d_suhma
 	}
 	1319.1.1 = {
-		holder = 170285 # Azam Khan
+		holder = 170285 # Izz al-Din Yahya
 		liege = k_bengal
-	}
-	1328.1.1 = {
-		holder = 170286 # Izzuddin Yahya
 	}
 }
 
@@ -6052,9 +6038,6 @@ c_midnapore = {
 	1319.1.1 = {
 		holder = 170285
 		liege = k_bengal
-	}
-	1328.1.1 = {
-		holder = 170286 #Bahram Khan
 	}
 }
 
@@ -10889,6 +10872,105 @@ c_khoupum = { # Khoupum
 		holder = manipur032 # Telheipa Ningthouja
 	}
 }
+c_moirang = { # Moirang
+	100.1.1 = {
+		holder = manipur001 # Ningthouja
+		government = tribal_government
+	}
+	154.1.1 = {
+		holder = manipur002 # Ningthouja
+	}
+	264.1.1 = {
+		holder = manipur003 # Ningthouja
+	}
+	364.1.1 = {
+		holder = manipur004 # Ningthouja
+	}
+	379.1.1 = {
+		holder = manipur005 # Ningthouja
+	}
+	394.1.1 = {
+		holder = manipur006 # Ningthouja
+	}
+	411.1.1 = {
+		holder = manipur007 # Ningthouja
+	}
+	428.1.1 = {
+		holder = manipur008 # Ningthouja
+	}
+	518.1.1 = {
+		holder = manipur009 # Ningthouja
+	}
+	568.1.1 = {
+		holder = manipur010 # Ningthouja
+	}
+	658.1.1 = {
+		holder = manipur011 # Ningthouja
+	}
+	763.1.1 = {
+		holder = manipur012 # Ningthouja
+	}
+	773.1.1 = {
+		holder = manipur013 # Ningthouja
+	}
+	799.1.1 = {
+		holder = manipur014 # Ningthouja
+	}
+	821.1.1 = {
+		holder = manipur015 # Ningthouja
+	}
+	910.1.1 = {
+		holder = manipur016 # Ningthouja
+	}
+	949.1.1 = {
+		holder = manipur017 # Ningthouja
+	}
+	969.1.1 = {
+		holder = manipur018 # Ningthouja
+	}
+	984.1.1 = {
+		holder = manipur019 # Ningthouja
+	}
+	1074.1.1 = {
+		holder = manipur020 # Ningthouja
+	}
+	1112.1.1 = {
+		holder = manipur021 # Ningthouja
+	}
+	1150.1.1 = {
+		holder = manipur022 # Yoilempa Ningthouja
+	}
+	1163.1.1 = {
+		holder = manipur023 # Iyanthapa Ningthouja
+	}
+	1195.1.1 = {
+		holder = manipur024 # Thayanthapa Ningthouja
+	}
+	1231.1.1 = {
+		holder = manipur025 # Lanthapa Ningthouja
+	}
+	1242.1.1 = {
+		holder = manipur026 # Thingpai Ningthouja
+	}
+	1247.1.1 = {
+		holder = manipur027 # Pulanthapa Ningthouja
+	}
+	1263.1.1 = {
+		holder = manipur028 # Khumompa Ningthouja
+	}
+	1278.1.1 = {
+		holder = manipur029 # Moilampa Ningthouja
+	}
+	1302.1.1 = {
+		holder = manipur030 # Thangpi Ningthouja
+	}
+	1324.1.1 = {
+		holder = manipur031 # Kongyampa Ningthouja
+	}
+	1335.1.1 = {
+		holder = manipur032 # Telheipa Ningthouja
+	}
+}
 
 
 
@@ -14394,6 +14476,64 @@ c_damin_i_koh = {
 	}
 	1310.1.1 = {
 		holder = 191420 #Varnamana
+	}
+	1337.1.1 = {
+		liege = e_rajastan
+	}
+}
+
+c_kharagdiha = { # Kharagḍīhā
+	760.1.1 = {
+		holder = 191405 # Varnamana
+		government = tribal_government
+		liege = k_bihar
+	}
+	800.1.1 = {
+		holder = 191406 # Udayamana
+	}
+	840.1.1 = {
+		holder = 191407 # Simhamana
+	}
+	900.1.1 = {
+		holder = 191408 # Rudramana
+	}
+	950.1.1 = {
+		holder = 191409 # Varnamana
+	}
+	990.1.1 = {
+		holder = 191410 # Udayamana
+	}
+	1000.1.1 = {
+		holder = 191411 # Varnamana
+	}
+	1054.1.1 = {
+		holder = 191075 # Laksmsurra
+	}
+	1090.1.1 = {
+		holder = 191413 # Rudramana
+	}
+	1130.1.1 = {
+		holder = 191414 # Udayamana
+		liege = k_bihar
+	}
+	1150.1.1 = {
+		holder = 191415 # Rudramana
+	}
+	1180.1.1 = {
+		holder = 191416 # Varnamana
+		liege = k_bengal
+	}
+	1200.1.1 = {
+		holder = 191417 # Udayamana
+	}
+	1240.1.1 = {
+		holder = 191418 # Varnamana
+	}
+	1270.1.1 = {
+		holder = 191419 # Rudramana
+	}
+	1310.1.1 = {
+		holder = 191420 # Varnamana
 	}
 	1337.1.1 = {
 		liege = e_rajastan
@@ -106501,7 +106641,7 @@ k_lavapura = { # Lavo
 	}
 }
 
-k_haripunjaya = { # Haripuñjaya - Neither Umbra or Rajas have a ruler in 1066/867 that's on the Haripuñjaya Kings list. Both have the same earlier characters (though Rajas has them holding only the Duchy) though the dates are different for the various characters. From what I can tell there's multiple sources that all give different dates for the earlier people/Kingdoms foundation so there is no 'correct' one.
+k_haripunjaya = { # Haripuñjaya
 	#1060.1.1 = {
 	#    holder = mon059
 	#}
@@ -106684,7 +106824,7 @@ k_haripunjaya = { # Haripuñjaya - Neither Umbra or Rajas have a ruler in 1066/8
 	}
 }
 
-k_laos = { # Mường Súa
+k_laos = { # Muang Sua
 	867.1.1 = {
 		change_development_level = 3
 	}
@@ -106693,7 +106833,7 @@ k_laos = { # Mường Súa
 	}
 }
 
-k_chiang_hung = { # Chiang Hùng
+k_chiang_hung = { # Chiang Hung
 	#Phanya Coeng Dynasty
 	1170.1.1 = {
 		holder = 1000201985 # Phanya-Coeng
@@ -106831,7 +106971,7 @@ d_lop_buri = { # Lavapura
 	}
 }
 
-d_u_thong = { # U Thong
+d_u_thong = { # Suphannaphum
 	#Supannabhum Dynasty (placeholders)
 	750.1.1 = {
 		holder = 1000203874 # Chanraja
@@ -106895,8 +107035,14 @@ d_u_thong = { # U Thong
 	1290.1.1 = {
 		holder = 1000202137 # Nottaraja
 	}
+	1292.1.1 = {
+		de_jure_liege = k_sukhothai
+	}
 	1320.1.1 = {
 		holder = 1000202227 # U-Thong
+	}
+	1323.1.1 = {
+		de_jure_liege = k_lavapura
 	}
 }
 
@@ -106977,7 +107123,7 @@ d_kra = { # Kra
 	}
 }
 
-d_pribpri = { # Pribpri
+d_pribpri = { # Phetburi
 	760.1.1 = {
 		holder = monMB58 # Sawhtut
 		government = mandala_government
@@ -107033,15 +107179,21 @@ d_pribpri = { # Pribpri
 	1250.1.1 = {
 		holder = monMB74 # Geissadiya
 	}
+	1292.1.1 = {
+		de_jure_liege = k_sukhothai
+	}
 	1300.1.1 = {
 		holder = monMB75 # Ganda
+	}
+	1323.1.1 = {
+		de_jure_liege = k_lavapura
 	}
 	1325.1.1 = {
 		holder = monMB76 # Rithipol
 	}
 }
 
-d_chan_kabui = { # Chan Kabui
+d_chan_kabui = { # Chanthabun
 	900.1.1 = {
 		holder = 42000014 # Harshavarman I
 		government = mandala_government
@@ -107112,21 +107264,15 @@ d_chan_kabui = { # Chan Kabui
 	}
 }
 
-d_sayaburi = { # Sayaburi
-	867.1.1 = {
-		change_development_level = 3
-	}
-	1066.1.1 = {
-		change_development_level = 5
-	}
-}
-
 d_tak = { # Tak
 	867.1.1 = {
 		change_development_level = 3
 	}
 	1066.1.1 = {
 		change_development_level = 5
+	}
+	1238.1.1 = {
+		de_jure_liege = k_sukhothai
 	}
 }
 
@@ -107148,6 +107294,9 @@ d_sukhothai = { # Sukhothai
 	}
 	1208.1.1 = {
 		liege = "k_sukhothai"
+	}
+	1238.1.1 = {
+		de_jure_liege = k_sukhothai
 	}
 	1270.1.1 = {
 		holder = 1000202035 # Ban-Muang
@@ -107389,6 +107538,9 @@ d_phetchabun = { # Phetchabun
 	1250.1.1 = {
 		holder = SEAsiaMB245 # Gadu
 	}
+	1292.1.1 = {
+		de_jure_liege = k_sukhothai
+	}
 	1300.1.1 = {
 		holder = SEAsiaMB246 # Zawta
 	}
@@ -107398,7 +107550,7 @@ d_phetchabun = { # Phetchabun
 }
 
 ## d_muang_sua
-d_muang_sua = { # Mường Súa
+d_muang_sua = { # Muang Sua
 	698.1.1 = {
 		holder = muangsua2 # Lo Khun Lō
 		government = tribal_government
@@ -107468,7 +107620,7 @@ d_muang_sua = { # Mường Súa
 	}
 }
 
-d_muang_thaeng = { # Mường Thèn
+d_muang_thaeng = { # Muang Thaeng
 	760.1.1 = {
 		holder = SEAsiaMB96 liege = k_dali
 		government = tribal_government
@@ -107529,7 +107681,7 @@ d_muang_thaeng = { # Mường Thèn
 	}
 }
 
-d_phongsali = { # Phôngsali
+d_phongsali = { # Muang Ou
 	760.1.1 = {
 		holder = SEAsiaMB77 # Nor Kham
 		government = tribal_government
@@ -107590,7 +107742,7 @@ d_phongsali = { # Phôngsali
 	}
 }
 
-d_xiangkhouang = { # Mường Phuan
+d_xiangkhouang = { # Muang Phuan
 	#Phou Dynasty (placeholders)
 	750.1.1 = {
 		holder = 1000203898 # Noi
@@ -107662,7 +107814,7 @@ d_xiangkhouang = { # Mường Phuan
 	}
 }
 
-d_monglem = { # Mường Lêm
+d_monglem = { # Möng Lem
 	1289.1.1 = {
 		holder = Monglem00 # Hkam Pak Hpa
 		government = tribal_government
@@ -107672,7 +107824,7 @@ d_monglem = { # Mường Lêm
 	}
 }
 
-d_kengtung = { # Chiang Tùng - Kengtung State
+d_kengtung = { # Chiang Tung
 	867.1.1 = {
 		change_development_level = 3
 	}
@@ -107685,6 +107837,9 @@ d_kengtung = { # Chiang Tùng - Kengtung State
 	}
 	1250.1.1 = {
 		holder = SEAsiaMB169 # Ban Mueang
+	}
+	1292.1.1 = {
+		de_jure_liege = k_haripunjaya
 	}
 	1300.1.1 = {
 		holder = SEAsiaMB170 # Kham Koet
@@ -107771,7 +107926,7 @@ d_chiang_hung = { # Chiang Hung
 	}
 }
 
-d_luang_nam_tha = { # Luang Nam Tha
+d_luang_nam_tha = { # Müang Phukha
 	860.1.1 = {
 		holder = khmu004 # Leap
 		government = tribal_government
@@ -107969,7 +108124,7 @@ c_si_thep = { # Si Thep
 	}
 }
 
-c_raeng_khoi = { # Raeng Khoi
+c_raeng_khoi = { # Kaeng Khoi
 	#Lavo Dynasty (most are placeholders)
 	700.1.1 = {
 		liege = "k_lavapura"
@@ -108063,7 +108218,7 @@ c_raeng_khoi = { # Raeng Khoi
 	}
 }
 
-c_ayutthaya = { # Ayutthaya
+c_ayutthaya = { # Ayodhya
 	#Lavo Dynasty (most are placeholders)
 	700.1.1 = {
 		liege = "k_lavapura"
@@ -108160,7 +108315,7 @@ c_ayutthaya = { # Ayutthaya
 	}
 }
 
-c_phayuha_khiri = { # Phayuha Khiri
+c_phayuha_khiri = { # Dhānyapura
 	#Lavo Dynasty (most are placeholders)
 	700.1.1 = {
 		liege = "k_lavapura"
@@ -108254,7 +108409,7 @@ c_phayuha_khiri = { # Phayuha Khiri
 	}
 }
 
-c_u_thong = { # U Thong
+c_u_thong = { # Suphannaphum
 	#Supannabhum Dynasty (placeholders)
 	750.1.1 = {
 		liege = "d_u_thong"
@@ -108323,7 +108478,7 @@ c_u_thong = { # U Thong
 	}
 }
 
-c_singhapura = { # Singhapura
+c_singhapura = { # Phraek
 	#Supannabhum Dynasty (placeholders)
 	750.1.1 = {
 		liege = "d_u_thong"
@@ -108465,7 +108620,7 @@ c_phra_bang = { # Phra Bang
 	}
 }
 
-c_nakhon_pathom = { # Nakhon Pathom
+c_nakhon_pathom = { # Nakhon Chai Si
 	#Supannabhum Dynasty (placeholders)
 	750.1.1 = {
 		liege = "d_u_thong"
@@ -108536,7 +108691,7 @@ c_nakhon_pathom = { # Nakhon Pathom
 	}
 }
 
-c_ban_rai = { # Ban Rai
+c_ban_rai = { # Uthai
 	#Supannabhum Dynasty (placeholders)
 	750.1.1 = {
 		liege = "d_u_thong"
@@ -108678,7 +108833,7 @@ c_kanchanaburi = { # Kanchanaburi
 	}
 }
 
-c_uthomporn = { # Uthomporn
+c_uthomporn = { # Chumphon
 	#Tambralinga Dynasty
 	750.1.1 = {
 		liege = "d_tambralinga"
@@ -108834,7 +108989,7 @@ c_kraburi = { # Kraburi
 	}
 }
 
-c_zardan = { # Zardan
+c_zardan = { # Bokpyin
 	#Mergui Dynasty (placeholders)
 	750.1.1 = {
 		liege = "d_tanintharyi"
@@ -108914,7 +109069,7 @@ c_zardan = { # Zardan
 	}
 }
 
-c_pashu = { # Pashu
+c_pashu = { # Kadan
 	#Mergui Dynasty (placeholders)
 	750.1.1 = {
 		liege = "d_tanintharyi"
@@ -108994,7 +109149,7 @@ c_pashu = { # Pashu
 	}
 }
 
-c_pribpri = { # Pribpri
+c_pribpri = { # Phetburi
 	760.1.1 = {
 		holder = monMB58 # Sawhtut
 		government = mandala_government
@@ -109055,7 +109210,7 @@ c_pribpri = { # Pribpri
 	}
 }
 
-c_khu_bua = { # Khu Bua
+c_khu_bua = { # Ratburi
 	760.1.1 = {
 		holder = monMB58 # Sawhtut
 		government = mandala_government
@@ -109116,7 +109271,7 @@ c_khu_bua = { # Khu Bua
 	}
 }
 
-c_chan_kabui = { # Chan Kabui
+c_chan_kabui = { # Chanthabun
 	#Oc Eo Dynasty (placeholders)
 	750.1.1 = {
 		liege = e_kambuja
@@ -109188,7 +109343,7 @@ c_chan_kabui = { # Chan Kabui
 	}
 }
 
-c_phya_re = { # Phya Re
+c_phya_re = { # Phaya Re
 	#Lavo Dynasty (most are placeholders)
 	700.1.1 = {
 		liege = "k_lavapura"
@@ -109282,7 +109437,7 @@ c_phya_re = { # Phya Re
 	}
 }
 
-c_prachinburi = { # Prachinburi
+c_prachinburi = { # Saṅ Vok
 	#Lavo Dynasty (most are placeholders)
 	700.1.1 = {
 		liege = "k_lavapura"
@@ -109470,7 +109625,7 @@ c_kabin_buri = { # Kabin Buri
 	}
 }
 
-c_sra_kaeo = { # Sra Kaeo
+c_sra_kaeo = { # Bhadrapattana
 	#Oc Eo Dynasty (placeholders)
 	750.1.1 = {
 		liege = e_kambuja
@@ -109636,7 +109791,7 @@ c_phra_rot = { # Phra Rot
 	}
 }
 
-c_haripunjaya = { # Haripunjaya
+c_haripunjaya = { # Haripuñjaya
 	#Hariphunchai Dynasty
 	742.1.1 = {
 		liege = "k_haripunjaya"
@@ -109810,7 +109965,7 @@ c_haripunjaya = { # Haripunjaya
 	}
 }
 
-c_lampang = { # Lampang
+c_lampang = { # Khelang
 	#Hariphunchai Dynasty
 	742.1.1 = {
 		liege = "k_haripunjaya"
@@ -110347,7 +110502,7 @@ c_hong_sa = { # Hong Sa
 	}
 }
 
-c_ban_tak = { # Ban Tak
+c_ban_tak = { # Tak
 	#Hariphunchai Dynasty
 	742.1.1 = {
 		liege = "k_haripunjaya"
@@ -110494,7 +110649,7 @@ c_ban_tak = { # Ban Tak
 	}
 }
 
-c_chakangrao = { # Chakangrao
+c_chakangrao = { # Kamphaeng Phet
 	#Hariphunchai Dynasty
 	742.1.1 = {
 		liege = "k_haripunjaya"
@@ -110641,7 +110796,7 @@ c_chakangrao = { # Chakangrao
 	}
 }
 
-c_mae_ramat = { # Mae Ramat
+c_mae_ramat = { # Chot
 	760.1.1 = {
 		holder = SEAsiaMB305 # Narapati
 		government = tribal_government
@@ -110846,7 +111001,151 @@ c_sukhothai = { # Sukhothai
 	}
 }
 
-c_tha_lo = { # Tha Lo
+c_si_satchanalai = { # Si Satchanalai
+	#Hariphunchai Dynasty
+	742.1.1 = {
+		liege = "k_haripunjaya"
+	}
+	742.1.1 = {
+		holder = 1000202041 # Cammadevi
+		government = mandala_government
+	}
+	749.1.1 = {
+		holder = 1000202042 # Mahayasa
+	}
+	829.1.1 = {
+		holder = haripunjaya_ruler_7 # Padumaraja Hariphunchai
+	}
+	869.1.1 = {
+		holder = 1000202044 # Rudanta
+	}
+	896.1.1 = {
+		holder = 1000202045 # Sonamanjusa
+	}
+	926.1.1 = {
+		holder = 1000202046 # Samsara
+	}
+	936.1.1 = {
+		holder = 1000202047 # Paduma
+	}
+	940.1.1 = {
+		holder = 1000202048 # Kuladeva
+	}
+	947.1.1 = {
+		holder = 1000202049 # Maharaja
+	}
+	948.1.1 = {
+		holder = 1000202050 # Lakkhundriya
+	}
+	951.1.1 = {
+		holder = 1000202048 # Kuladeva (again)
+	}
+	952.1.1 = {
+		holder = 1000202051 # Nokaraja
+	}
+	953.1.1 = {
+		holder = 1000202052 # Dalaraja
+	}
+	953.6.1 = {
+		holder = 1000202053 # Guttaraja
+	}
+	963.1.1 = {
+		holder = 1000202054 # Selaraja
+	}
+	966.1.1 = {
+		holder = 1000202055 # Yuvaraja
+	}
+	966.6.1 = {
+		holder = 1000202056 # Brahmanta
+	}
+	969.1.1 = {
+		holder = 1000202057 # Mukasaraja
+	}
+	971.1.1 = {
+		holder = 1000202058 # Trabaka
+	}
+	#Lavo Dynasty
+	974.1.1 = {
+		holder = 1000202059 # Ucchittacakkavatti
+	}
+	977.1.1 = {
+		holder = 1000202060 # Kambala
+	}
+	#Atikuyaburi Dynasty
+	997.1.1 = {
+		holder = 1000202061 # Cakkavatti
+	}
+	1006.1.1 = {
+		holder = 1000202062 # Vasudeva
+	}
+	1008.1.1 = {
+		holder = 1000202063 # Neyyala
+	}
+	#Lampang Dynasty
+	1018.1.1 = {
+		holder = 1000202064 # Maharaja
+	}
+	1019.1.1 = {
+		holder = 1000202065 # Selaraja
+	}
+	1022.1.1 = {
+		holder = 1000202066 # Kancanaraja
+	}
+	1028.1.1 = {
+		holder = 1000202067 # Jilanka
+	}
+	1038.1.1 = {
+		holder = 1000202068 # Bandhula
+	}
+	1058.1.1 = {
+		holder = 1000202069 # Indavara
+	}
+	1088.1.1 = {
+		holder = 1000202070 # Dittaraja
+	}
+	1118.1.1 = {
+		holder = 1000202071 # Adiccaraja
+	}
+	1118.6.1 = {
+		holder = 1000202072 # Dhammikaraja
+	}
+	1123.1.1 = {
+		holder = 1000202073 # Ratharaja
+	}
+	1128.1.1 = {
+		holder = 1000076104 # Sabbasiddhi
+	}
+	1171.1.1 = {
+		holder = 1000202033 # Khun-Kruea Phra Ruang
+	}
+	#Phra Ruang Dynasty
+	1208.1.1 = {
+		liege = "k_sukhothai"
+	}
+	1208.1.1 = {
+		holder = 1000202034 # Indraditya
+	}
+	1270.1.1 = {
+		holder = 1000202035 # Ban-Muang
+	}
+	1279.1.1 = {
+		holder = 1000202036 # Ram-Khamhaeng
+	}
+	1298.1.1 = {
+		holder = 1000202037 # Lerthai
+	}
+	1323.1.1 = {
+		holder = 1000202038 # Nguanamthom
+	}
+	1347.1.1 = {
+		holder = 1000202039 # Lithai
+	}
+	1368.1.1 = {
+		holder = 1000202040 # Leuthai
+	}
+}
+
+c_tha_lo = { # Pak Yom
 	#Hariphunchai Dynasty
 	742.1.1 = {
 		liege = "k_haripunjaya"
@@ -111134,7 +111433,7 @@ c_phichai = { # Phichai
 	}
 }
 
-c_phitsanulok = { # Phitsanulok
+c_phitsanulok = { # Song Khwae
 	#Hariphunchai Dynasty
 	742.1.1 = {
 		liege = "k_haripunjaya"
@@ -111452,7 +111751,7 @@ c_chiang_mai = { # Chiang Mai
 	}
 }
 
-c_don = { # Don
+c_don = { # Pai
 	760.1.1 = {
 		holder = SEAsiaMB210 # Gadu
 		government = tribal_government
@@ -111577,7 +111876,7 @@ c_phrao = { # Phrao
 	}
 }
 
-c_hot = { # Hang Dong
+c_hot = { # Hot
 	760.1.1 = {
 		holder = SEAsiaMB210 # Gadu
 		government = tribal_government
@@ -111641,7 +111940,7 @@ c_hot = { # Hang Dong
 	}
 }
 
-c_mae_la_noi = { # Mae La Noi
+c_mae_la_noi = { # Yuam
 	760.1.1 = {
 		holder = SEAsiaMB210 # Gadu
 		government = tribal_government
@@ -111703,6 +112002,102 @@ c_mae_la_noi = { # Mae La Noi
 }
 
 c_chiang_saen = { # Ngoenyang
+	#Lavachakkaraj Dynasty
+	638.1.1 = {
+		liege = "d_chiang_saen"
+	}
+	638.1.1 = {
+		holder = 1000202003 # Lavachakkaraj
+		government = tribal_government
+	}
+	665.1.1 = {
+		holder = 1000202004 # Lao-Kao-Kaeo-Ma-Mueang
+	}
+	692.1.1 = {
+		holder = 1000202005 # Lao-Sao
+	}
+	719.1.1 = {
+		holder = 1000202006 # Lao-Tang
+	}
+	746.1.1 = {
+		holder = 1000202007 # Lao-Klom
+	}
+	773.1.1 = {
+		holder = 1000202008 # Lao-Leo
+	}
+	800.1.1 = {
+		holder = 1000202009 # Lao-Kap
+	}
+	827.1.1 = {
+		holder = 1000202010 # Lao-Khim
+	}
+	850.1.1 = {
+		holder = 1000202011 # Lao-Khiang
+	}
+	877.1.1 = {
+		holder = 1000202012 # Lao-Khiu
+	}
+	904.1.1 = {
+		holder = 1000202013 # Lao-Thoeng
+	}
+	931.1.1 = {
+		holder = 1000202014 # Lao-Tueng
+	}
+	958.1.1 = {
+		holder = 1000202015 # Lao-Khon
+	}
+	985.1.1 = {
+		holder = 1000202016 # Lao-Som
+	}
+	1012.1.1 = {
+		holder = 1000076107 # Lao-Guak
+	}
+	1039.1.1 = {
+		holder = 1000202017 # Lao-Kiu
+	}
+	1066.1.1 = {
+		holder = 1000202018 # Lao-Chong
+	}
+	1093.1.1 = {
+		holder = 1000202019 # Chom-Pha-Rueang
+	}
+	1120.1.1 = {
+		holder = 1000202020 # Lao-Choeng
+	}
+	1147.1.1 = {
+		holder = 1000202021 # Lao-Ngoen-Rueang
+	}
+	1174.1.1 = {
+		holder = 1000202022 # Lao-Sin
+		government = mandala_government
+	}
+	1188.1.1 = {
+		government = tribal_government
+	}
+	1201.1.1 = {
+		holder = 1000202023 # Lao-Ming
+	}
+	1228.1.1 = {
+		holder = 1000202024 # Lao-Mueang
+	}
+	1245.1.1 = {
+		holder = 1000202025 # Lao-Meng
+	}
+	1262.1.1 = {
+		holder = 1000202026 # Mangrai
+	}
+	1292.1.1 = {
+		holder = SEAsiaMB188 liege = k_haripunjaya
+	}
+	1300.1.1 = {
+		holder = SEAsiaMB189 # Suea Khanfa
+	}
+	1325.1.1 = {
+		holder = SEAsiaMB190 # Nor Kham
+	}
+}
+
+c_chiang_rai = { # Chiang Rai
 	#Lavachakkaraj Dynasty
 	638.1.1 = {
 		liege = "d_chiang_saen"
@@ -112080,7 +112475,7 @@ c_nan = { # Nan
 	}
 }
 
-c_wiang_si_sa_ket = { # Si Sa Ket
+c_wiang_si_sa_ket = { # Sa
 	#Lavachakkaraj Dynasty
 	638.1.1 = {
 		liege = "d_chiang_saen"
@@ -112237,7 +112632,7 @@ c_phetchabun = { # Phetchabun
 	}
 }
 
-c_ken_thao = { # Kên Thao
+c_ken_thao = { # Ken Thao
 	760.1.1 = {
 		holder = SEAsiaMB229 # Araka
 		government = tribal_government
@@ -112301,7 +112696,7 @@ c_ken_thao = { # Kên Thao
 	}
 }
 
-c_dan_sai = { # Dan Sai
+c_dan_sai = { # Lum
 	760.1.1 = {
 		holder = SEAsiaMB229 # Araka
 		government = tribal_government
@@ -112365,7 +112760,7 @@ c_dan_sai = { # Dan Sai
 	}
 }
 
-c_ban_yaeng = { # Ban Yaeng
+c_ban_yaeng = { # Nakhon Thai
 	760.1.1 = {
 		holder = SEAsiaMB229 # Araka
 		government = tribal_government
@@ -112582,7 +112977,7 @@ c_nam_bak = { # Nam Bak
 	}
 }
 
-c_pak_beng = { # Pak Beng
+c_pak_beng = { # Muang Houn
 	698.1.1 = {
 		holder = muangsua2 # Lo Khun Lō
 		government = tribal_government
@@ -112661,7 +113056,7 @@ c_pak_beng = { # Pak Beng
 	}
 }
 
-c_muang_thaeng = { # Mường Thèn
+c_muang_thaeng = { # Muang Thaeng
 	760.1.1 = {
 		holder = SEAsiaMB96 # Kham Suk
 		government = tribal_government
@@ -112722,7 +113117,7 @@ c_muang_thaeng = { # Mường Thèn
 	}
 }
 
-c_tung_lang = { # Tùng Làng
+c_tung_lang = { # Muang Te
 	760.1.1 = {
 		holder = SEAsiaMB96 # Kham Suk
 		government = tribal_government
@@ -112743,53 +113138,53 @@ c_tung_lang = { # Tùng Làng
 		holder = SEAsiaMB101 # Saen Yodfa
 	}
 	936.1.1 = {
-		holder = HaniMB1 # A_Chi
+		holder = HaniMB1 # Hebiao
 		liege = d_tonghai
 	}
 	938.9.25 = {
-		holder = HaniMB2 # A_Chy
+		holder = HaniMB2 # Liwa
 	}
 	966.11.8 = {
-		holder = HaniMB3 # A_Fo
+		holder = HaniMB3 # Wangpian
 	}
 	994.6.15 = {
-		holder = HaniMB4 # A_Ge
+		holder = HaniMB4 # Luoduo
 	}
 	1022.1.20 = {
-		holder = HaniMB5 # A_Ha
+		holder = HaniMB5 # Afu
 	}
 	1051.8.3 = {
-		holder = HaniMB6 # A_Ko
+		holder = HaniMB6 # Julang
 	}
 	1079.4.16 = {
-		holder = HaniMB7 # A_Mo
+		holder = HaniMB7 # Boli
 	}
 	1108.11.23 = {
-		holder = HaniMB8 # A_Ne
+		holder = HaniMB8 # Biaobang
 	}
 	1137.7.9 = {
-		holder = HaniMB9 # A_Nyi
+		holder = HaniMB9 # Naji
 	}
 	1165.12.28 = {
-		holder = HaniMB10 # A_Nyo
+		holder = HaniMB10 # Taie
 	}
 	1194.10.18 = {
-		holder = HaniMB11 # A_Rrie
+		holder = HaniMB11 # Wuni
 	}
 	1223.5.11 = {
-		holder = HaniMB12 # A_Shyr
+		holder = HaniMB12 # Zuoyu
 	}
 	1251.11.24 = {
-		holder = HaniMB13 # A_Sy
+		holder = HaniMB13 # Baifa
 	}
 	1280.8.30 = {
-		holder = HaniMB14 # A_Vi
+		holder = HaniMB14 # Junashi
 	}
 	1309.3.6 = {
-		holder = HaniMB15 # A_Zu
+		holder = HaniMB15 # Weize
 	}
 	1338.9.17 = {
-		holder = HaniMB16 # Ba_Cha (extends beyond 1337)
+		holder = HaniMB16 # Wangpian
 	}
 }
 
@@ -112814,57 +113209,57 @@ c_muang_lay = { # Muang Lay
 		holder = SEAsiaMB101 # Saen Yodfa
 	}
 	936.1.1 = {
-		holder = HaniMB1 # A_Chi
+		holder = HaniMB1 # Hebiao
 		liege = d_tonghai
 	}
 	938.9.25 = {
-		holder = HaniMB2 # A_Chy
+		holder = HaniMB2 # Liwa
 	}
 	966.11.8 = {
-		holder = HaniMB3 # A_Fo
+		holder = HaniMB3 # Wangpian
 	}
 	994.6.15 = {
-		holder = HaniMB4 # A_Ge
+		holder = HaniMB4 # Luoduo
 	}
 	1022.1.20 = {
-		holder = HaniMB5 # A_Ha
+		holder = HaniMB5 # Afu
 	}
 	1051.8.3 = {
-		holder = HaniMB6 # A_Ko
+		holder = HaniMB6 # Julang
 	}
 	1079.4.16 = {
-		holder = HaniMB7 # A_Mo
+		holder = HaniMB7 # Boli
 	}
 	1108.11.23 = {
-		holder = HaniMB8 # A_Ne
+		holder = HaniMB8 # Biaobang
 	}
 	1137.7.9 = {
-		holder = HaniMB9 # A_Nyi
+		holder = HaniMB9 # Naji
 	}
 	1165.12.28 = {
-		holder = HaniMB10 # A_Nyo
+		holder = HaniMB10 # Taie
 	}
 	1194.10.18 = {
-		holder = HaniMB11 # A_Rrie
+		holder = HaniMB11 # Wuni
 	}
 	1223.5.11 = {
-		holder = HaniMB12 # A_Shyr
+		holder = HaniMB12 # Zuoyu
 	}
 	1251.11.24 = {
-		holder = HaniMB13 # A_Sy
+		holder = HaniMB13 # Baifa
 	}
 	1280.8.30 = {
-		holder = HaniMB14 # A_Vi
+		holder = HaniMB14 # Junashi
 	}
 	1309.3.6 = {
-		holder = HaniMB15 # A_Zu
+		holder = HaniMB15 # Weize
 	}
 	1338.9.17 = {
-		holder = HaniMB16 # Ba_Cha (extends beyond 1337)
+		holder = HaniMB16 # Wangpian
 	}
 }
 
-c_son_la = { # Sơn La
+c_son_la = { # Muang Muay
 	760.1.1 = {
 		holder = SEAsiaMB96 # Kham Suk
 		government = tribal_government
@@ -112925,7 +113320,7 @@ c_son_la = { # Sơn La
 	}
 }
 
-c_phongsali = { # Phôngsali
+c_phongsali = { # Muang Ou
 	760.1.1 = {
 		holder = SEAsiaMB77 # Nor Kham
 		government = tribal_government
@@ -112986,7 +113381,7 @@ c_phongsali = { # Phôngsali
 	}
 }
 
-c_mai = { # Mai
+c_mai = { # Muang Khoua
 	760.1.1 = {
 		holder = SEAsiaMB77 # Nor Kham
 		government = tribal_government
@@ -113047,7 +113442,7 @@ c_mai = { # Mai
 	}
 }
 
-c_xiangkhouang = { # Mường Phuan
+c_xiangkhouang = { # Muang Phuan
 	#Phou Dynasty (placeholders)
 	750.1.1 = {
 		holder = 1000203898 # Noi
@@ -113121,7 +113516,7 @@ c_xiangkhouang = { # Mường Phuan
 	}
 }
 
-c_houaphanh = { # Houaphanh
+c_houaphanh = { # Sam Neua
 	#Phou Dynasty (placeholders)
 	750.1.1 = {
 		holder = 1000203898 # Noi
@@ -113195,7 +113590,7 @@ c_houaphanh = { # Houaphanh
 	}
 }
 
-c_mang_lian = { # Mang Lian
+c_mang_lian = { # Möng Lem
 	760.1.1 = {
 		holder = SEAsiaMB191 # Acharya
 		government = tribal_government
@@ -113256,24 +113651,24 @@ c_mang_lian = { # Mang Lian
 	}
 }
 
-c_man_kueng = { # Man Kueng
+c_man_kueng = { # Küng Ma
 	760.1.1 = {
-		holder = zheng0001 # Gongfu
+		holder = zheng0001 # Hui
 		government = meritocratic_government
 		liege = d_yongchang
 	}
-	777.1.1 = {
-		holder = zheng0002 # Sui
+	799.1.1 = {
+		holder = zheng0002 # Bao
 		government = tribal_government
 	}
 	800.1.1 = {
-		holder = zheng0003 # Heng
+		holder = zheng0003 # Shouhu
 	}
 	845.1.1 = {
-		holder = zheng0004 # Zongru
+		holder = zheng0004 # Taihui
 	}
 	861.1.1 = {
-		holder = zheng0005 # Daoguang
+		holder = zheng0005 # Guanyinbao
 	}
 	867.1.1 = {
 		change_development_level = 5
@@ -113285,47 +113680,47 @@ c_man_kueng = { # Man Kueng
 		government = meritocratic_government
 	}
 	909.1.1 = {
-		holder = SEAsiaMB765 # Xilie
+		holder = SEAsiaMB765 # Tianding
 		government = tribal_government
 	}
 	930.1.1 = {
-		holder = SEAsiaMB766 # Huai
+		holder = SEAsiaMB766 # Jingyun
 	}
 	955.1.1 = {
-		holder = SEAsiaMB767 # Sengru
+		holder = SEAsiaMB767 # Mouli
 	}
 	980.1.1 = {
-		holder = SEAsiaMB768 # Siying
+		holder = SEAsiaMB768 # Wanbo
 	}
 	1005.1.1 = {
-		holder = SEAsiaMB769 # Hongmin
+		holder = SEAsiaMB769 # Minghui
 	}
 	1040.1.1 = {
-		holder = SEAsiaMB770 # Siliang
+		holder = SEAsiaMB770 # Tianfu
 	}
 	1066.1.1 = {
 		change_development_level = 10
 	}
 	1070.1.1 = {
-		holder = SEAsiaMB771 # Weiqian
+		holder = SEAsiaMB771 # Taixiang
 	}
 	1100.1.1 = {
-		holder = SEAsiaMB772 # Zhizhong
+		holder = SEAsiaMB772 # Mingqing
 	}
 	1115.1.1 = {
-		holder = SEAsiaMB773 # Huaizhen
+		holder = SEAsiaMB773 # Zhongyi
 	}
 	1140.1.1 = {
-		holder = SEAsiaMB774 # Zhongchen
+		holder = SEAsiaMB774 # Jinren
 	}
 	1180.1.1 = {
-		holder = SEAsiaMB775 # Tao
+		holder = SEAsiaMB775 # Shun
 	}
 	1210.1.1 = {
-		holder = SEAsiaMB776 # Zhenglun
+		holder = SEAsiaMB776 # Yaoshi
 	}
 	1250.1.1 = {
-		holder = SEAsiaMB777 # Chujun
+		holder = SEAsiaMB777 # Nanluo
 	}
 	1289.1.1 = {
 		holder = Monglem00 # Hkam Pak Hpa
@@ -113404,7 +113799,7 @@ c_mang_xie = { # Mang Xie
 	}
 }
 
-c_kengtung = { # Chiang Tùng
+c_kengtung = { # Chiang Tung
 	760.1.1 = {
 		holder = SEAsiaMB153 # Yod Suek
 		government = tribal_government
@@ -113471,7 +113866,7 @@ c_kengtung = { # Chiang Tùng
 	}
 }
 
-c_mongyawng = { # Mongyawng
+c_mongyawng = { # Müang Yong
 	760.1.1 = {
 		holder = SEAsiaMB153 # Yod Suek
 		government = tribal_government
@@ -113532,7 +113927,7 @@ c_mongyawng = { # Mongyawng
 	}
 }
 
-c_mong_hpyak = { # Mong Hpyak
+c_mong_hpyak = { # Müang Phayak
 	760.1.1 = {
 		holder = SEAsiaMB153 # Yod Suek
 		government = tribal_government
@@ -113599,7 +113994,7 @@ c_mong_hpyak = { # Mong Hpyak
 	}
 }
 
-c_mong_hsat = { # Mong Hsat
+c_mong_hsat = { # Müang Sat
 	760.1.1 = {
 		holder = SEAsiaMB153 # Yod Suek
 		government = tribal_government
@@ -113747,7 +114142,7 @@ c_chiang_hung = { # Chiang Hung
 	}
 }
 
-c_meng_lun = { # Meng Lun
+c_meng_lun = { # Müang Long
 	760.1.1 = {
 		holder = SEAsiaMB58 # Chaikaew
 		government = tribal_government
@@ -113811,7 +114206,7 @@ c_meng_lun = { # Meng Lun
 	}
 }
 
-c_meng_laa = { # Meng Laa
+c_meng_laa = { # Müang La
 	760.1.1 = {
 		holder = SEAsiaMB58 # Chaikaew
 		government = tribal_government
@@ -113881,7 +114276,7 @@ c_meng_laa = { # Meng Laa
 	}
 }
 
-c_nam_tha = { # Nam Tha
+c_nam_tha = { # Müang Phukha
 	#Thanasukolwit Dynasty (placeholders)
 	750.1.1 = {
 		holder = 1000203868 # Lao-Kap
@@ -113965,7 +114360,7 @@ c_nam_tha = { # Nam Tha
 	}
 }
 
-c_kengcheng = { # Kengcheng
+c_kengcheng = { # Chiang Khaeng
 	#Thanasukolwit Dynasty (placeholders)
 	750.1.1 = {
 		holder = 1000203868 # Lao-Kap
@@ -114046,7 +114441,7 @@ c_kengcheng = { # Kengcheng
 	}
 }
 
-c_huai_sai = { # Huai Sai
+c_huai_sai = { # Souvannakhomkham
 	#Lavachakkaraj Dynasty
 	638.1.1 = {
 		liege = "d_chiang_saen"
@@ -127726,9 +128121,13 @@ k_dali = {
 	1080.5.1 = { holder = 1417090 } #Duan Shouhui
 	1081.1.1 = { holder = 1417092 } #Duan Zhengming
 	#Dazhong
-	1094.1.1 = { holder = 1417125 name = "Dazhong" } #Gao Shengtai
+	1094.1.1 = { #Gao Shengtai
+		holder = 1417125 name = DAZHONG
+	}
 	#Dali
-	1096.1.1 = { holder = 1417093 name = "Dali" } #Duan Zhenghuo
+	1096.1.1 = { #Duan Zhenghuo
+		holder = 1417093 name = DALI
+	}
 	1108.1.1 = { holder = 1417094 } #Duan Heyu
 	1147.1.1 = { holder = 1417095 } #Duan Zhengxing
 	1171.1.1 = { holder = 1417096 } #Duan Zhixing
@@ -127763,7 +128162,7 @@ k_dali = {
 
 }
 
-k_viet = { # Giao Châu
+k_viet = { # An Nam
 	300.1.1 = {
 		change_development_level = 3
 	}
@@ -127975,7 +128374,7 @@ k_viet = { # Giao Châu
 	}
 }
 
-k_champa = { # Champa - Just using Umbra's character list as both it and Rajas have the same characters and I don't need to fix the Umbra's dynasty trees
+k_champa = { # Campā
 	300.1.1 = {
 		government = mandala_government
 	}
@@ -128194,76 +128593,90 @@ d_yon_zon_mi = { # Yon Zon Mi
 	1066.1.1 = {
 		change_development_level = 20
 	}
+	1270.1.1 = {
+		name = DALI
+	}
 }
 
 d_koksang = { # Koksang
+	700.1.1 = {
+		name = YN_SHENCHUAN
+	}
+	794.1.1 = {
+		reset_name = yes
+	}
 	900.1.1 = {
-		liege = k_dali government = clan_government name = MOUTONG
+		liege = k_dali government = clan_government
+		effect = { set_capital_county = title:c_jianchuan }
+		name = MOUTONG
 	}
 	919.10.7 = {
 		holder = DaliDong8 # Jialuo (historical, helped found Dali Kingdom 937)
 		government = meritocratic_government
 	}
 	952.3.11 = {
-		holder = DaliDong9 # Zhengyi
+		holder = DaliDong9 # Longzheng
 	}
 	983.7.25 = {
-		holder = DaliDong10 # Yuanheng
+		holder = DaliDong10 # Jiancheng
 	}
 	1014.12.9 = {
-		holder = DaliDong11 # Renheng
+		holder = DaliDong11 # Guanyinde
 	}
 	1046.4.18 = {
-		holder = DaliDong12 # Shilian
+		holder = DaliDong12 # Guiyi
 	}
 	1078.9.2 = {
-		holder = DaliDong13 # Sicong
+		holder = DaliDong13 # Ju
 	}
 	1107.6.15 = {
-		holder = DaliDong14 # Guangfu
+		holder = DaliDong14 # Biaoli
 	}
 	1138.2.27 = {
-		holder = DaliDong15 # Zunqing
+		holder = DaliDong15 # Qigong
 	}
 	1167.5.8 = {
-		holder = DaliDong16 # Yuanfang
+		holder = DaliDong16 # Yuanhai
 	}
 	1198.10.23 = {
-		holder = DaliDong17 # Jingxuan
+		holder = DaliDong17 # Longmei
 	}
 	1229.3.12 = {
-		holder = DaliDong18 # Zhiwen
+		holder = DaliDong18 # Banruoshi
 	}
 	1260.8.19 = {
-		holder = DaliDong19 # Shuji
+		holder = DaliDong19 # Zhicheng
+	}
+	1286.1.1 = {
+		name = YN_HEQING
 	}
 	1291.1.5 = {
-		holder = DaliDong20 # Dewei
+		holder = DaliDong20 # Longxie
 	}
 	1318.7.14 = {
-		holder = DaliDong21 # Hongmin (dies 1349, covers 1337)
+		holder = DaliDong21 # Shouchang
 	}
 }
 
 # Yongchang Jiedushi (duke)
 d_yongchang = { # Yǒngchāng
 	760.1.1 = {
-		holder = zheng0001 # Gongfu
+		holder = zheng0001 # Hui
 		liege = k_dali
 		government = meritocratic_government
 	}
-	777.1.1 = {
-		holder = zheng0002 # Sui
+	799.1.1 = {
+		holder = zheng0002 # Bao
 		government = tribal_government
 	}
 	800.1.1 = {
-		holder = zheng0003 # Heng
+		holder = zheng0003 # Shouhu
 	}
 	845.1.1 = {
-		holder = zheng0004 # Zongru
+		holder = zheng0004 # Taihui
 	}
 	861.1.1 = {
-		holder = zheng0005 # Daoguang
+		holder = zheng0005 # Guanyinbao
 	}
 	867.1.1 = {
 		change_development_level = 5
@@ -128278,52 +128691,52 @@ d_yongchang = { # Yǒngchāng
 		holder = 1417020 # Shanzheng (historical)
 	}
 	929.1.1 = {
-		holder = DaliZhao8 # Taisheng (son of Shanzheng)
+		holder = DaliZhao8 # Longyi
 	}
 	978.3.12 = {
-		holder = DaliZhao9 # Jingxuan
+		holder = DaliZhao9 # Junfu
 	}
 	1005.6.27 = {
-		holder = DaliZhao10 # Huaizhen
+		holder = DaliZhao10 # Fenglan
 	}
 	1038.9.8 = {
-		holder = DaliZhao11 # Deyu
+		holder = DaliZhao11 # Banruoshi
 	}
 	1066.1.1 = {
 		change_development_level = 8
 	}
 	1071.1.24 = {
-		holder = DaliZhao12 # Shenquan
+		holder = DaliZhao12 # Mingshun
 	}
 	1102.7.16 = {
-		holder = DaliZhao13 # Yuansu
+		holder = DaliZhao13 # You
 	}
 	1136.4.5 = {
-		holder = DaliZhao14 # Zhiwen
+		holder = DaliZhao14 # Choukuan
 	}
 	1168.11.22 = {
-		holder = DaliZhao15 # Jingze
+		holder = DaliZhao15 # Zishu
 	}
 	1197.8.19 = {
 		holder = DaliZhao16 # Taisheng (historical Zhao Taisheng, Great Acharya)
 	}
 	1241.5.14 = {
-		holder = DaliZhao17 # Yuanying
+		holder = DaliZhao17 # Wanbo
 	}
 	1259.10.3 = {
-		holder = DaliZhao18 # Zhigu
+		holder = DaliZhao18 # Fuke
 	}
 	1288.7.9 = {
-		holder = DaliZhao19 # Renmin
+		holder = DaliZhao19 # Chengdian
 	}
 	1318.4.26 = {
-		holder = DaliZhao20 # Hongmin (alive past 1337)
+		holder = DaliZhao20 # Mingliang
 	}
 }
 
 d_mang_shuea = { # Mang Shuea
 	760.1.1 = {
-		holder = monMB305 liege = k_dali government = meritocratic_government name = LISHUI
+		holder = monMB305 liege = k_dali government = meritocratic_government
 	}
 	820.1.1 = {
 		holder = monMB306 # Theinga
@@ -128335,10 +128748,13 @@ d_mang_shuea = { # Mang Shuea
 		holder = monMB308 # Deippa
 	}
 	900.1.1 = {
-		holder = monMB309 name = TENGCHONG
+		holder = monMB309
 	}
 	930.1.1 = {
 		holder = monMB310 # Padethayaza
+	}
+	937.1.1 = {
+		name = TENGCHONG
 	}
 	955.1.1 = {
 		holder = monMB311 # Ananda Thuriya
@@ -128397,6 +128813,9 @@ d_mang_shuea = { # Mang Shuea
 	}
 	1250.1.1 = {
 		holder = Mongmao11 # Hso Piu Hpa Möng Mao
+	}
+	1261.1.1 = {
+		name = YN_JINCHI
 	}
 	1282.1.1 = {
 		holder = Mongmao12 # Tai Peng Möng Mao
@@ -128506,6 +128925,9 @@ d_tuodong = {
 	1265.11.4 = {
 		holder = YiTribesLuowu20  # Nyi_Nji
 	}
+	1276.1.1 = {
+		name = YN_ZHONGQING
+	}
 	
 	1294.5.28 = {
 		holder = YiTribesLuowu21  # Shy_Vie
@@ -128597,6 +129019,9 @@ c_dali = {
 	1238.1.1 = { holder = 1417099 } #Duan Xiangxing
 	1251.1.1 = { holder = 1417101 } #Duan Xingzhi
 	1260.1.1 = { holder = 1417102 } #Duan Shi
+	1270.1.1 = {
+		name = DALI
+	}
 	1282.1.1 = { holder = 1417103 } #Duan Zhong
 	1284.1.1 = { holder = 1417104 } #Duan Qing
 	1307.1.1 = { holder = 1417105 } #Duan Zheng
@@ -128798,10 +129223,16 @@ c_dali = {
 #	1381.9.1 = { holder = 1417115 } #Duan Shi
 #}
 c_shanchan = { # Yusseter: c_tuodong
+	700.1.1 = {
+		name = YN_TUODONG
+	}
 	760.1.1 = {
 		government = meritocratic_government
 	}
 	800.1.1 = { change_development_level = 14 }
+	825.1.1 = {
+		reset_name = yes
+	}
 	1066.1.1 = { change_development_level = 20 }
 
 	730.1.1 = {
@@ -128883,6 +129314,9 @@ c_shanchan = { # Yusseter: c_tuodong
 	1265.11.4 = {
 		holder = YiTribesLuowu20  # Nyi_Nji
 	}
+	1276.1.1 = {
+		name = YN_ZHONGQING
+	}
 	
 	1294.5.28 = {
 		holder = YiTribesLuowu21  # Shy_Vie
@@ -128925,6 +129359,9 @@ c_shanchan = { # Yusseter: c_tuodong
 
 # Yongchang Jiedushi (duke)
 c_yinsheng = {
+	700.1.1 = {
+		name = YN_YINSHENG
+	}
 	867.1.1 = { change_development_level = 5 }
 	936.9.14 = {
 		holder = DaliMeng10  # Xuanling
@@ -128954,6 +129391,9 @@ c_yinsheng = {
 	1082.8.16 = {
 		holder = DaliMeng15  # Jianwei
 	}
+	1094.1.1 = {
+		reset_name = yes
+	}
 	1112.3.7 = {
 		holder = DaliMeng16  # Yuanheng
 	}
@@ -128978,25 +129418,28 @@ c_yinsheng = {
 	1318.3.4 = {
 		holder = DaliMeng23  # Wuji (dies 1348, covers 1337)
 	}
+	1331.1.1 = {
+		name = YN_JINGDONG
+	}
 }
 
 c_tuonan = { # Tuonan
 	760.1.1 = {
-		holder = zheng0001 # Gongfu
+		holder = zheng0001 # Hui
 		government = meritocratic_government
 	}
-	777.1.1 = {
-		holder = zheng0002 # Sui
+	799.1.1 = {
+		holder = zheng0002 # Bao
 		government = tribal_government
 	}
 	800.1.1 = {
-		holder = zheng0003 # Heng
+		holder = zheng0003 # Shouhu
 	}
 	845.1.1 = {
-		holder = zheng0004 # Zongru
+		holder = zheng0004 # Taihui
 	}
 	861.1.1 = {
-		holder = zheng0005 # Daoguang
+		holder = zheng0005 # Guanyinbao
 	}
 	890.1.1 = {
 		holder = 421200 # Zheng Maisi - founder of Dachanghe
@@ -129005,29 +129448,29 @@ c_tuonan = { # Tuonan
 		government = meritocratic_government
 	}
 	909.1.1 = {
-		holder = SEAsiaMB765 # Xilie
+		holder = SEAsiaMB765 # Tianding
 		government = tribal_government
 	}
 	930.1.1 = {
 		holder = SEAsiaMB766 liege = d_yongchang
 	}
 	955.1.1 = {
-		holder = SEAsiaMB767 # Sengru
+		holder = SEAsiaMB767 # Mouli
 	}
 	980.1.1 = {
-		holder = SEAsiaMB768 # Siying
+		holder = SEAsiaMB768 # Wanbo
 	}
 	1005.1.1 = {
-		holder = SEAsiaMB769 # Hongmin
+		holder = SEAsiaMB769 # Minghui
 	}
 	1040.1.1 = {
-		holder = SEAsiaMB770 # Siliang
+		holder = SEAsiaMB770 # Tianfu
 	}
 	1070.1.1 = {
-		holder = SEAsiaMB771 # Weiqian
+		holder = SEAsiaMB771 # Taixiang
 	}
 	1100.1.1 = {
-		holder = SEAsiaMB772 # Zhizhong
+		holder = SEAsiaMB772 # Mingqing
 	}
 	1115.1.1 = {
 		holder = monMB317 liege = d_yongchang
@@ -129044,6 +129487,9 @@ c_tuonan = { # Tuonan
 	}
 	1250.1.1 = {
 		holder = monMB321 # Pindale
+	}
+	1276.1.1 = {
+		name = YN_ZHENKANG
 	}
 	1300.1.1 = {
 		holder = monMB322 # Bayinnaung
@@ -129229,6 +129675,9 @@ c_yang_wen_dun = { # Yang Wen Dun
 	1250.1.1 = {
 		holder = Mongmao11 # Hso Piu Hpa Möng Mao
 	}
+	1276.1.1 = {
+		name = YN_ROUYUAN
+	}
 	1282.1.1 = {
 		holder = Mongmao12 # Tai Peng Möng Mao
 	}
@@ -129244,9 +129693,15 @@ c_yang_wen_dun = { # Yang Wen Dun
 }
 
 c_zhen_xi = { # Zhen Xi
+	700.1.1 = {
+		name = YN_YUEDAN
+	}
 	760.1.1 = {
 		holder = monMB305 # Tha Sit
 		government = meritocratic_government
+	}
+	785.1.1 = {
+		name = YN_RUANHUA
 	}
 	820.1.1 = {
 		holder = monMB306 # Theinga
@@ -129262,6 +129717,9 @@ c_zhen_xi = { # Zhen Xi
 	}
 	930.1.1 = {
 		holder = monMB310 # Padethayaza
+	}
+	937.1.1 = {
+		reset_name = yes
 	}
 	955.1.1 = {
 		holder = monMB311 # Ananda Thuriya
@@ -129446,10 +129904,16 @@ d_yinsheng = {
 	840.1.1 = {  holder = SEAsiaMB725	}
 	860.1.1 = {  holder = SEAsiaMB726	}
 	900.1.1 = {  holder = SEAsiaMB727	}
-	930.1.1 = {  holder = 1417073 name=WEICHU }
+	930.1.1 = {
+		holder = 1417073
+	}
 	
 	936.9.14 = {
 		holder = DaliMeng10  # Xuanling
+	}
+	937.1.1 = {
+		effect = { set_capital_county = title:c_weichu }
+		name = WEICHU
 	}
 	
 	964.2.28 = {
@@ -130003,6 +130467,9 @@ c_shicheng = {
 	1268.1.30 = {
 		holder = YiTribesPung20
 	}
+	1276.1.1 = {
+		name = YN_QUJING
+	}
 	1298.6.14 = {
 		holder = YiTribesPung21
 	}
@@ -130373,9 +130840,15 @@ c_zuining = { # Yusseter: Keep c_ni_jiao's succession; the Shizong rulers remain
 #	1325.1.1 = { holder = SEAsiaMB760	}
 #}
 c_nongdong = {
+	700.1.1 = {
+		name = YN_NONGDONG
+	}
 	867.1.1 = { change_development_level = 4 }
 	914.4.19 = {
 		holder = DaliZhang8  # Yuanfang
+	}
+	937.1.1 = {
+		reset_name = yes
 	}
 	943.7.28 = {
 		holder = DaliZhang9  # Jingxuan
@@ -130462,6 +130935,9 @@ c_nongdong = {
 	1312.7.3 = {
 		holder = DaliZhang21  # Xingcheng
 	}
+	1328.1.1 = {
+		name = YN_YAO_AN
+	}
 	1312.7.3 = {
 		holder = DaliZhang21  # Xingcheng
 	}
@@ -130495,6 +130971,9 @@ c_chengji = {
 	1325.1.1 = { holder = SEAsiaMB760	}
 }
 c_weichu = {
+	700.1.1 = {
+		name = YN_ELU
+	}
 	730.1.1 = {
 		holder = YiTribesNing1  # Mu_Zim
 
@@ -130527,6 +131006,10 @@ c_weichu = {
 	}
 	924.9.25 = {
 		holder = YiTribesNing8  # Lu_Ddi
+	}
+	937.1.1 = {
+		de_jure_liege = d_yinsheng
+		reset_name = yes
 	}
 	955.6.14 = {
 		holder = YiTribesNing9  # Wa_Nde
@@ -130594,6 +131077,9 @@ c_weichu = {
 #}
 
 c_jianchuan = {
+	700.1.1 = {
+		name = YN_JIANCHUAN
+	}
 	730.1.1 = {
 		holder = DaliDong1  # Fangzhi - covers the 769 bookmark
 	}
@@ -130622,6 +131108,10 @@ c_jianchuan = {
 	
 	891.8.20 = {
 		holder = DaliDong7  # Weiqian
+	}
+	900.1.1 = {
+		de_jure_liege = d_koksang
+		reset_name = yes
 	}
 	
 	911.1.25 = {
@@ -130683,6 +131173,9 @@ c_jianchuan = {
 	1278.3.7 = {
 		holder = DaliLi21  # Hongwu
 	}
+	1286.1.1 = {
+		name = YN_HEQING
+	}
 	
 	1307.9.19 = {
 		holder = DaliLi22  # Zunqing (alive through 1337)
@@ -130711,6 +131204,9 @@ c_jianchuan = {
 #	1325.1.1 = { holder = SEAsiaMB703	}
 #}
 c_xiangcheng = {
+	700.1.1 = {
+		name = YN_KUNMING
+	}
 	760.1.1 = {  holder = SEAsiaMB685
 		government = tribal_government
 	}
@@ -130718,7 +131214,10 @@ c_xiangcheng = {
 		government = tribal_government
 	}
 	840.1.1 = {  holder = SEAsiaMB687	}
-	860.1.1 = {  holder = SEAsiaMB688	}
+	860.1.1 = {
+		holder = SEAsiaMB688 # Saen Yodfa
+		reset_name = yes
+	}
 	900.1.1 = {  holder = SEAsiaMB689	}
 	930.1.1 = {  holder = SEAsiaMB690	}
 	936.1.1 = { holder = 1417118 liege = k_dali government = meritocratic_government	}
@@ -130737,6 +131236,12 @@ c_xiangcheng = {
 	1215.1.1 = { holder = 1417158	}
 	1231.11.18 = { holder = 1417158M	}
 	1268.1.1 = { holder = 1417158M2	}
+	1285.1.1 = {
+		de_jure_liege = d_shimen
+	}
+	1290.1.1 = {
+		name = YN_BAIXING
+	}
 	1292.1.1 = { holder = 1417158M3	}
 	1310.1.1 = { holder = 1417187	}
 	1334.1.1 = { holder = 1417188	}
@@ -130782,7 +131287,11 @@ d_jianchuan = {
 	}
 	840.1.1 = {  holder = SEAsiaMB687	}
 	860.1.1 = {  holder = SEAsiaMB688	}
-	900.1.1 = {  holder = SEAsiaMB689 name=SHANJU	}
+	900.1.1 = {
+		holder = SEAsiaMB689
+		effect = { set_capital_county = title:c_xiangcheng }
+		name = SHANJU
+	}
 	1073.1.1 = { holder = 1417124	}
 	1083.1.1 = { holder = 1417126   }
 	1102.1.1 = { holder = 1417139	}
@@ -130793,6 +131302,9 @@ d_jianchuan = {
 	1215.1.1 = { holder = 1417158	}
 	1231.11.18 = { holder = 1417158M	}
 	1268.1.1 = { holder = 1417158M2	}
+	1280.1.1 = {
+		name = YN_BEISHENG
+	}
 	1292.1.1 = { holder = 1417158M3	}
 	1310.1.1 = { holder = 1417187	}
 	1334.1.1 = { holder = 1417188	}
@@ -130823,60 +131335,88 @@ d_jianchuan = {
 # Tonghai
 ## d_tonghai
 
-d_tonghai = {
+d_tonghai = { # Tōnghǎi
 	728.1.1 = {
 		government = clan_government
 		liege = k_dali
 	}
 	748.1.1 = {
-		holder = 1417068
-
+		holder = 1417068 # Jianwei Duan
 		government = meritocratic_government
 	}
 	774.1.1 = {
-		holder = 1417069
+		holder = 1417069 # Fuchao Duan
 	}
 	814.1.1 = {
-		holder = 1417070
+		holder = 1417070 # Zongbang Duan
 	}
 	864.1.1 = {
-		holder = 1417200
+		holder = 1417200 # Qiuqian Duan
 	}
 	866.1.1 = {
-		holder = 1417071
+		holder = 1417071 # Weiyi Duan
 	}
-
 	902.1.1 = {
 		holder = 0
 	}
-
-	930.1.1 = {  holder = SEAsiaMB690  liege = k_dali government = tribal_government name=XIUSHAN	}
-	955.1.1 = {  holder = SEAsiaMB691	}
-	980.1.1 = {  holder = SEAsiaMB692	}
-	1005.1.1 = { holder = SEAsiaMB693	}
-	1040.1.1 = { holder = SEAsiaMB694	}
-
-	1070.1.1 = { holder = SEAsiaMB695	}
-	1100.1.1 = { holder = SEAsiaMB696	}
-	1115.1.1 = { holder = SEAsiaMB697	}
-	1140.1.1 = { holder = SEAsiaMB698	}
-	1180.1.1 = { holder = SEAsiaMB699	}
-	1210.1.1 = { holder = SEAsiaMB700	}
-	1250.1.1 = { holder = SEAsiaMB701	}
-	1253.1.1 = { holder = 166969M
+	930.1.1 = {
+		holder = SEAsiaMB690 liege = k_dali government = tribal_government
+	}
+	937.1.1 = {
+		name = XIUSHAN
+	}
+	955.1.1 = {
+		holder = SEAsiaMB691 # Zsyungh
+	}
+	980.1.1 = {
+		holder = SEAsiaMB692 # Pyox
+	}
+	1005.1.1 = {
+		holder = SEAsiaMB693 # Tasuonh
+	}
+	1040.1.1 = {
+		holder = SEAsiaMB694 # Hyoh
+	}
+	1070.1.1 = {
+		holder = SEAsiaMB695 # Ginh
+	}
+	1100.1.1 = {
+		holder = SEAsiaMB696 # Cuungdaux
+	}
+	1115.1.1 = {
+		holder = SEAsiaMB697 # Youfei
+	}
+	1140.1.1 = {
+		holder = SEAsiaMB698 # Midanger
+	}
+	1180.1.1 = {
+		holder = SEAsiaMB699 # Quhulaiwang
+	}
+	1210.1.1 = {
+		holder = SEAsiaMB700 # Shaodang
+	}
+	1250.1.1 = {
+		holder = SEAsiaMB701 # Xing
+	}
+	1253.1.1 = {
+		holder = 166969M # Son of Kublai Khan
 		government = meritocratic_government
 	}
 	1271.1.1 = {
 		holder = 0
 	}
+	1276.1.1 = {
+		name = YN_LIN_AN
+	}
 	1284.1.1 = {
 		holder = 166969M2 # Son of Kublai Khan
 	}
-	1310.1.1 = { holder = 80000034Son }
-
+	1310.1.1 = {
+		holder = 80000034Son # Kumara Pagan
+	}
 }
 
-d_cu_duc = { # Cửu Đức
+d_cu_duc = { # Nghệ An
 	300.1.1 = {
 		change_development_level = 8
 	}
@@ -130905,7 +131445,7 @@ d_cu_duc = { # Cửu Đức
 	#1325.1.1 = { holder = SEAsiaMB418	}
 }
 
-d_nghe_an = { # Cửu Chân
+d_nghe_an = { # Thanh Hóa
 	300.1.1 = {
 		change_development_level = 12
 	}
@@ -131133,7 +131673,7 @@ d_thang_long = { # Thăng Long
 	}
 }
 
-d_nong = { # Nùng
+d_nong = { # Quảng Nguyên
 	760.1.1 = {
 		holder = SEAsiaMB115 liege = e_dai_viet
 		government = tribal_government
@@ -131175,26 +131715,26 @@ d_nong = { # Nùng
 		holder = SEAsiaMB127 # Kaew Fa
 	}
 	1140.1.1 = {
-		holder = SEAsiaMB128 # Nor Fa
+		holder = SEAsiaMB128 # Langsheng
 	}
 	1180.1.1 = {
-		holder = SEAsiaMB129 # Homklao
+		holder = SEAsiaMB129 # Guangzhong
 	}
 	1210.1.1 = {
-		holder = SEAsiaMB130 # Kham Laeng
+		holder = SEAsiaMB130 # Qianwei
 	}
 	1250.1.1 = {
-		holder = SEAsiaMB131 # Ban Mueang
+		holder = SEAsiaMB131 # Shijian
 	}
 	1300.1.1 = {
-		holder = SEAsiaMB132 # Rung Kaenchai
+		holder = SEAsiaMB132 # Shengde
 	}
 	1325.1.1 = {
-		holder = SEAsiaMB133 # Ai Kham
+		holder = SEAsiaMB133 # Xingyuan
 	}
 }
 
-d_lo = { # Lô
+d_lo = { # Tuyên Quang
 	760.1.1 = {
 		holder = SEAsiaMB134 liege = e_dai_viet
 		government = tribal_government
@@ -131236,22 +131776,22 @@ d_lo = { # Lô
 		holder = SEAsiaMB146 # Ramkhamhaeng
 	}
 	1140.1.1 = {
-		holder = SEAsiaMB147 # Yod Suek
+		holder = SEAsiaMB147 # Quanhui
 	}
 	1180.1.1 = {
-		holder = SEAsiaMB148 # Suea Khanfa
+		holder = SEAsiaMB148 # Chenggui
 	}
 	1210.1.1 = {
-		holder = SEAsiaMB149 # Rung Kaenchai
+		holder = SEAsiaMB149 # Zongdan
 	}
 	1250.1.1 = {
-		holder = SEAsiaMB150 # U Mueang
+		holder = SEAsiaMB150 # Guangyou
 	}
 	1300.1.1 = {
-		holder = SEAsiaMB151 # Kham Laeng
+		holder = SEAsiaMB151 # Jinman
 	}
 	1325.1.1 = {
-		holder = SEAsiaMB152 # Ban Mueang
+		holder = SEAsiaMB152 # Piji
 	}
 }
 
@@ -131315,7 +131855,7 @@ d_lao_nhai = { # Quy Hóa
 	}
 }
 
-d_indrapura = { # Amaravati
+d_indrapura = { # Amarāvatī
 	300.1.1 = {
 		change_development_level = 8
 	}
@@ -131453,7 +131993,7 @@ d_vijaya = { # Vijaya
 	}
 }
 
-d_tribhuvanadevi = { # Tribhuvanadevi
+d_tribhuvanadevi = { # Ulik
 	300.1.1 = {
 		change_development_level = 8
 	}
@@ -131518,13 +132058,14 @@ d_tribhuvanadevi = { # Tribhuvanadevi
 	1306.1.1 = {
 		government = meritocratic_government
 		liege = e_dai_viet
+		de_jure_liege = k_viet
 	}
 	1325.1.1 = {
 		holder = SEAsiaMB399 # Satyawati
 	}
 }
 
-d_panduranga = { # Panduranga
+d_panduranga = { # Pāṇḍuraṅga
 	300.1.1 = {
 		change_development_level = 8
 	}
@@ -131700,6 +132241,9 @@ c_ma_shy = { # Ma Shy
 	1272.2.23 = {
 		holder = DaliZheng23 # Zhenglun
 	}
+	1274.1.1 = {
+		name = YN_MENGHUA
+	}
 	1305.5.11 = {
 		holder = DaliZheng25 # Xuanwei (alive past 1337)
 	}
@@ -131777,22 +132321,22 @@ c_koksang = { # Koksang
 
 c_lang_kion = { # Lạng Kiōn
 	730.1.1 = {
-		holder = DaliDong1 # Fangzhi - covers the 769 bookmark
+		holder = DaliDong1 # Huiqiu
 	}
 	738.9.3 = {
-		holder = DaliDong2 # Huaizhen
+		holder = DaliDong2 # Chaoyan
 	}
 	760.1.1 = {
 		liege = k_dali government = meritocratic_government
 	}
 	769.11.15 = {
-		holder = DaliDong3 # Congbang
+		holder = DaliDong3 # Jisi
 	}
 	799.6.28 = {
-		holder = DaliDong4 # Wenjing
+		holder = DaliDong4 # Keduo
 	}
 	828.2.4 = {
-		holder = DaliDong5 # Shenquan
+		holder = DaliDong5 # Zifen
 	}
 	858.4.12 = {
 		holder = DaliDong6 # Cheng (historical Nanzhao official)
@@ -131801,10 +132345,10 @@ c_lang_kion = { # Lạng Kiōn
 		liege = d_yongchang
 	}
 	891.8.20 = {
-		holder = DaliDong7 # Weiqian
+		holder = DaliDong7 # Fengzong
 	}
 	919.6.15 = {
-		holder = DaliDu8 # Zhengyi
+		holder = DaliDu8 # Choukuan
 		government = feudal_government
 		liege = d_koksang
 	}
@@ -131812,63 +132356,66 @@ c_lang_kion = { # Lạng Kiōn
 		government = meritocratic_government
 	}
 	951.8.24 = {
-		holder = DaliDu9 # Hongmin
+		holder = DaliDu9 # Luodian
 	}
 	978.2.19 = {
-		holder = DaliDu10 # Sifu
+		holder = DaliDu10 # Dingqi
 	}
 	1007.11.5 = {
-		holder = DaliDu11 # Kang
+		holder = DaliDu11 # Qiangbao
 	}
 	1039.4.28 = {
-		holder = DaliDu12 # Lianyu
+		holder = DaliDu12 # Mingliang
 	}
 	1068.12.17 = {
-		holder = DaliDu13 # Weidao
+		holder = DaliDu13 # Shun
 	}
 	1099.7.8 = {
-		holder = DaliDu14 # Jingxuan
+		holder = DaliDu14 # Bogu
 	}
 	1130.3.14 = {
-		holder = DaliDu15 # Rangneng
+		holder = DaliDu15 # Sheng
 	}
 	1161.9.22 = {
-		holder = DaliDu16 # Yuanhong
+		holder = DaliDu16 # Jiaming
 	}
 	1192.6.7 = {
-		holder = DaliDu17 # Shenquan
+		holder = DaliDu17 # Luozha
 	}
 	1223.10.30 = {
-		holder = DaliDu18 # Zhiwen
+		holder = DaliDu18 # Qianbang
 	}
 	1251.4.18 = {
-		holder = DaliDu19 # Congyi
+		holder = DaliDu19 # Qihun
+	}
+	1275.1.1 = {
+		name = YN_LANZHOU
 	}
 	1283.8.11 = {
-		holder = DaliDu20 # Youdao
+		holder = DaliDu20 # Bingzhong
 	}
 	1312.1.25 = {
-		holder = DaliDu21 # Zunqing
+		holder = DaliDu21 # Sijin
 	}
 }
 
 c_yongchang = { # Yǒngchāng
 	760.1.1 = {
-		holder = zheng0001 # Gongfu
+		holder = zheng0001 # Hui
 		government = meritocratic_government
 	}
-	777.1.1 = {
-		holder = zheng0002 # Sui
+	799.1.1 = {
+		holder = zheng0002 # Bao
 		government = tribal_government
 	}
 	800.1.1 = {
-		holder = zheng0003 # Heng
+		holder = zheng0003 # Shouhu
 	}
 	845.1.1 = {
-		holder = zheng0004 # Zongru
+		holder = zheng0004 # Taihui
 	}
 	861.1.1 = {
-		holder = zheng0005 # Daoguang
+		holder = zheng0005 # Guanyinbao
 	}
 	867.1.1 = {
 		change_development_level = 6
@@ -131883,46 +132430,46 @@ c_yongchang = { # Yǒngchāng
 		holder = 1417020 # Shanzheng (historical)
 	}
 	929.1.1 = {
-		holder = DaliZhao8 # Taisheng (son of Shanzheng)
+		holder = DaliZhao8 # Longyi
 	}
 	978.3.12 = {
-		holder = DaliZhao9 # Jingxuan
+		holder = DaliZhao9 # Junfu
 	}
 	1005.6.27 = {
-		holder = DaliZhao10 # Huaizhen
+		holder = DaliZhao10 # Fenglan
 	}
 	1038.9.8 = {
-		holder = DaliZhao11 # Deyu
+		holder = DaliZhao11 # Banruoshi
 	}
 	1066.1.1 = {
 		change_development_level = 11
 	}
 	1071.1.24 = {
-		holder = DaliZhao12 # Shenquan
+		holder = DaliZhao12 # Mingshun
 	}
 	1102.7.16 = {
-		holder = DaliZhao13 # Yuansu
+		holder = DaliZhao13 # You
 	}
 	1136.4.5 = {
-		holder = DaliZhao14 # Zhiwen
+		holder = DaliZhao14 # Choukuan
 	}
 	1168.11.22 = {
-		holder = DaliZhao15 # Jingze
+		holder = DaliZhao15 # Zishu
 	}
 	1197.8.19 = {
 		holder = DaliZhao16 # Taisheng (historical Zhao Taisheng, Great Acharya)
 	}
 	1241.5.14 = {
-		holder = DaliZhao17 # Yuanying
+		holder = DaliZhao17 # Wanbo
 	}
 	1259.10.3 = {
-		holder = DaliZhao18 # Zhigu
+		holder = DaliZhao18 # Fuke
 	}
 	1288.7.9 = {
-		holder = DaliZhao19 # Renmin
+		holder = DaliZhao19 # Chengdian
 	}
 	1318.4.26 = {
-		holder = DaliZhao20 # Hongmin (alive past 1337)
+		holder = DaliZhao20 # Mingliang
 	}
 }
 
@@ -132002,19 +132549,19 @@ c_hohoxe = { # Hohoxe
 		government = meritocratic_government
 	}
 	820.1.1 = {
-		holder = SEAsiaMB705 # Judao
+		holder = SEAsiaMB705 # Boli
 	}
 	840.1.1 = {
-		holder = SEAsiaMB706 # Zhaode
+		holder = SEAsiaMB706 # Beidu
 	}
 	860.1.1 = {
-		holder = SEAsiaMB707 # Suiliang
+		holder = SEAsiaMB707 # Mangzhan
 	}
 	900.1.1 = {
-		holder = SEAsiaMB708 # Zhizhong
+		holder = SEAsiaMB708 # Yipou
 	}
 	930.1.1 = {
-		holder = SEAsiaMB709 # Yijian
+		holder = SEAsiaMB709 # Dougui
 	}
 	#Dali
 	936.1.1 = {
@@ -132070,95 +132617,95 @@ c_hohoxe = { # Hohoxe
 	}
 }
 
-c_viet_thuong = { # Phúc Lộc Châu
+c_viet_thuong = { # Hà Hoa
 	730.1.1 = {
-		holder = BuiMB1 # Phuoc (covers 769 bookmark)
+		holder = BuiMB1 # Toan
 		government = celestial_government
 	}
 	736.4.9 = {
-		holder = BuiMB2 # Trong Nghia
+		holder = BuiMB2 # Cu
 	}
 	764.10.17 = {
-		holder = BuiMB3 # Toan Trung
+		holder = BuiMB3 # Thinh Dat
 		liege = k_viet
 	}
 	793.2.21 = {
-		holder = BuiMB4 # Quoc Hung
+		holder = BuiMB4 # Tieu
 	}
 	822.8.29 = {
-		holder = BuiMB5 # Nhat Vu
+		holder = BuiMB5 # Viet Than
 	}
 	851.6.15 = {
-		holder = BuiMB6 # Huu Thuc
+		holder = BuiMB6 # Dien
 	}
 	879.11.4 = {
-		holder = BuiMB7 # Minh Tri
+		holder = BuiMB7 # Nghieu Tu
 	}
 	908.9.22 = {
-		holder = BuiMB8 # Van Chuong
+		holder = BuiMB8 # Quang To
 	}
 	938.3.7 = {
-		holder = BuiMB9 # Tuan Kiet
+		holder = BuiMB9 # Gian
 	}
 	965.7.18 = {
-		holder = BuiMB10 # Khuong Nghia
+		holder = BuiMB10 # Phap Vien
 		government = meritocratic_government
 	}
 	994.4.3 = {
-		holder = BuiMB11 # Vinh San
+		holder = BuiMB11 # The Do
 	}
 	1024.12.11 = {
-		holder = BuiMB12 # Hoang Quan
+		holder = BuiMB12 # Thien Tung
 	}
 	1055.8.24 = {
-		holder = BuiMB13 # Anh Tuan
+		holder = BuiMB13 # Binh
 	}
 	1083.1.30 = {
-		holder = BuiMB14 # Nhan Phuc
+		holder = BuiMB14 # Quang
 	}
 	1113.10.22 = {
-		holder = BuiMB15 # Duc
+		holder = BuiMB15 # Manh
 	}
 	1143.6.28 = {
 		holder = BuiMB16 # Quoc Khai (historical — top 1185 exam graduate)
 	}
 	1234.1.1 = {
-		holder = BuiMB17 # Minh Hoang
+		holder = BuiMB17 # Quyen
 	}
 	1235.5.9 = {
-		holder = BuiMB18 # Quoc Bao
+		holder = BuiMB18 # Man
 	}
 	1262.11.27 = {
-		holder = BuiMB19 # Tuan Minh
+		holder = BuiMB19 # Si Co
 	}
 	1293.4.16 = {
-		holder = BuiMB20 # Hoang Anh
+		holder = BuiMB20 # Ky
 	}
 	1322.8.30 = {
-		holder = BuiMB21 # Van Long (alive past 1337)
+		holder = BuiMB21 # Bong
 	}
 }
 
 c_xu_nghe = { # Diễn Châu
 	730.1.1 = {
-		holder = PhamMB1 # Vinh (covers the 769 bookmark)
+		holder = PhamMB1 # Chan
 		government = celestial_government
 	}
 	738.3.27 = {
-		holder = PhamMB2 # Toan Trung
+		holder = PhamMB2 # Hoa Phu
 	}
 	765.11.19 = {
-		holder = PhamMB3 # Quoc Hung
+		holder = PhamMB3 # Ban
 		liege = k_viet
 	}
 	795.8.5 = {
-		holder = PhamMB4 # Nhat Vu
+		holder = PhamMB4 # The Hung
 	}
 	822.6.30 = {
-		holder = PhamMB5 # Huu Thuc
+		holder = PhamMB5 # Cong Khoi
 	}
 	851.1.17 = {
-		holder = PhamMB6 # Anh Tuan
+		holder = PhamMB6 # Nghieu Ta
 	}
 	879.9.12 = {
 		holder = PhamMB7 # Man
@@ -132171,28 +132718,28 @@ c_xu_nghe = { # Diễn Châu
 		government = meritocratic_government
 	}
 	984.11.3 = {
-		holder = PhamMB8 # Minh Tri
+		holder = PhamMB8 # Vi Tau
 	}
 	1034.9.8 = {
-		holder = PhamMB9 # Trong Ngo
+		holder = PhamMB9 # Ho
 	}
 	1063.7.25 = {
-		holder = PhamMB10 # Tuan Kiet
+		holder = PhamMB10 # Dien
 	}
 	1093.4.3 = {
-		holder = PhamMB11 # Hoang Quan
+		holder = PhamMB11 # Dinh
 	}
 	1122.10.29 = {
-		holder = PhamMB12 # Khuong Nghia
+		holder = PhamMB12 # Khai
 	}
 	1151.3.14 = {
-		holder = PhamMB13 # Van Chuong
+		holder = PhamMB13 # Thien
 	}
 	1180.11.22 = {
-		holder = PhamMB14 # Quoc Bao
+		holder = PhamMB14 # Chuong
 	}
 	1209.5.17 = {
-		holder = PhamMB15 # Phong
+		holder = PhamMB15 # Hoan
 	}
 	1255.1.1 = {
 		holder = PhamHist4 # Pham Ngu Lao — born 1255, alive from 1255; gap covered by PhamMB15 until 1240
@@ -132202,210 +132749,210 @@ c_xu_nghe = { # Diễn Châu
 	}
 }
 
-c_tra_lan = { # Trà Lân
+c_tra_lan = { # Mật Châu
 	730.1.1 = {
-		holder = PhanMB1 # Vinh (covers 769 bookmark)
+		holder = PhanMB1 # Quan
 		government = celestial_government
 	}
 	738.3.14 = {
-		holder = PhanMB2 # Quoc Hung
+		holder = PhanMB2 # Can
 	}
 	764.11.5 = {
-		holder = PhanMB3 # Toan Trung
+		holder = PhanMB3 # Thu
 		liege = k_viet
 	}
 	793.8.29 = {
-		holder = PhanMB4 # Nhat Vu
+		holder = PhanMB4 # Su On
 	}
 	821.5.18 = {
-		holder = PhanMB5 # Khuong Nghia
+		holder = PhanMB5 # Truong
 	}
 	849.2.24 = {
-		holder = PhanMB6 # Hoang Quan
+		holder = PhanMB6 # Le
 	}
 	877.9.6 = {
-		holder = PhanMB7 # Trong Ngo
+		holder = PhanMB7 # Dinh
 	}
 	906.4.22 = {
-		holder = PhanMB8 # Minh Tri
+		holder = PhanMB8 # Pham
 	}
 	934.12.17 = {
-		holder = PhanMB9 # Tuan Kiet
+		holder = PhanMB9 # Dinh
 	}
 	963.7.8 = {
-		holder = PhanMB10 # Anh Viet
+		holder = PhanMB10 # Tu Phu
 		government = meritocratic_government
 	}
 	992.3.25 = {
-		holder = PhanMB11 # Van Chuong
+		holder = PhanMB11 # Han Anh
 	}
 	1021.6.14 = {
-		holder = PhanMB12 # Huu Thuc
+		holder = PhanMB12 # Tu Khac
 	}
 	1051.10.3 = {
-		holder = PhanMB13 # Bao Long
+		holder = PhanMB13 # Thanh
 	}
 	1080.8.19 = {
-		holder = PhanMB14 # Quoc Bao
+		holder = PhanMB14 # Ba
 	}
 	1109.1.28 = {
-		holder = PhanMB15 # Minh Hoang
+		holder = PhanMB15 # Tan
 	}
 	1138.4.11 = {
-		holder = PhanMB16 # Nhan Phuc
+		holder = PhanMB16 # Binh
 	}
 	1168.9.27 = {
-		holder = PhanMB17 # Tuan Minh
+		holder = PhanMB17 # Truong
 	}
 	1198.5.14 = {
-		holder = PhanMB18 # Khuong Minh
+		holder = PhanMB18 # Quat
 	}
 	1228.11.30 = {
-		holder = PhanMB19 # Hoang Anh
+		holder = PhanMB19 # Cong Tin
 	}
 	1259.3.8 = {
-		holder = PhanMB20 # Van Son
+		holder = PhanMB20 # Anh Khai
 	}
 	1289.7.16 = {
-		holder = PhanMB21 # Anh Tuan
+		holder = PhanMB21 # Dien
 	}
 	1318.8.24 = {
-		holder = PhanMB22 # Quoc Trung (alive past 1337)
+		holder = PhanMB22 # Than
 	}
 }
 
-c_anh_son = { # Anh Sơn
+c_anh_son = { # Kệ Giang
 	730.1.1 = {
-		holder = DangMB1 # Vinh San (covers 769 bookmark)
+		holder = DangMB1 # Khang
 		government = celestial_government
 	}
 	737.4.18 = {
-		holder = DangMB2 # Phong
+		holder = DangMB2 # Phau
 	}
 	765.7.9 = {
-		holder = DangMB3 # Toan Trung
+		holder = DangMB3 # Tong Hoac
 		liege = k_viet
 	}
 	794.10.28 = {
-		holder = DangMB4 # Huu Thuc
+		holder = DangMB4 # Tu
 	}
 	823.2.21 = {
-		holder = DangMB5 # Quoc Hung
+		holder = DangMB5 # Sung Duc
 	}
 	852.8.14 = {
-		holder = DangMB6 # Nhat Vu
+		holder = DangMB6 # Tuan
 	}
 	879.6.17 = {
-		holder = DangMB7 # Minh Tri
+		holder = DangMB7 # Can
 	}
 	908.11.5 = {
-		holder = DangMB8 # Tuan Kiet
+		holder = DangMB8 # Quoc Phu
 	}
 	938.3.24 = {
-		holder = DangMB9 # Khuong Nghia
+		holder = DangMB9 # Cai
 	}
 	966.9.30 = {
-		holder = DangMB10 # Van Bang
+		holder = DangMB10 # Do
 		government = meritocratic_government
 	}
 	995.5.12 = {
-		holder = DangMB11 # Hoang Quan
+		holder = DangMB11 # Vu Xung
 	}
 	1025.1.3 = {
-		holder = DangMB12 # Bao Chinh
+		holder = DangMB12 # Su Manh
 	}
 	1054.7.18 = {
-		holder = DangMB13 # Nhan Phuc
+		holder = DangMB13 # Cong Tin
 	}
 	1083.11.26 = {
-		holder = DangMB14 # Anh Tuan
+		holder = DangMB14 # Ban
 	}
 	1112.8.6 = {
-		holder = DangMB15 # Quoc Viet
+		holder = DangMB15 # Hac
 	}
 	1141.3.21 = {
-		holder = DangMB16 # Trong Nghia
+		holder = DangMB16 # Kha
 	}
 	1169.9.14 = {
-		holder = DangMB17 # Minh Hoang
+		holder = DangMB17 # Than
 	}
 	1198.4.7 = {
-		holder = DangMB18 # Huu Kiet
+		holder = DangMB18 # Dan
 	}
 	1229.6.30 = {
-		holder = DangMB19 # Van Chuong
+		holder = DangMB19 # Nguyen
 	}
 	1258.12.9 = {
-		holder = DangMB20 # Tuan Minh
+		holder = DangMB20 # Tien Loc
 	}
 	1289.5.22 = {
-		holder = DangMB21 # Phuc Hung
+		holder = DangMB21 # Ky
 	}
 	1318.7.4 = {
-		holder = DangMB22 # Bieu Duc (alive past 1337)
+		holder = DangMB22 # Phuc
 	}
 }
 
 c_hoan_chau = { # Hoan Châu
 	730.1.1 = {
-		holder = HoMB1 # Quoc Bao — covers 769 bookmark
+		holder = HoMB1 # Bong
 		government = celestial_government
 	}
 	737.11.22 = {
-		holder = HoMB2 # Vinh San
+		holder = HoMB2 # Tu Minh
 	}
 	765.5.17 = {
-		holder = HoMB3 # Tuan Kiet
+		holder = HoMB3 # Dien
 		liege = k_viet
 	}
 	794.9.8 = {
-		holder = HoMB4 # Nhat Vu
+		holder = HoMB4 # Khanh Huong
 	}
 	823.3.30 = {
-		holder = HoMB5 # Minh Quan
+		holder = HoMB5 # Chung
 	}
 	851.7.25 = {
-		holder = HoMB6 # Anh Tuan
+		holder = HoMB6 # Si Chu
 	}
 	879.12.4 = {
 		holder = HoMB7 # Hung Dat
 	}
 	910.6.13 = {
-		holder = HoMB8 # Hoang Quan
+		holder = HoMB8 # Anh
 	}
 	938.8.19 = {
-		holder = HoMB9 # Khuong Nghia
+		holder = HoMB9 # Tu An
 	}
 	968.2.7 = {
-		holder = HoMB10 # Van Chuong
+		holder = HoMB10 # Phung An
 		government = meritocratic_government
 	}
 	997.4.22 = {
-		holder = HoMB11 # Liem (Ho Quy Ly's great-great-grandfather)
+		holder = HoMB11 # Thanh Huan
 	}
 	1025.10.3 = {
-		holder = HoMB12 # Bao Chinh
+		holder = HoMB12 # Si Co
 	}
 	1054.7.19 = {
-		holder = HoMB13 # Trong Nghia
+		holder = HoMB13 # Du Do
 	}
 	1083.3.14 = {
-		holder = HoMB14 # Quoc Mao
+		holder = HoMB14 # Ngang
 	}
 	1112.11.8 = {
-		holder = HoMB15 # Phuoc Hung
+		holder = HoMB15 # Bao
 	}
 	1142.9.5 = {
-		holder = HoMB16 # Minh Duc
+		holder = HoMB16 # Nhan
 	}
 	1173.4.17 = {
-		holder = HoMB17 # Toan Trung
+		holder = HoMB17 # Thong
 	}
 	1205.8.22 = {
-		holder = HoMB18 # Huu Kiet
+		holder = HoMB18 # Xan
 	}
 	1236.1.30 = {
-		holder = HoMB19 # Quoc Hung
+		holder = HoMB19 # Phung
 	}
 	1265.6.14 = {
 		holder = HoMB20 # Nhan Phuc
@@ -132418,7 +132965,7 @@ c_hoan_chau = { # Hoan Châu
 	}
 }
 
-c_truong_an = { # Trường Yên
+c_truong_an = { # Truòng Yên
 	730.1.1 = {
 		holder = NgoMB1 # Tung — covers the 769 bookmark
 		government = celestial_government
@@ -132452,63 +132999,134 @@ c_truong_an = { # Trường Yên
 		holder = 1418016 # Ngo Can Hung (youngest surviving son; Xuong Van dies in battle 965, Nam Hung dies 970)
 	}
 	970.1.1 = {
-		holder = NgoMB6 # Phuoc — son of Ngo Can Hung; cadet branch continues
+		holder = NgoMB6 # Canh Than
 	}
 	1021.3.29 = {
-		holder = NgoMB7 # Trong Ngo
+		holder = NgoMB7 # Ngoc Do
 	}
 	1051.6.14 = {
-		holder = NgoMB8 # Quoc Viet
+		holder = NgoMB8 # Kien
 	}
 	1079.11.25 = {
-		holder = NgoMB9 # Huu Thuc
+		holder = NgoMB9 # Lai
 	}
 	1108.2.8 = {
-		holder = NgoMB10 # Tuan Kiet
+		holder = NgoMB10 # Mai
 	}
 	1137.5.17 = {
-		holder = NgoMB11 # Vinh San
+		holder = NgoMB11 # Truc
 	}
 	1165.10.3 = {
-		holder = NgoMB12 # Minh Tri
+		holder = NgoMB12 # Diem
 	}
 	1196.7.9 = {
-		holder = NgoMB13 # Nhat Vu
+		holder = NgoMB13 # Ngo
 	}
 	1227.4.22 = {
-		holder = NgoMB14 # Anh Tuan
+		holder = NgoMB14 # Muc
 	}
 	1258.9.11 = {
-		holder = NgoMB15 # Hoang Quan
+		holder = NgoMB15 # Doan
 	}
 	1289.3.6 = {
-		holder = NgoMB16 # Khuong Nghia
+		holder = NgoMB16 # Thi
 	}
 	1318.11.14 = {
-		holder = NgoMB17 # Van Chuong (alive past 1337)
+		holder = NgoMB17 # Diem
 	}
 }
 
-c_thai_binh = { # Thái Bình
+c_ly_nhan = { # Lỵ Nhân
 	730.1.1 = {
-		holder = DinhMB1 # Phong (covers 769 bookmark)
+		holder = NgoMB1 # Tung — covers the 769 bookmark
+		government = celestial_government
+	}
+	739.8.22 = {
+		holder = NgoMB2 # Tuong
+		liege = k_viet
+	}
+	768.11.15 = {
+		holder = NgoMB3 # Vinh
+	}
+	797.2.8 = {
+		holder = NgoMB4 # Xuan
+	}
+	824.4.27 = {
+		holder = NgoMB5 # Con
+	}
+	863.1.1 = {
+		holder = 1418009 # Ngo Man
+	}
+	930.1.1 = {
+		holder = 1418010 # Ngo Quyen
+	}
+	939.1.1 = {
+		government = meritocratic_government
+	}
+	944.2.14 = {
+		holder = 1418011 # Ngo Xuong Ngap (eldest son)
+	}
+	954.2.20 = {
+		holder = 1418016 # Ngo Can Hung (youngest surviving son; Xuong Van dies in battle 965, Nam Hung dies 970)
+	}
+	970.1.1 = {
+		holder = NgoMB6 # Canh Than
+	}
+	1021.3.29 = {
+		holder = NgoMB7 # Ngoc Do
+	}
+	1051.6.14 = {
+		holder = NgoMB8 # Kien
+	}
+	1079.11.25 = {
+		holder = NgoMB9 # Lai
+	}
+	1108.2.8 = {
+		holder = NgoMB10 # Mai
+	}
+	1137.5.17 = {
+		holder = NgoMB11 # Truc
+	}
+	1165.10.3 = {
+		holder = NgoMB12 # Diem
+	}
+	1196.7.9 = {
+		holder = NgoMB13 # Ngo
+	}
+	1227.4.22 = {
+		holder = NgoMB14 # Muc
+	}
+	1258.9.11 = {
+		holder = NgoMB15 # Doan
+	}
+	1289.3.6 = {
+		holder = NgoMB16 # Thi
+	}
+	1318.11.14 = {
+		holder = NgoMB17 # Diem
+	}
+}
+
+c_thai_binh = { # Thiên Truòng
+	730.1.1 = {
+		holder = DinhMB1 # Uat
 		government = celestial_government
 	}
 	736.11.22 = {
-		holder = DinhMB2 # Duc
+		holder = DinhMB2 # Thang
 	}
 	763.5.3 = {
-		holder = DinhMB3 # Toan Trung'
+		holder = DinhMB3 # Kinh An
 		liege = k_viet
 	}
 	793.9.14 = {
-		holder = DinhMB4 # Quoc Hung
+		holder = DinhMB4 # Nguyen Tru
 	}
 	821.2.18 = {
-		holder = DinhMB5 # Vinh San
+		holder = DinhMB5 # Tong Mai
 	}
 	849.7.9 = {
-		holder = DinhMB6 # Huu Thuc
+		holder = DinhMB6 # Hac
 	}
 	873.4.30 = {
 		holder = 1418017 # Dinh Gia Hung
@@ -132521,19 +133139,19 @@ c_thai_binh = { # Thái Bình
 		government = meritocratic_government
 	}
 	979.10.1 = {
-		holder = DinhMB7 # Nhat Vu (son of Dinh Du; cadet branch takes over as main line is extinguished)
+		holder = DinhMB7 # An Tuan
 	}
 	992.3.24 = {
-		holder = DinhMB8 # Trong Nghia
+		holder = DinhMB8 # Pha Lan
 	}
 	1022.7.18 = {
-		holder = DinhMB9 # Tuan Kiet
+		holder = DinhMB9 # Khac Phuc
 	}
 	1051.9.6 = {
-		holder = DinhMB10 # Minh Quan
+		holder = DinhMB10 # Thieu
 	}
 	1079.12.3 = {
-		holder = DinhMB11 # Hoang Nguyen
+		holder = DinhMB11 # Thanh
 	}
 	1100.1.1 = {
 		holder = TranMB_Kinh # Tran Kinh
@@ -132561,26 +133179,98 @@ c_thai_binh = { # Thái Bình
 	}
 }
 
-c_quy_chau = { # Quỳ Châu
+c_kien_xuong = { # Kiến Xuong
 	730.1.1 = {
-		holder = DuongMB1 # Phuoc (covers 769 bookmark)
+		holder = DinhMB1 # Uat
+		government = celestial_government
+	}
+	736.11.22 = {
+		holder = DinhMB2 # Thang
+	}
+	763.5.3 = {
+		holder = DinhMB3 # Kinh An
+		liege = k_viet
+	}
+	793.9.14 = {
+		holder = DinhMB4 # Nguyen Tru
+	}
+	821.2.18 = {
+		holder = DinhMB5 # Tong Mai
+	}
+	849.7.9 = {
+		holder = DinhMB6 # Hac
+	}
+	873.4.30 = {
+		holder = 1418017 # Dinh Gia Hung
+	}
+	904.1.1 = {
+		holder = 1418018 # Dinh Cong Tru
+	}
+	940.1.1 = {
+		holder = 1418022 # Dinh Bo Linh / Hoan
+		government = meritocratic_government
+	}
+	979.10.1 = {
+		holder = DinhMB7 # An Tuan
+	}
+	992.3.24 = {
+		holder = DinhMB8 # Pha Lan
+	}
+	1022.7.18 = {
+		holder = DinhMB9 # Khac Phuc
+	}
+	1051.9.6 = {
+		holder = DinhMB10 # Thieu
+	}
+	1079.12.3 = {
+		holder = DinhMB11 # Thanh
+	}
+	1100.1.1 = {
+		holder = TranMB_Kinh # Tran Kinh
+	}
+	1110.8.5 = {
+		holder = TranMB_Hop # Tran Hop
+	}
+	1139.11.17 = {
+		holder = TranMB_Ly # Tran Ly - head of Tran clan
+	}
+	1210.7.28 = {
+		holder = 1000080079Missing1 # Tran Thua
+	}
+	1234.1.1 = {
+		holder = 1000080079Missing1Kid # Tran Lieu
+	}
+	1251.1.1 = {
+		holder = 1000080079Missing1Kid3 # Tran Tuan (eldest surviving son of Lieu)
+	}
+	1300.1.1 = {
+		holder = 1000080079Missing1Kid9 # Tran Quoc Nghien (son of Tuan)
+	}
+	1340.1.1 = {
+		holder = 1000080079Missing1Kid8 # Hieu (brother of Quoc Nghien; survives past 1337)
+	}
+}
+
+c_quy_chau = { # Củu Chân
+	730.1.1 = {
+		holder = DuongMB1 # Cong Dao
 		government = celestial_government
 	}
 	735.9.18 = {
-		holder = DuongMB2 # Quoc Viet
+		holder = DuongMB2 # Nhat Chuong
 	}
 	764.5.11 = {
-		holder = DuongMB3 # Tuan Kiet
+		holder = DuongMB3 # At
 		liege = k_viet
 	}
 	793.3.27 = {
-		holder = DuongMB4 # Minh Hoang
+		holder = DuongMB4 # Uyen
 	}
 	821.7.13 = {
-		holder = DuongMB5 # Huu Thuc
+		holder = DuongMB5 # Vinh Loc
 	}
 	849.12.4 = {
-		holder = DuongMB6 # Dinh Thien
+		holder = DuongMB6 # Ke
 	}
 	878.8.24 = {
 		holder = 1418004 # Duong Dinh Nghe
@@ -132592,141 +133282,141 @@ c_quy_chau = { # Quỳ Châu
 		government = meritocratic_government
 	}
 	980.8.10 = {
-		holder = DuongMB7 # Nhat Vu — cadet branch continues
+		holder = DuongMB7 # Vien
 	}
 	1012.4.3 = {
-		holder = DuongMB8 # Trong Nghia
+		holder = DuongMB8 # Nhuong
 	}
 	1039.9.15 = {
-		holder = DuongMB9 # Vinh San
+		holder = DuongMB9 # Nhu Vi
 	}
 	1067.6.22 = {
-		holder = DuongMB10 # Khuong Minh
+		holder = DuongMB10 # Loi
 	}
 	1096.1.7 = {
-		holder = DuongMB11 # Tuan Dung
+		holder = DuongMB11 # An
 	}
 	1124.4.18 = {
-		holder = DuongMB12 # Quoc Trung
+		holder = DuongMB12 # Hap
 	}
 	1152.11.9 = {
-		holder = DuongMB13 # Van Bang
+		holder = DuongMB13 # Cao
 	}
 	1181.3.27 = {
-		holder = DuongMB14 # Anh Viet
+		holder = DuongMB14 # Canh
 	}
 	1210.8.14 = {
-		holder = DuongMB15 # Minh Quan
+		holder = DuongMB15 # Ky
 	}
 	1241.5.3 = {
-		holder = DuongMB16 # Hoang Quan
+		holder = DuongMB16 # Quang
 	}
 	1270.12.11 = {
-		holder = DuongMB17 # Toan Trung
+		holder = DuongMB17 # Dao Thanh
 	}
 	1299.9.24 = {
-		holder = DuongMB18 # Khuong Nghia
+		holder = DuongMB18 # Cai
 	}
 	1328.2.8 = {
-		holder = DuongMB19 # Phuc Hung (alive past 1337)
+		holder = DuongMB19 # Quoc Ke
 	}
 }
 
-c_lam_son = { # Lam Sơn
+c_lam_son = { # Luong Giang
 	730.1.1 = {
-		holder = TrinhMB1 # Phong Trịnh
+		holder = TrinhMB1 # Kha Vinh
 		government = celestial_government
 	}
 	736.3.9 = {
-		holder = TrinhMB2 # Vinh Trịnh
+		holder = TrinhMB2 # Tinh
 	}
 	764.11.17 = {
-		holder = TrinhMB3 # Trọng Nghĩa Trịnh
+		holder = TrinhMB3 # Than
 		liege = k_viet
 	}
 	793.4.28 = {
-		holder = TrinhMB4 # Huu Thuc Trịnh
+		holder = TrinhMB4 # Trung Ta
 	}
 	821.7.12 = {
-		holder = TrinhMB5 # Quoc Hung Trịnh
+		holder = TrinhMB5 # Bat Cap
 	}
 	849.1.24 = {
-		holder = TrinhMB6 # Toàn Trung Trịnh
+		holder = TrinhMB6 # Dinh
 	}
 	877.9.6 = {
-		holder = TrinhMB7 # Nhat Vu Trịnh
+		holder = TrinhMB7 # Mai
 	}
 	908.5.14 = {
-		holder = TrinhMB8 # Minh Quân Trịnh
+		holder = TrinhMB8 # Dan
 	}
 	938.12.3 = {
-		holder = TrinhMB9 # Bảo Long Trịnh
+		holder = TrinhMB9 # Khoan
 	}
 	965.8.19 = {
-		holder = TrinhMB10 # Khuong Nghia Trịnh
+		holder = TrinhMB10 # Mat On
 		government = meritocratic_government
 	}
 	994.2.27 = {
-		holder = TrinhMB11 # Văn Chương Trịnh
+		holder = TrinhMB11 # Bao
 	}
 	1023.10.15 = {
-		holder = TrinhMB12 # Hoang Quan Trịnh
+		holder = TrinhMB12 # Quat
 	}
 	1052.4.9 = {
-		holder = TrinhMB13 # Anh Viet Trịnh
+		holder = TrinhMB13 # Ke
 	}
 	1082.1.22 = {
-		holder = TrinhMB14 # Minh Tri Trịnh
+		holder = TrinhMB14 # Muu
 	}
 	1113.7.30 = {
-		holder = TrinhMB15 # Tuan Kiet Trịnh
+		holder = TrinhMB15 # Kien
 	}
 	1143.5.3 = {
-		holder = TrinhMB16 # Huu Kiet Trịnh
+		holder = TrinhMB16 # Vu
 	}
 	1172.11.24 = {
-		holder = TrinhMB17 # Quoc Bao Trịnh
+		holder = TrinhMB17 # Thao
 	}
 	1203.6.17 = {
-		holder = TrinhMB18 # Vĩnh San Trịnh
+		holder = TrinhMB18 # Than
 	}
 	1232.9.8 = {
-		holder = TrinhMB19 # Nhân Phúc Trịnh
+		holder = TrinhMB19 # Khang
 	}
 	1262.3.25 = {
-		holder = TrinhMB20 # Tuan Minh Trịnh
+		holder = TrinhMB20 # Khoa
 	}
 	1293.8.12 = {
-		holder = TrinhMB21 # Hoang Nam Trịnh
+		holder = TrinhMB21 # Toan
 	}
 	1323.1.19 = {
-		holder = TrinhMB22 # Quoc Viet - alive past 1337
+		holder = TrinhMB22 # Mau Tien
 	}
 }
 
 c_ai_chau = { # Ái Châu
 	730.1.1 = {
-		holder = TienLeMB1 # Vinh_San (covers 769 bookmark)
+		holder = TienLeMB1 # Cong Tin
 		government = celestial_government
 	}
 	735.4.22 = {
-		holder = TienLeMB2 # Phu
+		holder = TienLeMB2 # Dao Ky
 	}
 	762.9.17 = {
-		holder = TienLeMB3 # Tuan_Dung
+		holder = TienLeMB3 # Chieu
 		liege = k_viet
 	}
 	793.12.8 = {
-		holder = TienLeMB4 # Phuc
+		holder = TienLeMB4 # Nhien
 	}
 	821.6.24 = {
-		holder = TienLeMB5 # Huu_Thuc
+		holder = TienLeMB5 # Chau
 	}
 	848.2.15 = {
-		holder = TienLeMB6 # Quoc_Viet
+		holder = TienLeMB6 # Luat
 	}
 	876.7.30 = {
-		holder = TienLeMB7 # Khuong_Dan
+		holder = TienLeMB7 # Thanh
 	}
 	915.1.1 = {
 		holder = tien_le_001 # Le Mich
@@ -132739,76 +133429,76 @@ c_ai_chau = { # Ái Châu
 		holder = tien_le_004 # Ngan_Tich (second son; eldest Long_Thau died in 1000)
 	}
 	1005.11.5 = {
-		holder = tien_le_MB1 # Pho (son of Ngan_Tich; cadet branch takes over as main dynasty collapses)
+		holder = tien_le_MB1 # Dan
 	}
 	1055.1.1 = {
-		holder = TienLeMB8 # Nhan_Cung
+		holder = TienLeMB8 # Phung
 	}
 	1088.3.29 = {
-		holder = TienLeMB9 # Minh_Huy
+		holder = TienLeMB9 # Ky
 	}
 	1118.11.22 = {
-		holder = TienLeMB10 # Hoang_Nguyen
+		holder = TienLeMB10 # Khac
 	}
 	1147.5.8 = {
-		holder = TienLeMB11 # Tuan_Dung
+		holder = TienLeMB11 # Tiem
 	}
 	1175.10.14 = {
-		holder = TienLeMB12 # Quoc_Trung
+		holder = TienLeMB12 # Nghiem
 	}
 	1201.8.19 = {
-		holder = TienLeMB13 # Huu_Kiet
+		holder = TienLeMB13 # Bang
 	}
 	1232.3.6 = {
-		holder = TienLeMB14 # Van_Bang
+		holder = TienLeMB14 # Hien
 	}
 	1263.7.25 = {
-		holder = TienLeMB15 # Phuc_Hung
+		holder = TienLeMB15 # Gia Loan
 	}
 	1293.11.18 = {
-		holder = TienLeMB16 # Anh_Tuan
+		holder = TienLeMB16 # Tu An
 	}
 	1320.6.9 = {
-		holder = TienLeMB17 # Minh_Quan (alive past 1337)
+		holder = TienLeMB17 # Duc Lan
 	}
 }
 
-c_tan_an = { # Tân An
+c_tan_an = { # Vĩnh An
 	730.1.1 = {
-		holder = DoMB1 # Phuoc (covers 769 bookmark)
+		holder = DoMB1 # Tong Nguyen
 		government = celestial_government
 	}
 	738.3.17 = {
-		holder = DoMB2 # Quoc Hung
+		holder = DoMB2 # Anh Khai
 	}
 	764.10.5 = {
-		holder = DoMB3 # Vinh San
+		holder = DoMB3 # Ta Thon
 		liege = k_viet
 	}
 	795.2.28 = {
-		holder = DoMB4 # Trong Nghia
+		holder = DoMB4 # Hoe Khanh
 	}
 	824.7.19 = {
-		holder = DoMB5 # Huu Thuc
+		holder = DoMB5 # Nguyen Khoi
 	}
 	851.9.11 = {
-		holder = DoMB6 # Minh Quan
+		holder = DoMB6 # Thu Ich
 	}
 	879.6.3 = {
-		holder = DoMB7 # Tuan Kiet
+		holder = DoMB7 # Tong Ngoan
 	}
 	912.1.1 = {
 		holder = DoHistorical1 # Do Canh Thac
 	}
 	967.1.1 = {
-		holder = DoMB8 # Nhat Vu — cadet branch survives defeat
+		holder = DoMB8 # Vi Phu
 		government = meritocratic_government
 	}
 	1003.11.29 = {
-		holder = DoMB9 # Van Chuong
+		holder = DoMB9 # Ninh
 	}
 	1034.8.17 = {
-		holder = DoMB10 # Anh Tuan
+		holder = DoMB10 # Thong
 	}
 	1061.5.4 = {
 		holder = viet_do_3 # Do Tuong
@@ -132823,117 +133513,117 @@ c_tan_an = { # Tân An
 		holder = viet_do_4 # An Di (son of Thi Trung)
 	}
 	1188.1.1 = {
-		holder = DoMB11 # Hoang Quan
+		holder = DoMB11 # Giat
 	}
 	1225.5.19 = {
-		holder = DoMB12 # Quoc Bao
+		holder = DoMB12 # Kien
 	}
 	1254.9.12 = {
-		holder = DoMB13 # Tuan Minh
+		holder = DoMB13 # Thac Phu
 	}
 	1283.3.25 = {
-		holder = DoMB14 # Khuong Nghia
+		holder = DoMB14 # Luc
 	}
 	1315.10.7 = {
-		holder = DoMB15 # Minh Tri (alive past 1337)
+		holder = DoMB15 # Ba Quat
 	}
 }
 
-c_kinh_mon = { # Kinh Môn
+c_kinh_mon = { # Đông Triều
 	730.1.1 = {
-		holder = TruongMB1 # Phong (covers 769 bookmark)
+		holder = TruongMB1 # Nhan Nghia
 		government = celestial_government
 	}
 	737.3.25 = {
-		holder = TruongMB2 # Duc
+		holder = TruongMB2 # Tu Ky
 	}
 	765.11.18 = {
-		holder = TruongMB3 # Toan Trung
+		holder = TruongMB3 # Thac Phu
 		liege = k_viet
 	}
 	795.7.9 = {
-		holder = TruongMB4 # Vinh San
+		holder = TruongMB4 # Anh Triet
 	}
 	823.2.14 = {
-		holder = TruongMB5 # Nhat Vu
+		holder = TruongMB5 # Ngo
 	}
 	851.9.30 = {
-		holder = TruongMB6 # Quoc Hung
+		holder = TruongMB6 # Kinh Chi
 	}
 	880.12.5 = {
-		holder = TruongMB7 # Minh Huy
+		holder = TruongMB7 # Thiem
 	}
 	909.8.22 = {
-		holder = TruongMB8 # Huu Thuc
+		holder = TruongMB8 # Huu
 	}
 	938.4.6 = {
-		holder = TruongMB9 # Khuong Nghia
+		holder = TruongMB9 # Xuong
 	}
 	967.6.28 = {
-		holder = TruongMB10 # Tuan Kiet
+		holder = TruongMB10 # Nghe
 		government = meritocratic_government
 	}
 	996.10.17 = {
-		holder = TruongMB11 # Van Chuong
+		holder = TruongMB11 # Ba Quat
 	}
 	1025.1.31 = {
-		holder = TruongMB12 # Hoang Quan
+		holder = TruongMB12 # Ta Khang
 	}
 	1054.3.22 = {
-		holder = TruongMB13 # Anh Tuan
+		holder = TruongMB13 # Khoan
 	}
 	1083.11.8 = {
-		holder = TruongMB14 # Nhan Phuc
+		holder = TruongMB14 # Quoc
 	}
 	1112.7.25 = {
-		holder = TruongMB15 # Minh Quan
+		holder = TruongMB15 # Dong
 	}
 	1141.4.9 = {
-		holder = TruongMB16 # Bao Long
+		holder = TruongMB16 # Hanh
 	}
 	1171.8.30 = {
-		holder = TruongMB17 # Quoc Bao
+		holder = TruongMB17 # Uat
 	}
 	1201.5.17 = {
-		holder = TruongMB18 # Trong Ngo
+		holder = TruongMB18 # Toai
 	}
 	1232.2.11 = {
-		holder = TruongMB19 # Huu Kiet (eldest son)
+		holder = TruongMB19 # Khoan
 	}
 	1251.9.4 = {
-		holder = TruongMB21 # Tuan Minh (younger brother takes over)
+		holder = TruongMB21 # Sung
 	}
 	1265.5.29 = {
-		holder = TruongMB22 # Minh Hoang
+		holder = TruongMB22 # Su On
 	}
 	1295.11.22 = {
-		holder = TruongMB23 # Phuoc Hung
+		holder = TruongMB23 # Lo
 	}
 	1322.6.15 = {
-		holder = TruongMB24 # Van Son (alive past 1337)
+		holder = TruongMB24 # Hao
 	}
 }
 
 c_nam_sac = { # Nam Sách
 	730.1.1 = {
-		holder = DinhMB1 # Phong (covers 769 bookmark)
+		holder = DinhMB1 # Uat
 		government = celestial_government
 	}
 	736.11.22 = {
-		holder = DinhMB2 # Duc
+		holder = DinhMB2 # Thang
 	}
 	763.5.3 = {
-		holder = DinhMB3 # Toan Trung'
+		holder = DinhMB3 # Kinh An
 		liege = k_viet
 	}
 	793.9.14 = {
-		holder = DinhMB4 # Quoc Hung
+		holder = DinhMB4 # Nguyen Tru
 	}
 	821.2.18 = {
-		holder = DinhMB5 # Vinh San
+		holder = DinhMB5 # Tong Mai
 	}
 	849.7.9 = {
-		holder = DinhMB6 # Huu Thuc
+		holder = DinhMB6 # Hac
 	}
 	873.4.30 = {
 		holder = 1418017 # Dinh Gia Hung
@@ -132946,43 +133636,115 @@ c_nam_sac = { # Nam Sách
 		government = meritocratic_government
 	}
 	979.10.1 = {
-		holder = DinhMB7 # Nhat Vu (son of Dinh Du; cadet branch takes over as main line is extinguished)
+		holder = DinhMB7 # An Tuan
 	}
 	992.3.24 = {
-		holder = DinhMB8 # Trong Nghia
+		holder = DinhMB8 # Pha Lan
 	}
 	1022.7.18 = {
-		holder = DinhMB9 # Tuan Kiet
+		holder = DinhMB9 # Khac Phuc
 	}
 	1051.9.6 = {
-		holder = DinhMB10 # Minh Quan
+		holder = DinhMB10 # Thieu
 	}
 	1079.12.3 = {
-		holder = DinhMB11 # Hoang Nguyen
+		holder = DinhMB11 # Thanh
 	}
 	1108.5.15 = {
-		holder = DinhMB12 # Khuong Dan
+		holder = DinhMB12 # Luat
 	}
 	1138.3.29 = {
-		holder = DinhMB13 # Van Son
+		holder = DinhMB13 # Ky
 	}
 	1167.8.11 = {
-		holder = DinhMB14 # Quoc Viet
+		holder = DinhMB14 # Ngan
 	}
 	1198.6.24 = {
-		holder = DinhMB15 # Bao Long
+		holder = DinhMB15 # Nam
 	}
 	1229.10.17 = {
-		holder = DinhMB16 # Anh Viet
+		holder = DinhMB16 # Nghia
 	}
 	1258.1.12 = {
-		holder = DinhMB17 # Minh Huy
+		holder = DinhMB17 # Viet Than
 	}
 	1290.4.28 = {
-		holder = DinhMB18 # Hoang Quan
+		holder = DinhMB18 # Ba Khanh
 	}
 	1319.11.7 = {
-		holder = DinhMB19 # Tuan Minh (alive past 1337)
+		holder = DinhMB19 # Dich
+	}
+}
+
+c_hong = { # Hồng
+	730.1.1 = {
+		holder = DinhMB1 # Uat
+		government = celestial_government
+	}
+	736.11.22 = {
+		holder = DinhMB2 # Thang
+	}
+	763.5.3 = {
+		holder = DinhMB3 # Kinh An
+		liege = k_viet
+	}
+	793.9.14 = {
+		holder = DinhMB4 # Nguyen Tru
+	}
+	821.2.18 = {
+		holder = DinhMB5 # Tong Mai
+	}
+	849.7.9 = {
+		holder = DinhMB6 # Hac
+	}
+	873.4.30 = {
+		holder = 1418017 # Dinh Gia Hung
+	}
+	904.1.1 = {
+		holder = 1418018 # Dinh Cong Tru
+	}
+	940.1.1 = {
+		holder = 1418022 # Dinh Bo Linh / Hoan
+		government = meritocratic_government
+	}
+	979.10.1 = {
+		holder = DinhMB7 # An Tuan
+	}
+	992.3.24 = {
+		holder = DinhMB8 # Pha Lan
+	}
+	1022.7.18 = {
+		holder = DinhMB9 # Khac Phuc
+	}
+	1051.9.6 = {
+		holder = DinhMB10 # Thieu
+	}
+	1079.12.3 = {
+		holder = DinhMB11 # Thanh
+	}
+	1108.5.15 = {
+		holder = DinhMB12 # Luat
+	}
+	1138.3.29 = {
+		holder = DinhMB13 # Ky
+	}
+	1167.8.11 = {
+		holder = DinhMB14 # Ngan
+	}
+	1198.6.24 = {
+		holder = DinhMB15 # Nam
+	}
+	1229.10.17 = {
+		holder = DinhMB16 # Nghia
+	}
+	1258.1.12 = {
+		holder = DinhMB17 # Viet Than
+	}
+	1290.4.28 = {
+		holder = DinhMB18 # Ba Khanh
+	}
+	1319.11.7 = {
+		holder = DinhMB19 # Dich
 	}
 }
 
@@ -133180,32 +133942,420 @@ c_thanh_long = { # Thăng Long
 	}
 }
 
+c_quoc_oai = { # Quốc Oai
+	#Eastern Jin
+	324.1.1 = { #Tao Kun - prefect around this time
+		holder = 1800613 # Xunyang Tao Kan
+	}
+	750.1.28 = {
+		government = celestial_government
+	}
+	#
+	#Southern Chen
+	#559.6.26 = { holder = bohai_ouyang_014 } #Ouyang Cheng - made prefect
+	#
+	#Tang
+	#627.1.1 = { holder = longxi_li_0204 } #Li Daliang - made prefect
+	#
+	769.1.1 = {
+		holder = longxi_li_0964 liege = h_china
+	}
+	# #Wu Chongfu
+	#782.1.1 = { liege = d_jiaozhi } #Pu Liangjiao
+	# #Zhang Ying
+	# #Peng Fu
+	# #Gao Zhengping
+	# #Zhao Chang
+	#802.6.28 = { holder = 1409265 } #Pei Tai
+	# #Zhao Chang
+	# #Zhang Zhou
+	# #Feng Cong
+	# #Zhang Bian
+	#813.9.1 = { holder = 1409561 } #Pei Xingli
+	#818.1.1 = { holder = longxi_li_2186 } #Li Xianggu
+	# #Gui Zhongwu
+	#820.4.8 = { holder = 1409561 } #Pei Xingli
+	# #Gui Zhongwu
+	# #Wang Chengbian
+	# #Li Yuanxi
+	# #Han Yue
+	# #No Jiedushi
+	# #Zheng Chuo
+	# #Liu Min
+	# #Han Wei
+	# #Tian Cao
+	# #Ma Zhi
+	# #Wu Hui
+	# #Pei Yuanyu
+	# #No Jiedushi
+	# #Tian Zaiyou
+	# #Cui Geng
+	# #Li Zhuo
+	# #Song Ya
+	857.1.1 = { #Li Hongfu
+		holder = longxi_li_1438 # Hongfu
+	}
+	858.1.19 = { #Wang Shi
+		holder = 1401150 # Shi
+	}
+	# #Li E
+	# #Wang Kuan
+	# #Cai Xi
+	# #Song Rong
+	# #Zhang Yin
+	865.7.27 = { #Gao Pian
+		holder = han_3310 # Pian
+	}
+	866.7.16 = { #Wang Yanqguan
+		holder = 1406392 # Wen Wang Yanquan
+	}
+	866.11.11 = { #Gao Pian
+		holder = han_3310 # Pian
+	}
+	868.8.22 = { #Gao Xun
+		holder = bohai_gao_285 # Xun
+	}
+	873.1.1 = { #Zeng Yan
+		holder = 1400462 # Zeng Gun
+	}
+	#Jinghai
+	880.1.1 = { #Khuc Tua Du
+		holder = 1418001 # Thua Du Khuc
+	}
+	907.9.1 = { #Khuc Hao
+		holder = 1418002 # Hao Khuc
+	}
+	917.1.1 = { #Khuc Tua My
+		holder = 1418003 # Thua My Khuc
+	}
+	#Southern Han
+	930.10.22 = { #Li Jin
+		holder = 1400817 # Li Jin
+	}
+	#Jinghai
+	932.1.11 = { #Duong Dinh Nghe
+		holder = 1418004 # Dinh Nghe
+	}
+	#937.5.10 = { holder = 1418008 } #Kieu Cong Tien
+	935.11.19 = { #Ngo Quyen
+		holder = 1418010 liege = k_viet
+	}
+	939.1.1 = {
+		government = meritocratic_government
+	}
+	#Ngo Dynasty
+	944.2.14 = { #Duong Tam Kha
+		holder = 1418005 # Thieu Hong
+	}
+	950.1.1 = { #Ngo Xuong Ngap
+		holder = 1418011 # Xuong Ngap Ngo
+	}
+	954.2.20 = { #Ngo Xuong Van
+		holder = 1418014 # Xuong Van Ngo
+	}
+	#12 Warlords
+	#
+	#Dinh dynasty
+	965.1.1 = { #Dinh Bo Linh
+		holder = 1418022 # Hoan Dinh
+	}
+	979.10.1 = { #Dinh Toan
+		holder = 1418027 # Toan Dinh
+	}
+	#Former Le Dynasty
+	980.8.19 = { #Le Hoan
+		holder = tien_le_002 # Hoan Lê
+	}
+	1005.4.19 = { #Le Long Viet
+		holder = tien_le_005 # Long Viet Lê
+	}
+	1005.11.8 = { #Le Long Dinh
+		holder = tien_le_007 # Long Dinh Lê
+	}
+	#Ly Dynasty
+	1009.11.19 = { #Ly Cong Uan
+		holder = nha_ly_002 # Cong Uan Lý
+	}
+	1028.3.31 = { #Ly Phat Ma
+		holder = nha_ly_003 # Phat Ma Lý
+	}
+	1054.11.3 = { #Ly Nhat Ton
+		holder = viet_ly_10 # Nhat Ton Lý
+	}
+	1072.1.1 = { #Ly Kien Duc # 1072.2.1 in history
+		holder = nha_ly_020 # Can Duc Lý
+	}
+	1128.1.15 = { #Ly Doang Hoan
+		holder = nha_ly_025 # Duong Hoan Lý
+	}
+	1138.10.31 = { #Ly Thien To
+		holder = nha_ly_033 # Thien To Lý
+	}
+	1175.8.14 = { #Ly Long Trat
+		holder = nha_ly_041 # Long Can Lý
+	}
+	1209.8.2 = { #Ly Tham (usurper)
+		holder = nha_ly_043 # Tham Lý
+	}
+	1210.3.27 = { #Ly Long Trat
+		holder = nha_ly_041 # Long Can Lý
+	}
+	1210.11.16 = { #Ly Sam
+		holder = nha_ly_042 # Sam Lý
+	}
+	1224.11.13 = { #Ly Phat Kim
+		holder = nha_ly_045 # Phat Kim Lý
+	}
+	#Tran dynasty
+	1226.1.10 = {
+		holder = 1000080079 # Tran Thai Tong
+	}
+	1258.1.30 = {
+		holder = 1000080080 # Tran Thanh Tong
+	}
+	1278.1.1 = {
+		holder = 1000080081 # Tran Nhan Tong
+	}
+	1293.1.1 = {
+		holder = 1000080082 # Tran Anh Tong
+	}
+	1314.1.1 = {
+		holder = 1000080083 # Tran Minh Tong
+	}
+	1329.1.1 = {
+		holder = 1000080084 # Tran Hien Tong
+	}
+	1341.1.1 = {
+		holder = 1000080087 # Tran Du Tong
+	}
+	1370.1.1 = {
+		holder = 1000080086 # Tran Nghe Tong
+	}
+	1373.1.1 = {
+		holder = 1000080085 # Tran Due Tong
+	}
+}
+
+c_bac_giang = { # Bắc Giang
+	#Eastern Jin
+	324.1.1 = { #Tao Kun - prefect around this time
+		holder = 1800613 # Xunyang Tao Kan
+	}
+	750.1.28 = {
+		government = celestial_government
+	}
+	#
+	#Southern Chen
+	#559.6.26 = { holder = bohai_ouyang_014 } #Ouyang Cheng - made prefect
+	#
+	#Tang
+	#627.1.1 = { holder = longxi_li_0204 } #Li Daliang - made prefect
+	#
+	769.1.1 = {
+		holder = longxi_li_0964 liege = h_china
+	}
+	# #Wu Chongfu
+	#782.1.1 = { liege = d_jiaozhi } #Pu Liangjiao
+	# #Zhang Ying
+	# #Peng Fu
+	# #Gao Zhengping
+	# #Zhao Chang
+	#802.6.28 = { holder = 1409265 } #Pei Tai
+	# #Zhao Chang
+	# #Zhang Zhou
+	# #Feng Cong
+	# #Zhang Bian
+	#813.9.1 = { holder = 1409561 } #Pei Xingli
+	#818.1.1 = { holder = longxi_li_2186 } #Li Xianggu
+	# #Gui Zhongwu
+	#820.4.8 = { holder = 1409561 } #Pei Xingli
+	# #Gui Zhongwu
+	# #Wang Chengbian
+	# #Li Yuanxi
+	# #Han Yue
+	# #No Jiedushi
+	# #Zheng Chuo
+	# #Liu Min
+	# #Han Wei
+	# #Tian Cao
+	# #Ma Zhi
+	# #Wu Hui
+	# #Pei Yuanyu
+	# #No Jiedushi
+	# #Tian Zaiyou
+	# #Cui Geng
+	# #Li Zhuo
+	# #Song Ya
+	857.1.1 = { #Li Hongfu
+		holder = longxi_li_1438 # Hongfu
+	}
+	858.1.19 = { #Wang Shi
+		holder = 1401150 # Shi
+	}
+	# #Li E
+	# #Wang Kuan
+	# #Cai Xi
+	# #Song Rong
+	# #Zhang Yin
+	865.7.27 = { #Gao Pian
+		holder = han_3310 # Pian
+	}
+	866.7.16 = { #Wang Yanqguan
+		holder = 1406392 # Wen Wang Yanquan
+	}
+	866.11.11 = { #Gao Pian
+		holder = han_3310 # Pian
+	}
+	868.8.22 = { #Gao Xun
+		holder = bohai_gao_285 # Xun
+	}
+	873.1.1 = { #Zeng Yan
+		holder = 1400462 # Zeng Gun
+	}
+	#Jinghai
+	880.1.1 = { #Khuc Tua Du
+		holder = 1418001 # Thua Du Khuc
+	}
+	907.9.1 = { #Khuc Hao
+		holder = 1418002 # Hao Khuc
+	}
+	917.1.1 = { #Khuc Tua My
+		holder = 1418003 # Thua My Khuc
+	}
+	#Southern Han
+	930.10.22 = { #Li Jin
+		holder = 1400817 # Li Jin
+	}
+	#Jinghai
+	932.1.11 = { #Duong Dinh Nghe
+		holder = 1418004 # Dinh Nghe
+	}
+	#937.5.10 = { holder = 1418008 } #Kieu Cong Tien
+	935.11.19 = { #Ngo Quyen
+		holder = 1418010 liege = k_viet
+	}
+	939.1.1 = {
+		government = meritocratic_government
+	}
+	#Ngo Dynasty
+	944.2.14 = { #Duong Tam Kha
+		holder = 1418005 # Thieu Hong
+	}
+	950.1.1 = { #Ngo Xuong Ngap
+		holder = 1418011 # Xuong Ngap Ngo
+	}
+	954.2.20 = { #Ngo Xuong Van
+		holder = 1418014 # Xuong Van Ngo
+	}
+	#12 Warlords
+	#
+	#Dinh dynasty
+	965.1.1 = { #Dinh Bo Linh
+		holder = 1418022 # Hoan Dinh
+	}
+	979.10.1 = { #Dinh Toan
+		holder = 1418027 # Toan Dinh
+	}
+	#Former Le Dynasty
+	980.8.19 = { #Le Hoan
+		holder = tien_le_002 # Hoan Lê
+	}
+	1005.4.19 = { #Le Long Viet
+		holder = tien_le_005 # Long Viet Lê
+	}
+	1005.11.8 = { #Le Long Dinh
+		holder = tien_le_007 # Long Dinh Lê
+	}
+	#Ly Dynasty
+	1009.11.19 = { #Ly Cong Uan
+		holder = nha_ly_002 # Cong Uan Lý
+	}
+	1028.3.31 = { #Ly Phat Ma
+		holder = nha_ly_003 # Phat Ma Lý
+	}
+	1054.11.3 = { #Ly Nhat Ton
+		holder = viet_ly_10 # Nhat Ton Lý
+	}
+	1072.1.1 = { #Ly Kien Duc # 1072.2.1 in history
+		holder = nha_ly_020 # Can Duc Lý
+	}
+	1128.1.15 = { #Ly Doang Hoan
+		holder = nha_ly_025 # Duong Hoan Lý
+	}
+	1138.10.31 = { #Ly Thien To
+		holder = nha_ly_033 # Thien To Lý
+	}
+	1175.8.14 = { #Ly Long Trat
+		holder = nha_ly_041 # Long Can Lý
+	}
+	1209.8.2 = { #Ly Tham (usurper)
+		holder = nha_ly_043 # Tham Lý
+	}
+	1210.3.27 = { #Ly Long Trat
+		holder = nha_ly_041 # Long Can Lý
+	}
+	1210.11.16 = { #Ly Sam
+		holder = nha_ly_042 # Sam Lý
+	}
+	1224.11.13 = { #Ly Phat Kim
+		holder = nha_ly_045 # Phat Kim Lý
+	}
+	#Tran dynasty
+	1226.1.10 = {
+		holder = 1000080079 # Tran Thai Tong
+	}
+	1258.1.30 = {
+		holder = 1000080080 # Tran Thanh Tong
+	}
+	1278.1.1 = {
+		holder = 1000080081 # Tran Nhan Tong
+	}
+	1293.1.1 = {
+		holder = 1000080082 # Tran Anh Tong
+	}
+	1314.1.1 = {
+		holder = 1000080083 # Tran Minh Tong
+	}
+	1329.1.1 = {
+		holder = 1000080084 # Tran Hien Tong
+	}
+	1341.1.1 = {
+		holder = 1000080087 # Tran Du Tong
+	}
+	1370.1.1 = {
+		holder = 1000080086 # Tran Nghe Tong
+	}
+	1373.1.1 = {
+		holder = 1000080085 # Tran Due Tong
+	}
+}
+
 c_bac_ha = { # Thái Nguyên
 	730.1.1 = {
-		holder = LyMB1 # Thanh Lý
+		holder = LyMB1 # Nam
 		government = celestial_government
 	}
 	736.3.22 = {
-		holder = LyMB2 # Quoc Hung Lý
+		holder = LyMB2 # Su Mat
 	}
 	764.7.3 = {
-		holder = LyMB3 # Toàn Trung Lý
+		holder = LyMB3 # Ung Than
 		liege = k_viet
 	}
 	793.10.19 = {
-		holder = LyMB4 # Huu Thuc Lý
+		holder = LyMB4 # Khac
 	}
 	821.4.15 = {
-		holder = LyMB5 # Nhật Cảnh Lý
+		holder = LyMB5 # Moc
 	}
 	849.8.30 = {
-		holder = LyMB6 # Minh Quân Lý
+		holder = LyMB6 # Quoc Ke
 	}
 	878.12.9 = {
-		holder = LyMB7 # Khuông Minh Lý
+		holder = LyMB7 # Khung
 	}
 	911.1.1 = {
-		holder = nha_ly_000 # Can Hung
+		holder = nha_ly_000 # Vu Nhi
 	}
 	963.1.1 = {
 		holder = nha_ly_001 # Khanh Van
@@ -133221,82 +134371,82 @@ c_bac_ha = { # Thái Nguyên
 		holder = nha_ly_007 # Trung Hien
 	}
 	1043.1.1 = {
-		holder = LyMB_A # Nhat Vu (son of Pho, grandson of Cong Phu)
+		holder = LyMB_A # Do
 	}
 	1078.9.4 = {
-		holder = LyMB_B # Van Long
+		holder = LyMB_B # Uyen
 	}
 	1109.11.17 = {
-		holder = LyMB_C # Quoc Bao
+		holder = LyMB_C # Tuong
 	}
 	1140.5.3 = {
-		holder = LyMB_D # Tuan Kiet
+		holder = LyMB_D # Phau
 	}
 	1169.3.22 = {
-		holder = LyMB_E # Hoang Tin
+		holder = LyMB_E # Cang
 	}
 	1198.7.14 = {
-		holder = LyMB_F # Minh Vu (dies 1226, just as dynasty collapses)
+		holder = LyMB_F # Biem
 	}
 	1226.8.9 = {
-		holder = LyMB8 # Hoang Quan
+		holder = LyMB8 # Loi
 	}
 	1262.8.17 = {
-		holder = LyMB9 # Anh Viet
+		holder = LyMB9 # Xan
 	}
 	1291.5.4 = {
-		holder = LyMB10 # Minh Hoang
+		holder = LyMB10 # Dinh
 	}
 	1320.3.29 = {
-		holder = LyMB11 # Tuan Minh (alive past 1337)
+		holder = LyMB11 # Van Trinh
 	}
 }
 
-c_lang_giang = { # Bắc Giang
+c_lang_giang = { # Lạng Châu
 	730.1.1 = {
-		holder = DamMB1 # Phong — covers 769 bookmark
+		holder = DamMB1 # Hau
 		government = celestial_government
 	}
 	737.9.3 = {
-		holder = DamMB2 # Quoc Hung
+		holder = DamMB2 # Binh
 	}
 	765.11.17 = {
-		holder = DamMB3 # Huu Thuc
+		holder = DamMB3 # Nguyen Hang
 		liege = k_viet
 	}
 	794.4.22 = {
-		holder = DamMB4 # Toan Trung
+		holder = DamMB4 # Man
 	}
 	821.12.8 = {
-		holder = DamMB5 # Nhat Vu
+		holder = DamMB5 # Toan Nghia
 	}
 	848.7.30 = {
-		holder = DamMB6 # Vinh San
+		holder = DamMB6 # Bang Hien
 	}
 	878.3.25 = {
-		holder = DamMB7 # Minh Tri
+		holder = DamMB7 # Ton
 	}
 	907.6.14 = {
-		holder = 1418019 # Vien Ngoai (legendary)
+		holder = 1418019 # Duc Huy
 	}
 	931.1.1 = {
-		holder = DamMB8 # Khuong Nghia — cadet branch continues
+		holder = DamMB8 # Lam
 	}
 	975.3.9 = {
-		holder = DamMB9 # Trong Ngo
+		holder = DamMB9 # Tu Trung
 		government = meritocratic_government
 	}
 	1005.8.17 = {
-		holder = DamMB10 # Anh Tuan
+		holder = DamMB10 # Van Lap
 	}
 	1038.12.3 = {
-		holder = DamMB11 # Van Chuong
+		holder = DamMB11 # Tuy Kim
 	}
 	1069.5.21 = {
-		holder = DamMB12 # Hoang Quan
+		holder = DamMB12 # Nguyen
 	}
 	1099.10.14 = {
-		holder = DamMB13 # Quoc Bao
+		holder = DamMB13 # Thang
 	}
 	1131.2.9 = {
 		holder = viet_dam_1 # Thi Phung
@@ -133305,70 +134455,70 @@ c_lang_giang = { # Bắc Giang
 		holder = viet_dam_3 # Di Mong (regent; takes over as head of family after Thi Phung dies)
 	}
 	1220.1.1 = {
-		holder = DamMB14 # Tuan Kiet
+		holder = DamMB14 # Loc
 	}
 	1259.3.4 = {
-		holder = DamMB15 # Minh Hoang
+		holder = DamMB15 # Thien Thu
 	}
 	1287.7.22 = {
-		holder = DamMB16 # Nhat Canh
+		holder = DamMB16 # Sung Duc
 	}
 	1314.11.8 = {
-		holder = DamMB17 # Hoang Anh (alive past 1337)
+		holder = DamMB17 # Moc
 	}
 }
 
-c_lang_son = { # Lạng Sơn
+c_lang_son = { # Lạng Son
 	730.1.1 = {
-		holder = DoanMB1 # Phong (covers 769 bookmark)
+		holder = DoanMB1 # Bong
 		government = celestial_government
 	}
 	734.9.8 = {
-		holder = DoanMB2 # Toan Trung
+		holder = DoanMB2 # Van Bich
 	}
 	763.3.17 = {
-		holder = DoanMB3 # Huu Thuc
+		holder = DoanMB3 # Khanh
 		liege = k_viet
 	}
 	793.6.22 = {
-		holder = DoanMB4 # Quoc Hung
+		holder = DoanMB4 # Nguyen Thai
 	}
 	822.10.3 = {
-		holder = DoanMB5 # Vinh San
+		holder = DoanMB5 # Phung The
 	}
 	851.7.28 = {
-		holder = DoanMB6 # Bao Chinh
+		holder = DoanMB6 # Nap Hoa
 	}
 	879.4.5 = {
-		holder = DoanMB7 # Minh Tri
+		holder = DoanMB7 # Ngan Quang
 	}
 	909.11.16 = {
-		holder = DoanMB8 # Nhan Phuc
+		holder = DoanMB8 # The Truc
 	}
 	938.5.19 = {
-		holder = DoanMB9 # Van Luong
+		holder = DoanMB9 # Thac
 	}
 	967.8.30 = {
-		holder = DoanMB10 # Khuong Nghia
+		holder = DoanMB10 # Khanh Tap
 		government = meritocratic_government
 	}
 	996.1.14 = {
 		holder = DoanMB11 # Doan Van Kham (Minister of Works under Ly Nhan Tong)
 	}
 	1030.3.7 = {
-		holder = DoanMB12 # Huu Kiet
+		holder = DoanMB12 # Gioc
 	}
 	1054.2.28 = {
-		holder = DoanMB13 # Quoc Bao
+		holder = DoanMB13 # Sung
 	}
 	1085.9.11 = {
-		holder = DoanMB14 # Nhat Vu
+		holder = DoanMB14 # Ho
 	}
 	1115.6.4 = {
 		holder = DoanMB15 # Doan Trung (father of Doan Thuong)
 	}
 	1145.1.1 = {
-		holder = MB_br_doanmb15_1 # bridge of the Trung line
+		holder = MB_br_doanmb15_1 # Anh
 	}
 	1181.1.1 = {
 		holder = DoanMB16 # Doan Thuong (the famous warlord; killed 1228)
@@ -133377,55 +134527,55 @@ c_lang_son = { # Lạng Sơn
 		holder = DoanMB17 # Doan Van Loi (brother; takes over after Thuong's death)
 	}
 	1240.3.19 = {
-		holder = DoanMB18 # Anh Tuan
+		holder = DoanMB18 # Ba Ngoc
 	}
 	1272.4.13 = {
-		holder = DoanMB19 # Tuan Kiet
+		holder = DoanMB19 # Tu Trung
 	}
 	1301.11.7 = {
-		holder = DoanMB20 # Hoang Quan
+		holder = DoanMB20 # Thon
 	}
 	1332.8.25 = {
-		holder = DoanMB21 # Minh Hoang (alive past 1337)
+		holder = DoanMB21 # Phung
 	}
 }
 
-c_ma_nam = { # Ma Nam
+c_ma_nam = { # Mã Nam
 	730.1.1 = {
-		holder = LuuMB1 # Phong (covers 769 bookmark)
+		holder = LuuMB1 # The Thuong
 		government = celestial_government
 	}
 	737.9.3 = {
-		holder = LuuMB2 # Trong Nghia
+		holder = LuuMB2 # Di Ai
 	}
 	765.11.17 = {
-		holder = LuuMB3 # Nhat Vu
+		holder = LuuMB3 # Tri
 		liege = k_viet
 	}
 	794.3.22 = {
-		holder = LuuMB4 # Quoc Bao
+		holder = LuuMB4 # Hanh
 	}
 	823.7.5 = {
-		holder = LuuMB5 # Tuan Kiet
+		holder = LuuMB5 # Phiem
 	}
 	852.4.14 = {
-		holder = LuuMB6 # Minh Tri
+		holder = LuuMB6 # Ngo Thuong
 	}
 	881.12.8 = {
-		holder = LuuMB7 # Huu Thuc
+		holder = LuuMB7 # Kinh Phu
 	}
 	910.6.29 = {
-		holder = LuuMB8 # Van Bang
+		holder = LuuMB8 # Tai Nghiem
 	}
 	939.8.18 = {
-		holder = LuuMB9 # Hoang Quan
+		holder = LuuMB9 # Hoan
 		government = meritocratic_government
 	}
 	968.2.25 = {
-		holder = LuuMB10 # Toan Trung
+		holder = LuuMB10 # Van Trinh
 	}
 	997.5.13 = {
-		holder = LuuMB11 # Vinh San
+		holder = LuuMB11 # Dao Tai
 	}
 	1060.3.14 = {
 		holder = viet_luu_2 # Luu Khanh Dam (eldest son; most prominent historically)
@@ -133434,35 +134584,35 @@ c_ma_nam = { # Ma Nam
 		holder = viet_luu_3 # Luu Ba (younger brother takes over)
 	}
 	1161.11.1 = {
-		holder = LuuMB13 # Quoc Hung
+		holder = LuuMB13 # Thu
 	}
 	1181.4.9 = {
-		holder = LuuMB14 # Nhan Phuc
+		holder = LuuMB14 # Dich
 	}
 	1210.7.28 = {
-		holder = LuuMB15 # Khuong Nghia
+		holder = LuuMB15 # Xuong
 	}
 	1239.5.22 = {
-		holder = LuuMB16 # Minh Hoang
+		holder = LuuMB16 # Binh
 	}
 	1269.11.4 = {
-		holder = LuuMB17 # Tuan Minh
+		holder = LuuMB17 # Hien
 	}
 	1298.8.15 = {
-		holder = LuuMB18 # Hoang Anh
+		holder = LuuMB18 # Thien Hu
 	}
 	1327.2.11 = {
-		holder = LuuMB19 # Quoc Viet (alive past 1337)
+		holder = LuuMB19 # Nhan Vinh
 	}
 }
 
-c_yen_moc = { # Yên Mộc
+c_yen_moc = { # Mộc Châu
 	700.1.1 = {
-		holder = MaiMB1 # Duc — covers the 769 bookmark
+		holder = MaiMB1 # Ly Tin
 		government = celestial_government
 	}
 	708.9.3 = {
-		holder = MaiMB2 # Hung
+		holder = MaiMB2 # Thanh Nha
 	}
 	713.4.1 = {
 		holder = MaiMB3 # Mai Thuc Loan — the Black Emperor
@@ -133471,292 +134621,292 @@ c_yen_moc = { # Yên Mộc
 		holder = MaiMB4 # Mai Ky Son (eldest son takes over after rebellion crushed)
 	}
 	754.11.24 = {
-		holder = MaiMB6 # Phong (son of Mai Ky Son; dynasty continues in reduced form)
+		holder = MaiMB6 # Ngang
 		liege = k_viet
 	}
 	791.3.5 = {
-		holder = MaiMB7 # Quoc Hung
+		holder = MaiMB7 # Ba Khanh
 	}
 	820.6.19 = {
-		holder = MaiMB8 # Trong Nghia
+		holder = MaiMB8 # Nhu Chu
 	}
 	849.8.22 = {
-		holder = MaiMB9 # Tuan Kiet
+		holder = MaiMB9 # Binh Di
 	}
 	878.12.3 = {
-		holder = MaiMB10 # Vinh San
+		holder = MaiMB10 # Tong Nguyen
 	}
 	906.9.28 = {
-		holder = MaiMB11 # Huu Thuc
+		holder = MaiMB11 # Dong
 	}
 	935.5.14 = {
-		holder = MaiMB12 # Nhat Vu
+		holder = MaiMB12 # Du
 	}
 	964.2.17 = {
-		holder = MaiMB13 # Quoc Bao
+		holder = MaiMB13 # Khanh An
 		government = meritocratic_government
 	}
 	993.7.29 = {
-		holder = MaiMB14 # Minh Tri
+		holder = MaiMB14 # Muu
 	}
 	1022.4.11 = {
-		holder = MaiMB15 # Phuoc
+		holder = MaiMB15 # Kinh Tu
 	}
 	1051.10.8 = {
-		holder = MaiMB16 # Khuong Minh
+		holder = MaiMB16 # Hien
 	}
 	1080.3.24 = {
-		holder = MaiMB17 # Toan Trung
+		holder = MaiMB17 # Tu
 	}
 	1109.6.15 = {
-		holder = MaiMB18 # Hoang Quan
+		holder = MaiMB18 # Tieu
 	}
 	1138.1.27 = {
-		holder = MaiMB19 # Van Son
+		holder = MaiMB19 # Khoi
 	}
 	1167.9.4 = {
-		holder = MaiMB20 # Anh Tuan
+		holder = MaiMB20 # Hanh
 	}
 	1196.5.19 = {
-		holder = MaiMB21 # Minh Hoang
+		holder = MaiMB21 # Hop
 	}
 	1225.3.12 = {
-		holder = MaiMB22 # Quoc Viet
+		holder = MaiMB22 # Tu Khac
 	}
 	1254.8.6 = {
-		holder = MaiMB23 # Huu Kiet
+		holder = MaiMB23 # Quoc Bao
 	}
 	1283.4.30 = {
-		holder = MaiMB24 # Khuong Nghia
+		holder = MaiMB24 # Chinh Lai
 	}
 	1312.11.18 = {
-		holder = MaiMB25 # Nhat Canh (alive past 1337)
+		holder = MaiMB25 # Ung Mong
 	}
 }
 
-c_da_bac = { # Đà Bắc
+c_da_bac = { # Đà Giang
 	730.1.1 = {
-		holder = VietVuong1 # Vinh — covers 769 bookmark
+		holder = VietVuong1 # Quoc Bao
 		government = celestial_government
 	}
 	738.9.3 = {
-		holder = VietVuong2 # Toan Trung
+		holder = VietVuong2 # Tat Nang
 	}
 	765.3.17 = {
-		holder = VietVuong3 # Phong
+		holder = VietVuong3 # Chinh Lai
 		liege = k_viet
 	}
 	794.11.29 = {
-		holder = VietVuong4 # Minh Quan
+		holder = VietVuong4 # Tu Hung
 	}
 	823.7.8 = {
-		holder = VietVuong5 # Bao Chinh
+		holder = VietVuong5 # Phung
 	}
 	851.4.25 = {
-		holder = VietVuong6 # Huu Kiet
+		holder = VietVuong6 # Thuan
 	}
 	878.12.14 = {
-		holder = VietVuong7 # Duong Dinh Nghe
+		holder = VietVuong7 # Nhu Hot
 	}
 	937.3.1 = {
-		holder = VietVuong9 # Duong Tam Kha (eldest surviving son after Dinh Nghe's murder)
+		holder = VietVuong9 # Thien Hu
 	}
 	980.8.10 = {
-		holder = VietVuong10 # Cat Loi
+		holder = VietVuong10 # Lang
 		government = meritocratic_government
 	}
 	985.7.22 = {
-		holder = VietVuong12 # Quoc Viet
+		holder = VietVuong12 # Biem
 	}
 	1022.5.16 = {
-		holder = VietVuong13 # Nhan Phuc
+		holder = VietVuong13 # Gia Loan
 	}
 	1053.2.11 = {
-		holder = VietVuong14 # Tuan Kiet
+		holder = VietVuong14 # Muc
 	}
 	1081.9.3 = {
-		holder = VietVuong15 # Minh Hoang
+		holder = VietVuong15 # Phuc
 	}
 	1109.4.28 = {
-		holder = VietVuong16 # Hoang Quan
+		holder = VietVuong16 # Thiem
 	}
 	1138.11.9 = {
-		holder = VietVuong17 # Nhat Vu
+		holder = VietVuong17 # Hoan
 	}
 	1166.3.21 = {
-		holder = VietVuong18 # Khuong Nghia
+		holder = VietVuong18 # Sam
 	}
 	1195.7.14 = {
-		holder = VietVuong19 # Van Chuong
+		holder = VietVuong19 # Cai
 	}
 	1224.10.18 = {
-		holder = VietVuong20 # Anh Tuan
+		holder = VietVuong20 # Hien
 	}
 	1255.8.5 = {
-		holder = VietVuong21 # Quoc Bao
+		holder = VietVuong21 # Tin
 	}
 	1283.2.22 = {
-		holder = VietVuong22 # Tuan Minh
+		holder = VietVuong22 # Do
 	}
 	1312.11.30 = {
-		holder = VietVuong23 # Minh Tri (alive past 1337)
+		holder = VietVuong23 # Nhi
 	}
 }
 
-c_hoa_binh = { # Hòa Bình
+c_hoa_binh = { # Mỹ Luong
 	730.1.1 = {
-		holder = VuMB1 # Quoc Hung — covers the 769 bookmark
+		holder = VuMB1 # Nguyen Buu
 		government = celestial_government
 	}
 	768.9.5 = {
-		holder = VuMB2 # Phuoc
+		holder = VuMB2 # Tue
 		liege = k_viet
 	}
 	795.3.14 = {
-		holder = VuMB3 # Trong Nghia
+		holder = VuMB3 # Thien Thu
 	}
 	821.7.29 = {
 		holder = VuHon # Vu Hon — historical Tang governor of Annan, 804-853
 	}
 	853.8.12 = {
-		holder = VuMB4 # Nhan Phuc
+		holder = VuMB4 # Nhan Vinh
 	}
 	891.2.17 = {
-		holder = VuMB5 # Minh Tri
+		holder = VuMB5 # Cuong
 	}
 	919.11.8 = {
-		holder = VuMB6 # Toan Trung
+		holder = VuMB6 # Duong
 	}
 	948.6.30 = {
-		holder = VuMB7 # Khuong Minh
+		holder = VuMB7 # Than
 		government = meritocratic_government
 	}
 	978.4.11 = {
-		holder = VuMB8 # Anh Viet
+		holder = VuMB8 # Gia Di
 	}
 	1008.8.23 = {
-		holder = VuMB9 # Hoang Quan
+		holder = VuMB9 # Hanh
 	}
 	1038.1.14 = {
-		holder = VuMB10 # Vinh San
+		holder = VuMB10 # Duc Lan
 	}
 	1065.5.29 = {
-		holder = VuMB11 # Tuan Kiet
+		holder = VuMB11 # Loc
 	}
 	1094.10.7 = {
-		holder = VuMB12 # Nhat Vu
+		holder = VuMB12 # Liem
 	}
 	1123.12.19 = {
-		holder = VuMB13 # Quoc Bao
+		holder = VuMB13 # Mong
 	}
 	1153.3.8 = {
-		holder = VuMB14 # Huu Kiet
+		holder = VuMB14 # Lo
 	}
 	1181.7.22 = {
-		holder = VuMB15 # Khuong Nghia
+		holder = VuMB15 # Gioc
 	}
 	1211.4.5 = {
-		holder = VuMB16 # Minh Hoang
+		holder = VuMB16 # Chieu
 	}
 	1241.9.17 = {
-		holder = VuMB17 # Tuan Minh
+		holder = VuMB17 # Do
 	}
 	1270.6.28 = {
-		holder = VuMB18 # Van Chuong
+		holder = VuMB18 # Tu Minh
 	}
 	1300.11.16 = {
-		holder = VuMB19 # Anh Tuan
+		holder = VuMB19 # Bo
 	}
 	1330.7.9 = {
-		holder = VuMB20 # Hoang Anh (alive past 1337)
+		holder = VuMB20 # Dinh Gioi
 	}
 }
 
-c_sam_tay = { # Sam Tay
+c_sam_tay = { # Sam Tai
 	730.1.1 = {
-		holder = VietLuong1 # Quoc Hung — covers 769 bookmark
+		holder = VietLuong1 # Dao Thanh
 		government = celestial_government
 	}
 	736.11.3 = {
-		holder = VietLuong2 # Phong
+		holder = VietLuong2 # Mong
 	}
 	764.5.22 = {
-		holder = VietLuong3 # Trong Ngo
+		holder = VietLuong3 # Truc
 		liege = k_viet
 	}
 	795.9.8 = {
-		holder = VietLuong4 # Huu Thuc
+		holder = VietLuong4 # Dien
 	}
 	821.7.19 = {
-		holder = VietLuong5 # Toan Trung
+		holder = VietLuong5 # Dinh Quy
 	}
 	849.2.11 = {
-		holder = VietLuong6 # Vinh San
+		holder = VietLuong6 # Si Thuong
 	}
 	877.8.24 = {
-		holder = VietLuong7 # Duong Dinh Nghe
+		holder = VietLuong7 # Giat
 	}
 	937.3.1 = {
-		holder = VietLuong8 # Duong Nhat Kha (eldest son)
+		holder = VietLuong8 # Dinh Gioi
 	}
 	952.3.28 = {
-		holder = VietLuong9 # Duong Nhi Kha (second son)
+		holder = VietLuong9 # Tue Long
 		government = meritocratic_government
 	}
 	955.7.15 = {
-		holder = VietLuong10 # Duong Tam Kha (third son; historical usurper 944-950)
+		holder = VietLuong10 # The Loc
 	}
 	980.8.10 = {
-		holder = VietLuong12 # Bao Chinh — son of Nhat Kha; cadet branch resumes
+		holder = VietLuong12 # Ba Do
 	}
 	991.4.9 = {
-		holder = VietLuong13 # Minh Tri
+		holder = VietLuong13 # The Man
 	}
 	1022.6.28 = {
-		holder = VietLuong14 # Khuong Minh
+		holder = VietLuong14 # Van Thong
 	}
 	1051.9.17 = {
-		holder = VietLuong15 # Quoc Bao
+		holder = VietLuong15 # Du
 	}
 	1080.2.6 = {
-		holder = VietLuong16 # Nhat Vu
+		holder = VietLuong16 # Moc
 	}
 	1110.10.23 = {
-		holder = VietLuong17 # Hoang Quan
+		holder = VietLuong17 # Manh
 	}
 	1138.5.14 = {
-		holder = VietLuong18 # Tuan Kiet
+		holder = VietLuong18 # Nghe
 	}
 	1167.8.3 = {
-		holder = VietLuong19 # Van Chuong
+		holder = VietLuong19 # Quan
 	}
 	1196.11.15 = {
-		holder = VietLuong20 # Anh Tuan
+		holder = VietLuong20 # Nhan
 	}
 	1225.3.22 = {
-		holder = VietLuong21 # Vinh
+		holder = VietLuong21 # Thac
 	}
 	1257.9.8 = {
-		holder = VietLuong22 # Nhan Phuc
+		holder = VietLuong22 # Cu
 	}
 	1288.4.30 = {
-		holder = VietLuong23 # Khuong Nghia
+		holder = VietLuong23 # Kinh Tu
 	}
 	1317.7.19 = {
-		holder = VietLuong24 # Minh Hoang (alive past 1337)
+		holder = VietLuong24 # Nguyen Thac
 	}
 }
 
 c_muang_et = { # Muang Et
 	730.1.1 = {
-		holder = PhungMB1 # Quoc Viet — covers the 769 bookmark
+		holder = PhungMB1 # Dac
 		government = celestial_government
 	}
 	736.11.18 = {
-		holder = PhungMB2 # Toan Trung
+		holder = PhungMB2 # Nghia Minh
 	}
 	765.3.4 = {
-		holder = PhungMB3 # Minh Duc
+		holder = PhungMB3 # Nghiem
 		liege = k_viet
 	}
 	782.5.29 = {
@@ -133766,122 +134916,122 @@ c_muang_et = { # Muang Et
 		holder = PhungMB7 # Phung An — historical; surrenders to Tang 803
 	}
 	820.4.22 = {
-		holder = PhungMB8 # Nhat Vu — son of Phung Hai; cadet branch continues
+		holder = PhungMB8 # Khoa
 	}
 	841.10.14 = {
-		holder = PhungMB9 # Vinh San
+		holder = PhungMB9 # Quang
 	}
 	871.3.28 = {
-		holder = PhungMB10 # Khuong Nghia
+		holder = PhungMB10 # Cung Vien
 	}
 	902.6.5 = {
-		holder = PhungMB11 # Toan Trung
+		holder = PhungMB11 # Lo
 	}
 	932.11.27 = {
-		holder = PhungMB12 # Huu Kiet
+		holder = PhungMB12 # Khue Kinh
 	}
 	961.2.16 = {
-		holder = PhungMB13 # Quoc Hung
+		holder = PhungMB13 # Tin
 		government = meritocratic_government
 	}
 	991.5.3 = {
-		holder = PhungMB14 # Trong Ngo
+		holder = PhungMB14 # Hoi Khanh
 	}
 	1019.8.24 = {
-		holder = PhungMB15 # Minh Tri
+		holder = PhungMB15 # Loi
 	}
 	1049.1.17 = {
-		holder = PhungMB16 # Tuan Kiet
+		holder = PhungMB16 # Thuong
 	}
 	1079.4.9 = {
-		holder = PhungMB17 # Hoang Quan
+		holder = PhungMB17 # Can
 	}
 	1108.7.28 = {
-		holder = PhungMB18 # Anh Viet
+		holder = PhungMB18 # Thuan
 	}
 	1137.9.12 = {
-		holder = PhungMB19 # Nhat Canh
+		holder = PhungMB19 # Toan
 	}
 	1167.3.21 = {
-		holder = PhungMB20 # Van Chuong
+		holder = PhungMB20 # Than
 	}
 	1196.10.5 = {
-		holder = PhungMB21 # Khuong Minh
+		holder = PhungMB21 # Nhuong
 	}
 	1227.6.14 = {
-		holder = PhungMB22 # Quoc Bao
+		holder = PhungMB22 # Phong
 	}
 	1258.2.9 = {
-		holder = PhungMB23 # Tuan Minh
+		holder = PhungMB23 # Minh Tam
 	}
 	1289.8.30 = {
-		holder = PhungMB24 # Hoang Anh
+		holder = PhungMB24 # Kham
 	}
 	1319.4.17 = {
-		holder = PhungMB25 # Minh Hoang (alive past 1337)
+		holder = PhungMB25 # Tu Phu
 	}
 }
 
-c_phu_hoa = { # Phú Hòa
+c_phu_hoa = { # Phù Hoa
 	730.1.1 = {
-		holder = MacMB1 # Quoc Viet (covers 769 bookmark)
+		holder = MacMB1 # Than
 		government = celestial_government
 	}
 	735.9.3 = {
-		holder = MacMB2 # Tuan Kiet
+		holder = MacMB2 # Thuc Kiem
 	}
 	763.7.19 = {
-		holder = MacMB3 # Nhat Vu
+		holder = MacMB3 # Ung Mong
 		liege = k_viet
 	}
 	794.4.22 = {
-		holder = MacMB4 # Vinh San
+		holder = MacMB4 # Nhu Thuyet
 	}
 	823.2.8 = {
-		holder = MacMB5 # Trong Ngo
+		holder = MacMB5 # Cong Ly
 	}
 	851.10.14 = {
-		holder = MacMB6 # Hoang Quan
+		holder = MacMB6 # Trac Tuan
 	}
 	880.3.17 = {
-		holder = MacMB7 # Minh Tri
+		holder = MacMB7 # Hang
 	}
 	909.6.29 = {
-		holder = MacMB8 # Khuong Minh
+		holder = MacMB8 # Chi Thanh
 	}
 	937.11.25 = {
-		holder = MacMB9 # Bao Long
+		holder = MacMB9 # Bo
 	}
 	966.8.4 = {
-		holder = MacMB10 # Toan Trung
+		holder = MacMB10 # Kien
 		government = meritocratic_government
 	}
 	995.3.22 = {
-		holder = MacMB11 # Hien Tich (historically documented Ly dynasty scholar)
+		holder = MacMB11 # Du Nghi
 	}
 	1025.9.18 = {
-		holder = MacMB12 # Phuc
+		holder = MacMB12 # Nhu Minh
 	}
 	1053.5.7 = {
-		holder = MacMB13 # Anh Viet
+		holder = MacMB13 # Khang
 	}
 	1082.11.9 = {
 		holder = MacMB14 # Van Long
 	}
 	1112.4.16 = {
-		holder = MacMB15 # Nhan Phuc
+		holder = MacMB15 # Co
 	}
 	1143.7.3 = {
-		holder = MacMB16 # Dinh Ho
+		holder = MacMB16 # Bo
 	}
 	1173.2.28 = {
-		holder = MacMB17 # Quoc Bao
+		holder = MacMB17 # Phiem
 	}
 	1204.1.1 = {
-		holder = MB_br_macmb17_1 # bridge of the Quoc Bao line
+		holder = MB_br_macmb17_1 # Huy
 	}
 	1244.9.7 = {
-		holder = MacMB18 # Van Son
+		holder = MacMB18 # Ngo Thuong
 	}
 	1272.1.1 = {
 		holder = MacDynasty # Mac Dinh Chi takes over properly at birth year
@@ -133896,274 +135046,274 @@ c_phu_hoa = { # Phú Hòa
 
 c_van_chan = { # Văn Chấn
 	730.1.1 = {
-		holder = HoangMB1 # Duc (covers the 769 bookmark)
+		holder = HoangMB1 # Ba Ngang
 		government = celestial_government
 	}
 	734.3.21 = {
-		holder = HoangMB2 # Vinh San
+		holder = HoangMB2 # Cong Binh
 	}
 	763.5.7 = {
-		holder = HoangMB3 # Quoc Hung
+		holder = HoangMB3 # Lang
 		liege = k_viet
 	}
 	793.11.19 = {
-		holder = HoangMB4 # Toan Trung
+		holder = HoangMB4 # Ba Ngoc
 	}
 	822.8.13 = {
-		holder = HoangMB5 # Nhat Vu
+		holder = HoangMB5 # Sung
 	}
 	851.4.16 = {
-		holder = HoangMB6 # Minh Tri
+		holder = HoangMB6 # Tu Tan
 	}
 	878.12.25 = {
-		holder = HoangMB7 # Khuong Dan (father of Lady Hoang)
+		holder = HoangMB7 # Anh Doan
 	}
 	907.9.4 = {
-		holder = HoangMB8 # Van Long (brother of Lady Hoang; male line continues)
+		holder = HoangMB8 # Dinh Toan
 	}
 	912.6.9 = {
-		holder = HoangMB9 # Huu Thuc
+		holder = HoangMB9 # Bo
 	}
 	938.2.28 = {
-		holder = HoangMB10 # Trong Nghia
+		holder = HoangMB10 # The Dang
 	}
 	967.10.17 = {
-		holder = HoangMB11 # Phuc Hung
+		holder = HoangMB11 # Nghia
 		government = meritocratic_government
 	}
 	996.3.5 = {
-		holder = HoangMB12 # Tuan Kiet
+		holder = HoangMB12 # Hop
 	}
 	1025.1.22 = {
-		holder = HoangMB13 # Bao Chinh
+		holder = HoangMB13 # Tri Khong
 	}
 	1054.7.9 = {
-		holder = HoangMB14 # Quoc Viet
+		holder = HoangMB14 # Khanh Van
 	}
 	1083.11.3 = {
-		holder = HoangMB15 # Minh Quan
+		holder = HoangMB15 # Hang
 	}
 	1112.4.18 = {
-		holder = HoangMB16 # Hoang Anh
+		holder = HoangMB16 # Khuong
 	}
 	1141.9.27 = {
-		holder = HoangMB17 # Nhan Phuc
+		holder = HoangMB17 # Ngo
 	}
 	1170.6.14 = {
-		holder = HoangMB18 # Van Chuong
+		holder = HoangMB18 # Pham
 	}
 	1199.2.23 = {
-		holder = HoangMB19 # Khuong Nghia
+		holder = HoangMB19 # Tuan
 	}
 	1230.5.11 = {
-		holder = HoangMB20 # Anh Tuan
+		holder = HoangMB20 # Dien
 	}
 	1261.3.4 = {
-		holder = HoangMB21 # Quoc Bao
+		holder = HoangMB21 # Loc
 	}
 	1292.10.16 = {
-		holder = HoangMB22 # Tuan Minh
+		holder = HoangMB22 # At
 	}
 	1321.8.29 = {
-		holder = HoangMB23 # Vinh Huy (alive past 1337)
+		holder = HoangMB23 # Tong Hoac
 	}
 }
 
-c_yen_bai = { # Yên Bái
+c_yen_bai = { # Quy Hóa
 	730.1.1 = {
-		holder = QuachMB1 # Duc (covers 769 bookmark)
+		holder = QuachMB1 # Gia
 		government = celestial_government
 	}
 	737.11.18 = {
-		holder = QuachMB2 # Phong
+		holder = QuachMB2 # Ky
 	}
 	764.5.3 = {
-		holder = QuachMB3 # Buu
+		holder = QuachMB3 # Tu Man
 		liege = k_viet
 	}
 	793.9.27 = {
-		holder = QuachMB4 # Cuong
+		holder = QuachMB4 # Hien
 	}
 	821.7.11 = {
-		holder = QuachMB5 # Vinh
+		holder = QuachMB5 # Cung Than
 	}
 	850.2.28 = {
-		holder = QuachMB6 # Hung
+		holder = QuachMB6 # Bao Tinh
 	}
 	879.4.14 = {
-		holder = QuachMB7 # Kiet
+		holder = QuachMB7 # Nghia Hien
 	}
 	907.10.9 = {
-		holder = QuachMB8 # Minh
+		holder = QuachMB8 # Tan
 	}
 	935.6.22 = {
-		holder = QuachMB9 # Phat
+		holder = QuachMB9 # Huyen
 	}
 	963.3.5 = {
-		holder = QuachMB10 # Quoc
+		holder = QuachMB10 # Binh Trung
 		government = meritocratic_government
 	}
 	992.11.14 = {
-		holder = QuachMB11 # Nhan
+		holder = QuachMB11 # Toai Trang
 	}
 	1022.7.25 = {
-		holder = QuachMB12 # Toan
+		holder = QuachMB12 # Thao
 	}
 	1051.4.8 = {
-		holder = QuachMB13 # Dung
+		holder = QuachMB13 # Dien
 	}
 	1082.8.19 = {
-		holder = QuachMB14 # Tin
+		holder = QuachMB14 # Chau
 	}
 	1113.1.7 = {
-		holder = QuachMB15 # Luan
+		holder = QuachMB15 # Son
 	}
 	1140.10.29 = {
-		holder = QuachMB16 # Phu
+		holder = QuachMB16 # Gia
 	}
 	1168.5.16 = {
-		holder = QuachMB17 # Son
+		holder = QuachMB17 # Nhien
 	}
 	1197.2.3 = {
-		holder = QuachBoc # Quach Boc — the one documented historical figure
+		holder = QuachBoc # Man
 	}
 	1210.3.14 = {
-		holder = QuachMB18 # Tuong
+		holder = QuachMB18 # Thuc
 	}
 	1252.4.11 = {
-		holder = QuachMB19 # Nghia
+		holder = QuachMB19 # Huu
 	}
 	1281.9.3 = {
-		holder = QuachMB20 # Thanh
+		holder = QuachMB20 # Pha Lan
 	}
 	1313.6.17 = {
-		holder = QuachMB21 # Long (alive past 1337)
+		holder = QuachMB21 # Nhu Hot
 	}
 }
 
-c_tam_dai = { # Tam Đại
+c_tam_dai = { # Tam Đái
 	300.1.1 = {
 		change_development_level = 12
 	}
 	730.1.1 = {
-		holder = VietTrieu1 # Kien Duc — covers 769 bookmark
+		holder = VietTrieu1 # Cu Da
 		government = celestial_government
 	}
 	738.11.19 = {
-		holder = VietTrieu2 # Phuc
+		holder = VietTrieu2 # Mau Tien
 	}
 	764.6.14 = {
-		holder = VietTrieu3 # Quoc Viet
+		holder = VietTrieu3 # Khuong
 		liege = k_viet
 	}
 	793.8.5 = {
-		holder = VietTrieu4 # Vinh San
+		holder = VietTrieu4 # Bat Nhiem
 	}
 	821.3.28 = {
-		holder = VietTrieu5 # Minh Quan
+		holder = VietTrieu5 # Mau Tai
 	}
 	849.10.22 = {
-		holder = VietTrieu6 # Huu Thuc
+		holder = VietTrieu6 # Mong Hoa
 	}
 	878.4.7 = {
-		holder = VietTrieu7 # Toan Trung
+		holder = VietTrieu7 # Truong Hue
 	}
 	907.9.3 = {
-		holder = VietTrieu8 # Nhan Phuc
+		holder = VietTrieu8 # Huyen Quang
 	}
 	936.5.11 = {
-		holder = VietTrieu9 # Van Long
+		holder = VietTrieu9 # Dich
 	}
 	965.12.27 = {
-		holder = VietTrieu10 # Quoc Bao
+		holder = VietTrieu10 # Loc
 		government = meritocratic_government
 	}
 	994.7.3 = {
-		holder = VietTrieu11 # Minh Tri
+		holder = VietTrieu11 # Lai
 	}
 	1023.2.16 = {
-		holder = VietTrieu12 # Anh Tuan
+		holder = VietTrieu12 # Tiep
 	}
 	1052.8.19 = {
-		holder = VietTrieu13 # Hoang Quan
+		holder = VietTrieu13 # Van
 	}
 	1066.1.1 = {
 		change_development_level = 18
 	}
 	1081.4.30 = {
-		holder = VietTrieu14 # Khuong Nghia
+		holder = VietTrieu14 # Lan
 	}
 	1110.11.8 = {
-		holder = VietTrieu15 # Nhat Vu
+		holder = VietTrieu15 # Thuong
 	}
 	1139.6.25 = {
-		holder = VietTrieu16 # Van Chuong
+		holder = VietTrieu16 # Minh
 	}
 	1168.3.14 = {
-		holder = VietTrieu17 # Tuan Kiet
+		holder = VietTrieu17 # Dan
 	}
 	1197.5.22 = {
-		holder = VietTrieu18 # Minh Hoang
+		holder = VietTrieu18 # Doan
 	}
 	1226.10.3 = {
-		holder = VietTrieu19 # Hoang Nguyen
+		holder = VietTrieu19 # Du
 	}
 	1258.7.16 = {
-		holder = VietTrieu20 # Bao Chinh
+		holder = VietTrieu20 # Cong Tin
 	}
 	1289.2.24 = {
-		holder = VietTrieu21 # Quoc Hung
+		holder = VietTrieu21 # Tu Tan
 	}
 	1316.4.11 = {
-		holder = VietTrieu22 # Vinh Huy (alive past 1337)
+		holder = VietTrieu22 # Nhu Thuyet
 	}
 }
 
-c_lam_thao = { # Lam Thao
+c_lam_thao = { # Phong Châu
 	300.1.1 = {
 		change_development_level = 12
 	}
 	730.1.1 = {
-		holder = ToMB1 # Vinh (covers 769 bookmark)
+		holder = ToMB1 # Cat Loi
 		government = celestial_government
 	}
 	736.11.18 = {
-		holder = ToMB2 # Quoc Hung
+		holder = ToMB2 # An Thuan
 	}
 	764.5.7 = {
-		holder = ToMB3 # Nhat Canh
+		holder = ToMB3 # Nhan
 		liege = k_viet
 	}
 	793.9.29 = {
-		holder = ToMB4 # Huu Thuc
+		holder = ToMB4 # Thieu To
 	}
 	821.7.21 = {
-		holder = ToMB5 # Minh Tri
+		holder = ToMB5 # Van Hieu
 	}
 	849.2.3 = {
-		holder = ToMB6 # Toan Trung
+		holder = ToMB6 # Diem
 	}
 	878.4.16 = {
-		holder = ToMB7 # Khuong Minh
+		holder = ToMB7 # Van
 	}
 	907.8.9 = {
-		holder = ToMB8 # Van Long
+		holder = ToMB8 # Sam
 	}
 	935.3.25 = {
-		holder = ToMB9 # Nhan Phuc
+		holder = ToMB9 # Ung Dau
 	}
 	962.10.12 = {
-		holder = ToMB10 # Trong Ngo
+		holder = ToMB10 # Tu Canh
 		government = meritocratic_government
 	}
 	991.5.28 = {
-		holder = ToMB11 # Hoang Quan
+		holder = ToMB11 # Lan
 	}
 	1021.1.6 = {
-		holder = ToMB12 # Quoc Bao
+		holder = ToMB12 # Sam
 	}
 	1053.8.14 = {
-		holder = ToMB13 # Tuan Kiet
+		holder = ToMB13 # Vien
 	}
 	1066.1.1 = {
 		change_development_level = 18
@@ -134175,20 +135325,20 @@ c_lam_thao = { # Lam Thao
 		holder = viet_to_2 # Tô Trung Từ
 	}
 	1211.1.1 = {
-		holder = ToMB14 # Anh Viet — cadet branch continues
+		holder = ToMB14 # Mien
 	}
 	1252.4.11 = {
-		holder = ToMB15 # Minh Hoang
+		holder = ToMB15 # Lai
 	}
 	1283.9.27 = {
-		holder = ToMB16 # Nhat Vu
+		holder = ToMB16 # Tieu
 	}
 	1312.6.3 = {
-		holder = ToMB17 # Khuong Nghia (alive past 1337)
+		holder = ToMB17 # Gia Di
 	}
 }
 
-c_nong = { # Tày Nùng
+c_nong = { # Thông Nông
 	760.1.1 = {
 		holder = SEAsiaMB115 # Ramkhamhaeng
 		government = tribal_government
@@ -134230,26 +135380,26 @@ c_nong = { # Tày Nùng
 		holder = SEAsiaMB127 # Kaew Fa
 	}
 	1140.1.1 = {
-		holder = SEAsiaMB128 # Nor Fa
+		holder = SEAsiaMB128 # Langsheng
 	}
 	1180.1.1 = {
-		holder = SEAsiaMB129 # Homklao
+		holder = SEAsiaMB129 # Guangzhong
 	}
 	1210.1.1 = {
-		holder = SEAsiaMB130 # Kham Laeng
+		holder = SEAsiaMB130 # Qianwei
 	}
 	1250.1.1 = {
-		holder = SEAsiaMB131 # Ban Mueang
+		holder = SEAsiaMB131 # Shijian
 	}
 	1300.1.1 = {
-		holder = SEAsiaMB132 # Rung Kaenchai
+		holder = SEAsiaMB132 # Shengde
 	}
 	1325.1.1 = {
-		holder = SEAsiaMB133 # Ai Kham
+		holder = SEAsiaMB133 # Xingyuan
 	}
 }
 
-c_bac_kan = { # Vũ Lặc
+c_bac_kan = { # Thuọng Nguyên
 	760.1.1 = {
 		holder = SEAsiaMB115 # Ramkhamhaeng
 		government = tribal_government
@@ -134291,26 +135441,26 @@ c_bac_kan = { # Vũ Lặc
 		holder = SEAsiaMB127 # Kaew Fa
 	}
 	1140.1.1 = {
-		holder = SEAsiaMB128 # Nor Fa
+		holder = SEAsiaMB128 # Langsheng
 	}
 	1180.1.1 = {
-		holder = SEAsiaMB129 # Homklao
+		holder = SEAsiaMB129 # Guangzhong
 	}
 	1210.1.1 = {
-		holder = SEAsiaMB130 # Kham Laeng
+		holder = SEAsiaMB130 # Qianwei
 	}
 	1250.1.1 = {
-		holder = SEAsiaMB131 # Ban Mueang
+		holder = SEAsiaMB131 # Shijian
 	}
 	1300.1.1 = {
-		holder = SEAsiaMB132 # Rung Kaenchai
+		holder = SEAsiaMB132 # Shengde
 	}
 	1325.1.1 = {
-		holder = SEAsiaMB133 # Ai Kham
+		holder = SEAsiaMB133 # Xingyuan
 	}
 }
 
-c_yen_lo = { # Yen Lo
+c_yen_lo = { # Thất Nguyên
 	760.1.1 = {
 		holder = SEAsiaMB115 # Ramkhamhaeng
 		government = tribal_government
@@ -134352,22 +135502,22 @@ c_yen_lo = { # Yen Lo
 		holder = SEAsiaMB127 # Kaew Fa
 	}
 	1140.1.1 = {
-		holder = SEAsiaMB128 # Nor Fa
+		holder = SEAsiaMB128 # Langsheng
 	}
 	1180.1.1 = {
-		holder = SEAsiaMB129 # Homklao
+		holder = SEAsiaMB129 # Guangzhong
 	}
 	1210.1.1 = {
-		holder = SEAsiaMB130 # Kham Laeng
+		holder = SEAsiaMB130 # Qianwei
 	}
 	1250.1.1 = {
-		holder = SEAsiaMB131 # Ban Mueang
+		holder = SEAsiaMB131 # Shijian
 	}
 	1300.1.1 = {
-		holder = SEAsiaMB132 # Rung Kaenchai
+		holder = SEAsiaMB132 # Shengde
 	}
 	1325.1.1 = {
-		holder = SEAsiaMB133 # Ai Kham
+		holder = SEAsiaMB133 # Xingyuan
 	}
 }
 
@@ -134413,26 +135563,26 @@ c_cao_bang = { # Quảng Nguyên
 		holder = SEAsiaMB127 # Kaew Fa
 	}
 	1140.1.1 = {
-		holder = SEAsiaMB128 # Nor Fa
+		holder = SEAsiaMB128 # Langsheng
 	}
 	1180.1.1 = {
-		holder = SEAsiaMB129 # Homklao
+		holder = SEAsiaMB129 # Guangzhong
 	}
 	1210.1.1 = {
-		holder = SEAsiaMB130 # Kham Laeng
+		holder = SEAsiaMB130 # Qianwei
 	}
 	1250.1.1 = {
-		holder = SEAsiaMB131 # Ban Mueang
+		holder = SEAsiaMB131 # Shijian
 	}
 	1300.1.1 = {
-		holder = SEAsiaMB132 # Rung Kaenchai
+		holder = SEAsiaMB132 # Shengde
 	}
 	1325.1.1 = {
-		holder = SEAsiaMB133 # Ai Kham
+		holder = SEAsiaMB133 # Xingyuan
 	}
 }
 
-c_cingsae_si = { # Cingsae Si
+c_cingsae_si = { # Thuận An
 	760.1.1 = {
 		holder = SEAsiaMB115 # Ramkhamhaeng
 		government = tribal_government
@@ -134464,6 +135614,9 @@ c_cingsae_si = { # Cingsae Si
 	1040.1.1 = {
 		holder = SEAsiaMB124 # Nor Kham
 	}
+	1062.1.1 = { # Nung Tong Dan hands Shun’an over to the Song; run from Yongzhou
+		de_jure_liege = d_yongguan
+	}
 	1070.1.1 = {
 		holder = SEAsiaMB125 # Kham Koet
 	}
@@ -134474,26 +135627,26 @@ c_cingsae_si = { # Cingsae Si
 		holder = SEAsiaMB127 # Kaew Fa
 	}
 	1140.1.1 = {
-		holder = SEAsiaMB128 # Nor Fa
+		holder = SEAsiaMB128 # Langsheng
 	}
 	1180.1.1 = {
-		holder = SEAsiaMB129 # Homklao
+		holder = SEAsiaMB129 # Guangzhong
 	}
 	1210.1.1 = {
-		holder = SEAsiaMB130 # Kham Laeng
+		holder = SEAsiaMB130 # Qianwei
 	}
 	1250.1.1 = {
-		holder = SEAsiaMB131 # Ban Mueang
+		holder = SEAsiaMB131 # Shijian
 	}
 	1300.1.1 = {
-		holder = SEAsiaMB132 # Rung Kaenchai
+		holder = SEAsiaMB132 # Shengde
 	}
 	1325.1.1 = {
-		holder = SEAsiaMB133 # Ai Kham
+		holder = SEAsiaMB133 # Xingyuan
 	}
 }
 
-c_tu_long = { # Tú Long
+c_tu_long = { # Tụ Long
 	760.1.1 = {
 		holder = SEAsiaMB514 # Kham Laeng
 		government = tribal_government
@@ -134510,6 +135663,7 @@ c_tu_long = { # Tú Long
 	}
 	900.1.1 = {
 		holder = SEAsiaMB518 # Ramkhamhaeng
+		#de_jure_liege = k_dali # Yusseter
 	}
 	930.1.1 = {
 		holder = SEAsiaMB519 # Yod Suek
@@ -134536,22 +135690,22 @@ c_tu_long = { # Tú Long
 		holder = SEAsiaMB526 # Kham Suk
 	}
 	1140.1.1 = {
-		holder = SEAsiaMB527 # Saen Yodfa
+		holder = SEAsiaMB527 # Langsheng
 	}
 	1180.1.1 = {
-		holder = SEAsiaMB528 # Kham Koet
+		holder = SEAsiaMB528 # Zhibao
 	}
 	1210.1.1 = {
-		holder = SEAsiaMB529 # Lao Ming
+		holder = SEAsiaMB529 # Fafu
 	}
 	1250.1.1 = {
-		holder = SEAsiaMB530 # Ai Kham
+		holder = SEAsiaMB530 # Xiongfei
 	}
 	1300.1.1 = {
-		holder = SEAsiaMB531 # Nor Fa
+		holder = SEAsiaMB531 # Weiping
 	}
 	1325.1.1 = {
-		holder = SEAsiaMB532 # Homklao
+		holder = SEAsiaMB532 # Gongning
 	}
 }
 
@@ -134659,26 +135813,26 @@ c_tuyen_quang = { # Vị Long
 		holder = SEAsiaMB146 # Ramkhamhaeng
 	}
 	1140.1.1 = {
-		holder = SEAsiaMB147 # Yod Suek
+		holder = SEAsiaMB147 # Quanhui
 	}
 	1180.1.1 = {
-		holder = SEAsiaMB148 # Suea Khanfa
+		holder = SEAsiaMB148 # Chenggui
 	}
 	1210.1.1 = {
-		holder = SEAsiaMB149 # Rung Kaenchai
+		holder = SEAsiaMB149 # Zongdan
 	}
 	1250.1.1 = {
-		holder = SEAsiaMB150 # U Mueang
+		holder = SEAsiaMB150 # Guangyou
 	}
 	1300.1.1 = {
-		holder = SEAsiaMB151 # Kham Laeng
+		holder = SEAsiaMB151 # Jinman
 	}
 	1325.1.1 = {
-		holder = SEAsiaMB152 # Ban Mueang
+		holder = SEAsiaMB152 # Piji
 	}
 }
 
-c_lo = { # Dai Thong
+c_lo = { # Thu Vật
 	760.1.1 = {
 		holder = SEAsiaMB134 # Nor Fa
 		government = tribal_government
@@ -134720,26 +135874,26 @@ c_lo = { # Dai Thong
 		holder = SEAsiaMB146 # Ramkhamhaeng
 	}
 	1140.1.1 = {
-		holder = SEAsiaMB147 # Yod Suek
+		holder = SEAsiaMB147 # Quanhui
 	}
 	1180.1.1 = {
-		holder = SEAsiaMB148 # Suea Khanfa
+		holder = SEAsiaMB148 # Chenggui
 	}
 	1210.1.1 = {
-		holder = SEAsiaMB149 # Rung Kaenchai
+		holder = SEAsiaMB149 # Zongdan
 	}
 	1250.1.1 = {
-		holder = SEAsiaMB150 # U Mueang
+		holder = SEAsiaMB150 # Guangyou
 	}
 	1300.1.1 = {
-		holder = SEAsiaMB151 # Kham Laeng
+		holder = SEAsiaMB151 # Jinman
 	}
 	1325.1.1 = {
-		holder = SEAsiaMB152 # Ban Mueang
+		holder = SEAsiaMB152 # Piji
 	}
 }
 
-c_con_linh = { # Con Linh
+c_con_linh = { # Bình Nguyên
 	760.1.1 = {
 		holder = SEAsiaMB134 # Nor Fa
 		government = tribal_government
@@ -134781,22 +135935,22 @@ c_con_linh = { # Con Linh
 		holder = SEAsiaMB146 # Ramkhamhaeng
 	}
 	1140.1.1 = {
-		holder = SEAsiaMB147 # Yod Suek
+		holder = SEAsiaMB147 # Quanhui
 	}
 	1180.1.1 = {
-		holder = SEAsiaMB148 # Suea Khanfa
+		holder = SEAsiaMB148 # Chenggui
 	}
 	1210.1.1 = {
-		holder = SEAsiaMB149 # Rung Kaenchai
+		holder = SEAsiaMB149 # Zongdan
 	}
 	1250.1.1 = {
-		holder = SEAsiaMB150 # U Mueang
+		holder = SEAsiaMB150 # Guangyou
 	}
 	1300.1.1 = {
-		holder = SEAsiaMB151 # Kham Laeng
+		holder = SEAsiaMB151 # Jinman
 	}
 	1325.1.1 = {
-		holder = SEAsiaMB152 # Ban Mueang
+		holder = SEAsiaMB152 # Piji
 	}
 }
 
@@ -134842,22 +135996,22 @@ c_bao_lac = { # Bảo Lạc
 		holder = SEAsiaMB146 # Ramkhamhaeng
 	}
 	1140.1.1 = {
-		holder = SEAsiaMB147 # Yod Suek
+		holder = SEAsiaMB147 # Quanhui
 	}
 	1180.1.1 = {
-		holder = SEAsiaMB148 # Suea Khanfa
+		holder = SEAsiaMB148 # Chenggui
 	}
 	1210.1.1 = {
-		holder = SEAsiaMB149 # Rung Kaenchai
+		holder = SEAsiaMB149 # Zongdan
 	}
 	1250.1.1 = {
-		holder = SEAsiaMB150 # U Mueang
+		holder = SEAsiaMB150 # Guangyou
 	}
 	1300.1.1 = {
-		holder = SEAsiaMB151 # Kham Laeng
+		holder = SEAsiaMB151 # Jinman
 	}
 	1325.1.1 = {
-		holder = SEAsiaMB152 # Ban Mueang
+		holder = SEAsiaMB152 # Piji
 	}
 }
 
@@ -135004,53 +136158,53 @@ c_muang_so = { # Muang So
 		holder = SEAsiaMB100 # Kaew Fa
 	}
 	930.1.1 = {
-		holder = HaniMB1 # A_Chi
+		holder = HaniMB1 # Hebiao
 		liege = d_tonghai
 	}
 	938.9.25 = {
-		holder = HaniMB2 # A_Chy
+		holder = HaniMB2 # Liwa
 	}
 	966.11.8 = {
-		holder = HaniMB3 # A_Fo
+		holder = HaniMB3 # Wangpian
 	}
 	994.6.15 = {
-		holder = HaniMB4 # A_Ge
+		holder = HaniMB4 # Luoduo
 	}
 	1022.1.20 = {
-		holder = HaniMB5 # A_Ha
+		holder = HaniMB5 # Afu
 	}
 	1051.8.3 = {
-		holder = HaniMB6 # A_Ko
+		holder = HaniMB6 # Julang
 	}
 	1079.4.16 = {
-		holder = HaniMB7 # A_Mo
+		holder = HaniMB7 # Boli
 	}
 	1108.11.23 = {
-		holder = HaniMB8 # A_Ne
+		holder = HaniMB8 # Biaobang
 	}
 	1137.7.9 = {
-		holder = HaniMB9 # A_Nyi
+		holder = HaniMB9 # Naji
 	}
 	1165.12.28 = {
-		holder = HaniMB10 # A_Nyo
+		holder = HaniMB10 # Taie
 	}
 	1194.10.18 = {
-		holder = HaniMB11 # A_Rrie
+		holder = HaniMB11 # Wuni
 	}
 	1223.5.11 = {
-		holder = HaniMB12 # A_Shyr
+		holder = HaniMB12 # Zuoyu
 	}
 	1251.11.24 = {
-		holder = HaniMB13 # A_Sy
+		holder = HaniMB13 # Baifa
 	}
 	1280.8.30 = {
-		holder = HaniMB14 # A_Vi
+		holder = HaniMB14 # Junashi
 	}
 	1309.3.6 = {
-		holder = HaniMB15 # A_Zu
+		holder = HaniMB15 # Weize
 	}
 	1338.9.17 = {
-		holder = HaniMB16 # Ba_Cha (extends beyond 1337)
+		holder = HaniMB16 # Wangpian
 	}
 }
 
@@ -135331,7 +136485,7 @@ c_indrapura = { # Indrapura
 	}
 }
 
-c_mahaparvata = { # Mahaparvata
+c_mahaparvata = { # Châu Sa
 	300.1.1 = {
 		government = feudal_government
 	}
@@ -135538,7 +136692,7 @@ c_mahaparvata = { # Mahaparvata
 	}
 }
 
-c_kon_tum = { # Kon Tum
+c_kon_tum = { # Rongao
 	760.1.1 = {
 		holder = kuyMB33 # Sopath
 		government = tribal_government
@@ -135660,7 +136814,7 @@ c_bahnar = { # Bahnar
 	}
 }
 
-c_simhapura = { # Simhapura
+c_simhapura = { # Siṃhapura
 	300.1.1 = {
 		government = feudal_government
 	}
@@ -135990,7 +137144,7 @@ c_vijaya = { # Vijaya
 	}
 }
 
-c_ayun_pa = { # Ayun Pa
+c_ayun_pa = { # Madhyamagrāma
 	760.1.1 = {
 		holder = kuyMBb # Pich
 		government = tribal_government
@@ -136116,7 +137270,7 @@ c_aia_ru = { # Aia Ru
 	}
 }
 
-c_kauthara = { # Kauthara
+c_kauthara = { # Kauṭhāra
 	760.1.1 = {
 		holder = SEAsiaMB362 # Yashya
 		government = mandala_government
@@ -136181,7 +137335,7 @@ c_kauthara = { # Kauthara
 	}
 }
 
-c_visnupura_vn = { # Visnupura
+c_visnupura_vn = { # Viṣṇupura
 	760.1.1 = {
 		holder = SEAsiaMB381 # Suyana
 		government = mandala_government
@@ -136309,7 +137463,7 @@ c_kandarpapura = { # Kandarpapura
 	}
 }
 
-c_melhi = { # Melhi
+c_melhi = { # Lâm Bình
 	760.1.1 = {
 		holder = SEAsiaMB381 # Suyana
 		government = mandala_government
@@ -136340,6 +137494,9 @@ c_melhi = { # Melhi
 	}
 	1040.1.1 = {
 		holder = SEAsiaMB390 # Hatta
+	}
+	1069.1.1 = {
+		de_jure_liege = d_cu_duc
 	}
 	1070.1.1 = {
 		holder = SEAsiaMB391 # Triago
@@ -136373,7 +137530,7 @@ c_melhi = { # Melhi
 	}
 }
 
-c_panduranga = { # Panduranga
+c_panduranga = { # Pāṇḍuraṅga
 	760.1.1 = {
 		holder = SEAsiaMB343 # Triago
 		government = mandala_government
@@ -136437,7 +137594,7 @@ c_panduranga = { # Panduranga
 	}
 }
 
-c_baigaur = { # Baigaur
+c_baigaur = { # Braḥ Kānda
 	760.1.1 = {
 		holder = SEAsiaMB343 # Triago
 		government = mandala_government
@@ -136498,7 +137655,7 @@ c_baigaur = { # Baigaur
 	}
 }
 
-c_kraong = { # Kraong
+c_kraong = { # Zhenpu
 	760.1.1 = {
 		holder = SEAsiaMB343 # Triago
 		government = mandala_government
@@ -136559,7 +137716,7 @@ c_kraong = { # Kraong
 	}
 }
 
-c_cho_ro = { # Chơ Ro
+c_cho_ro = { # Cho Ro
 	760.1.1 = {
 		holder = SEAsiaMB343 # Triago
 		government = mandala_government
@@ -138577,6 +139734,100 @@ c_kampong_kdei = { # Kampong Kdei
 }
 
 c_aninditapura = { # Aninditapura - Hariharalaya and Yasodharapura (Angkor), the royal county; holders follow e_kambuja (k_chenla before 802)
+	750.1.1 = {
+		holder = 1000076070 # Rajendravarman I
+		government = mandala_government
+	}
+	790.1.1 = {
+		holder = 1000076071 # Mahipatavarman
+	}
+	802.1.1 = {
+		holder = 420010000 # Jayavarman II; the devaraja is consecrated on Mahendraparvata
+	}
+	835.1.1 = {
+		holder = khmer_varman_9 # Jayavarman III
+	}
+	877.1.1 = {
+		holder = 42000012 # Indravarman I
+	}
+	889.1.1 = {
+		holder = 42000013 # Yasovarman I, The Leper King
+	}
+	900.1.1 = {
+		holder = 42000014 # Harshavarman I
+	}
+	923.1.1 = {
+		holder = 42000015 # Ishanavarman II
+	}
+	928.1.1 = {
+		holder = 42000016 # Jayavarman IV
+	}
+	941.1.1 = {
+		holder = 42000017 # Harshavarman II
+	}
+	944.1.1 = {
+		holder = 42000018 # Rajendravarman II
+	}
+	968.1.1 = {
+		holder = 42001999 # Jayavarman V
+	}
+	1001.1.1 = {
+		holder = 42000020 # Udayadityavarman I
+	}
+	1002.1.1 = {
+		holder = 42002111 # Jayavirahvarman I
+	}
+	1011.1.1 = {
+		holder = 42000022 # Suryavarman I
+	}
+	1050.1.1 = {
+		holder = 42000024 # Udayadityavarman II
+	}
+	1066.1.1 = {
+		holder = 420025 # Harshavarman III
+	}
+	1080.1.1 = {
+		holder = 420023 # Jayarvarman VI
+	}
+	1107.1.1 = {
+		holder = 420028 # Dharanindravarman I
+	}
+	1113.1.1 = {
+		holder = 420030 # Suryavarman II
+	}
+	1150.1.1 = {
+		holder = 420031 # Dharanindravarman II
+	}
+	1156.1.1 = {
+		holder = 420032 # Yasovarman II
+	}
+	1165.1.1 = {
+		holder = 420033 # Tribhuvanadityavarman I
+	}
+	1177.1.1 = {
+		holder = 1000080047 # Jaya Indravarman IV of Champa, who sacked Yasodharapura in 1177
+	}
+	1181.1.1 = {
+		holder = 420034 # Jayavarman VII
+	}
+	1218.1.1 = {
+		holder = 420035 # Indravarman II
+	}
+	1243.1.1 = {
+		holder = 420036 # Jayavarman VIII
+	}
+	1295.1.1 = {
+		holder = 1000080101 # Indravarman III
+	}
+	1307.1.1 = {
+		holder = 1000080102 # Indrajayavarman
+	}
+	1327.1.1 = {
+		holder = 1000080103 # Jayavarman IX
+	}
+}
+
+c_purvadisa = { # Purvadisa, the eastern district of Angkor - Hariharalaya, Isvarapura and Mahendraparvata; holders as c_aninditapura
 	750.1.1 = {
 		holder = 1000076070 # Rajendravarman I
 		government = mandala_government
@@ -145764,17 +147015,17 @@ e_java = { # Yavadvipa
 	1268.1.1 = {
 		holder = 1000080676 # Kertanegara
 	}
-	#Warmadewa Dynasty - Start of the Majaphit
+	#Warmadewa Dynasty
 	1292.1.1 = {
 		holder = 1000080519 # Jayakatwang
-		name = MAJAPHIT
-		effect = {
-			set_capital_county = title:c_kahuripan
-		}
 	}
-	#Rajasa Dynasty (restored again)
+	#Rajasa Dynasty (restored again) - Start of Majapahit
 	1293.1.1 = {
 		holder = 1000080689 # Kertarajasa-Jayawardhana
+		name = MAJAPHIT
+		effect = {
+			set_capital_county = title:c_medang
+		}
 	}
 	1309.1.1 = {
 		holder = 1000080690 # Jayanegara
@@ -146549,6 +147800,9 @@ d_kalingga = { # Kalingga
 	900.1.1 = {
 		holder = javaMB5 # Dharmayawarman
 	}
+	929.1.1 = { # The court moves to east Java; from here the duchy is only the north coast
+		name = PASISIR
+	}
 	930.1.1 = {
 		holder = javaMB6 # Raharja
 	}
@@ -147162,6 +148416,56 @@ c_patapan = { # Patapan
 }
 
 c_nusalarang = { # Nusalarang
+	#Galuh Dynasty
+	678.1.1 = {
+		liege = "d_buni"
+	}
+	678.1.1 = {
+		holder = 1000080574 # Aji-Putih
+		government = mandala_government
+	}
+	721.1.1 = {
+		holder = 1000080575 # Tajimalela
+	}
+	778.1.1 = {
+		holder = 1000080576 # Jayabrata
+	}
+	830.1.1 = {
+		holder = 1000080577 # Jayabrata (split in two)
+	}
+	867.1.1 = {
+		change_development_level = 7
+	}
+	893.1.1 = {
+		holder = 1000080578 # Atmabrata
+	}
+	930.1.1 = {
+		holder = 1000080580 # Atmabrata (split in two)
+	}
+	998.1.1 = {
+		holder = 1000080581 # Wirajaya
+	}
+	1050.1.1 = {
+		holder = 1000080582 # Wirajaya (split in two)
+	}
+	1066.1.1 = {
+		change_development_level = 10
+	}
+	1114.1.1 = {
+		holder = 1000080583 # Mertalaya
+	}
+	1170.1.1 = {
+		holder = 1000080584 # Mertalaya (split in two)
+	}
+	1237.1.1 = {
+		holder = 1000080585 # Tirta-Kusuma
+	}
+	1300.1.1 = {
+		holder = 1000080586 # Tirta-Kusuma (split in two)
+	}
+}
+
+c_watukura = { # Watukura
 	#Galuh Dynasty
 	678.1.1 = {
 		liege = "d_buni"
@@ -149052,6 +150356,146 @@ c_bali_sea = { # Bali
 	}
 }
 
+c_julah = { # Julah
+	#Sailendra Dynasty
+	620.1.1 = {
+		liege = "k_yavakadvipa"
+	}
+	620.1.1 = {
+		holder = 1000080458 # Santanu
+		government = mandala_government
+	}
+	660.1.1 = {
+		holder = 1000080459 # Dapunta
+	}
+	674.1.1 = {
+		holder = 1000080460 # Shima
+	}
+	#Galuh Dynasty
+	695.1.1 = {
+		holder = 1000080569 # Mandiminyak
+	}
+	#Sailendra Dynasty (restored)
+	702.1.1 = {
+		holder = 1000080461 # Dewi-Parwati
+	}
+	#Galuh Dynasty (restored)
+	716.1.1 = {
+		holder = 1000080570 # Bratasenawa
+	}
+	#Sanjaya Dynasty
+	732.1.1 = {
+		holder = 1000080539 # Sanjaya
+	}
+	770.1.1 = {
+		holder = 1000080544 # Panangkaran
+	}
+	782.1.1 = {
+		holder = 1000080545 # Panunggalan
+	}
+	800.1.1 = {
+		holder = 1000080546 # Warak
+	}
+	819.1.1 = {
+		holder = 1000080547 # Garung
+	}
+	833.1.1 = {
+		holder = 1000080549 # Pikatan
+	}
+	856.1.1 = {
+		holder = javanese_sanjaya_07 # Lokapala I
+	}
+	867.1.1 = {
+		change_development_level = 3
+	}
+	#Warmadewa Dynasty
+	867.1.1 = {
+		liege = "d_bali_sea"
+	}
+	867.1.1 = {
+		holder = 1000080497 # Kesari
+	}
+	914.1.1 = {
+		holder = 1000080498 # Ugrasena
+	}
+	942.1.1 = {
+		holder = 1000080499 # Tabanendra
+	}
+	967.1.1 = {
+		holder = 1000080500 # Indrajayasinha
+	}
+	970.1.1 = {
+		holder = 1000080501 # Janasadhu
+	}
+	980.1.1 = {
+		holder = 1000080502 # Mahadewi
+	}
+	1007.1.1 = {
+		holder = 1000076188 # Udayana
+	}
+	1011.1.1 = {
+		holder = 1000080503 # Ajnadewi
+	}
+	1022.1.1 = {
+		holder = 1000080504 # Marakatapangkaja
+	}
+	1025.1.1 = {
+		holder = 1000076185 # Airlangga
+	}
+	1049.1.1 = {
+		holder = 1000076189 # Anak-Wungsu
+	}
+	1066.1.1 = {
+		change_development_level = 5
+	}
+	1077.1.1 = {
+		holder = 1000080505 # Walaprabhu
+	}
+	1088.1.1 = {
+		holder = 1000080506 # Wijayottungadewi
+	}
+	1101.1.1 = {
+		holder = 1000080507 # Suradhipa
+	}
+	#Jayasakti Dynasty
+	1133.1.1 = {
+		holder = 1000080521 # Jayasakti
+	}
+	1150.1.1 = {
+		holder = 1000080522 # Ragajaya
+	}
+	1178.1.1 = {
+		holder = 1000080523 # Jayapangus
+	}
+	1181.1.1 = {
+		holder = 1000080524 # Arjayadengjayaketana
+	}
+	1200.1.1 = {
+		holder = 1000080525 # Ekajayalancana
+	}
+	1204.1.1 = {
+		holder = 1000080526 # Adikuntiketana
+	}
+	1260.1.1 = {
+		holder = 1000080527 # Adidewalancana
+	}
+	1280.1.1 = {
+		holder = 1000080528 # Mahidewi
+	}
+	1284.1.1 = {
+		holder = 1000080529 # Kebo-Parud
+	}
+	1300.1.1 = {
+		holder = 1000080530 # Dharmottunga
+	}
+	1328.1.1 = {
+		holder = 1000080531 # Walajayakertaningrat
+	}
+	1332.1.1 = {
+		holder = 1000080532 # Astasura
+	}
+}
+
 c_lombok = { # Lombok
 	#Mentik Dynasty (placeholders)
 	750.1.1 = {
@@ -150200,6 +151644,74 @@ c_kambera = { # Kambera
 
 ## d_nipa
 c_manggarai = { # Manggarai
+	#Ruak Dynasty (placeholders)
+	750.1.1 = {
+		holder = 1000205038 # Mitra
+		government = wanua_government
+	}
+	780.1.1 = {
+		holder = 1000205039 # Luwes
+	}
+	810.1.1 = {
+		holder = 1000205040 # Pradapa
+	}
+	840.1.1 = {
+		holder = 1000201576 # Sapari
+	}
+	870.1.1 = {
+		holder = 1000201577 # Jumari
+	}
+	900.1.1 = {
+		holder = 1000201578 # Hardana
+	}
+	930.1.1 = {
+		holder = 1000201579 # Curiga
+	}
+	960.1.1 = {
+		holder = 1000201580 # Cingkrak
+	}
+	990.1.1 = {
+		holder = 1000201581 # Cepak
+	}
+	1020.1.1 = {
+		holder = 1000201582 # Sutikna
+	}
+	1050.1.1 = {
+		holder = 1000076129 # Wakiman
+	}
+	1080.1.1 = {
+		holder = 1000201583 # Saliman
+	}
+	1110.1.1 = {
+		holder = 1000201584 # Punjul
+	}
+	1140.1.1 = {
+		holder = 1000201585 # Padma
+	}
+	1170.1.1 = {
+		holder = 1000201586 # Nardi
+	}
+	1200.1.1 = {
+		holder = 1000201587 # Kunthara
+	}
+	1230.1.1 = {
+		holder = 1000201588 # Kusuma
+	}
+	1260.1.1 = {
+		holder = 1000201589 # Kacung
+	}
+	1290.1.1 = {
+		holder = 1000201590 # Prabawa
+	}
+	1320.1.1 = {
+		holder = 1000201591 # Digdaya
+	}
+	1350.1.1 = {
+		holder = 1000201592 # Made
+	}
+}
+
+c_solot = { # Solot
 	#Ruak Dynasty (placeholders)
 	750.1.1 = {
 		holder = 1000205038 # Mitra
@@ -153235,6 +154747,11 @@ e_srivijaya = { # Srivijaya
 	1060.1.1 = {
 		holder = 1000076193 # Dharmavira
 	}
+	1080.1.1 = { # Embassies come from Jambi from 1079 on
+		effect = {
+			set_capital_county = title:c_muaro_jambi
+		}
+	}
 	#Mauli Dynasty
 	1107.1.1 = {
 		holder = 1000080489 # Dharmasraja (placeholder)
@@ -154083,6 +155600,9 @@ c_muze = {
 	886.9.27 = {
 		holder = YiTribesShizong7  # Shy_Po
 	}
+	900.1.1 = {
+		#de_jure_liege = k_dali # Yusseter
+	}
 	905.1.1 = {
 		government = clan_government
 	}
@@ -154237,6 +155757,12 @@ c_huichuan = {
 	1325.1.1 = { holder = SEAsiaMB646	}
 }
 d_shimen = {
+	700.1.1 = {
+		name = YN_XIZHOU
+	}
+	865.1.1 = {
+		reset_name = yes
+	}
 	900.1.1 = { liege = k_dali government = clan_government	}
 	912.6.17 = {
 		holder = YiTribesWumeng8  # Lur_Ha
@@ -154289,6 +155815,9 @@ d_shimen = {
 	}
 }
 c_jianchang_1 = {
+	700.1.1 = {
+		name = YN_XIZHOU
+	}
 
 	730.1.1 = {
 		holder = YiTribesWumeng1  # Mu_Gu
@@ -154313,6 +155842,9 @@ c_jianchang_1 = {
 	
 	857.4.15 = {
 		holder = YiTribesWumeng6  # Qu_Po
+	}
+	865.1.1 = {
+		reset_name = yes
 	}
 	
 	884.12.8 = {
@@ -154451,6 +155983,9 @@ c_jingzhou_2 = {
 	}
 	1284.3.27 = {
 		holder = YiTribesBipan21  # Lur_Shy
+	}
+	1289.1.1 = {
+		name = YN_LIZHOU
 	}
 	1313.10.14 = {
 		holder = YiTribesBipan22  # Ke_Ddi (alive past 1337)
@@ -166135,19 +167670,34 @@ k_gapi = { # Gapi - Future Sultanate of Ternate. Like Tidore there's no real rec
 		government = wanua_government
 	}
 	1205.1.1 = {
-		holder = AsiaIsles_68 # Kilat
+		holder = AsiaIsles_68
 	}
-	1240.1.1 = {
+	1257.1.1 = {
 		holder = AsiaIsles_69 # Cico
 		government = mandala_government
 	}
-	1275.1.1 = {
+	1277.1.1 = {
 		holder = AsiaIsles_70 # Poit
 	}
-	1310.1.1 = {
+	1284.1.1 = {
 		holder = AsiaIsles_71 # Siale
 	}
-	1345.1.1 = {
+	1298.1.1 = {
+		holder = MB_ternate_kalabata # Kalabata
+	}
+	1304.1.1 = {
+		holder = MB_ternate_komala # Komala
+	}
+	1317.1.1 = {
+		holder = MB_ternate_patsaranga # Patsaranga Malamo
+	}
+	1322.1.1 = {
+		holder = MB_ternate_sidang_arif # Sidang Arif Malamo
+	}
+	1331.1.1 = {
+		holder = MB_ternate_paji # Paji Malamo
+	}
+	1332.1.1 = {
 		holder = AsiaIsles_72 # Syah Alam
 	}
 }
@@ -166547,19 +168097,34 @@ c_ternate = { # Ternate
 		holder = AsiaIsles_67 # Kudol
 	}
 	1205.1.1 = {
-		holder = AsiaIsles_68 # Kilat
+		holder = AsiaIsles_68
 	}
-	1240.1.1 = {
+	1257.1.1 = {
 		holder = AsiaIsles_69 # Cico
 		government = mandala_government
 	}
-	1275.1.1 = {
+	1277.1.1 = {
 		holder = AsiaIsles_70 # Poit
 	}
-	1310.1.1 = {
+	1284.1.1 = {
 		holder = AsiaIsles_71 # Siale
 	}
-	1345.1.1 = {
+	1298.1.1 = {
+		holder = MB_ternate_kalabata # Kalabata
+	}
+	1304.1.1 = {
+		holder = MB_ternate_komala # Komala
+	}
+	1317.1.1 = {
+		holder = MB_ternate_patsaranga # Patsaranga Malamo
+	}
+	1322.1.1 = {
+		holder = MB_ternate_sidang_arif # Sidang Arif Malamo
+	}
+	1331.1.1 = {
+		holder = MB_ternate_paji # Paji Malamo
+	}
+	1332.1.1 = {
 		holder = AsiaIsles_72 # Syah Alam
 	}
 }
@@ -166606,19 +168171,34 @@ c_tobelo = { # Tobelo
 		holder = AsiaIsles_67 # Kudol
 	}
 	1205.1.1 = {
-		holder = AsiaIsles_68 # Kilat
+		holder = AsiaIsles_68
 	}
-	1240.1.1 = {
+	1257.1.1 = {
 		holder = AsiaIsles_69 # Cico
 		government = mandala_government
 	}
-	1275.1.1 = {
+	1277.1.1 = {
 		holder = AsiaIsles_70 # Poit
 	}
-	1310.1.1 = {
+	1284.1.1 = {
 		holder = AsiaIsles_71 # Siale
 	}
-	1345.1.1 = {
+	1298.1.1 = {
+		holder = MB_ternate_kalabata # Kalabata
+	}
+	1304.1.1 = {
+		holder = MB_ternate_komala # Komala
+	}
+	1317.1.1 = {
+		holder = MB_ternate_patsaranga # Patsaranga Malamo
+	}
+	1322.1.1 = {
+		holder = MB_ternate_sidang_arif # Sidang Arif Malamo
+	}
+	1331.1.1 = {
+		holder = MB_ternate_paji # Paji Malamo
+	}
+	1332.1.1 = {
 		holder = AsiaIsles_72 # Syah Alam
 	}
 }
@@ -168617,6 +170197,18 @@ c_toraja = { # Toraja
 	}
 	1330.1.1 = {
 		holder = AsiaIsles_284 # Tunibatta
+	}
+}
+
+d_song_khwae = { # Song Khwae
+	1292.1.1 = {
+		de_jure_liege = k_sukhothai
+	}
+}
+
+d_phra_bang = { # Phra Bang
+	1292.1.1 = {
+		de_jure_liege = k_sukhothai
 	}
 }
 ### Yusseter: COMMENTED FOR TESTING

@@ -1149,16 +1149,16 @@ matano_mines_01_district = {
 	type = special
 }
 
-#angkor_market_01_district = { # Yusseter: Keep the excluded SEA Silk Road branch disabled.
-#	primary_building = angkor_market_01
-#
-#	#Fallback
-#	background = {
-#		reference = "gfx/interface/illustrations/event_scenes/market_east.dds"
-#	}
-#
-#	type = special
-#}
+angkor_market_01_district = {
+	primary_building = angkor_market_01
+
+	#Fallback
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/market_east.dds"
+	}
+
+	type = special
+}
 
 constantinople_market_01_district = {
 	primary_building = constantinople_market_01

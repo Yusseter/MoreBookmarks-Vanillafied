@@ -1003,8 +1003,8 @@ assign_japanese_house_name_options_effect = {
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Kanbe }
 		}
 		1 = { # KUKI
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Kuki TITLE = title:c_ise } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_ise }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Kuki TITLE = title:c_shima } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_shima }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Kuki }
 		}
 		1 = { # SEKI
@@ -1425,8 +1425,8 @@ assign_japanese_house_name_options_effect = {
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Kaneko }
 		}
 		1 = { # KASAI
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Kasai TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Kasai TITLE = title:c_shimosa } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_shimosa }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Kasai }
 		}
 		1 = { # KASUKABE

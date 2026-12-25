@@ -1,0 +1,3294 @@
+﻿# The Silk Road: one gapless road network under the arrows of common/connection_arrows/silk_road_arrows.txt.
+# Each road is one leg of tgp_silk_road_refresh_road_modifiers_effect (10_dlc_tgp_silk_road_scripted_effects.txt).
+# Every province touches the next one on the map or has a crossing to it in map_data/adjacencies.csv.
+
+### Zǐwǔguān to Pútáochéng (first)
+silk_jingzhao_to_fengxiang_road = {
+	tier = 1
+	provinces = { # Yusseter
+		10430 # Cháng'ān
+		12218 # Zhouzhi
+		10134 # Mei
+		12206 # Tianxing
+	}
+}
+silk_fengxiang_to_lanzhou_longxi_road = {
+	tier = 0
+	provinces = { # Yusseter
+		12206 # Tianxing
+		12205 # Wushan
+		12356 # Qīngshuǐxiàn
+		12357 # Chengji
+		12359 # Lǒngxī
+		12354 # Wèiyuánxiàn
+		12360 # Dídàoxiàn
+		12368 # Jincheng
+	}
+}
+silk_lanzhou_longxi_to_gaotai_road = {
+	tier = 0
+	provinces = { # Yusseter
+		12368 # Jincheng
+		9526 # Wǔshèngyì
+		9524 # Wūchéng
+		23320 # Ānyuǎn
+		9523 # Chāngsōng
+		9521 # Gūzāng
+		23321 # Wǔ'ān
+		9516 # Fānhé
+		23322 # Jiāochéng
+		23323 # Dàdǒu
+		23334 # Yānzhīshān
+		9514 # Shāndān
+		9513 # Zhāngyè
+		23332 # Gǒngbǐ
+		9501 # Liǎoquán
+		9502 # Jiànkāng
+	}
+}
+silk_gaotai_to_suzhou_road = {
+	tier = 1
+	provinces = {
+		9502 # Jiànkāng
+		9498 # Fúlù
+		9494 # Jiǔquán
+	}
+}
+silk_suzhou_to_yumenguan_road = {
+	tier = 1
+	provinces = { # Yusseter
+		9494 # Jiǔquán
+		9493 # Jiāgǔ
+		9492 # Shātóu
+		9491 # Yùmén
+		9487 # Dúdēngshān
+		9486 # Héhé
+		9481 # Jìnchāng
+		23340 # Xuánquán
+		9482 # Chánglè
+		23343 # Jiētíng
+		23337 # Xīnchéng
+		9476 # Dūnhuáng
+		23338 # Lónglè
+		9474 # Xīguān
+	}
+}
+silk_yumenguan_to_dunhuang_road = {
+	tier = 1
+	provinces = {
+		9474 # Yùmén Gùguān
+		9475 # Míngshā
+		7997 # Besh-toghrak
+		21265 # Kum-kuduk
+		7993 # Koshe-langza
+		7998 # Lowaza
+		7999 # Túnchéng
+	}
+}
+silk_dunhuang_to_charkliq_road = {
+	tier = 1
+	provinces = {
+		7999 # Túnchéng
+		1442 # Lop
+	}
+}
+silk_charkliq_to_luobupo_road = {
+	tier = 0
+	provinces = {
+		1442 # Lop
+		1448 # Pútáochéng
+	}
+}
+
+### Pútáochéng to Gurganj (second)
+silk_luobupo_to_luntai_road = {
+	tier = 0
+	provinces = {
+		1448 # Pútáochéng
+		7992 # Arghan
+		21266 # Tikenlik
+		7991 # Shāduī fēng
+		7988 # Korla
+		7982 # Yúshù
+		7989 # Yúlín
+		21279 # Lóngquán
+		7978 # Dōngyípì
+		7980 # Bügür
+	}
+}
+silk_miran_to_charkliq_road = {
+	tier = 0
+	provinces = {
+		7999 # Túnchéng
+		7990 # Jahan-say
+		1442 # Lop
+	}
+}
+silk_luntai_to_aksu_road = {
+	tier = 0
+	provinces = {
+		7980 # Bügür
+		21277 # Chì'àn
+		21275 # Yaqa
+		7979 # Subaši
+		1444 # Küsän
+		7975 # Qumtura
+		7974 # Jùpíluó
+		21268 # Āxīyán
+		1445 # Barman
+	}
+}
+silk_aksu_to_kashgar_road = {
+	tier = 0
+	provinces = {
+		1445 # Barman
+		21272 # Jìzhuó
+		7971 # Tumšuq
+		21235 # Qíshān
+		7969 # Barčuq
+		7968 # Aqsaq Maral
+		21234 # Toγraqlïq
+		21214 # Khan-öy
+		21215 # Dámàn
+	}
+}
+silk_daman_cheng_to_kashgar_road = {
+	tier = 0
+	provinces = {
+		21215 # Dámàn
+		1439 # Kāšġar
+	}
+}
+silk_kashgar_to_opal_road = {
+	tier = 0
+	provinces = {
+		1439 # Kāšġar
+		21213 # Taman
+		7962 # Upal
+		21219 # Barxan
+		7966 # Uluγčat
+	}
+}
+silk_opal_to_khojand_road = {
+	tier = 0
+	provinces = {
+		7966 # Uluγčat
+		7967 # Qavaq Art
+		4431 # Nawqad
+		4427 # Qūbā
+		4439 # Marghinān
+		4428 # Khuwākand
+		4419 # Kand-i Bādām
+		18418 # Samghar
+		903 # Khujand
+	}
+}
+silk_khojand_to_buzmajan_road = {
+	tier = 0
+	provinces = {
+		903 # Khujand
+		18410 # Shāwkath
+		4417 # Khāwaṣ
+		4412 # Dīzak
+		18409 # Khudaysar
+		4408 # Barkath
+	}
+}
+silk_buzmajan_to_bukhara_road = {
+	tier = 0
+	provinces = {
+		4408 # Barkath
+		4407 # Wadhār
+		4404 # Samarqand
+		18400 # Zarman
+		4403 # Rabinjan
+		4402 # Dabūsiyya
+		4401 # Karmīniya
+		4398 # Ṭawāwīs
+		18351 # Shargh
+		4394 # Bukhārā
+	}
+}
+silk_bukhara_to_firabr_road = {
+	tier = 0
+	provinces = {
+		4394 # Bukhārā
+		18354 # Afshīna
+		4243 # Amdīza
+		4242 # Firabr
+	}
+}
+silk_firabr_to_hazarasp_road = {
+	tier = 1
+	provinces = {
+		4242 # Firabr
+		4440 # Ṭāhiriyya
+		4441 # Darghān
+		18471 # Dahan-i Shīr
+		4443 # Sadwar
+		4450 # Hazārasp
+	}
+}
+silk_hazarasp_to_gurganj_road = {
+	tier = 0
+	provinces = {
+		4450 # Hazārasp
+		18470 # Zardūkh
+		4451 # Kardarānkhwās
+		18469 # Madra
+		4449 # Ardakhushmīthan
+		18460 # Andarastān
+		4453 # Rūzvand
+		18458 # Khānqāh-i Kubrā
+		4456 # Gurganj
+	}
+}
+
+### Gurganj to Dowin (third)
+silk_gurganj_to_akkityk_road = {
+	tier = 0
+	provinces = {
+		4456 # Gurganj
+		4457 # Waraghdih
+		4458 # Barātakīn
+		7090 # Urgha
+		623 # Qurghancha
+		7070 # Qassarma
+		621 # Yaghindī
+	}
+}
+silk_akkityk_to_itil_road = {
+	tier = 0
+	provinces = { # Yusseter
+		621 # Yaghindī
+		7067 # Jākhsh
+		7231 # Iman
+		7230 # Qaynar
+		22852 # Tas-Keshu
+		7228 # Töben Saghız
+		618 # Saray-Jük
+		5317 # Qaraghayly
+		22689 # Jaltır
+		22638 # Beshqız
+		5346 # Choghat
+		5313 # Qıghach
+		620 # Atil
+	}
+}
+silk_itil_to_astrakhan_road = {
+	tier = 0
+	provinces = { # Yusseter
+		620 # Atil
+		22636 # Sumerkent
+		5311 # Hajji Tarkhan
+	}
+}
+silk_itil_to_saray_road = {
+	tier = 0
+	provinces = { # Yusseter
+		620 # Atil
+		22636 # Sumerkent
+		22634 # Aq-Saray
+		619 # Saray
+	}
+}
+silk_saray_to_azov_road = {
+	tier = 0
+	provinces = { # Yusseter
+		619 # Saray
+		5334 # Chibaqarı
+		605 # Tortanlı
+		5333 # Arpa
+		22614 # Jutovo
+		5315 # Qurman-yar
+		607 # Sharkil
+		5332 # Sal
+		5288 # Semiqaraqor
+		22617 # Buzuq
+		22578 # Azaq
+	}
+}
+silk_azov_to_zichia_road = {
+	tier = 0
+	provinces = { # Yusseter
+		22578 # Azaq
+		597 # Yaqariya
+		22557 # Bachinachi
+		599 # Chelbash
+		5337 # Beysugh
+		5336 # Kerpeli
+		5289 # Shaqraq
+		22551 # Kikopa
+		22550 # Kopa
+		22549 # Phanagoria
+		598 # Tmutarakan
+		9838 # Mapa
+		12801 # Abin
+		5296 # Afips
+		5297 # Psekups
+	}
+}
+silk_zichia_to_dvaleti_road = {
+	tier = 0
+	provinces = { # Yusseter
+		5297 # Psekups
+		12806 # Pshekh
+		12790 # Moshchevaya Balka
+		5299 # Maghas
+		5300 # Nizhny Arkhyz
+		12796 # Senty
+		606 # Fust
+		5302 # Chegem
+		12886 # Digoria
+		5752 # Kasriskari
+	}
+}
+silk_dvaleti_to_tori_road = {
+	tier = 0
+	provinces = { # Yusseter
+		5752 # Kasriskari
+		5751 # Oni
+		21509 # Nikortsminda
+		21504 # Gelati
+		601 # Kutatisi
+		5753 # Geguti
+		5756 # Vartsikhe
+		5757 # Shorapani
+		9895 # Atskuri
+		9896 # Tori
+	}
+}
+silk_tori_to_tbilisi_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9896 # Tori
+		679 # Gori
+		5743 # Uplistsikhe
+		21471 # Kvenipnevi
+		5764 # Mtskheta
+		9899 # Sioni
+		5759 # Tpilisi
+	}
+}
+silk_tbilisi_to_hayk_road = {
+	tier = 0
+	provinces = { # Yusseter
+		5759 # Tpilisi
+		21461 # Samshvilde
+		5761 # Bolnisi
+		1013 # Loṙi
+		5727 # Kowmayri
+		9920 # Širakawan
+		21401 # Tʿalin
+		21402 # Arowč
+		9918 # Aštarak
+		5728 # Erewan
+	}
+}
+silk_hayk_to_dvin_road = {
+	tier = 0
+	provinces = {
+		5728 # Erewan
+		672 # Dowin
+	}
+}
+
+### Zǐwǔguān to Lhasa (fourth)
+silk_jingzhao_to_lizhou_hanzhong_road = {
+	tier = 1
+	provinces = { # Yusseter
+		10430 # Cháng'ān
+		12218 # Zhouzhi
+		13066 # Zhenfu
+		8787 # Xīngdào
+		8788 # Nanzheng
+		8789 # Xi
+		8790 # Sānquán
+		13107 # Miangu
+	}
+}
+silk_lizhou_hanzhong_to_chengdu_road = {
+	tier = 1
+	provinces = { # Yusseter
+		13107 # Miangu
+		8794 # Jiameng
+		8800 # Puan
+		8338 # Weicheng
+		7787 # Deyang
+		7513 # Luo
+		12284 # Xinfan
+		12283 # Chéngdū
+	}
+}
+silk_chengdu_to_pelyul_road = {
+	tier = 0
+	provinces = { # Yusseter
+		12283 # Chéngdū
+		14213 # Jìnyuán
+		12287 # Linqiong
+		12534 # Huojing
+		12278 # Baizhang
+		12281 # Yandao
+		12282 # Rongjing
+		12269 # Nuozuo
+		12277 # Beilu
+		9330 # Lhagang
+		21702 # Hada
+		9334 # Tawu
+		9335 # Khöpo
+		9325 # Litang
+		9339 # Rabgyé
+		9336 # Chakdü
+		9352 # Samar
+		9326 # Katok
+	}
+}
+silk_pelyul_to_lhatok_road = {
+	tier = 0
+	provinces = {
+		9326 # Katok
+		9344 # Palpung
+		9308 # Jomda
+	}
+}
+silk_katok_to_pelyul_road = {
+	tier = 0
+	provinces = {
+		9326 # Katok
+		9352 # Pelyül
+	}
+}
+silk_jomda_to_lhatok_road = {
+	tier = 0
+	provinces = {
+		9308 # Jomda
+		9303 # Lhatok
+	}
+}
+silk_lhatok_to_qamdo_road = {
+	tier = 1
+	provinces = {
+		9303 # Lhatok
+		9302 # Chamdo
+	}
+}
+silk_qamdo_to_baqen_road = {
+	tier = 1
+	provinces = { # Yusseter
+		9302 # Chamdo
+		9300 # Riwoché
+		9386 # Gope
+		9299 # Tengchen
+		21685 # Gare
+		9298 # Lhashi
+		9295 # Drachen
+	}
+}
+silk_baqen_to_lhasa_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9295 # Drachen
+		9294 # Sok
+		9293 # Shag
+		9255 # Nagchu
+		9357 # Namra
+		9256 # Barom
+		21641 # Reting
+		9243 # Lungshö
+		9242 # Langthang
+		9237 # Lhasa
+	}
+}
+
+### Lhasa to Lohāwar (fifth)
+silk_lhasa_to_nyalam_road = {
+	tier = 1
+	provinces = { # Yusseter
+		9237 # Lhasa
+		9238 # Sangphu
+		9245 # Chushur
+		21644 # Pede
+		21656 # Ralung
+		21653 # Nenying
+		9197 # Changra
+		9198 # Shalu
+		9194 # Chumig
+		9190 # Sakya
+		21658 # Mabja
+		9186 # Dingri
+		21662 # Langkhor
+		9183 # Nyanang
+	}
+}
+silk_nyalam_to_gyirong_road = {
+	tier = 0
+	provinces = {
+		9183 # Nyanang
+		9181 # Kyirong
+	}
+}
+silk_gyirong_to_tsaparang_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9181 # Kyirong
+		9182 # Dzongkar
+		9083 # Saga
+		9082 # Lhaktsang
+		9075 # Tradun
+		21675 # Baryang
+		9076 # Samsang
+		9071 # Argok Tso
+		9070 # Tsona Tso
+		21674 # Barkha
+		9086 # Tirthapuri
+		9054 # Phyiwang
+	}
+}
+silk_tsaparang_to_chamba_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9054 # Phyiwang
+		9052 # Tsaparang
+		21665 # Zarang
+		21666 # Shipki
+		9044 # Nako
+		9045 # Tabo
+		9046 # Dhankar
+		21663 # Kyibar
+		9047 # Kardang
+		20454 # Trilokanātha
+		20455 # Kugtī
+		7945 # Brahmapura
+		7946 # Campā
+	}
+}
+silk_demchok_to_leh_road = {
+	tier = 0
+	provinces = {
+		9006 # Demchok
+		9008 # Chushul
+		9003 # Shey
+		9002 # Leh
+	}
+}
+silk_demchok_to_tsaparang_road = {
+	tier = 0
+	provinces = {
+		9006 # Demchok
+		9038 # Rala
+		9056 # Pemoche
+		9054 # Phyiwang
+	}
+}
+silk_leh_to_chamba_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9002 # Leh
+		21681 # Nyarma
+		9014 # Zangla
+		9016 # Phugtal
+		21668 # Baralacha
+		9047 # Kardang
+		20454 # Trilokanātha
+		20455 # Kugtī
+		7945 # Brahmapura
+		7946 # Campā
+	}
+}
+silk_chamba_to_lahur_road = {
+	tier = 0
+	provinces = {
+		7946 # Campā
+		3434 # Nagarakoṭa
+		20435 # Masrūr
+		20429 # Dasūyā
+		3432 # Pathānkoṭ
+		19172 # Kalānaur
+		1362 # Lohāwar
+	}
+}
+
+### Lohāwar to Dowin (sixth)
+silk_lahur_to_purushapura_road = {
+	tier = 0
+	provinces = {
+		1362 # Lohāwar
+		19189 # Asarūr
+		19191 # Pindī Bhaṭṭiyān
+		3425 # Phalia
+		1192 # Bherā
+		1341 # Nandana
+		19209 # Jailam
+		19213 # Pindi Gheb
+		3442 # Nīlāb
+		19204 # Akōra
+		1342 # Puruṣapura
+	}
+}
+silk_purushapura_to_parwan_road = {
+	tier = 0
+	provinces = {
+		1342 # Puruṣapura
+		19203 # Jām
+		4516 # Nagarahār
+		17901 # Dunpūr
+		18151 # Drūta
+		4508 # Lamghān
+		4346 # Hūpiyān
+	}
+}
+silk_parwan_to_herat_road = {
+	tier = 0
+	provinces = { # Yusseter
+		4346 # Hūpiyān
+		4344 # Parwān
+		17905 # Ghōrband
+		17895 # Shahr-i Ḍaḥḥāk
+		4343 # Bāmiyān
+		4232 # Ribāṭ-i Karwān
+		24397 # Kashī
+		4226 # Āhangarān
+		4225 # Fīrūzkūh
+		24395 # Nāb
+		18106 # Marābādh
+		24404 # Tūrān
+		18104 # Bāshān
+		4215 # Herāt
+	}
+}
+silk_parwan_to_kabul_road = {
+	tier = 1
+	provinces = {
+		4346 # Hūpiyān
+		4504 # Kābul
+	}
+}
+silk_herat_to_bakharz_road = {
+	tier = 0
+	provinces = { # Yusseter
+		4215 # Herāt
+		4217 # Mālīn
+		24403 # Tīzān
+		24402 # Zandajān
+		4207 # Būshanj
+		18107 # Farjird
+		4208 # Tāybād
+	}
+}
+silk_bakharz_to_asfand_road = {
+	tier = 1
+	provinces = {
+		4208 # Tāybād
+		4210 # Būzjān
+		4014 # Farhādjird
+	}
+}
+silk_asfand_to_rivand_road = {
+	tier = 1
+	provinces = {
+		4014 # Farhādjird
+		17815 # Qaṣr al-Rīḥ
+		17814 # Bushtfurūsh
+		4017 # Nīshāpūr
+		18202 # Shādyākh
+		4018 # Rīwand
+	}
+}
+silk_rivand_to_damghan_road = {
+	tier = 0
+	provinces = {
+		4018 # Rīwand
+		18194 # Jalīn
+		4020 # Sabzawār
+		17810 # Khudāshāh
+		18197 # Baḥrābād
+		4023 # Āzādwār
+		4022 # Jājarm
+		18190 # Mughz
+		4025 # Bisṭām
+		17802 # Ḥaddāda
+		4026 # Dāmghān
+	}
+}
+silk_damghan_to_rayy_road = {
+	tier = 1
+	provinces = {
+		4026 # Dāmghān
+		18186 # Jarmjūy
+		18187 # Āhuwān
+		4045 # Simnān
+		17806 # Lāsgird
+		4046 # Khuwār
+		17769 # Sar Darra
+		4319 # Rayy
+	}
+}
+silk_rayy_to_hamadan_road = {
+	tier = 1
+	provinces = {
+		4319 # Rayy
+		18164 # Fashāfūya
+		4321 # Mashkūya
+		18181 # Aznāw
+		4329 # Darguzīn
+		18180 # Būzanjird
+		4333 # Hamadān
+	}
+}
+silk_hamadan_to_tabriz_road = {
+	tier = 1
+	provinces = {
+		4333 # Hamadān
+		17747 # Karkahar
+		4328 # Sardrūd
+		18182 # Walāj
+		4327 # Suhraward
+		4549 # Shīz
+		4547 # Hasht-rūd
+		4003 # Mayānij
+		4539 # Ūjān
+		4537 # Tabrīz
+	}
+}
+silk_tabriz_to_dvin_road = {
+	tier = 0
+	provinces = { # Yusseter
+		4537 # Tabrīz
+		17791 # Shabistar
+		4536 # Marand
+		18267 # Gargar
+		5787 # J̌ułay
+		21437 # Ernǰak
+		21439 # Čahowk
+		9910 # Pṙošaberd
+		672 # Dowin
+	}
+}
+
+### Nánhǎixiàn to Chéngdūxiàn (seventh)
+silk_guangzhou_1_to_shaoguan_guang_road = {
+	tier = 1
+	provinces = { # Yusseter
+		8892 # Nanhai
+		12983 # Qīngyuǎn
+		12982 # Huáijí
+		8903 # Hankuang
+		8905 # Qujiang
+	}
+}
+silk_shaoguan_guang_to_hengshan_road = {
+	tier = 1
+	provinces = { # Yusseter
+		8905 # Qujiang
+		8906 # Lechang
+		8967 # Zixing
+		13122 # Yongxing
+		8968 # Leiyang
+		8970 # Hengyang
+	}
+}
+silk_hengshan_to_changsha_road = {
+	tier = 1
+	provinces = { # Yusseter
+		8970 # Hengyang
+		13137 # Hengshan
+		12989 # Changsha
+		12988 # Xiangtan
+	}
+}
+silk_liling_to_changsha_tanzhou_road = {
+	tier = 1
+	provinces = { # Yusseter
+		12988 # Xiangtan
+		12989 # Changsha
+	}
+}
+silk_changsha_to_yuezhou_chu_road = {
+	tier = 0
+	provinces = { # Yusseter
+		12989 # Changsha
+		13159 # Xiangyin
+	}
+}
+silk_yuezhou_chu_to_zigui_road = {
+	tier = 0
+	provinces = { # Yusseter
+		13159 # Xiangyin
+		13021 # Yuánjiāng
+		13154 # Longyang
+		12098 # Wuling
+		12097 # Liyang
+		12095 # Gong'an
+		12092 # Yidu
+		12086 # Zigui
+	}
+}
+silk_xiangyin_to_baling_yuezhou_road = {
+	tier = 0
+	provinces = { # Yusseter
+		13159 # Xiangyin
+		10399 # Baling
+	}
+}
+silk_zigui_to_wanzhou_road = {
+	tier = 0
+	provinces = { # Yusseter
+		12086 # Zigui
+		12085 # Badong
+		8782 # Wūshān
+		8784 # Fengjie
+		8785 # Yunan
+		8776 # Nanpu
+	}
+}
+silk_wanzhou_to_chengdu_road = {
+	tier = 1
+	provinces = { # Yusseter
+		8776 # Nanpu
+		8775 # Wuning
+		8780 # Linjiang
+		8781 # Dianjiang
+		12079 # Lewen
+		10446 # Ba
+		8757 # Shíjìngxiàn
+		8756 # Suining
+		8755 # Fangyi
+		13019 # Ānjū
+		12958 # Yang'an
+		12283 # Chéngdū
+	}
+}
+
+### Pútáochéng to Kāšġar (eighth)
+silk_charkliq_to_niya_road = {
+	tier = 1
+	provinces = {
+		1442 # Lop
+		9600 # Nǔzhī
+		9601 # Tèlè jǐng
+		7994 # Qiěmò hé
+		1441 # Čarčan
+		9602 # Xīlìzhī jǐng
+		7995 # Xiān jǐng
+		9603 # Endere
+		9604 # Wùzhē
+		9605 # Niya
+	}
+}
+silk_niya_to_urungqash_road = {
+	tier = 0
+	provinces = {
+		9605 # Niya
+		21253 # Yídù
+		9606 # Pénghuái
+		21252 # Pa'
+		9608 # Birgaṃdara
+		9612 # Shi-ro-nya
+		9609 # Ürüŋqaš
+	}
+}
+silk_urungqash_to_khotan_road = {
+	tier = 1
+	provinces = {
+		9609 # Ürüŋqaš
+		1440 # Khotan
+	}
+}
+silk_khotan_to_yarkand_road = {
+	tier = 1
+	provinces = {
+		1440 # Khotan
+		9613 # Qaraqaš
+		21245 # Wěiguān
+		21238 # Gùchéng
+		9614 # Gūma
+		9615 # Jíliáng
+		21239 # Bešarïq
+		9616 # Čakuka
+		21236 # Poskam
+		1438 # Yārkand
+	}
+}
+silk_yarkand_to_shuangqu_road = {
+	tier = 1
+	provinces = {
+		1438 # Yārkand
+		21221 # Shuāngqú
+	}
+}
+silk_yarkand_to_kashgar_road = {
+	tier = 1
+	provinces = {
+		21221 # Shuāngqú
+		7958 # Bànchéng
+		21215 # Dámàn
+	}
+}
+
+### Itil to Tpilisi (ninth)
+silk_astrakhan_to_samander_road = {
+	tier = 0
+	provinces = { # Yusseter
+		5311 # Hajji Tarkhan
+		5312 # Bashsız
+		22642 # Yasıbash
+		22643 # Aq-Köl
+		5343 # Qumā
+		5307 # Besh-Quduq
+		5305 # Samandar
+	}
+}
+silk_samander_to_shirvan_road = {
+	tier = 0
+	provinces = { # Yusseter
+		5305 # Samandar
+		22652 # Tümen
+		5342 # Balanjar
+		5304 # Tarqū
+		17470 # Bāshlī
+		17453 # Dāgh-bārī
+		674 # Derbent
+		17445 # Mihyāriyya
+		5341 # Masqaṭ
+		17446 # Shābarān
+		9903 # Khursān
+		9904 # Bughurd
+		669 # Shamākhī
+	}
+}
+silk_shirvan_to_tbilisi_road = {
+	tier = 0
+	provinces = {
+		669 # Shamākhī
+		17444 # Layzān
+		5774 # Qabala
+		673 # Shaki
+		5770 # Eldari
+		9900 # Gareja
+		5760 # Rustavi
+		5759 # Tpilisi
+	}
+}
+
+### Caṭṭagrāma to Pāṭaliputra (tenth)
+silk_chatigama_to_samatata_road = {
+	tier = 0
+	provinces = { # Yusseter
+		828 # Caṭṭagrāma
+		829 # Candranātha
+		20170 # Pilak
+		1318 # Devaparvata
+	}
+}
+silk_samatata_to_bikrampur_road = {
+	tier = 0
+	provinces = {
+		1318 # Devaparvata
+		1131 # Karmānta
+		834 # Chāndpur
+		1319 # Vikramapura
+	}
+}
+silk_bikrampur_to_gauda_road = {
+	tier = 0
+	provinces = {
+		1319 # Vikramapura
+		1240 # Fatḥābād
+		20163 # Maḥmūdābād
+		20120 # Jalaṅgī
+		1243 # Śaktipura
+		842 # Karṇasuvarṇa
+		20114 # Sāgardīghi
+	}
+}
+silk_gauda_to_kajangala_road = {
+	tier = 0
+	provinces = {
+		20114 # Sāgardīghi
+		20116 # Pāikoṛ
+		843 # Kajaṅgala
+	}
+}
+silk_kajangala_to_magadha_road = {
+	tier = 0
+	provinces = {
+		843 # Kajaṅgala
+		20073 # Mandāra
+		871 # Campāpurī
+		20072 # Sultānganj
+		1152 # Mudgagiri
+		870 # Kṛmilā
+		867 # Odantapurī
+		20062 # Fatuhā
+		1154 # Pāṭaliputra
+	}
+}
+
+### Gopādri to Stambhatīrtha (eleventh)
+silk_gwalior_to_jhalawar_road = {
+	tier = 0
+	provinces = {
+		1172 # Gopādri
+		19347 # Jaurā
+		19354 # Sīpurī
+		1299 # Caṇḍobha
+		19371 # Kolāras
+		19373 # Badarwās
+		3317 # Guna
+		19311 # Manohara-thāṇā
+		3327 # Gāgroṇ
+		3326 # Candrāvatī
+	}
+}
+silk_jhalawar_to_ujjayini_road = {
+	tier = 0
+	provinces = {
+		3326 # Candrāvatī
+		19310 # Pacpahāḍa
+		19315 # Susner
+		3337 # Āgara
+		3336 # Mahidpur
+		1288 # Ujjayinī
+	}
+}
+silk_ujjayini_to_khambat_road = {
+	tier = 0
+	provinces = {
+		1288 # Ujjayinī
+		19289 # Betmā
+		1149 # Dhārā
+		19288 # Amjhera
+		1289 # Jhābuā
+		19295 # Rāṇāpur
+		3333 # Bāriyā
+		19504 # Pāvakagaḍha
+		3378 # Darbhāvatī
+		1133 # Vaṭapadraka
+		19492 # Peṭlāda
+	}
+}
+silk_khambat_to_khetaka_road = {
+	tier = 0
+	provinces = {
+		19492 # Peṭlāda
+		1290 # Kheṭaka
+	}
+}
+silk_petlad_to_khambhat_road = {
+	tier = 0
+	provinces = {
+		19492 # Peṭlāda
+		3375 # Stambhatīrtha
+	}
+}
+
+### Lohāwar to Daybul (twelfth)
+silk_lahur_to_kasur_road = {
+	tier = 1
+	provinces = {
+		1362 # Lohāwar
+		19170 # Dātā Ganj Bakhsh
+		3418 # Kasūr
+	}
+}
+silk_kasur_to_tulamba_road = {
+	tier = 0
+	provinces = {
+		3418 # Kasūr
+		3419 # Chunian
+		3421 # Dīpālpur
+		19194 # Jahwāl
+		1363 # Sahwāl
+		19193 # Janjān
+		3412 # Tulamba
+		3413 # Kabirwala
+	}
+}
+silk_tulamba_to_uch_road = {
+	tier = 0
+	provinces = {
+		3413 # Kabirwala
+		19228 # Khālid Walīd
+		19222 # Jandrūr
+		1338 # Mūlasthāna
+		19223 # Prahlādapura
+		3410 # Karūr
+		19234 # Sui Vihār
+		19229 # Bukhārī
+		1337 # Uccha
+	}
+}
+silk_uch_to_aror_road = {
+	tier = 0
+	provinces = {
+		1337 # Uccha
+		19230 # Walhar
+		3408 # Mau
+		3391 # Bhāṭiya
+		1336 # Vijnot
+		3393 # Mathelo
+		1175 # Aror
+	}
+}
+silk_aror_to_debul_road = {
+	tier = 0
+	provinces = {
+		1175 # Aror
+		1333 # Annarī
+		19247 # Kallarī
+		1137 # al-Manṣūra
+		19267 # Hālā
+		3397 # Nīrūn
+		3401 # Manjābarī
+		19272 # Jhim
+		3402 # Sāmūī
+		1297 # Daybul
+	}
+}
+
+### Hamadān to al-Qāhira (thirteenth)
+silk_hamadan_to_hulwan_road = {
+	tier = 1
+	provinces = {
+		4333 # Hamadān
+		17746 # Asadābād
+		17744 # al-Khabārjān
+		4332 # Dīnawar
+		18177 # Wasṭām
+		4781 # Kirmānshāhān
+		4782 # Kirind
+		18178 # Mādharūstān
+		4800 # Ḥulwān
+	}
+}
+silk_hulwan_to_baghdad_road = {
+	tier = 1
+	provinces = {
+		4800 # Ḥulwān
+		4792 # Jalūlāʾ
+		4793 # Daskara
+		4794 # Ba‘qūbā
+		17693 # al-Ruṣāfa
+	}
+}
+silk_al_farasa_to_baghdad_road = {
+	tier = 0
+	provinces = {
+		17693 # al-Ruṣāfa
+		4828 # Baghdād
+	}
+}
+silk_baghdad_to_anbar_road = {
+	tier = 0
+	provinces = {
+		4828 # Baghdād
+		4829 # al-Anbār
+	}
+}
+silk_anbar_to_aleppo_road = {
+	tier = 0
+	provinces = {
+		4829 # al-Anbār
+		4831 # al-Rabb
+		4886 # al-Ḥadītha
+		4887 # ʿĀna
+		17723 # al-Furḍa
+		4888 # al-Dāliya
+		4889 # al-Raḥba
+		4882 # Qarqīsiyā
+		4880 # al-Khānūqa
+		4876 # al-Raqqa
+		4875 # Qalʿat Jaʿbar
+		5938 # Buzāʿa
+	}
+}
+silk_buzaa_to_halab_road = {
+	tier = 1
+	provinces = {
+		5938 # Buzāʿa
+		5934 # Ḥalab
+	}
+}
+silk_aleppo_to_damascus_road = {
+	tier = 0
+	provinces = {
+		5934 # Ḥalab
+		5933 # Qinnasrīn
+		5930 # Ḥamā
+		17546 # al-Rastan
+		5929 # Ḥimṣ
+		5949 # Qaṣr al-Ḥayr
+		5950 # al-Qaryatān
+		5951 # al-ʿAṭna
+		5952 # al-Ḍumayr
+		17509 # Kafr Baṭnā
+		5924 # Dimashq
+	}
+}
+silk_damascus_to_adhriat_road = {
+	tier = 1
+	provinces = {
+		5924 # Dimashq
+		5953 # Dārayyā
+		17517 # al-Ṣanamayn
+	}
+}
+silk_adhriat_to_jaffa_road = {
+	tier = 0
+	provinces = {
+		17517 # al-Ṣanamayn
+		5923 # Nawā
+		17518 # Khisfīn
+		5954 # Afīq
+		17495 # Ṣafad
+		17490 # al-Qurayn
+		5960 # ‘Akkā
+		17491 # Ḥayfā
+		17493 # ʿAtlīt
+		5961 # Qaysāriyya
+		9864 # Arsūf
+		5962 # Yāfā
+	}
+}
+silk_jaffa_to_ascalon_road = {
+	tier = 0
+	provinces = {
+		5962 # Yāfā
+		9862 # Yubnā
+	}
+}
+silk_ascalon_to_ghazza_road = {
+	tier = 0
+	provinces = {
+		9862 # Yubnā
+		17488 # Tall al-Ṣāfī
+		5967 # ‘Asqalān
+		5968 # Ghazza
+		9860 # al-Dārūm
+	}
+}
+silk_ghazza_to_sharkiya_road = {
+	tier = 0
+	provinces = {
+		9860 # al-Dārūm
+		5970 # al-ʿArīsh
+		6036 # al-Warrāda
+		18048 # Qaṭyā
+		6038 # al-Faramā
+		6045 # Tinnīs
+		6046 # Dumyāṭ
+		18017 # Fāriskūr
+		6043 # Ashmūn al-Rummān
+		18043 # Minyat Ghamr
+	}
+}
+silk_sharkiya_to_cairo_road = {
+	tier = 0
+	provinces = {
+		18043 # Minyat Ghamr
+		6040 # Bilbays
+		18005 # al-Maṭariyya
+		6042 # al-Qāhira
+	}
+}
+
+### Ḥalab to Sebasteia (fourteenth)
+silk_aleppo_to_aintab_road = {
+	tier = 1
+	provinces = {
+		5938 # Buzāʿa
+		5908 # Manbij
+		5902 # Qalʿat Najm
+		5900 # ʿAyntāb
+	}
+}
+silk_aintab_to_satala_road = {
+	tier = 0
+	provinces = { # Yusseter
+		5900 # ʿAyntāb
+		4872 # al-Bīra
+		4869 # al-Ruhā
+		4868 # al-Suwaydā’
+		4867 # Āmid
+		4866 # Jarmūk
+		21406 # Qlawdia
+		707 # Malatʿia
+		21408 # Tomisa
+		5706 # Abara
+		5705 # Tephrikē
+	}
+}
+silk_satala_to_sebasteia_road = {
+	tier = 0
+	provinces = {
+		5705 # Tephrikē
+		17117 # Larissa
+		5602 # Sebasteia
+	}
+}
+
+### Songak to Zǐwǔguān (fifthteenth)
+silk_gaeseong_to_taeju_road = {
+	tier = 0
+	provinces = { # Yusseter
+		11974 # Songak
+		11990 # Pyeongju
+		11983 # Seoheung
+		11980 # Hwangju
+		11967 # Seogyeong
+		11968 # Tonghae
+		11963 # Sukju
+		11962 # Taeju
+	}
+}
+silk_taeju_to_liaoxi_road = {
+	tier = 0
+	provinces = { # Yusseter
+		11962 # Taeju
+		11959 # Gwiju
+		11957 # Uiju
+		11796 # Dandong
+		11797 # Shaozijiang
+		11798 # Xiyuan
+		11787 # Haizhou
+		11786 # Liáoyáng
+		11763 # Haibeizhou
+		11762 # Xianzhou
+	}
+}
+silk_liaoxi_to_luanzhou_yan_road = {
+	tier = 0
+	provinces = { # Yusseter
+		11762 # Xianzhou
+		11773 # Yizhou
+		11774 # Jǐnzhōu
+		11776 # Xizhou
+		12422 # Qinhuangdao
+		12421 # Longtan
+		13018 # Anxi
+		5801 # Shicheng
+	}
+}
+silk_liaoxizhou_changqing_to_yingzhou_liaoxi_road = {
+	tier = 0
+	provinces = { # Yusseter
+		11764 # Qianzhou
+		11762 # Xianzhou
+	}
+}
+silk_luanzhou_yan_to_youzhou_road = {
+	tier = 0
+	provinces = { # Yusseter
+		5801 # Shicheng
+		5997 # Yuyang
+		6305 # Sanhe
+		7072 # Lu
+		7074 # Ji
+	}
+}
+silk_youzhou_to_beizhou_road = {
+	tier = 1
+	provinces = { # Yusseter
+		7074 # Ji
+		7087 # Anci
+		10428 # Yongqing
+		12385 # Lǔchéng
+		8891 # Qīngchí
+		12390 # Dōngguāng
+		14227 # Ānlíngxiàn
+		12446 # Wuyi
+		10360 # Wucheng
+	}
+}
+silk_beizhou_to_bianzhou_road = {
+	tier = 0
+	provinces = { # Yusseter
+		10360 # Wucheng
+		10363 # Gaotang
+		10362 # Liáochéng
+		10364 # Guantao
+		10358 # Yuancheng
+		14231 # Chānglèxiàn
+		10357 # Chányuānxiàn
+		8886 # Púyáng
+		10469 # Baima
+		13031 # Lingchang
+		10474 # Fengqiu
+		10472 # Kāifēng
+	}
+}
+silk_bianzhou_to_zhengzhou_road = {
+	tier = 0
+	provinces = { # Yusseter
+		10472 # Kāifēng
+		10471 # Guancheng
+	}
+}
+silk_zhengzhou_to_puzhou_road = {
+	tier = 1
+	provinces = { # Yusseter
+		10471 # Guancheng
+		13033 # Xingyang
+		8971 # Yanshi
+		8801 # Luòyáng
+		12326 # Shan
+		12444 # Pinglu
+		10403 # Hexi
+	}
+}
+silk_puzhou_to_tongguan_road = {
+	tier = 1
+	provinces = { # Yusseter
+		10403 # Hexi
+		12223 # Píngyí
+		10418 # Huáyīn
+		14218 # Tóngguānxiàn
+	}
+}
+silk_tongguan_to_jingzhao_road = {
+	tier = 1
+	provinces = { # Yusseter
+		14218 # Tóngguānxiàn
+		10418 # Huáyīn
+		13038 # Zheng
+		12219 # Lantian
+		10430 # Cháng'ān
+	}
+}
+
+### Dowin to Kōnstantinoupolis (sixteenth)
+silk_hayk_to_turuberan_road = {
+	tier = 0
+	provinces = { # Yusseter
+		5728 # Erewan
+		21404 # Sowrmari
+		5730 # Kołb
+		5731 # Vałaršakert
+		5714 # Xnows
+		5715 # Ašmownikʿ
+	}
+}
+silk_turuberan_to_theodosiopolis_road = {
+	tier = 0
+	provinces = {
+		5715 # Ašmownikʿ
+		5713 # Basean
+		704 # Karin
+	}
+}
+silk_theodosiopolis_to_satala_road = {
+	tier = 0
+	provinces = { # Yusseter
+		704 # Karin
+		9923 # Derǰan
+		5695 # Eznka
+		21412 # Tʿordan
+		5710 # Kamax
+		21411 # Akn
+		5705 # Tephrikē
+	}
+}
+silk_sebasteia_to_lycaonia_road = {
+	tier = 0
+	provinces = {
+		5602 # Sebasteia
+		19731 # Malandara
+		5614 # Armaxa
+		17124 # Bünyan
+		737 # Kaisareia
+		17123 # Kōrama
+		5631 # Nazianzos
+		17122 # Mōkissos
+		5630 # Kolōneia
+		5629 # Komitanassos
+		759 # Ikonion
+	}
+}
+silk_lycaonia_to_basileion_road = {
+	tier = 0
+	provinces = {
+		759 # Ikonion
+		5678 # Laodikeia Kekaumenē
+		19697 # Pithoi
+		5656 # Tyraion
+		5655 # Kommata
+		5578 # Vindia
+		5579 # Gorbeous
+		753 # Ankyra
+		5577 # Mnēzos
+		5576 # Basileion
+	}
+}
+silk_basileion_to_byzantion_road = {
+	tier = 0
+	provinces = {
+		5576 # Basileion
+		5568 # Modrēnē
+		19718 # Göynük
+		5569 # Dablai
+		17104 # Malagina
+		5566 # Mesonēsion
+		741 # Nikomēdeia
+		19715 # Dakibyza
+		5565 # Chalkēdōn
+		496 # Kōnstantinoupolis
+	}
+}
+
+### Tsongdu to Lohāwar (seventeenth)
+silk_gyirong_to_magadha_road = {
+	tier = 0
+	provinces = {
+		9181 # Kyirong
+		20546 # Rasuvā
+		20545 # Betrāvatī
+		20544 # Navakoṭa
+		9116 # Kāṣṭhamaṇḍapa
+		9131 # Lalitapaṭṭana
+		20550 # Makavānapura
+		1420 # Simarāmapura
+		20092 # Kesariyā
+		880 # Vaiśālī
+		879 # Hājīpur
+		1154 # Pāṭaliputra
+	}
+}
+silk_magadha_to_varanasi_road = {
+	tier = 0
+	provinces = {
+		1154 # Pāṭaliputra
+		869 # Maṇer
+		876 # Ārā
+		20058 # Mahāsāra
+		20060 # Vyāghrasara
+		875 # Muṇḍeśvarī
+		20044 # Zamaniyā
+		883 # Gādhipurī
+		20033 # Saidpur
+		20027 # Candrāvatī
+		1163 # Vārāṇasī
+	}
+}
+silk_varanasi_to_kanyakubja_road = {
+	tier = 0
+	provinces = {
+		1163 # Vārāṇasī
+		885 # Bhadohī
+		19136 # Pratiṣṭhānapura
+		1328 # Prayāga
+		1113 # Karā
+		19127 # Āyā
+		1283 # Asnī
+		19125 # Gunīr
+		1414 # Korā
+		19124 # Bhitargaon
+		1275 # Jājamau
+		19111 # Brahmāvarta
+		19110 # Bilvahari
+		1356 # Kanyākubja
+	}
+}
+silk_kanyakubja_to_gwalior_road = {
+	tier = 0
+	provinces = {
+		1356 # Kanyākubja
+		19112 # Saurikh
+		19119 # Gavīdhumat
+		19086 # Bateśvara
+		19349 # Kheraṭ
+		19351 # Gohad
+		1172 # Gopādri
+	}
+}
+silk_gwalior_to_indraprastha_road = {
+	tier = 0
+	provinces = {
+		1172 # Gopādri
+		19346 # Paḍhāvalī
+		3465 # Dhavalapurī
+		1357 # Śrīpatha
+		19087 # Bhusāwar
+		3461 # Govardhana
+		1359 # Mathurā
+		19076 # Sahār
+		19033 # Tughluqābād
+		19031 # Sīrī
+		19034 # Ghiyāspur
+		1365 # Indraprastha
+	}
+}
+silk_indraprastha_to_kasur_road = {
+	tier = 0
+	provinces = {
+		1365 # Indraprastha
+		19063 # Kharkhauda
+		3475 # Rohitaka
+		19061 # Mahim
+		1366 # Āsīgarh
+		19056 # Barwālā
+		19059 # Tohāna
+		3457 # Sunām
+		3458 # Mokalhar
+		3418 # Kasūr
+	}
+}
+
+### Bukhārā to Farhādjird (nineteenth)
+silk_bukhara_to_amol_road = {
+	tier = 0
+	provinces = {
+		4394 # Bukhārā
+		4393 # Pāykand
+		4244 # Dih-i Buzurg
+		4245 # al-Munṣif
+	}
+}
+silk_amol_to_merv_road = {
+	tier = 1
+	provinces = {
+		4245 # al-Munṣif
+		17826 # Kushmayhan
+		18211 # Bāshān
+		4238 # Marw
+	}
+}
+silk_merv_to_asfand_road = {
+	tier = 0
+	provinces = {
+		4238 # Marw
+		17828 # Kanūkird
+		4236 # Dandānqān
+		17829 # Tilīstāna
+		4008 # Ushturmaghāk
+		4007 # Sarakhs
+		4010 # Mazdurān
+		17823 # Ribāṭ-i Māhī
+		4014 # Farhādjird
+	}
+}
+
+### Qiántángxiàn to Kāifēng (twentieth)
+silk_hangzhou_to_chuzhou_huai_road = {
+	tier = 0
+	provinces = { # Yusseter
+		8841 # Qiantang
+		10328 # Jiaxing
+		10326 # Wúxiàn
+		12951 # Wúxī
+		10330 # Jinling
+		12950 # Danyang
+		10333 # Dantu
+		10332 # Gourong
+		10331 # Jiangning
+		8935 # Liuhe
+		8936 # Qingliu
+	}
+}
+silk_chuzhou_huai_to_zhengzhou_road = {
+	tier = 0
+	provinces = { # Yusseter
+		8936 # Qingliu
+		13009 # Zhongli
+		14221 # Fèngtái
+		10377 # Xiacai
+		9359 # Yingshang
+		9264 # Ruyin
+		9267 # Shenqiu
+		10468 # Xiangcheng
+		9218 # Fugou
+		10472 # Kāifēng
+		10471 # Guancheng
+	}
+}
+
+### Vân Đồn to Lhatok (twentyfirst)
+silk_kinh_mon_to_thanh_long_road = {
+	tier = 0
+	provinces = { # Yusseter
+		13817 # Vân Đồn
+		10846 # An Lão
+		13818 # Vạn Kiếp
+		13820 # Luy Lâu
+		10861 # Thăng Long
+	}
+}
+silk_thanh_long_to_goje_road = {
+	tier = 0
+	provinces = { # Yusseter
+		10861 # Thăng Long
+		10860 # Đường Lâm
+		13827 # Phong Châu
+		11280 # Yên Bình
+		11292 # Văn Yên
+		13848 # Đô Long
+		10862 # Thủy Vĩ
+		12508 # Ayue
+		11478 # Muze
+	}
+}
+silk_goje_to_ddi_yi_road = {
+	tier = 0
+	provinces = { # Yusseter
+		11478 # Muze
+		11477 # Jiànshuǐ
+		10891 # Tōnghǎi
+		10873 # Si Cein
+		10867 # Moyu
+		10866 # Shenli
+		10874 # Chengji
+	}
+}
+silk_ddi_yi_to_kun_ming_road = {
+	tier = 0
+	provinces = { # Yusseter
+		10874 # Chengji
+		10887 # Sōngwài
+		10884 # Kunmimg
+	}
+}
+silk_ddi_yi_to_yunnan_road = {
+	tier = 0
+	provinces = { # Yusseter
+		10874 # Chengji
+		12863 # Ningbei
+		11490 # Yúnnán
+	}
+}
+silk_yunnan_to_lhatok_road = {
+	tier = 0
+	provinces = { # Yusseter
+		11490 # Yúnnán
+		12863 # Ningbei
+		10875 # Jianchuan
+		9317 # Tiěqiáo
+		9316 # Yùjī
+		9315 # Jangpa
+		9314 # Markam
+		9311 # Bumgyé
+		9310 # Bolo
+		9308 # Jomda
+	}
+}
+
+### Khujand to Yaghindī (twentysecond)
+silk_khojand_to_kanjida_road = {
+	tier = 0
+	provinces = {
+		903 # Khujand
+		18435 # Namūdhlagh
+		7137 # Nūkath
+		1186 # Binkath
+		7136 # Dih Nūjīkath
+		18441 # Khurlūgh
+	}
+}
+silk_kanjida_to_otrar_road = {
+	tier = 0
+	provinces = {
+		18441 # Khurlūgh
+		1431 # Otrar
+	}
+}
+silk_otrar_to_raimskoe_road = {
+	tier = 0
+	provinces = {
+		1431 # Otrar
+		7129 # Shāwghar
+		7126 # Ṣabrān
+		7123 # Sighnāq
+		18485 # Kyzyltam
+		18486 # Ombay
+		7119 # Kalmas-kala
+		7116 # Qorqut
+		7112 # Zhigit-kala
+		7111 # Korgansh-kala
+	}
+}
+silk_raimskoe_to_airyuk_road = {
+	tier = 0
+	provinces = {
+		7111 # Korgansh-kala
+		7109 # Kökaral
+		7107 # Jaqsy-Qylysh
+		7103 # Kishi Borsyq
+		7101 # Ülken Borsyq
+		7099 # Shalqar
+	}
+}
+silk_airyuk_to_akkityk_road = {
+	tier = 0
+	provinces = {
+		7099 # Shalqar
+		18492 # Birshoghyr
+		7095 # Kökzhide
+		7094 # Jamantau
+		18493 # Shagyray
+		7069 # Donyztau
+		621 # Yaghindī
+	}
+}
+
+### Bayt al-Maqdis to Yāfā (twentythird)
+silk_jerusalem_to_ascalon_road = {
+	tier = 0
+	provinces = {
+		5965 # Bayt al-Maqdis
+		9862 # Yubnā
+	}
+}
+
+### Vân Đồn to Héngyángxiàn (twentyfourth)
+silk_kinh_mon_to_nanning_road = {
+	tier = 0
+	provinces = { # Yusseter
+		13817 # Vân Đồn
+		10847 # Vạn Ninh
+		10848 # Tân Yên
+		10857 # Hữu Lũng
+		10849 # Vĩnh Bình
+		13843 # Văn Châu
+		10565 # Xianchuan
+		10553 # Rangjiang
+		9049 # Ruhe
+		9051 # Xuanhua
+	}
+}
+silk_nanning_to_hengshan_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9051 # Xuanhua
+		8840 # Wuyaun
+		12371 # Yongding
+		9057 # Ningpu
+		12372 # Laibin
+		12315 # Wuxian
+		12314 # Yangshou
+		12128 # Lipu
+		12126 # Lingui
+		8957 # Xiāngyuán
+		8956 # Línglíng
+		8955 # Qiyang
+		8970 # Hengyang
+	}
+}
+
+### Nánníngxiàn to Nánhǎixiàn (twentyfifth)
+silk_nanning_to_guangzhou_1_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9051 # Xuanhua
+		8840 # Wuyaun
+		10420 # Lingshan
+		8778 # Hépǔ
+		12298 # Dalian
+		8913 # Linglu
+		8912 # Lianjiang
+		8914 # Shilong
+		8910 # Dianbai
+		8918 # Luoshui
+		8919 # Yángchūn
+		8920 # Fulin
+		8922 # Yongshun
+		8923 # Pingxing
+		8892 # Nanhai
+	}
+}
+
+### Kun Ming to Chéngdūxiàn (twentysixth)
+silk_kun_ming_to_u_mung_road = {
+	tier = 0
+	provinces = { # Yusseter
+		10884 # Kunmimg
+		10883 # Nuodan
+		10882 # Zhūtí
+	}
+}
+silk_u_mung_to_chengdu_road = {
+	tier = 0
+	provinces = { # Yusseter
+		10882 # Zhūtí
+		12271 # Dong'an
+		12294 # Yíbīn
+		12289 # Qiánwéi
+		12288 # Lǒngyòu
+		12486 # Tongyi
+		12452 # Pujiang
+		12283 # Chéngdū
+	}
+}
+
+### Jìxiàn to Jīnchéngxiàn (twentyseventh)
+silk_youzhou_to_yunzhou_road = {
+	tier = 0
+	provinces = { # Yusseter
+		7074 # Ji
+		12172 # Changping
+		12403 # Huairong
+		13127 # Shùnshèng
+		12131 # Sāndàn
+		12129 # Yúnzhōng
+	}
+}
+silk_yunzhou_to_lanzhou_hedong_road = {
+	tier = 0
+	provinces = { # Yusseter
+		12129 # Yúnzhōng
+		13068 # Huairen
+		10429 # Mayi
+		13044 # Shanyang
+		12134 # Shenwu
+		13047 # Langu
+	}
+}
+silk_lanzhou_hedong_to_wuda_road = {
+	tier = 0
+	provinces = { # Yusseter
+		13047 # Langu
+		12135 # Héhé
+		13139 # Datong
+		13078 # Jinghua
+		13076 # Jinsu
+		13075 # Heiqing
+		13156 # Zhongshouxiang
+		10455 # Tiāndéjūn
+		9538 # Fēng'ān
+		12973 # Yongfeng
+		9537 # Jiǔyuán
+		9539 # Shùnhuàdù
+		12961 # Tānliángchéng
+	}
+}
+silk_wuda_to_lanzhou_longxi_road = {
+	tier = 0
+	provinces = { # Yusseter
+		12961 # Tānliángchéng
+		12158 # Dìngyuǎn
+		12960 # Luōbǎo
+		12957 # Baojing
+		12159 # Língwǔ
+		13140 # Ānlè
+		12160 # Míngshā
+		13087 # Weijing
+		12959 # Wèirúshuǐ
+		12962 # Wūlán
+		12349 # Tiandu
+		12348 # Huìníngxiàn
+		12352 # Huining
+		12368 # Jincheng
+	}
+}
+
+### Jīnchéngxiàn to Chamdo (twentyeighth)
+silk_lanzhou_longxi_to_mangra_road = {
+	tier = 0
+	provinces = { # Yusseter
+		12368 # Jincheng
+		9417 # Chuānkǒu
+		9419 # Huàchéngxiàn
+		9424 # Chentsa
+		9425 # Triga
+		9432 # Mangra
+	}
+}
+silk_mangra_to_lhatok_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9432 # Mangra
+		9433 # Kawasumdo
+		9438 # Murjé
+		9451 # Ngawa
+		9450 # Jigzhi
+		9449 # Seretang
+		9448 # Gyümai
+		9350 # Ariksar
+		9348 # Sershul
+		21690 # Bida
+		9306 # Thrangu
+		21691 # Chöling
+		9303 # Lhatok
+	}
+}
+
+### Jiǔquán to Otrar (twentyninth)
+silk_suzhou_to_mazongshan_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9494 # Jiǔquán
+		9495 # Jīnhé
+		9496 # Huìshuǐ
+		23330 # Wēiyuǎn
+		9505 # Ruòshuǐ
+		9504 # Pǔzhú
+		23346 # Mǎwùmù Nánzǐ
+		9548 # Lángxīn
+		23350 # Jídì
+		9506 # Yìjínǎi
+		23348 # Shālì
+		9507 # Jūyán
+		23353 # Wújí
+		9508 # Sàihǎntáolái
+		23355 # Huángwù'ěr
+		9489 # Bàowénshān
+	}
+}
+silk_mazongshan_to_lapchuk_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9489 # Bàowénshān
+		23354 # Xiákǒu
+		9488 # Bǎizhàng
+		23344 # Xīnjǐng
+		9483 # Wūshān
+		9620 # Burgasutai
+		9619 # Kǔshuǐ
+		9618 # Chalamtum
+		7458 # Qumul
+		7457 # Yīdū
+	}
+}
+silk_lapchuk_to_kara_khoja_road = {
+	tier = 0
+	provinces = { # Yusseter
+		7457 # Yīdū
+		21184 # Toyoq
+		21186 # Limčin
+		21206 # Jiǔquán
+		21183 # Murtuq
+		1446 # Qočo
+	}
+}
+silk_kara_khoja_to_bugur_road = {
+	tier = 0
+	provinces = {
+		1446 # Qočo
+		21205 # Wǔchéng
+		7456 # Turpan
+		7455 # Yar
+		21181 # Nampï
+		7985 # Toqsïn
+		21190 # Báishuǐjiàn
+		21191 # Dàbǎnchéng
+		7459 # Yürüŋčin
+		1449 # Čanbalïq
+	}
+}
+silk_bugur_to_jinsko_road = {
+	tier = 0
+	provinces = {
+		1449 # Čanbalïq
+		7466 # Qutaba
+		7501 # Wūzǎi
+		7465 # Yaŋï Balïq
+		7500 # Yèhé
+		7467 # Hēishuǐ
+		7468 # Dōnglín
+		7198 # Küytün
+		7195 # Ekoprük
+		7197 # Dinkabalıq
+	}
+}
+silk_jinsko_to_qayaliq_road = {
+	tier = 0
+	provinces = { # Yusseter
+		7197 # Dinkabalıq
+		7196 # Pulad
+		22748 # Süt-Köl
+		22731 # Temür-Qahalqa
+		22732 # Köprükler
+		22726 # Almalıq
+		22728 # Ilibalıq
+		7169 # Altın-Emel
+		7171 # Iki-Ögüz
+		7172 # Qapal
+		22696 # Arasan
+		22697 # Aqsu
+		1426 # Qayalıq
+	}
+}
+silk_qayaliq_to_nuzkath_road = {
+	tier = 0
+	provinces = { # Yusseter
+		1426 # Qayalıq
+		22697 # Aqsu
+		22696 # Arasan
+		7172 # Qapal
+		7171 # Iki-Ögüz
+		7169 # Altın-Emel
+		22710 # Malaysarı
+		7168 # Chingildi
+		22707 # Türgen
+		7164 # Talkhir
+		7163 # Almatu
+		22702 # Qaskeleng
+		22703 # Beglilıgh
+		22719 # Suq-Töbe
+		1424 # Sūyāb
+		7154 # Balāsāghūn
+		18505 # Kochkor
+		18502 # Sārigh
+		7147 # Nūzkath
+	}
+}
+silk_nuzkath_to_kanjida_road = {
+	tier = 0
+	provinces = {
+		7147 # Nūzkath
+		7146 # Mirkī
+		7142 # Kūlān
+		18496 # Kasribās
+		7141 # Ṭarāz
+		7140 # Juwīkath
+		18442 # Tamtāj
+		7139 # Badūkhkath
+		18441 # Khurlūgh
+	}
+}
+
+### Jìnjiāngxiàn to Chángshāxiàn (thirtieth)
+silk_quanzhou_to_wenzhou_yue_road = {
+	tier = 0
+	provinces = { # Yusseter
+		8802 # Jinjiang
+		8820 # Xianyou
+		12949 # Xinghua
+		8822 # Yongtai
+		8821 # Gutian
+		10335 # Fuan
+		12379 # Angu
+		8832 # Yongjia
+	}
+}
+silk_wenzhou_yue_to_fuzhou_jiangxi_road = {
+	tier = 0
+	provinces = { # Yusseter
+		8832 # Yongjia
+		8835 # Qingtian
+		8833 # Lishui
+		10384 # Songyang
+		12956 # Xujiang
+		12338 # Yushan
+		622 # Shangrao
+		955 # Yiyang
+		952 # Guixi
+		13101 # Yihuang
+		403 # Linchuan
+	}
+}
+silk_fuzhou_jiangxi_to_changsha_road = {
+	tier = 0
+	provinces = { # Yusseter
+		403 # Linchuan
+		13098 # Fengcheng
+		12993 # Qingjiang
+		9459 # Xing'an
+		8992 # Xinyu
+		13109 # Fenyi
+		9329 # Yichun
+		8972 # Liúyáng
+		12988 # Xiangtan
+	}
+}
+
+### Jìnjiāngxiàn to Qǔjiāngxiàn (thirtyfirst)
+silk_quanzhou_to_shaoguan_guang_road = {
+	tier = 0
+	provinces = { # Yusseter
+		8802 # Jinjiang
+		383 # Huichuan
+		12952 # Changtai
+		8806 # Longxi
+		8807 # Longyan
+		8808 # Shanghang
+		13117 # Songyuan
+		8895 # Chengxiang
+		8899 # Xingning
+		12999 # Changle
+		8898 # Leixiang
+		8904 # Wengyuan
+		13130 # Shixing
+		8905 # Qujiang
+	}
+}
+
+### Leh to Khotan (thirtysecond)
+silk_leh_to_urungqash_road = {
+	tier = 0
+	provinces = {
+		9002 # Leh
+		9005 # Tangtse
+		9030 # Khurnak
+		9034 # Noh
+		9031 # Lanak
+		9032 # Sumna
+		9033 # Thaldat
+		21255 # Qaranγu Taγ
+		21254 # Húnǔ
+		9607 # Lop
+		9609 # Ürüŋqaš
+	}
+}
+
+### Leh to Marw (thirtythird)
+silk_leh_to_hunza_road = {
+	tier = 0
+	provinces = {
+		9002 # Leh
+		9004 # Khalatse
+		9028 # Khaplu
+		9020 # Skardu
+		9021 # Rondu
+		20413 # Danyor
+		1351 # Gilgit
+		7956 # Altit
+	}
+}
+silk_hunza_to_sarighkul_road = {
+	tier = 0
+	provinces = {
+		7956 # Altit
+		20414 # Ganish
+		20415 # Misgar
+		20416 # Kilik
+		21231 # Qïz Qurγan
+		7957 # Taš Qurγan
+	}
+}
+silk_sarighkul_to_badakhshan_road = {
+	tier = 0
+	provinces = {
+		7957 # Taš Qurγan
+		21230 # Waxjir
+		4361 # Samarqandaq
+		4362 # Khamdādh
+		4360 # Ishkāshim
+		4359 # Zaybak
+		4356 # Jirm
+		4355 # Badakhshān
+	}
+}
+silk_badakhshan_to_balkh_road = {
+	tier = 0
+	provinces = {
+		4355 # Badakhshān
+		4354 # Kishm
+		4350 # Ṭāyaqān
+		4349 # Walwālij
+		4352 # Mila
+		4351 # Khulm
+		18020 # Walārī
+		4338 # Khayr
+		4335 # Balkh
+	}
+}
+silk_balkh_to_amol_road = {
+	tier = 0
+	provinces = { # Yusseter
+		4335 # Balkh
+		24382 # al-Ghawr
+		17899 # Dastgird
+		4336 # Shubūrqān
+		24377 # al-Qā‘
+		4250 # Fāryāb
+		4249 # Andkhūd
+		24378 # Ribāṭ Afrīghūn
+		4246 # Maymarg
+		4245 # al-Munṣif
+	}
+}
+
+### Yārkand to Altit (thirtyfourth)
+silk_yarkand_to_sarighkul_road = {
+	tier = 0
+	provinces = {
+		21221 # Shuāngqú
+		21228 # Qīnglǐng
+		21229 # Bùrěnlǐng
+		21232 # Taγarma
+		7957 # Taš Qurγan
+	}
+}
+
+### Lángǔxiàn to Tóngguānxiàn (thirtyfifth)
+silk_lanzhou_hedong_to_jinzhou_hezhong_road = {
+	tier = 0
+	provinces = { # Yusseter
+		13047 # Langu
+		12137 # Yifang
+		14226 # Hútūshānxiàn
+		12143 # Jiaocheng
+		12239 # Xihe
+		12245 # Lingshi
+		12242 # Huòyì
+		12247 # Linfen
+	}
+}
+silk_jinzhou_hezhong_to_puzhou_road = {
+	tier = 0
+	provinces = { # Yusseter
+		12247 # Linfen
+		12400 # Quwo
+		12443 # Zhengping
+		12442 # Lóngmén
+		10403 # Hexi
+	}
+}
+
+### Nāgapaṭṭinam to Ujjayinī (thirtysixth)
+silk_tiruvarur_to_pulinadu_road = {
+	tier = 0
+	provinces = {
+		20953 # Nāgapaṭṭinam
+		20952 # Tiruvārūr
+		20955 # Mayilāḍuturai
+		20956 # Sīrkāḻi
+		20957 # Vīranārāyaṇapuram
+		20959 # Śrīmuṣṇam
+		20975 # Sēndamaṅgalam
+		7835 # Tirukkōvalūr
+		7830 # Tiruvaṇṇāmalai
+		20972 # Tirumalai
+		20967 # Vēlūr
+		7825 # Cittūr
+	}
+}
+silk_pulinadu_to_kandanavolu_road = {
+	tier = 0
+	provinces = {
+		7825 # Cittūr
+		20988 # Pālamanēr
+		7819 # Kalukaḍa
+		7820 # Rāyacōṭi
+		20795 # Kadiri
+		20794 # Bukkapaṭṭaṇa
+		7815 # Dharmavaram
+		20796 # Anantapuram
+		20799 # Koṇakoṇḍla
+		7856 # Gutti
+		20800 # Ḍōṇa
+		7854 # Kandanavōlu
+	}
+}
+silk_kandanavolu_to_ashmaka_road = {
+	tier = 0
+	provinces = {
+		7854 # Kandanavōlu
+		20865 # Ayija
+		20866 # Pūḍūru
+		7902 # Magatala
+		20619 # Nāgāvi
+		1210 # Mānyakheṭa
+		20624 # Kaluge
+		20615 # Kamalāpura
+		1143 # Kalyāṇa
+		1212 # Lattalūra
+	}
+}
+silk_ashmaka_to_erandol_road = {
+	tier = 0
+	provinces = {
+		1212 # Lattalūra
+		20928 # Āmbe
+		20926 # Mājalgāṃv
+		20669 # Tīrthapurī
+		20668 # Ambaḍ
+		1145 # Devagiri
+		20651 # Rawẓa
+		20655 # Kannaḍ
+		20654 # Vāghalī
+		1188 # Eraṇḍol
+	}
+}
+silk_erandol_to_ujjayini_road = {
+	tier = 0
+	provinces = {
+		1188 # Eraṇḍol
+		1187 # Cāṅgdev
+		1263 # Rāver
+		1287 # Āsīrgaṛh
+		1185 # Khaṇḍavā
+		19323 # Pūrṇapathaka
+		3330 # Māndhātā
+		19286 # Kampel
+		1288 # Ujjayinī
+	}
+}
+
+### Nāgapaṭṭinam to Kaṭaka (thirtyseventh)
+silk_pulinadu_to_palakka_road = {
+	tier = 0
+	provinces = {
+		7825 # Cittūr
+		20982 # Candragiri
+		20981 # Tiruvēṅgaḍam
+		7821 # Veṅkaṭagiri
+		21129 # Gūḍūru
+		1204 # Nellūru
+		21126 # Narasiṃhakoṇḍa
+		21125 # Kāvali
+		21121 # Kandukūru
+		21120 # Vaṅgavōlu
+		7846 # Mōṭupalli
+		21106 # Bāpaṭla
+		1253 # Candavōlu
+	}
+}
+silk_palakka_to_mosala_road = {
+	tier = 0
+	provinces = {
+		1253 # Candavōlu
+		21110 # Ēmani
+		21103 # Ghaṇṭaśāla
+		21101 # Guḍivāḍa
+		7912 # Ēlūru
+		1123 # Vēṅgi
+		21090 # Guṇṭupalli
+		21091 # Niravadyaprōlu
+		1222 # Rājamahēndravaram
+	}
+}
+silk_mosala_to_varahavartani_road = {
+	tier = 0
+	provinces = {
+		1222 # Rājamahēndravaram
+		21093 # Cālukya-Bhīmavaram
+		1415 # Pīṭhāpuram
+		20310 # Elamañchili
+		1128 # Viśākhapaṭṭana
+		1226 # Simhācalam
+		20307 # Bhogapuram
+		20303 # Talanāḍu
+		20304 # Rāmatīrtham
+		9649 # Śrīkākulam
+	}
+}
+silk_varahavartani_to_kataka_road = {
+	tier = 0
+	provinces = {
+		9649 # Śrīkākulam
+		20298 # Kaliṅgapaṭṭana
+		20301 # Rūpavartanī
+		1224 # Mandasa
+		9651 # Śvetaka
+		9650 # Pālūr
+		930 # Bāṇapura
+		929 # Sāraṅgagaṛh
+		927 # Ekāmra
+		1129 # Kaṭaka
+	}
+}
+
+### Kaṭaka to Kajaṅgala (thirtyeigth)
+silk_kataka_to_tamralipti_road = {
+	tier = 0
+	provinces = {
+		1129 # Kaṭaka
+		20278 # Cāudvāra
+		1231 # Virajā
+		3980 # Bhadraka
+		20276 # Sarephā
+		3981 # Remuṇā
+		20273 # Jaleśvara
+		865 # Daṇḍabhukti
+		1232 # Medīnīpur
+		1235 # Tāmralipti
+	}
+}
+silk_tamralipti_to_gauda_road = {
+	tier = 0
+	provinces = {
+		1235 # Tāmralipti
+		20130 # Bhūriśreṣṭhī
+		857 # Pāṇḍuā
+		1323 # Kāṭoyā
+		20113 # Vārahakoṇa
+		855 # Aṭṭahāsa
+		20114 # Sāgardīghi
+	}
+}
+
+### Kābul to Hurmuz (thirtynine)
+silk_kabul_to_rukhaj_road = {
+	tier = 0
+	provinces = {
+		4504 # Kābul
+		4503 # Sukāwand
+		17907 # Charkh
+		17912 # Rawża
+		4500 # Ghazna
+		18137 # Qarabāgh
+		17916 # Nāy-i Lāmān
+		4499 # Rukhāj
+		18147 # Tarnak
+		4498 # Tigīnābād
+	}
+}
+silk_rukhaj_to_sanij_road = {
+	tier = 0
+	provinces = { # Yusseter
+		4498 # Tigīnābād
+		4494 # Rūdhān
+		4485 # al-‘Askar
+		4484 # Bust
+		4291 # Khwāsh
+		17926 # Ḥarūrī
+		24391 # Sarūzan
+		24390 # Zānbūq
+		4289 # Zaranj
+		4288 # Rām Shahristān
+		4278 # Qanṭarat Kirmān
+		4277 # Sānij
+	}
+}
+silk_sanij_to_narmashir_road = {
+	tier = 0
+	provinces = {
+		4277 # Sānij
+		18237 # Mīl-i Nādirī
+		17877 # Fahraj
+		4083 # Narmāshīr
+	}
+}
+silk_narmashir_to_hormuz_road = {
+	tier = 0
+	provinces = {
+		4083 # Narmāshīr
+		4085 # Bam
+		17876 # Jabal Bāriz
+		18234 # Hurmuz al-Malik
+		4089 # Jīruft
+		17874 # Walāshgird
+		4090 # Maghūn
+		4185 # Hurmuz
+	}
+}
+
+### Hurmuz to Rayy (fourtieth)
+silk_hormuz_to_shiraz_road = {
+	tier = 0
+	provinces = {
+		4185 # Hurmuz
+		17872 # Mīnāb
+		4186 # Sūrū
+		4188 # Kawristān
+		4093 # Lār
+		4094 # Juwaym
+		4095 # Jahrum
+		18255 # Khabr
+		17853 # Kubanjān
+		4177 # Shīrāz
+	}
+}
+silk_shiraz_to_arrajan_road = {
+	tier = 0
+	provinces = {
+		4177 # Shīrāz
+		18251 # Juwaym-i Shīrāz
+		18254 # Dasht-i Arzan
+		4180 # Bishāpūr
+		17857 # Nawbandajān
+		4304 # Furzuk
+	}
+}
+silk_arrajan_to_istakhr_road = {
+	tier = 0
+	provinces = {
+		4304 # Furzuk
+		18245 # Kurd
+		18246 # Abraj
+		4119 # Māyin
+	}
+}
+silk_istakhr_to_khanlanjan_road = {
+	tier = 0
+	provinces = {
+		4119 # Māyin
+		4117 # Iqlīd
+		4121 # Ābāda
+		4103 # Qūmisha
+		4105 # Shāhdiz
+	}
+}
+silk_istakhr_to_mayin_road = {
+	tier = 0
+	provinces = {
+		4118 # Iṣṭakhr
+		17846 # Mashhad-i Mādar-i Sulaymān
+		4119 # Māyin
+	}
+}
+silk_khanlanjan_to_isfahan_road = {
+	tier = 0
+	provinces = {
+		4105 # Shāhdiz
+		4106 # Iṣfahān
+	}
+}
+silk_isfahan_to_rayy_road = {
+	tier = 0
+	provinces = {
+		4106 # Iṣfahān
+		17758 # Barkhwār
+		4108 # Wazwān
+		18153 # Jūshaqān
+		17761 # Dalījān
+		4109 # Qum
+		18167 # Kāj
+		18166 # Dayr-i Gachīn
+		4320 # Warāmīn
+		4319 # Rayy
+	}
+}
+
+### Narmāshīr to Iṣfahān (fourtyfirst)
+silk_narmashir_to_yazd_road = {
+	tier = 0
+	provinces = {
+		4083 # Narmāshīr
+		4082 # Kashīd
+		4084 # Dārzīn
+		17879 # Māhān
+		4078 # Kirmān
+		17881 # Janzarūdh
+		4077 # Zarand
+		4055 # Bāfq
+		17839 # Fahraj
+		4053 # Yazd
+	}
+}
+silk_yazd_to_khanlanjan_road = {
+	tier = 0
+	provinces = {
+		4053 # Yazd
+		18240 # Ardakān
+		4052 # ʿUqda
+		4051 # Nāʾīn
+		4102 # Rūdasht
+		17759 # Barāʾān
+		4105 # Shāhdiz
+	}
+}
+silk_julfa_to_isfahan_road = {
+	tier = 0
+	provinces = {
+		4105 # Shāhdiz
+		4100 # Fīrūzān
+		4106 # Iṣfahān
+	}
+}
+
+### Shīrāz to Baghdād (fourtysecond)
+silk_arrajan_to_abbadan_road = {
+	tier = 0
+	provinces = {
+		4304 # Furzuk
+		17716 # Gunbad-i Mallaghān
+		4305 # Arrajān
+		17714 # al-Zuṭṭ
+		4308 # Rām Hurmuz
+		4309 # Īdhaj
+		17717 # Jānakī
+		6013 # ʿAskar Mukram
+		6011 # al-Ahwāz
+		6018 # Bāsiyān
+		6017 # ‘Abbādān
+	}
+}
+silk_abbadan_to_wasit_road = {
+	tier = 0
+	provinces = {
+		6017 # ‘Abbādān
+		6019 # Nahr Abi'l-Khaṣīb
+		6022 # al-Baṣra
+		6021 # Nahr Maʿqil
+		6008 # al-ʿUzayr
+		6006 # al-Fārūth
+		4821 # Wāsiṭ
+	}
+}
+silk_wasit_to_baghdad_road = {
+	tier = 0
+	provinces = {
+		4821 # Wāsiṭ
+		4822 # Kaskar
+		17706 # Fam al-Ṣilḥ
+		4798 # Jabbūl
+		17695 # Dayr al-ʿĀqūl
+		17694 # al-Madāʾin
+		17693 # al-Ruṣāfa
+	}
+}
+
+### Baghdād to Karin (fourtythird)
+silk_anbar_to_al_jazira_road = {
+	tier = 0
+	provinces = {
+		4829 # al-Anbār
+		4834 # al-Maʿshūq
+		4835 # Takrīt
+		4807 # Bārimmā
+		4809 # al-Sinn
+		4836 # ‘Ayn al-Qayyāra
+		4838 # Juhayna
+		4840 # al-Mawṣil
+		4841 # Balad
+		4842 # Barqaʿīd
+		4844 # Jazīrat ibn ‘Umar
+	}
+}
+silk_al_jazira_to_turuberan_road = {
+	tier = 0
+	provinces = { # Yusseter
+		4844 # Jazīrat ibn ‘Umar
+		17736 # Fanak
+		4816 # Si‘ird
+		4858 # Ḥazza
+		21420 # Xoytʿ
+		5717 # Bałēš
+		9922 # Datʿewan
+		21421 # Harkʿ
+		5715 # Ašmownikʿ
+	}
+}
+
+### Karin to Trapezous (fourtyfourth)
+silk_theodosiopolis_to_trebizond_road = {
+	tier = 0
+	provinces = { # Yusseter
+		704 # Karin
+		21409 # Aşkale
+		5694 # Baberd
+		9925 # Varzahan
+		5709 # Sper
+		19724 # Ophis
+		5693 # Sourmaina
+		678 # Trapezous
+	}
+}
+
+### Ḥalab to Ikonion (fourtyfifth)
+silk_aleppo_to_lampron_road = {
+	tier = 0
+	provinces = {
+		5934 # Ḥalab
+		17532 # al-Athārib
+		5935 # Ḥārim
+		5910 # Anṭākiya
+		5909 # al-Suwaydiyya
+		5905 # Alexandreia
+		4896 # Tʿil Hamtun
+		4897 # Ayas
+		5624 # Atana
+		762 # Molewon
+	}
+}
+silk_lampron_to_lycaonia_road = {
+	tier = 0
+	provinces = { # Yusseter
+		762 # Molewon
+		24373 # Kuklak
+		24372 # Podandos
+		5628 # Loulon
+		5675 # Hērakleia
+		5676 # Barata
+		759 # Ikonion
+	}
+}
+
+### Dimashq to al-Qāhira (fourtysixth)
+silk_adhriat_to_kerak_road = {
+	tier = 0
+	provinces = {
+		17517 # al-Ṣanamayn
+		5957 # Zurʿ
+		5955 # Buṣrā
+		5986 # al-Zarqā’
+		5984 # ‘Ammān
+		5983 # Ḥisbān
+		17520 # Mādabā
+		17519 # Dhībān
+		5981 # al-Rabba
+		5980 # al-Karak
+	}
+}
+silk_kerak_to_shawbak_road = {
+	tier = 0
+	provinces = {
+		5980 # al-Karak
+		17526 # al-Mazār
+		5979 # al-Ṭafīla
+		17527 # ‘Arandal
+		5978 # al-Shawbak
+	}
+}
+silk_shawbak_to_maan_road = {
+	tier = 0
+	provinces = {
+		5978 # al-Shawbak
+		5971 # Wādī Mūsā
+		5975 # al-Ḥumayma
+	}
+}
+silk_maan_to_cairo_road = {
+	tier = 0
+	provinces = {
+		5975 # al-Ḥumayma
+		5974 # Ḥaql
+		5973 # Ayla
+		18050 # Rās al-Naqb
+		6031 # Thamad al-Ḥaṣā
+		6037 # Nakhl
+		6035 # Qalʿat al-Jundī
+		6039 # al-Qulzum
+		18049 # ʿAjrūd
+		18005 # al-Maṭariyya
+		6042 # al-Qāhira
+	}
+}
+
+### Baghdād to Jidda (fourtyseventh)
+silk_baghdad_to_tadmor_road = {
+	tier = 0
+	provinces = {
+		4828 # Baghdād
+		4827 # Ṣarṣar
+		17697 # Bābil
+		4826 # al-Ḥilla
+	}
+}
+silk_tadmor_to_thalabiya_road = {
+	tier = 0
+	provinces = {
+		4826 # al-Ḥilla
+		17704 # al-Ḥīra
+		5994 # al-Qādisiyya
+		5995 # al-Mughītha
+		5998 # al-Qarʿāʾ
+		5999 # Wāqiṣa
+		6000 # al-ʿAqaba
+		17604 # al-Qā‘
+		6169 # Zubāla
+		6175 # al-Biṭān
+		6168 # al-Tha‘labiyya
+	}
+}
+silk_thalabiya_to_harrat_rahat_road = {
+	tier = 0
+	provinces = {
+		6168 # al-Tha‘labiyya
+		17606 # Zarūd
+		6171 # al-Ajfur
+		6172 # Salmā
+		6205 # Tūz
+		6206 # al-Ḥājir
+		6215 # Ma‘din al-Naqira
+		17618 # Mughīthat al-Māwān
+		6214 # al-Rabadha
+		6216 # al-‘Umaq
+		6217 # Ma‘din Banī Sulaym
+	}
+}
+silk_madinat_sulaym_to_sufaina_road = {
+	tier = 0
+	provinces = {
+		6217 # Ma‘din Banī Sulaym
+		6227 # Dhāt ‘Irq
+	}
+}
+silk_harrat_rahat_to_mecca_road = {
+	tier = 0
+	provinces = {
+		6227 # Dhāt ‘Irq
+		14098 # Nakhla
+		6223 # Makka
+		17583 # Marr al-Ẓahrān
+		6222 # Jidda
+	}
+}
+
+### al-Karak to al-Ṭā’if (fourtyeigth)
+silk_shawbak_to_al_humayma_road = {
+	tier = 0
+	provinces = {
+		5978 # al-Shawbak
+		5976 # ‘Aqabat al-Ṣawwān
+		5975 # al-Ḥumayma
+	}
+}
+silk_maan_to_harrat_rahat_road = {
+	tier = 0
+	provinces = {
+		5975 # al-Ḥumayma
+		6186 # Dhāt Ḥajj
+		6188 # Tabūk
+		6190 # al-Ukhayḍir
+		6191 # al-Muḥdatha
+		6201 # al-‘Ulā
+		6200 # Qurḥ
+		6207 # Khaybar
+		6212 # al-Madīna
+		17572 # al-Masjid al-Nabawī
+		6218 # al-Suwāriqiyya
+		6217 # Ma‘din Banī Sulaym
+	}
+}
+silk_harrat_rahat_to_taif_road = {
+	tier = 0
+	provinces = {
+		6227 # Dhāt ‘Irq
+		17585 # Qarn al-Manāzil
+		6225 # al-Ṭā’if
+	}
+}
+
+### ‘Adan to al-Ṭā’if (fourtyninth)
+silk_aden_to_taizz_road = {
+	tier = 0
+	provinces = {
+		6290 # ‘Adan
+		17674 # Laḥj
+		6283 # al-Ma‘āfir
+		6284 # Ta‘izz
+	}
+}
+silk_taizz_to_najran_road = {
+	tier = 0
+	provinces = {
+		6284 # Ta‘izz
+		17672 # al-Mudhaykhira
+		6277 # Wuṣāb
+		17655 # Anis
+		6276 # Ṣan‘ā’
+		6274 # al-Rayda
+		17651 # Ẓafār Dhī Bīn
+		6273 # Ḥūth
+		17649 # Wā’ila
+		6243 # Najrān
+	}
+}
+silk_najran_to_taif_road = {
+	tier = 0
+	provinces = {
+		6243 # Najrān
+		17661 # Yām
+		17622 # al-Hujayra
+		6244 # Tathlīth
+		6232 # Jāsh
+		6233 # Turaba
+		17584 # Liyya
+		6225 # al-Ṭā’if
+	}
+}
+
+### ‘Aydhāb to al-Qāhira (fifthieth)
+silk_aydhab_to_udfu_road = {
+	tier = 0
+	provinces = {
+		6110 # ‘Aydhāb
+		6388 # al-ʿUsharāʾ
+		6111 # al-ʿAllāqī
+		6113 # Wādī al-ʿAllāqī
+		6112 # Haimur
+		6361 # al-Qaṣr
+		6362 # Talmis
+		18508 # Tafe
+		6082 # Dayr Anbā Hadra
+		18091 # Bimbān
+		6079 # Udfū
+	}
+}
+silk_udfu_to_ikhmin_road = {
+	tier = 0
+	provinces = {
+		6079 # Udfū
+		18088 # Isnā
+		6080 # al-Zarnīkh
+		6077 # Qūṣ
+		18083 # Qifṭ
+		6076 # Qinā
+		18082 # Dishnā
+		6075 # Fāw
+		6072 # Ikhmīm
+	}
+}
+silk_ikhmin_to_ushmun_road = {
+	tier = 0
+	provinces = {
+		6072 # Ikhmīm
+		6071 # Abnūb
+		6070 # Asyūṭ
+		6069 # Manfalūṭ
+		18059 # al-Qūṣiyya
+		18057 # Dayrūṭ
+		6067 # al-Ushmūnayn
+	}
+}
+silk_ushmun_to_cairo_road = {
+	tier = 0
+	provinces = {
+		6067 # al-Ushmūnayn
+		18054 # Minyat Ibn Khaṣīb
+		18053 # Ṭaḥā
+		18052 # al-Fashn
+		6064 # Sharuna
+		18010 # Dayr al-Jummayza
+		6065 # Iṭfīḥ
+		18009 # al-Ṣaff
+		6066 # Ḥulwān
+		6042 # al-Qāhira
+	}
+}
+
+### al-Qāhira to al-Iskandariyya (fiftyfirst)
+silk_sharkiya_to_alexandria_road = {
+	tier = 0
+	provinces = {
+		18043 # Minyat Ghamr
+		18036 # Ṭanṭā
+		18012 # Shibīn al-Kawm
+		18011 # Niqiyūs
+		18030 # Ṭarrāna
+		6055 # Ḥawf Ramsīs
+		18028 # Tarūja
+		6053 # al-Iskandariyya
+	}
+}
+
+### Yúnnán to Yaśodharapura (fiftysecond)
+silk_yunnan_to_myitkyina_road = {
+	tier = 0
+	provinces = { # Yusseter
+		11490 # Yúnnán
+		10869 # Dali
+		13806 # Luóméi
+		10899 # Shèngxiāng
+		13865 # Mang Chang
+		10901 # Yǒngchāng
+		13800 # Qióngdàn
+		11473 # Nándiàn
+		11481 # Yāxī
+		10991 # Téngchōng
+		14153 # Waingmaw
+	}
+}
+silk_myitkyina_to_takon_road = {
+	tier = 0
+	provinces = { # Yusseter
+		14153 # Waingmaw
+		10988 # Ngasaunggyan
+		13954 # Kaungsin
+		21362 # Kaungton
+		13955 # Shwegu
+		9643 # Hinthamaw
+		11072 # Tagàung
+	}
+}
+silk_takon_to_pagan_road = {
+	tier = 0
+	provinces = { # Yusseter
+		11072 # Tagàung
+		21351 # Kyanhnyat
+		9641 # Singū
+		13958 # Madàya
+		9558 # Taungbyone
+		9561 # Singaing
+		21309 # Myinsaing
+		9559 # Kyauksè
+		9560 # Pinle
+		9557 # Myingyan
+		9552 # Nyāung-Ū
+		13882 # Myinkabā
+		9550 # Pukaṃ
+	}
+}
+silk_pagan_to_sriksetra_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9550 # Pukaṃ
+		13873 # Salè
+		13875 # Magwe
+		9575 # Myingun
+		9634 # Paukkaung
+		9588 # Śrī Kṣetra
+	}
+}
+silk_sriksetra_to_dagon_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9588 # Śrī Kṣetra
+		9589 # Okpho
+		21337 # Lètpadan
+		9635 # Tharrawaddy
+		9598 # Hlegu
+		13965 # Dagon
+	}
+}
+silk_dagon_to_thaton_road = {
+	tier = 0
+	provinces = { # Yusseter
+		13965 # Dagon
+		9597 # Lagunbyin
+		9596 # Bago
+		13967 # Payagyi
+		13966 # Pankyaw
+		11055 # Phyu
+		9638 # Shwegyin
+		9637 # Sittaung
+		13968 # Taikkala
+		13969 # Donwun
+		9627 # Sadhuim
+	}
+}
+silk_thaton_to_rew_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9627 # Sadhuim
+		9629 # Hpa-an
+		13970 # Mawlamyine
+		10995 # Dawna
+		10997 # Wakharu
+		13972 # Rew
+	}
+}
+silk_rew_to_kanchanaburi_road = {
+	tier = 0
+	provinces = { # Yusseter
+		13972 # Rew
+		10997 # Wakharu
+		13974 # Nong Lu
+		13975 # Thong Pha Phum
+		13709 # Sai Yok
+		13708 # Kanchanaburi
+	}
+}
+silk_rew_to_dawei_road = {
+	tier = 0
+	provinces = { # Yusseter
+		13972 # Rew
+		13973 # Yebyu
+		10996 # Dawei
+	}
+}
+silk_kanchanaburi_to_ayutthaya_road = {
+	tier = 0
+	provinces = { # Yusseter
+		13708 # Kanchanaburi
+		13707 # Don Ta Phet
+		13713 # Kamphaeng Saen
+		10911 # Nakhon Pathom
+		10950 # Phra Pradaeng
+		13731 # Ban Talat Khwan
+	}
+}
+silk_ayutthaya_to_aninditapura_road = {
+	tier = 0
+	provinces = { # Yusseter
+		13731 # Ban Talat Khwan
+		13663 # Lablae
+		13665 # Sri Mahosot
+		13664 # Kabin Buri
+		10993 # Phrom Hod
+		13609 # Khao Lon
+		13606 # Baos Sbov
+		11438 # Phnom Srok
+		10816 # Nokor Pheas
+		13589 # Yaśodharapura
+	}
+}
+silk_ban_talat_khwan_to_ayutthaya_road = {
+	tier = 0
+	provinces = { # Yusseter
+		13731 # Ban Talat Khwan
+		14154 # Ayodhya
+	}
+}
+
+### Trah Pung to Yaśodharapura (fiftythird)
+silk_sap_to_dviradapura_road = {
+	tier = 0
+	provinces = { # Yusseter
+		10916 # Trah Pung
+		13813 # Me Sa
+		13651 # Phsar Dek
+		10915 # Sadek
+		10922 # Mot Chrouk
+		10809 # Vyādhapura
+		10810 # An Giang
+		10811 # Angkor Chey
+		10815 # Caturmukha
+		13644 # Dviradapura
+	}
+}
+silk_dviradapura_to_aninditapura_road = {
+	tier = 0
+	provinces = { # Yusseter
+		13644 # Dviradapura
+		13643 # Longvek
+		13642 # Tuek Phos
+		10928 # Kampong Chhnang
+		13640 # Dei
+		10927 # Pursat
+		13615 # Bakan
+		10932 # Banan
+		13612 # Baset
+		13610 # Narendragrāma
+		13591 # Phnom Krom
+		13589 # Yaśodharapura
+	}
+}
+
+### Tagàung to Vikramapura (fiftyfourth)
+silk_takon_to_thaungdut_road = {
+	tier = 0
+	provinces = { # Yusseter
+		11072 # Tagàung
+		9645 # Wuntho
+		10989 # Pinlebu
+		13914 # Paungbyin
+		9658 # Thaungdut
+	}
+}
+silk_thaungdut_to_barak_road = {
+	tier = 0
+	provinces = { # Yusseter
+		9658 # Thaungdut
+		21356 # Aimol Pass
+		826 # Kaṅglā
+		827 # Khoupum
+		20254 # Bhuban
+		853 # Salachāpāḍa
+	}
+}
+silk_barak_to_samatata_road = {
+	tier = 0
+	provinces = { # Yusseter
+		853 # Salachāpāḍa
+		20252 # Hailākāndi
+		20250 # Dharmanagar
+		20249 # Uṇakoṭi
+		831 # Kamalpur
+		20255 # Chhamanu
+		9657 # Rāṅgāmāṭi
+		829 # Candranātha
+		1318 # Devaparvata
+	}
+}
+
+### Gurganj to Marw (branch)
+silk_firabr_to_amol_road = {
+	tier = 0
+	provinces = {
+		4242 # Firabr
+		4240 # Āmul-i Shaṭṭ
+		4245 # al-Munṣif
+	}
+}
+
+### Herāt to Marw (branch)
+silk_herat_to_tayabad_road = {
+	tier = 1
+	provinces = {
+		4215 # Herāt
+		4212 # Kūsūy
+		4208 # Tāybād
+	}
+}

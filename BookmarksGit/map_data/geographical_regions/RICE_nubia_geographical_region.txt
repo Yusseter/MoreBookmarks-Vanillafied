@@ -25,7 +25,7 @@ RICE_greater_egypt = {
 		# Libya
 		d_syrte
 		#Jerusalem
-		d_oultrejourdain d_palestine d_urdunn
+		d_oultrejourdain d_palestine d_acre d_ascalon d_urdunn
 		#Arabia
 		d_amman d_shammar
 	
@@ -35,7 +35,6 @@ RICE_greater_egypt = {
 		RICE_greater_nubia_region
 	}
 	counties = { # Yusseter
-		c_ghazza c_ramla
 	}
 }
 

@@ -34,18 +34,18 @@ custom_core_portucale = {
 custom_grand_saxony = {
 	duchies = {
 		#Saxony
-		d_anhalt d_angria d_westfalen d_ostfalen d_meissen d_holstein d_thuringia d_ostmark d_magdeburg d_lausitz
+		d_anhalt d_ballenstedt d_angria d_paderborn d_oldenburg d_westfalen d_ostfalen d_hildesheim d_meissen d_holstein d_thuringia d_ostmark d_magdeburg d_lausitz
 	
-		d_osterland d_munsterland d_altmark d_prignitz d_uckermark d_budissin # Yusseter
+		d_osterland d_munsterland d_osnabruck d_altmark d_prignitz d_uckermark d_budissin # Yusseter
 	}
 }
 
 custom_saxony = {
 	duchies = {
 		#Saxony
-		d_anhalt d_angria d_westfalen d_ostfalen d_holstein d_ostmark d_magdeburg
+		d_anhalt d_ballenstedt d_angria d_paderborn d_oldenburg d_westfalen d_ostfalen d_hildesheim d_holstein d_ostmark d_magdeburg
 	
-		d_osterland d_munsterland d_altmark d_prignitz d_uckermark # Yusseter
+		d_osterland d_munsterland d_osnabruck d_altmark d_prignitz d_uckermark # Yusseter
 	}
 }
 
@@ -58,7 +58,7 @@ ce_custom_wendia_germania = {
 		d_ostmark
 		
 		#Mecklenburg-Pommerania
-		d_nordmark d_lausitz d_pommerania
+		d_nordmark d_lausitz d_pommerania d_pommerania_stettin d_kolobrzeg
 	
 		d_rugen # Yusseter
 	
@@ -80,7 +80,7 @@ ce_strathclyde = {
 		d_galloway
 	}
 	counties = {
-		c_lanarkshire c_cumberland c_westmorland c_annandale
+		c_lanarkshire c_cumberland c_penrith c_allerdale c_copeland c_westmorland c_kendal
 	
 		c_douglas # Yusseter
 	}
@@ -88,10 +88,10 @@ ce_strathclyde = {
 
 ce_northern_britain = {
 	duchies = {
-		d_galloway d_lothian d_northumberland d_lancaster
+		d_galloway d_lothian d_teviotdale d_northumberland d_durham d_lancaster d_chester d_cumbria
 	}
 	counties = {
-		c_north_riding c_west_riding c_east_riding c_richmond c_cumberland c_annandale c_lanarkshire
+		c_north_riding c_cleveland c_pickering c_west_riding c_craven c_claro c_wakefield c_pontefract c_doncaster c_east_riding c_bridlington c_richmond c_middleham c_lanarkshire
 	
 		c_thirsk # Yusseter
 	
@@ -102,7 +102,7 @@ ce_northern_britain = {
 ce_custom_wendia = {
 	duchies = {
 		#Wendia
-		d_meissen d_lausitz d_ostmark d_nordmark d_anhalt
+		d_meissen d_lausitz d_ostmark d_nordmark d_anhalt d_ballenstedt
 		
 	
 		d_rugen # Yusseter
@@ -167,9 +167,9 @@ ce_custom_german_silesia = {
 	}
 	counties = {
 		#Silesia-Lausitz
-		c_brzeg c_nysa c_opava
+		c_nysa c_opava
 	
-		c_ziebice c_glogowek c_prudnik c_kozle c_krnov # Yusseter
+		c_glogowek c_prudnik c_kozle c_krnov # Yusseter
 	}
 }
 
@@ -182,7 +182,7 @@ custom_avaria = {
 		#Moldavia
 		d_bukovina d_moldova d_bugeac
 		# k_pontic_steppe
-		d_yedisan d_levedia d_don_valley d_crimea
+		d_yedisan d_levedia d_sharukan d_don_valley d_crimea
 		#k_bavaria (Avar Controlled)
 		d_osterreich d_steyermark d_krain
 		# Avar Bohemia
@@ -249,7 +249,7 @@ special_seljuk_empire_start_region = {
 
 special_seljuk_empire_cb_extent = {
 	duchies = {
-		 d_ephese d_thracesia d_cibyrrhaeot d_anatolia d_cappadocia d_charsianon d_sebasteia d_mesopotamia d_vaspurakan d_greater_armenia d_georgia d_isfahan d_kirman d_yazd d_rayy d_hamadan d_fars d_hormuz d_khuzestan d_kermanshah d_nishapur d_merv d_ghur d_herat d_balkh d_nasa d_kohestan d_daylam d_tabaristan d_gurgan d_azerbaijan d_makran  d_sistan d_kabul d_zabulistan d_samarra d_wasit d_kufa d_basra d_baghdad d_diyarrabia d_diyarmudar d_diyarbakr d_euphrates d_kurdistan d_ahvaz  d_kumis d_guzgan d_albania d_taron d_suenik d_artsakh d_coloneia d_elbistan d_dzopk d_melitene
+		 d_ephese d_thracesia d_cibyrrhaeot d_rhodos d_anatolia d_cappadocia d_charsianon d_sebasteia d_mesopotamia d_vaspurakan d_greater_armenia d_georgia d_isfahan d_kirman d_yazd d_rayy d_hamadan d_fars d_hormuz d_khuzestan d_kermanshah d_nishapur d_merv d_ghur d_herat d_balkh d_nasa d_kohestan d_daylam d_tabaristan d_gurgan d_azerbaijan d_makran d_sistan d_kabul d_zabulistan d_samarra d_wasit d_kufa d_basra d_baghdad d_diyarrabia d_diyarmudar d_diyarbakr d_euphrates d_kurdistan d_ahvaz d_kumis d_guzgan d_albania d_taron d_suenik d_artsakh d_coloneia d_elbistan d_dzopk d_melitene
 	
 		d_neokastra d_mylasa d_ayrarat # Yusseter
 	
@@ -274,7 +274,7 @@ special_seljuk_empire_borderlands = {
 wendish_empire = {
 	# Wendish Lands
 	duchies = {
-		d_mazovia d_upper_silesia d_lower_silesia d_lesser_poland d_wielkopolska d_kuyavia d_livonia d_prussia d_masuria d_grodno d_pinsk d_minsk d_polotsk d_smolensk d_lithuanians d_courland d_latgalians d_samogitia d_pommerania d_nordmark d_pomerelia d_ostmark d_trakai d_sandomierz d_lubusz d_zemigalia d_lettigale
+		d_mazovia d_upper_silesia d_lower_silesia d_lesser_poland d_wielkopolska d_kuyavia d_livonia d_prussia d_masuria d_grodno d_novogrudok d_pinsk d_minsk d_polotsk d_smolensk d_lithuanians d_courland d_latgalians d_samogitia d_pommerania d_pommerania_stettin d_kolobrzeg d_nordmark d_pomerelia d_ostmark d_trakai d_sandomierz d_lubusz d_zemigalia d_lettigale
 	
 		d_rugen d_slawno d_sudovia # Yusseter
 	
@@ -298,16 +298,22 @@ custom_samos_empire = {
 }
 
 custom_aquitaine_full = {
+	counties = {
+		c_albi c_gaillac c_lautrec c_mirepoix
+	}
 	duchies = {
-		d_languedoc d_toulouse d_auvergne d_gascogne d_aquitaine d_poitou d_bourbon d_barcelona d_limousin
+		d_languedoc d_toulouse d_quercy d_auvergne d_gascogne d_aquitaine d_saintonge d_poitou d_thouars d_bourbon d_barcelona d_limousin
 	
 		d_girona # Yusseter
 	}
 }
 
 custom_aquitaine = {
+	counties = {
+		c_albi c_gaillac c_lautrec c_mirepoix
+	}
 	duchies = {
-		d_languedoc d_toulouse d_auvergne d_gascogne d_aquitaine d_poitou d_bourbon d_limousin
+		d_languedoc d_toulouse d_quercy d_auvergne d_gascogne d_aquitaine d_saintonge d_poitou d_thouars d_bourbon d_limousin
 	}
 }
 
@@ -330,10 +336,11 @@ ce_custom_illyria = {
 		#Pannonia
 		d_somogy d_gyor d_steyermark d_carinthia d_realusora
 	
-		d_pagania d_cetina d_dubica d_krbava d_modrus d_zavrsje d_donjikraji c_toplica d_polimlje c_vidin c_branicevo d_pecs # Yusseter
+		d_pagania d_cetina d_dubica d_krbava d_modrus d_zavrsje d_donjikraji d_polimlje d_pecs # Yusseter
 	}
 	counties = {
 		#Visegrad
+		c_toplica c_naissus c_pomoravlje c_vidin c_branicevo
 		c_szekesfehervar c_esztergom c_komarom c_visegrad
 	
 		c_csokako c_pest # Yusseter
@@ -352,12 +359,13 @@ ce_custom_royal_serbia = {
 	duchies = {
 		d_syrmia d_macva  d_rashka d_duklja d_ragusa 
 	
-		c_vidin c_branicevo d_polimlje # Yusseter
+		d_polimlje # Yusseter
 	}
 	counties = {
-		c_vhrbosna c_rama c_usora c_soli c_pomoravlje c_naissus c_zachlumia c_hum c_podrinje
+		c_vidin c_branicevo
+		c_vhrbosna c_rama c_usora c_soli c_pomoravlje c_naissus c_zachlumia c_hum
 	
-		c_uskoplje c_lasva c_toplica c_polimlje # Yusseter
+		c_uskoplje c_lasva c_toplica # Yusseter
 	}
 }
 
@@ -376,9 +384,10 @@ ce_custom_serbo_croatia = {
 		# Serbia
 		d_duklja d_rashka d_macva d_syrmia d_realusora
 	
-		d_dubica d_krbava d_modrus d_zavrsje d_donjikraji d_pagania d_cetina c_toplica d_polimlje # Yusseter
+		d_dubica d_krbava d_modrus d_zavrsje d_donjikraji d_pagania d_cetina d_polimlje # Yusseter
 	}
 	counties = { # Yusseter
+		c_toplica c_naissus c_pomoravlje
 		c_pozega
 	}
 }
@@ -420,7 +429,7 @@ ce_custom_roman_pannonia = {
 ce_custom_england = {
 	duchies = {
 		# England
-		d_somerset d_gloucester d_canterbury d_bedford d_norfolk d_hereford d_lancaster d_york d_essex d_fivebouroughs
+		d_somerset d_wiltshire d_gloucester d_canterbury d_sussex d_bedford d_huntingdon d_norfolk d_hereford d_marches d_lancaster d_chester d_cumbria d_york d_north_riding d_west_riding d_essex d_fivebouroughs d_leicester d_nottingham
 	
 		d_sumorsaete # Yusseter
 	}
@@ -442,27 +451,30 @@ ce_custom_poland = {
 }
 
 ce_special_russian_culture_region = {
+	counties = {
+		c_tuluchezeva
+	}
 	duchies = {
 		# Poland-Volhynia
-		d_kuyavia d_lesser_poland d_mazovia d_cherven_cities d_volhynia d_halych d_upper_silesia d_lower_silesia d_wielkopolska d_sandomierz d_trakai d_zemigalia d_lettigale d_pskov d_toropec d_moskva d_tver d_rostov d_novgorod-seversk d_osel_wiek
+		d_kuyavia d_lesser_poland d_mazovia d_cherven_cities d_volhynia d_halych d_upper_silesia d_lower_silesia d_wielkopolska d_sandomierz d_trakai d_zemigalia d_lettigale d_pskov d_toropec d_moskva d_tver d_rostov d_novgorod-seversk d_kursk d_osel_wiek
 		# Baltics
 		d_masuria d_prussia d_lithuanians d_samogitia d_courland d_latgalians d_livonia d_esthonia
 		# Moldavia
 		d_bukovina d_moldova d_bugeac
 		# Ruthenia
-		d_kiev d_turov d_pereyaslavl d_chernigov d_karachev d_novosil
+		d_kiev d_porosye d_turov d_pereyaslavl d_chernigov d_karachev d_novosil
 		# White Ruthenia
-		d_pinsk d_grodno d_minsk d_smolensk d_polotsk
+		d_pinsk d_grodno d_novogrudok d_minsk d_smolensk d_polotsk
 		# Novgorod
 		d_novgorod d_luki d_vepsia
 		# Vladimir
-		d_ryazan d_opolye d_nizhny_novgorod d_voronezh d_khopyor
+		d_ryazan d_opolye d_nizhny_novgorod d_voronezh d_oskol d_khopyor
 		# Zaporizhia
-		d_yedisan d_levedia d_crimea d_don_valley d_azov
+		d_yedisan d_levedia d_sharukan d_crimea d_don_valley d_azov
 	
 		d_sudovia # Yusseter
 	
-		d_leczyca d_czersk d_peremyshl d_lutsk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_kalisz d_galich d_yaroslavl d_uglich d_warmia d_sambia d_nalsia d_sakala d_ugandi d_orhei d_vitebsk d_vod d_rusa d_bezichi d_beloozero d_pronsk d_murom # Yusseter
+		d_leczyca d_czersk d_peremyshl d_lutsk d_nysa d_bytom d_ratibor d_cieszyn d_glogow d_legnica d_swidnica d_kalisz d_galich d_kostroma d_yaroslavl d_uglich d_warmia d_sambia d_nalsia d_sakala d_ugandi d_orhei d_vitebsk d_vod d_rusa d_bezichi d_beloozero d_pronsk d_yelets d_murom # Yusseter
 	
 		d_terebovl d_zvenigorod d_dorogichin # Yusseter
 	}
@@ -506,9 +518,9 @@ ce_nile_river = {
 		d_gharbiyya d_sharqiyya d_minufiyya d_fayyum d_bahnasa d_asyut d_ikhmim d_maqs # Yusseter
 	}
 	counties = {
-		c_sai c_dongola c_meroe c_shamir c_kurgus c_atbara c_abwab c_alodia c_ushara c_al-buhaira c_eleila c_fazughli
+		c_dongola c_meroe c_shamir c_abu_hammad c_kurgus c_atbara c_abwab c_alodia c_ushara c_al-buhaira c_eleila c_fazughli
 	
-		c_salima c_baqun c_bakhit c_kirbekan c_danqayl c_matamma c_kaduru c_burri c_hawf_ramsis c_rufaa # Yusseter
+		c_baqun c_bakhit c_kirbekan c_danqayl c_matamma c_kaduru c_burri c_hawf_ramsis c_rufaa # Yusseter
 	}
 }
 
@@ -542,7 +554,7 @@ ce_byzantine_frontier = {
 ce_southern_andalusia = {
 	duchies = {
 		# Southern Andalusia
-		d_sevilla d_cordoba d_granada
+		d_sevilla d_cordoba d_granada d_malaga d_almeria
 	
 		d_niebla d_sidonia d_jaen # Yusseter
 	}
@@ -600,9 +612,9 @@ custom_transcaucasia = {
 
 ce_pengwern = {
 	counties = {
-		c_maldwyn c_sir_faesyfed c_shropshire c_hereford c_worcestershire
+		c_maldwyn c_arwystli c_sir_faesyfed c_shropshire c_ludlow c_hereford c_worcestershire
 	
-		c_powys_fadog c_oswestry # Yusseter
+		c_powys_fadog c_oswestry c_clun # Yusseter
 	
 		c_wigmore # Yusseter
 	}	

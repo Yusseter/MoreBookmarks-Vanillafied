@@ -1106,12 +1106,12 @@ poi_battles_historical = {
 		#Japan
 		if = { #Battle of Subushi
 			limit = { game_start_date > 789.5.28 }
-			province:10698 = { add_to_list = provinces }
+			province:10697 = { add_to_list = provinces } # Yusseter: province:13725
 		}
 		#Korea
 		if = { #Battle of Baekgang
 			limit = { game_start_date > 663.10.5 }
-			province:9953 = { add_to_list = provinces }
+			province:12009 = { add_to_list = provinces } # Yusseter: province:14258
 		}
 		#Sumatra
 		if = { #Battle of Palembang
@@ -1139,7 +1139,7 @@ poi_battles_historical = {
 		}
 		if = { #Battle of Guandu
 			limit = { game_start_date > 200.9.30 }
-			province:9820 = { add_to_list = provinces }
+			province:10470 = { add_to_list = provinces } # Yusseter: province:12883
 		}
 		if = { #Battle of Yiling
 			limit = { game_start_date > 221.8.2 }
@@ -1224,9 +1224,9 @@ poi_battles_historical = {
 							# Battle of Talas
 							province:7132 = { root = { add_trait = desert_warrior } }
 							#Battle of Sufuku
-							province:10698 = { root = { add_trait = rough_terrain_expert } }
+							province:10697 = { root = { add_trait = rough_terrain_expert } } # Yusseter: province:13725
 							#Battle of Baekgang
-							province:9953 = { root = { add_trait = unyielding_defender } }
+							province:12009 = { root = { add_trait = unyielding_defender } } # Yusseter: province:14258
 							#Battle of Palembang
 							province:11296 = { root = { add_trait = flexible_leader } }
 							#Battle of Angkor
@@ -1236,19 +1236,19 @@ poi_battles_historical = {
 							#Battle of Muye
 							province:10355 = { root = { add_trait = aggressive_attacker } }
 							#Battle of Guandu
-							province:9820 = { root = { add_trait = flexible_leader } }
+							province:10470 = { root = { add_trait = flexible_leader } } # Yusseter: province:12883
 							#Battle of Red Cliffs
 							province:8978 = { root = { add_trait = forder } }
 							#Battle of Yiling
-							province:10020 = { root = { add_trait = reckless } }
+							province:12091 = { root = { add_trait = reckless } } # Yusseter: province:12403
 							#Battle of Fei River
-							province:10249 = { root = { add_trait = unyielding_defender } }
+							province:12316 = { root = { add_trait = unyielding_defender } } # Yusseter: province:12579
 							#Battle of Canhe Slope
 							province:11715 = { root = { add_trait = organizer } }
 							#Battle of Xiangji Temple
 							province:10430 = { root = { add_trait = unyielding_defender } }
 							#Battle of Gaoliang River
-							province:9702 = { root = { add_trait = logistician } }
+							province:7074 = { root = { add_trait = logistician } } # Yusseter: province:14184
 						}
 					}
 				}
@@ -1320,9 +1320,9 @@ poi_battles_historical = {
 								# Battle of Talas
 								province:7132 = { battle_poi_trait_effect = { TRAIT = desert_warrior } }
 								#Battle of Sufuku
-								province:10698 = { battle_poi_trait_effect = { TRAIT = rough_terrain_expert } }
+								province:10697 = { battle_poi_trait_effect = { TRAIT = rough_terrain_expert } } # Yusseter: province:13725
 								#Battle of Baekgang
-								province:9953 = { battle_poi_trait_effect = { TRAIT = unyielding_defender } }
+								province:12009 = { battle_poi_trait_effect = { TRAIT = unyielding_defender } } # Yusseter: province:14258
 								#Battle of Palembang
 								province:11296 = { battle_poi_trait_effect = { TRAIT = flexible_leader } }
 								#Battle of Angkor
@@ -1332,7 +1332,7 @@ poi_battles_historical = {
 								#Battle of Muye
 								province:10355 = { battle_poi_trait_effect = { TRAIT = aggressive_attacker }	}
 								#Battle of Guandu
-								province:9820 = { battle_poi_trait_effect = { TRAIT = flexible_leader } }
+								province:10470 = { battle_poi_trait_effect = { TRAIT = flexible_leader } } # Yusseter: province:12883
 								#Battle of Red Cliffs
 								province:8978 = { battle_poi_trait_effect = { TRAIT = forder } }
 								#Battle of Yiling

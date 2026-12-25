@@ -232,14 +232,12 @@
  constantinople_market_02_desc: "$building_constantinople_market_02_desc$"
  building_type_constantinople_market_02: "$constantinople_market_02$"
  building_type_constantinople_market_02_desc: "$constantinople_market_02_desc$"
-# Yusseter 0
-# angkor_market_01: "$building_angkor_market_01$"
-# angkor_market_01_desc: "$building_angkor_market_01_desc$"
-# angkor_market_02: "$building_angkor_market_02$"
-# angkor_market_02_desc: "$building_angkor_market_02_desc$"
-# building_type_angkor_market_02: "$angkor_market_02$"
-# building_type_angkor_market_02_desc: "$angkor_market_02_desc$"
-# Yusseter 1
+ angkor_market_01: "$building_angkor_market_01$"
+ angkor_market_01_desc: "$building_angkor_market_01_desc$"
+ angkor_market_02: "$building_angkor_market_02$"
+ angkor_market_02_desc: "$building_angkor_market_02_desc$"
+ building_type_angkor_market_02: "$angkor_market_02$"
+ building_type_angkor_market_02_desc: "$angkor_market_02_desc$"
  sanaa_mosque_01_district: "$building_type_sanaa_mosque_01$"
  sanaa_mosque_01_district_desc_flavor: "$building_type_sanaa_mosque_01_desc$"
  me_legendary_mosque_ziyadid_district: "$building_type_me_legendary_mosque_ziyadid$"
@@ -436,8 +434,8 @@
  white_horse_temple_01_district_desc_flavor: "$building_type_white_horse_temple_01_desc$"
  matano_mines_01_district: "$building_type_matano_mines_01$"
  matano_mines_01_district_desc_flavor: "$building_type_matano_mines_01_desc$"
-# angkor_market_01_district: "$building_type_angkor_market_01$" # Yusseter
-# angkor_market_01_district_desc_flavor: "$building_type_angkor_market_01_desc$" # Yusseter
+ angkor_market_01_district: "$building_type_angkor_market_01$"
+ angkor_market_01_district_desc_flavor: "$building_type_angkor_market_01_desc$"
  constantinople_market_01_district: "$building_type_constantinople_market_01$"
  constantinople_market_01_district_desc_flavor: "$building_type_constantinople_market_01_desc$"
  isfahan_bazaar_01_district: "$building_type_isfahan_bazaar_01$"

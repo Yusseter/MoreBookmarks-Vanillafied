@@ -1446,6 +1446,9 @@ c_yamashiro = {
 	764.11.6={
 		holder = japanese_yamato_21 # Empress Koken/Shotoku
 	}
+	769.1.1 = {
+		#de_jure_liege = d_tenno # Yusseter
+	}
 	770.8.28={
 		holder = japanese_yamato_23 # Emperor Konin
 	}
@@ -3565,6 +3568,46 @@ c_shima = { # Shima
 	}
 	1354.5.10 = {
 		holder = 10125127 # Kitabatake Akiyoshi
+	}
+}
+
+###NIPPON COMMENTED OUT###
+
+#d_west_bando = {
+#
+#}
+
+#d_east_bando = {
+#
+#}
+
+#d_tokaido = {
+#
+#}
+
+#d_koshinetsu = {
+#
+#}
+
+#d_chugoku = {
+#
+#}
+
+#d_east_sanyodo = {
+#
+#}
+
+#d_north_saikaido = {
+#
+#}
+
+###START SAHALIYAN###
+
+###SAHALIYAN KINGDOMS###
+
+k_hitakami = { # Hitakami
+	811.2.7 = { # Kōnin 2.1.11: the districts Waga, Hienuki and Shiwa founded in the north of Mutsu
+		de_jure_liege = e_japan
 	}
 }
 c_owari = {

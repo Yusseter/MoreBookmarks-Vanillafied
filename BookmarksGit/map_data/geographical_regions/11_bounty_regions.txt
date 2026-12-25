@@ -29,10 +29,10 @@ cedars_of_lebanon_region = {
 # Pearl banks worked by local divers
 pearl_fishing_banks_region = {
 	counties = { # Yusseter
-		c_dahlak c_massawa c_bur c_uqayr c_julfar c_qatif c_madurai c_kanapper
-		c_tiruchuli c_sethu c_tiruppattur c_alanadu c_dindigul c_lianzhou_1 c_qinzhou_2 c_ise
+		c_dahlak c_massawa c_bur c_uqayr c_julfar c_qatif c_kanapper
+		c_tiruchuli c_sethu c_tiruppattur c_lianzhou_1 c_qinzhou_2 c_ise
 		c_yazhou_1 c_danzhou_1 c_jaffna c_kurundi c_matottam c_puttalam c_uwal c_sif-i-umara
-		c_kish c_rishahr c_irahistan c_siraf c_tirunelveli c_sankarankoyil c_sattur c_kayal
+		c_kish c_rishahr c_irahistan c_siraf c_sattur c_kayal
 		c_tabarqa c_annaba c_ceuta c_logudoro c_empuries c_PHI_sulu c_dawei c_myeik
 		c_yebyu c_sugbu
 	}
@@ -122,7 +122,7 @@ samarkandi_paper_region = {
 # The marble quarries of Luni
 carrara_marble_region = {
 	provinces = {
-		2531
+		9707
 	}
 
 	province_modifier = luni_marble_modifier
@@ -290,7 +290,7 @@ dodekapolis_region = {
 		c_samos
 		c_aeolis
 		c_lesbos
-		c_smyrna c_phokaia
+		c_smyrna c_magnesia c_phokaia
 		c_palatia
 	}
 

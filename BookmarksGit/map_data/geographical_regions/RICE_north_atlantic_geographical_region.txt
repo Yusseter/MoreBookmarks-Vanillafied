@@ -17,7 +17,7 @@ RICE_greenland_struggle_region = {
 		#k_norway
 		d_viken d_agder d_vestlandi d_trandalog d_dalir d_halogaland d_iceland d_northern_isles d_jamtland d_trondelag
 		#k_scotland
-		d_western_isles d_galloway d_albany d_moray d_the_isles d_sutherland d_aberdeen d_lothian d_strathclyde d_hebrides d_northumberland
+		d_western_isles d_galloway d_albany d_strathearn d_fife d_moray d_ross d_the_isles d_sutherland d_aberdeen d_lothian d_teviotdale d_strathclyde d_cumbria d_hebrides d_northumberland d_durham
 		#k_sapmi
 		d_duortnoseatnu
 		#Ireland
@@ -32,7 +32,7 @@ RICE_greenland_struggle_region = {
 	
 		c_cualu c_fingal # Yusseter
 	
-		c_vendsyssel c_thysyssel c_loversyssel c_jellingsyssel # Yusseter
+		c_vendsyssel c_sonder_vendsyssel c_thysyssel c_loversyssel c_jellingsyssel # Yusseter
 	}
 }
 
@@ -41,7 +41,7 @@ RICE_norse_frontier_region = {
 		#k_norway
 		d_iceland
 		#k_scotland
-		d_western_isles d_galloway d_albany d_moray d_sutherland d_aberdeen d_hebrides d_lothian d_strathclyde d_the_isles
+		d_western_isles d_galloway d_albany d_strathearn d_fife d_moray d_ross d_sutherland d_aberdeen d_hebrides d_lothian d_teviotdale d_strathclyde d_cumbria d_the_isles
 		#Ireland
 		d_ulster d_connacht d_meath d_leinster d_munster
 	
@@ -109,7 +109,7 @@ RICE_europe_and_mediterranean_region = {
 
 RICE_greater_scotland = {
 	duchies = {
-		d_the_isles d_galloway d_western_isles d_lothian d_albany d_moray d_northern_isles d_hebrides d_aberdeen d_strathclyde d_sutherland
+		d_the_isles d_galloway d_western_isles d_lothian d_teviotdale d_albany d_strathearn d_fife d_moray d_ross d_northern_isles d_hebrides d_aberdeen d_strathclyde d_sutherland
 	
 		d_angus d_argyll # Yusseter
 	}

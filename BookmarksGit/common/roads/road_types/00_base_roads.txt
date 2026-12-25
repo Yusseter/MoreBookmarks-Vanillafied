@@ -105,31 +105,6 @@ abivard_to_nishapur_road = {
 	}
 }
 
-abkhazia_to_maghas_road = {
-	tier = 0
-	provinces = {
-		5746 #TSKHUMI
-		5745 #ANACOPIA
-		5744 #BICHVINTA
-		600 #NICOPSIA
-		5298 #ULMI
-		5299 #MAGHAS
-	}
-}
-
-abkhazia_to_tao_road = {
-	tier = 0
-	provinces = {
-		5746 #TSKHUMI
-		5747 #GUDAKVA
-		5749 #ZUGDIDI
-		5754 #POTI
-		677 #BATUMI
-		5697 #PETRA
-		5737 #TORTOMI
-	}
-}
-
 acalapura_to_orangallu_road = {
 	tier = 0
 	provinces = {
@@ -221,7 +196,7 @@ ahvaz_to_wasit_road = {
 
 ain_galakka_to_wadai_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		6496 #AIN_GALAKKA
 		6495 #FAYA
 		6494 #BORKOU
@@ -229,6 +204,8 @@ ain_galakka_to_wadai_road = {
 		6665 #BAHR_EL-GHAZZAL_ROUTE
 		18903 #BEURKIA
 		18904 #SALAL
+		22306 #KAWAL
+		6488 #NAYY
 		6850 #GHAZZAL
 		6849 #WAGNA
 		6848 #KOUKI
@@ -283,6 +260,7 @@ ajayameru_to_delhi_road = {
 		3481 #VAIRATA
 		19388 #KOTPUTLI
 		19386 #SINGHANA
+		3968 # Nārnaul
 		19389 #REWARI
 		19035 #PALAMBA
 		19036 #MASUDABAD
@@ -549,16 +527,6 @@ aleppo_to_edessa_road = {
 		4873 #TALL_AMMAR
 		4874 #SARUJ
 		4869 #EDESSA
-	}
-}
-
-aleppo_to_homs_road = {
-	tier = 0
-	provinces = {
-		5934 #HALAB
-		5933 #QINNASRIN
-		5930 #HAMA
-		5929 #HIMS
 	}
 }
 
@@ -1428,7 +1396,7 @@ aquileia_to_verona_road = {
 	tier = 1
 	provinces = {
 		2508 #AQUILEIA
-		#8766 #PORTOGRUARO # Yusseter
+		9718 #PORTOGRUARO # Yusseter: 8766
 		2512 #CAORLE
 		2505 #TREVISO
 		2503 #PADUA
@@ -1797,17 +1765,6 @@ atyrau_to_barsuki_road = {
 	}
 }
 
-atyrau_to_itil_road = {
-	tier = 1
-	provinces = {
-		618 #ATYRAU
-		5317 #SARAYCHIQ
-		5346 #RYN
-		5313 #SAQSIN
-		620 #ITIL
-	}
-}
-
 atyrau_to_manatau_road = {
 	tier = 0
 	provinces = {
@@ -2014,6 +1971,7 @@ ayodhya_to_mithila_road = {
 	provinces = {
 		1250 #AYODHYA
 		19157 #SVARGADVARA
+		20030 # Badlāpur
 		19134 #JAIS
 		20029 #MACHHLISHAHR
 		885 #BHADOHI
@@ -2125,7 +2083,6 @@ badajoz_to_leon_road = {
 	tier = 1
 	provinces = {
 		1835 #BADAJOZ
-		3252 #RIVER_GUADIANA
 		1833 #ZALACA
 		1954 #CACERES
 		1831 #HERVAS
@@ -2143,7 +2100,6 @@ badajoz_to_lisboa_road = {
 	tier = 0
 	provinces = {
 		1835 #BADAJOZ
-		3252 #RIVER_GUADIANA
 		1833 #ZALACA
 		1775 #CRATO
 		1778 #AVIS
@@ -2235,20 +2191,6 @@ badakhshan_to_khuttal_road = {
 	}
 }
 
-baghdad_to_kermanshah_road = { # the Khurasan road up the Ḥulwān pass by Mādharūstān
-	tier = 1
-	provinces = {
-		4828 #BAGHDAD
-		4795 #UKBARA
-		4793 #DASKARA
-		4792 #JALULA-HULWAN
-		4800 #HULWAN
-		18178 #MADHARUSTAN
-		4782 #KEREND-KERMANSHAH
-		4781 #KERMANSHAH
-	}
-}
-
 baghdad_to_kufa_road = {
 	tier = 1
 	provinces = {
@@ -2258,16 +2200,6 @@ baghdad_to_kufa_road = {
 		17703 #AL-KIFL
 		5992 #AL-KUFA
 		5993 #AN-NAJAF
-	}
-}
-
-baghdad_to_rahba_road = {
-	tier = 0
-	provinces = { # Yusseter: Places that are impassable land here are left out.
-		4828 #BAGHDAD
-		4829 #AL-ANBAR
-		4831 #AR-RABB
-		4889 #AL-RAHBA
 	}
 }
 
@@ -3392,28 +3324,6 @@ batang_to_dege_road = {
 	}
 }
 
-batang_to_jianchuan_road = {
-	tier = 0
-	provinces = {
-		9323 #BATANG
-		9324 #LENGGU
-		9320 #DABBA_TIBET
-		9322 #TAKCHONGRONG
-		10875 #JIANCHUAN
-	}
-}
-
-batang_to_lhatok_road = {
-	tier = 0
-	provinces = {
-		9323 #BATANG
-		9311 #BUMGYE
-		9313 #RONGZHUB
-		9312 #YENDUM
-		9303 #LHATOK
-	}
-}
-
 batang_to_litang_road = {
 	tier = 0
 	provinces = {
@@ -3921,16 +3831,6 @@ bhakkar_to_panjgur_road = {
 	}
 }
 
-bianzhou_to_huazhou_road = {
-	tier = 1
-	provinces = { # Yusseter
-		10472 #KAIFENG
-		10474 #FENGQIU
-		13031 #LINGCHANG
-		10469 #BAIMA
-	}
-}
-
 bianzhou_to_shouzhou_road = {
 	tier = 0
 	provinces = { # Yusseter
@@ -4074,14 +3974,17 @@ bikrampur_to_pundravardhana_road = { # Yusseter
 
 bilma_to_ain_galakka_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		6457 #BILMA
 		6458 #DIBELA
 		6657 #KAWAR_ROAD
+		22318 #BEDUARAM
+		22319 #KOUFEY
 		6484 #NGUIGMI
 		6486 #KANEM
 		6487 #JIMI
 		6488 #TIE
+		22306 #KAWAL
 		18904 #SALAL
 		18903 #BEURKIA
 		6665 #BAHR_EL-GHAZZAL_ROUTE
@@ -4159,23 +4062,22 @@ binzhou_to_xiazhou_road = {
 	}
 }
 
-bithynia_to_byzantion_road = {
-	tier = 1
-	provinces = {
-		5565 #CHALCEDON
-		496 #CONSTANTINOPLE
-	}
-}
-
 bome_to_itanagar_road = {
 	tier = 0
 	provinces = {
 		9279 #BOME
-		9286 #POMI
+		9277 #CHÖDZONG
+		9280 #YIGONG
 		9276 #LULANG
 		9275 #NYINGCHI
 		9170 #MENLING
 		9169 #WOLONG
+		9235 #KURAB
+		9233 #DAKPO
+		9231 #LHAGYARI
+		9229 #YABZANG
+		9152 #NYAL
+		9153 #JAYUL
 		20607 #LONGJU
 		20606 #TAKSING
 		20603 #TALIHA
@@ -4417,12 +4319,14 @@ bordeaux_to_viscaya_road = {
 
 bornu_to_bilma_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		6511 #GAZARGAMO
 		6512 #GAMBARU
 		6504 #YAU
 		6500 #AJERE
 		6483 #GARUMELE
+		22319 #KOUFEY
+		22318 #BEDUARAM
 		6657 #KAWAR_ROAD
 		6458 #DIBELA
 		6457 #BILMA
@@ -4881,16 +4785,6 @@ cairo_to_damietta_road = {
 	}
 }
 
-cairo_to_farama_road = {
-	tier = 0
-	provinces = {
-		6042 #CAIRO
-		6040 #BILBAYS
-		6044 #FAQUS
-		6038 #FARAMA
-	}
-}
-
 cakrakuta_to_kalinganagar_road = {
 	tier = 0
 	provinces = {
@@ -5107,14 +5001,15 @@ cappadocia_to_cilicia_road = {
 
 capua_to_roma_road = { # Yusseter
 	tier = 1 # via_appia
-	provinces = {
+	provinces = { # Yusseter
 		2606 #CAPUA
 		2593 #GAETA
 		2592 #FONDI
+		15221 #SERMONETA
 		2591 #SEGNI
 		2589 #PALESTRINA
 		2575 #ROMA
-		2577 #VATICANO
+		2576 #OSTIA
 	}
 }
 
@@ -5301,20 +5196,6 @@ chakla_to_barkam_road = {
 	}
 }
 
-chakla_to_dege_road = {
-	tier = 0
-	provinces = {
-		9330 #DARZEDO
-		9334 #DAWU
-		9335 #NYATSHO
-		9339 #JALHAXI
-		9336 #NYAGRONG
-		9326 #KATOK
-		9344 #PALPUNG
-		9343 #DEGE
-	}
-}
-
 chakla_to_huichuan_road = {
 	tier = 0
 	provinces = {
@@ -5361,20 +5242,6 @@ chakla_to_maqen_road = {
 		9347 #AXU
 		9448 #GYUMAI
 		9446 #MAQEN
-	}
-}
-
-chakla_to_qiongzhou_road = { # Yusseter
-	tier = 0
-	provinces = {
-		9330 #DARZEDO
-		12277 #BEILU_2
-		12269 #NUOZUO
-		12282 #RONGJING
-		12281 #YANDAO
-		12278 #BAIZHANG_1
-		12534 #HUOJING
-		12287 #LINQIONG
 	}
 }
 
@@ -5448,15 +5315,6 @@ charsianon_to_cilicia_road = {
 		762 #ADANA
 		5627 #PODANDUS
 		761 #TARSUS
-	}
-}
-
-charsianon_to_sebasteia_road = {
-	tier = 1
-	provinces = {
-		5617 #CHARSIANON
-		5603 #MALANDRA
-		5602 #SEBASTEIA
 	}
 }
 
@@ -6342,15 +6200,6 @@ dali_to_huichuan_road = {
 	}
 }
 
-dali_to_jianchuan_road = {
-	tier = 1
-	provinces = {
-		10869 #DALI_1
-		12863 #NINGBEI
-		10875 #JIANCHUAN
-	}
-}
-
 dali_to_shanchan_road = {
 	tier = 0
 	provinces = {
@@ -6415,16 +6264,6 @@ damascus_to_beirut_road = {
 	}
 }
 
-damascus_to_homs_road = {
-	tier = 0
-	provinces = {
-		5924 #DAMASCUS
-		5927 #AL-QASTAL
-		5928 #JUSIYA
-		5929 #HIMS
-	}
-}
-
 damascus_to_palmyra_road = {
 	tier = 0
 	provinces = {
@@ -6432,18 +6271,6 @@ damascus_to_palmyra_road = {
 		5927 #AL-QASTAL
 		5950 #AL-QARYATAN
 		5948 #TADMUR
-	}
-}
-
-damascus_to_tiberias_road = {
-	tier = 1
-	provinces = {
-		5924 #DAMASCUS
-		5953 #DARAYYA
-		5923 #NAWA
-		5954 #ZURRA
-		5959 #TIBERIAS
-		5921 #TYRE
 	}
 }
 
@@ -6813,6 +6640,7 @@ delhi_to_lahur_road = {
 		20428 #NAKODAR
 		1193 #JĀLANDHARA
 		20427 #KAPŪRTHALĀ
+		19171 # Ichhra
 		1362 #LAHUR
 	}
 }
@@ -7048,6 +6876,7 @@ devagiri_to_orangallu_road = {
 		1142 #PRATISHTHANA
 		20925 #Gevrāī
 		20926 #Mājalgāṃv
+		20929 #Paraḷī
 		20930 #Gaṅgākheḍ
 		7896 #QANDHAR
 		20917 #Ahmadpur
@@ -7338,6 +7167,7 @@ dvaraka_to_bhumilka_road = {
 		19514
 		3353
 		3361
+		1134 # Vāmanasthalī
 		3362
 		1266
 	}
@@ -7487,19 +7317,6 @@ echizen_to_omi_road = {
 	}
 }
 
-edessa_to_sebasteia_road = {
-	tier = 0
-	provinces = {
-		4869 #EDESSA
-		4894 #SAMOSATA
-		707 #MELITENE
-		5708 #ARCA
-		5607 #DALANDA
-		5605 #EUSPENA
-		5602 #SEBASTEIA
-	}
-}
-
 edessa_to_theodosiopolis_road = {
 	tier = 0
 	provinces = {
@@ -7553,6 +7370,7 @@ el_fasher_to_ayn_farah_road = {
 	provinces = {
 		6869 #EL_FASHER
 		6873 #MASA_FASHER
+		18984 #JABAL_MASA
 		6875 #AIN_FARAH
 	}
 }
@@ -8049,32 +7867,12 @@ feher_to_campulung_road = {
 	}
 }
 
-fengxiang_to_jingzhao_road = {
-	tier = 1
-	provinces = { # Yusseter
-		12206 #TIANXING
-		12221 #LIQUAN
-		14219 #XIANYANG
-		10430 #CHANGAN
-	}
-}
-
 fengxiang_to_jingzhou_road = {
 	tier = 0
 	provinces = { # Yusseter
 		12206 #TIANXING
 		12207 #PURUN
 		12200 #BAODING
-	}
-}
-
-fengxiang_to_qinzhou_1_road = {
-	tier = 1
-	provinces = { # Yusseter
-		12206 #TIANXING
-		12205 #WUSHAN
-		12356 #QINGSHUI
-		12357 #CHENGJI
 	}
 }
 
@@ -8597,8 +8395,9 @@ gao_to_oudalan_road = {
 
 gao_to_tadmekka_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		6577 #GAO
+		22219 #SAGHMARA
 		6567 #KIDAL
 		6566 #TADMEKKA
 	}
@@ -8817,28 +8616,6 @@ ghur_to_ghazna_road = {
 		4233 #TILL
 		4502 #ISTAKH
 		4500 #GHAZNA
-	}
-}
-
-ghur_to_herat_road = {
-	tier = 1
-	provinces = {
-		4225 #FIRUZKUH
-		4216 #KARUKH
-		4215 #HERAT
-	}
-}
-
-ghur_to_kabul_road = {
-	tier = 1
-	provinces = {
-		4225 #FIRUZKUH
-		4226 #AHANJARAN
-		4232 #RIBAT-E-KARYAN
-		4343 #BAMIAN
-		4344 #PARWAN
-		4346 #JARBAYA
-		4504 #KABUL
 	}
 }
 
@@ -9988,19 +9765,6 @@ hamadan_to_kermanshah_road = { # the Khurasan road by Asadābād, Kangāwar, Ṣ
 	}
 }
 
-hamadan_to_rayy_road = { # the Hamadān–Sāwa–Rayy road
-	tier = 1
-	provinces = {
-		4333 #HAMADAN
-		18180 #BUZANJIRD
-		4329 #MAZDAQAN
-		18181 #AZNAW
-		4321 #MASHKUYA
-		18164 #FASHAFUYA
-		4319 #RAYY
-	}
-}
-
 harhiraa_to_eastern_tannu_road = {
 	tier = 0
 	provinces = {
@@ -10205,16 +9969,6 @@ hayk_to_shirvan_road = {
 	}
 }
 
-hayk_to_tao_road = {
-	tier = 0
-	provinces = {
-		681 #ANI
-		5734 #KARS
-		680 #OLTISI
-		5737 #TORTOMI
-	}
-}
-
 hayk_to_vaspurakan_road = {
 	tier = 0
 	provinces = {
@@ -10356,27 +10110,6 @@ henan_to_huaizhou_road = {
 	}
 }
 
-henan_to_huazhou_road = {
-	tier = 0
-	provinces = { # Yusseter
-		8801 #LUOYANG
-		8971 #YANSHI
-		13033 #XINGYANG
-		10470 #YANGWU
-		13032 #SUANZAO
-		13031 #LINGCHANG
-		10469 #BAIMA
-	}
-}
-
-henan_to_shanzhou_2_road = {
-	tier = 1
-	provinces = { # Yusseter
-		8801 #LUOYANG
-		12326 #SHAN
-	}
-}
-
 henan_to_xiangyang_road = {
 	tier = 0
 	provinces = { # Yusseter
@@ -10386,34 +10119,6 @@ henan_to_xiangyang_road = {
 		12111 #NANYANG
 		12110 #RANG
 		12113 #XIANGYANG
-	}
-}
-
-herat_to_merv_road = {
-	tier = 0
-	provinces = {
-		4215 #Herat
-		4213 #Bama'in
-		4222 #Baghshur
-		4218 #Qarinayn
-		18214 #BAZH
-		4234 #Sinj
-		17828 #KANUKIRD
-		4238 #Merv
-	}
-}
-
-herat_to_nishapur_road = {
-	tier = 1
-	provinces = {
-		4215 #HERAT
-		4212 #KUSUY
-		4208 #TAYABAD
-		4210 #BUZJAN
-		4014 #FARHADJIRD
-		17815 #QASR_AL_RIH
-		17814 #BUSHTFURUSH
-		4017 #NISHAPUR
 	}
 }
 
@@ -10651,17 +10356,6 @@ hongzhou_to_qianzhou_road = {
 	}
 }
 
-honorias_to_bithynia_road = {
-	tier = 0
-	provinces = {
-		740 #HERAKLEIA
-		5571 #CLAUDIOPOLIS
-		5567 #PRUSIAS_AD_HYPIUM
-		5566 #CHELAI
-		5565 #CHALCEDON
-	}
-}
-
 honorias_to_cappadocia_road = {
 	tier = 0
 	provinces = {
@@ -10673,19 +10367,6 @@ honorias_to_cappadocia_road = {
 		5634 #KINNA
 		5629 #COMITANASSUS
 		760 #TYANA
-	}
-}
-
-honorias_to_charsianon_road = {
-	tier = 0
-	provinces = {
-		740 #HERAKLEIA
-		5573 #CRATEA
-		5574 #HADRIANOPOLIS
-		5580 #GANGRA
-		5683 #TABIA
-		5618 #THERMA
-		5617 #CHARSIANON
 	}
 }
 
@@ -11119,6 +10800,7 @@ ilam_to_mithila_road = {
 	provinces = {
 		9125 #ILAM
 		9124 #GOGRAHA
+		9122 #SAPTARĪ
 		20102 #BALIRAJGARH
 		1419 #MITHILA
 	}
@@ -11137,7 +10819,7 @@ ilam_to_paro_road = {
 
 ilam_to_sagya_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9125 #PHAKPHOK
 		9127 #YASOK
 		20559 #HASTAPOJONG
@@ -11145,6 +10827,7 @@ ilam_to_sagya_road = {
 		20564 #WALUNG
 		20565 #TIPTA LA
 		9187 #TINGKYÉ
+		21658 #MABJA
 		9190 #SAGYA
 	}
 }
@@ -11446,6 +11129,12 @@ itanagar_to_nyingchi_road = {
 		20603 #TALIHA
 		20606 #TAKSING
 		20607 #LONGJU
+		9153 #JAYUL
+		9152 #NYAL
+		9229 #YABZANG
+		9231 #LHAGYARI
+		9233 #DAKPO
+		9235 #KURAB
 		9169 #WOLONG
 		9170 #MENLING
 		9275 #NYINGCHI
@@ -11458,6 +11147,7 @@ itanagar_to_tawang_road = {
 		9157 #ITA
 		9156 #SEPPA
 		20594 #THEMBANG
+		9155 #DIRANG
 		20599 #SE LA
 		9154 #TAWANG
 	}
@@ -11473,6 +11163,7 @@ itanagar_to_zetang_road = {
 		20607 #LONGJU
 		9153 #YUMAI
 		9152 #LHUNZE
+		9229 #YABZANG
 		9231 #QUSUM
 		9230 #ZETANG
 	}
@@ -11622,24 +11313,6 @@ jaunpur_to_magadha_road = {
 		879 #HAJIPUR
 		1315 #RIVER_GANGES
 		1154 #PATALIPUTRA
-	}
-}
-
-jaunpur_to_mithila_road = {
-	tier = 0
-	provinces = {
-		1166 #JAUNPUR
-		20033 #SAIDPUR
-		883 #
-		20037 #RASRA
-		884 #HALDI2
-		882 #CHAPRA
-		20052 #HARIHARAKSETRA
-		879 #HAJIPUR
-		20094 #IMADPUR
-		20096 #OINI
-		878 #
-		1419 #MITHILA
 	}
 }
 
@@ -11804,28 +11477,6 @@ jeonju_to_naju_road = {
 		9953 #GORYEO_JEOLLA_JEONJU
 		12021 #GORYEO_JEOLLA_GANGSEONG
 		12018 #GORYEO_JEOLLA_NAJU
-	}
-}
-
-jerusalem_to_farama_road = {
-	tier = 0
-	provinces = {
-		5962 #YAFFA
-		5967 #ASCALON
-		5968 #GHAZZA
-		5970 #AL-ARISH
-		6036 #WARRADA
-		6038 #FARAMA
-	}
-}
-
-jerusalem_to_tiberias_road = {
-	tier = 0
-	provinces = {
-		5962 #YAFFA
-		5964 #NABLUS
-		5959 #TIBERIAS
-		5921 #TYRE
 	}
 }
 
@@ -12250,6 +11901,7 @@ jumla_to_ayodhya_road = {
 		9104 #JAGATIPUR
 		20519 #SALYĀN
 		9108 #DANG
+		19161 # Jetavana
 		1421 #SRAVASTI
 		19159 #GONDA
 		3954 #GONDA
@@ -12263,10 +11915,7 @@ jumla_to_kathmandu_road = {
 		9101 #SEMJĀ
 		9102 #JUMLĀ
 		9105 #TRIBIKOT
-		9085 #DOLPO
-		9079 #MANTHANG
-		20535 #GHĀSĀ
-		20534 #TATOPĀNĪ
+		9106 #RUKUMKOṬ
 		20526 #MALEBAM
 		9111 #KĀSKĪKOṬ
 		9112 #TANAHŪṂ
@@ -12294,6 +11943,7 @@ jumla_to_purang_road = {
 		9101 #SEMJĀ
 		20508 #RĀRĀ
 		9100 #SIMIKOṬ
+		20510 #LIMI
 		20511 #YĀRI
 		20512 #HILSĀ
 		9068 #TEGLAKAR
@@ -12302,17 +11952,22 @@ jumla_to_purang_road = {
 
 jumla_to_sagya_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9101 #SEMJĀ
 		9102 #JUMLĀ
 		9105 #GAUTAMKOT
-		9085 #DOLPO
-		9079 #MANTHANG
-		9078 #YAGRA
-		9075 #LABRANG
-		9084 #GYESARCO
-		9203 #RUSAR
-		9206 #QUOG
+		9106 #RUKUMKOṬ
+		20526 #MALEBAM
+		20534 #TATOPĀNĪ
+		20535 #GHĀSĀ
+		9080 #DZAR
+		21676 #TSARANG
+		9079 #LO
+		9078 #JATSI
+		9081 #CHANGGO
+		9182 #DZONGKAR
+		21661 #PORONG
+		9186 #DINGRI
 		9189 #LHAZE
 		9190 #SAGYA
 	}
@@ -12398,7 +12053,10 @@ kabul_to_gilgit_road = {
 	tier = 0
 	provinces = {
 		4504 #KABUL
+		17906 #GHŪZAK
+		18151 #DRŪTA
 		4508 #LAMGHAN
+		17910 #WĀYGAL
 		4514 #KUNAR
 		4515 #CHITRAL
 		17908 #MASTUJ
@@ -12822,6 +12480,9 @@ kamru_to_kumaon_road = {
 	tier = 0
 	provinces = {
 		9050 #KAMRU
+		20467 #SARĀHAN
+		20471 #JUBBAL
+		20473 #HAṆOL
 		9088 #BĀṚĀHĀṬ
 		20475 #UPU
 		9089 #ŚRĪNAGARA
@@ -12842,32 +12503,40 @@ kamru_to_lahur_road = {
 		20428 #NAKODAR
 		1193 #JĀLANDHARA
 		20427 #KAPŪRTHALĀ
+		19171 # Ichhra
 		1362 #LAHUR
 	}
 }
 
 kamru_to_leh_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9050 #KĀMRŪ
+		21664 #PU
 		9044 #NAKO
 		9045 #TABO
 		9046 #DHANKAR
+		21663 #KYIBAR
 		9047 #KARDANG
+		21668 #BARALACHA
 		9016 #DARCHA
 		9014 #ZANGLA
+		21680 #ALCHI
 		9002 #LEH
 	}
 }
 
 kamru_to_padum_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9050 #KĀMRŪ
+		21664 #PU
 		9044 #NAKO
 		9045 #TABO
 		9046 #DHANKAR
+		21663 #KYIBAR
 		9047 #KARDANG
+		21668 #BARALACHA
 		9016 #DARCHA
 		9013 #PADUM
 	}
@@ -12875,8 +12544,12 @@ kamru_to_padum_road = {
 
 kamru_to_tsaparang_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9050 #KAMRU
+		21664 #PU
+		9044 #NAKO
+		21666 #SHIPKI
+		21665 #ZARANG
 		9052 #TSAPARANG
 	}
 }
@@ -12891,7 +12564,9 @@ kanchipuram_to_palakka_road = {
 		20981 #TIRUVENGADAM
 		1219 #POTAPI
 		7821 #KALAHASTI
+		21129 #Gūḍūru
 		1204 #NELLORE
+		21126 #Narasiṃhakoṇḍa
 		21123 #ATMAKURU
 		1122 #UDAYAGIRI
 	}
@@ -12899,11 +12574,12 @@ kanchipuram_to_palakka_road = {
 
 kanem_to_ain_galakka_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		6485 #MANAN
 		6490 #KAGUSTI
 		6487 #JIMI
 		6488 #TIE
+		22306 #KAWAL
 		18904 #SALAL
 		18903 #BEURKIA
 		6665 #BAHR_EL-GHAZZAL_ROUTE
@@ -12916,9 +12592,11 @@ kanem_to_ain_galakka_road = {
 
 kanem_to_bilma_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		6485 #MANAN
 		6484 #NGUIGMI
+		22319 #KOUFEY
+		22318 #BEDUARAM
 		6657 #KAWAR_ROAD
 		6458 #DIBELA
 		6457 #BILMA
@@ -13023,6 +12701,7 @@ kanyakubja_to_ayodhya_road = {
 	tier = 0
 	provinces = {
 		1356 #KANYAKUBJA
+		19110 # Bilvahari
 		19111 #BRAHMAVARTA
 		19141 #BANGARMAU
 		19140 #SANDILA
@@ -13039,7 +12718,7 @@ kanyakubja_to_jaunpur_road = {
 	tier = 0
 	provinces = {
 		1356 #KANYAKUBJA
-		1275 #JAJMAU
+		19110 # Bilvahari
 		19111 #BITHUR
 		19141 #BANGARMAU
 		19129 #UNNAO
@@ -13458,6 +13137,7 @@ kasmira_to_gilgit_road = {
 		20395 #DARATPURĪ
 		9025 #MINIMARG
 		20409 #CHILAM
+		20410 #DEOSAI
 		9024 #ASTORE
 		20408 #BUNJI
 		1351 #GILGIT
@@ -13483,13 +13163,15 @@ kasmira_to_lahur_road = {
 
 kasmira_to_padum_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		1161 #SRINAGARA
 		20357 #LAHARA
 		20358 #GAGANGIR
 		20380 #BĀLTAL
 		20381 #ZOJI LA
 		9019 #DRAS
+		21678 #KARTSE
+		21683 #KARSHA
 		9013 #PADUM
 	}
 }
@@ -13552,6 +13234,7 @@ kathmandu_to_ayodhya_road = {
 		9130 #KĪRTIPURA
 		20551 #DEVAGHĀṬA
 		9123 #CITAVANA
+		3957 # Bagahā
 		904 #AMORHA
 		19165 #GORAKHNATH
 		3958 #GORAKHPUR
@@ -13575,7 +13258,7 @@ kathmandu_to_mithila_road = {
 
 kathmandu_to_sagya_road = {
 	tier = 1
-	provinces = {
+	provinces = { # Yusseter
 		9116 #KĀṢṬHAMAṆḌAPA
 		20540 #PAŚUPATIPAṬṬANA
 		9117 #BHAKTAPURA
@@ -13584,7 +13267,9 @@ kathmandu_to_sagya_road = {
 		20547 #LISTĪ
 		20548 #KOḌĀRĪ
 		9183 #TSONGDU
+		21662 #LANGKHOR
 		9186 #SHELKAR
+		9189 #LHATSE
 		9190 #SAGYA
 	}
 }
@@ -13889,6 +13574,7 @@ kerala_to_surparaka_road = {
 		7791 #Dabhol
 		20682 #Diveagara
 		7790 #Chaul
+		20680 #AKSHI
 		20677 #Gharapuri
 		1125 #Thana
 		7788 #Suraparaka
@@ -14755,20 +14441,6 @@ kuizhou_to_qianzhou_1_road = {
 	}
 }
 
-kuizhou_to_suining_road = {
-	tier = 1
-	provinces = { # Yusseter
-		8784 #FENGJIE
-		10447 #LICHUAN
-		8775 #WUNING_1
-		8777 #LIANGSHAN
-		8766 #LINSHUI
-		8758 #HANCHU
-		8760 #NANCHONG
-		8755 #FANGYI
-	}
-}
-
 kujawy_to_breslau_road = {
 	tier = 0
 	provinces = {
@@ -14942,7 +14614,7 @@ kumaon_to_purang_road = {
 
 kumaon_to_tsaparang_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9091 #KARTIKEYAPURA
 		9090 #DEVALGARH
 		9089 #ŚRĪNAGARA
@@ -14950,6 +14622,7 @@ kumaon_to_tsaparang_road = {
 		9088 #BĀṚĀHĀṬ
 		20479 #GAṄGOTRĪ
 		20480 #NELANG
+		21670 #KHARTSE
 		9052 #TSAPARANG
 	}
 }
@@ -14963,6 +14636,7 @@ kumaon_to_vodamayutja_road = {
 		19098 #KATHAR
 		3469 #AHICHATRA
 		19095 #AMVALA
+		19104 # Nīlakaṇṭha
 		1358 #VODAMAYUTJA
 	}
 }
@@ -15560,9 +15234,11 @@ leon_to_porto_road = {
 
 lhasa_to_nagchu_road = {
 	tier = 1
-	provinces = { # Yusseter: Places that are impassable land here are left out.
-		9238 #POTALA
-		9242 #LHUNZHUB
+	provinces = { # Yusseter
+		9237 #LHASA
+		9242 #LANGTHANG
+		21640 #TAKLUNG
+		21641 #RETING
 		9256 #LHOMAR
 		9255 #NAGCHU
 	}
@@ -15579,18 +15255,6 @@ lhasa_to_nyingchi_road = {
 		9265 #GEDANG
 		9271 #BURQUG
 		9275 #NYINGCHI
-	}
-}
-
-lhasa_to_xigaze_road = {
-	tier = 1
-	provinces = {
-		9238 #POTALA
-		9245 #QUXU
-		9247 #NYEMO
-		9251 #QEWA
-		9198 #NYAMO
-		9194 #XIGAZE
 	}
 }
 
@@ -15618,14 +15282,6 @@ lhatok_to_nangqen_road = {
 		9303 #LHATOK
 		9305 #NYANGLA
 		9304 #NANGQEN
-	}
-}
-
-lhatok_to_qamdo_road = {
-	tier = 1
-	provinces = {
-		9303 #LHATOK
-		9302 #QAMDO
 	}
 }
 
@@ -15968,16 +15624,6 @@ lizhou_2_to_suining_road = {
 		10406 #NANBU
 		8742 #TONGQUAN
 		8755 #FANGYI
-	}
-}
-
-lizhou_2_to_xingyuan_road = {
-	tier = 1
-	provinces = { # Yusseter
-		13107 #MIANGU
-		8790 #SANQUAN
-		8789 #XI
-		8788 #NANZHENG
 	}
 }
 
@@ -16652,16 +16298,6 @@ maghas_to_derbent_road = {
 	}
 }
 
-maghas_to_tmutarakan_road = {
-	tier = 1
-	provinces = {
-		5299 #MAGHAS
-		5297 #ZAPAXI
-		5296 #BATA
-		598 #TMUTARAKAN
-	}
-}
-
 mahoba_to_jaunpur_road = {
 	tier = 0
 	provinces = {
@@ -16670,6 +16306,7 @@ mahoba_to_jaunpur_road = {
 		19121 #HAMIRPUR
 		1169 #KALPI
 		1139 #MUSANAGAR
+		19124 # Bhitargaon
 		1275 #JAJMAU
 		19111 #BITHUR
 		19141 #BANGARMAU
@@ -16692,7 +16329,10 @@ mahoba_to_kanyakubja_road = {
 		19121 #HAMIRPUR
 		1169 #KALPI
 		1139 #MUSANAGAR
+		19124 # Bhitargaon
 		1275 #JAJMAU
+		19111 # Brahmāvarta
+		19110 # Bilvahari
 		1356 #KANYAKUBJA
 	}
 }
@@ -16706,8 +16346,10 @@ mahoba_to_munda_road = {
 		19553
 		19556
 		3960
+		19568 #Karkareḍī
 		19570
 		1278
+		19571 #Mauganj
 		20041 #AGORI
 		20040 #BELKHARA
 		1281
@@ -16722,6 +16364,7 @@ mahoba_to_munda_road = {
 		20078 #KHARAGDIHA
 		912
 		1237
+		20081 #DULMĪ
 		1248
 	}
 }
@@ -16736,6 +16379,7 @@ mahoba_to_ratanpur_road = {
 		19556
 		3960
 		19568
+		19569 #Alha Ghāṭ
 		3967
 		19567
 		19573
@@ -16972,6 +16616,7 @@ mandapika_to_tripuri_road = {
 		19329
 		19300
 		3325
+		3324 # Bhojapura
 		3321
 		917
 		19563
@@ -17026,6 +16671,7 @@ mandavyapura_to_medapata_road = {
 	provinces = {
 		1130
 		19445
+		19447 # Naḍulaḍāgikā
 		3342
 		19414
 		3345
@@ -18041,6 +17687,7 @@ munda_to_kataka_road = {
 		3984 #BAHALDA
 		1247 #KHIJJINGA
 		20282 #KERAKERA
+		3985 #GHAṬAGĀON
 		20277 #KUSALESVARA
 		1231 #
 		932 #RATNAGIRI
@@ -18054,6 +17701,7 @@ munda_to_magadha_road = {
 	tier = 0
 	provinces = {
 		1248 #CHUTIA
+		20081 #DULMĪ
 		1237 #RAJRAPPA
 		912 #SHIKARJI
 		20078 #KHARAGDIHA
@@ -19261,12 +18909,13 @@ panjgur_to_zaranj_road = {
 
 paro_to_sagya_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9137 #PARO
 		20571 #KYICHU
 		20577 #SHANA
 		20578 #TREMO LA
 		9135 #DROMO
+		21657 #PHARI
 		9191 #SE
 		9190 #SAGYA
 	}
@@ -19274,12 +18923,13 @@ paro_to_sagya_road = {
 
 paro_to_xigaze_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9137 #PARO
 		20571 #KYICHU
 		20577 #SHANA
 		20578 #TREMO LA
 		9135 #DROMO
+		21657 #PHARI
 		9191 #SE
 		9190 #SAGYA
 		9194 #XIGAZE
@@ -19792,21 +19442,6 @@ pula_to_kranj_road = {
 	}
 }
 
-purang_to_sagya_road = {
-	tier = 0
-	provinces = {
-		9068 #TEGLAKAR
-		9069 #HOR
-		9071 #ARGOGCO
-		9074 #LUNGGAR
-		9084 #GYESARCO
-		9203 #RUSAR
-		9206 #QUOG
-		9189 #LHAZE
-		9190 #SAGYA
-	}
-}
-
 qain_to_nishapur_road = {
 	tier = 0
 	provinces = {
@@ -20048,15 +19683,6 @@ qinzhou_1_to_xingyuan_road = {
 		10134 #MEI
 		13064 #CHENGGU
 		8788 #NANZHENG
-	}
-}
-
-qiongzhou_to_chengdu_road = {
-	tier = 0
-	provinces = { # Yusseter
-		12287 #LINQIONG
-		14213 #SHUZHOU_JINYUAN
-		12283 #CHENGDU
 	}
 }
 
@@ -20815,6 +20441,8 @@ rohana_to_phiti_road = {
 roma_to_firenze_road = {
 	tier = 1
 	provinces = {
+		2576 #OSTIA
+		2575 #ROMA
 		2577 #VATICANO
 		2573 #SUTRI
 		2571 #CIVITAVECCHIA
@@ -20829,6 +20457,8 @@ roma_to_firenze_road = {
 roma_to_spoleto_road = {
 	tier = 1
 	provinces = {
+		2576 #OSTIA
+		2575 #ROMA
 		2577 #VATICANO
 		2579 #FARFA
 		2586 #TERNI
@@ -20907,14 +20537,6 @@ ryazan_to_voronezh_road = {
 	}
 }
 
-sagya_to_xigaze_road = {
-	tier = 1
-	provinces = {
-		9190 #SAGYA
-		9194 #XIGAZE
-	}
-}
-
 sakmara_to_uraltau_road = {
 	tier = 0
 	provinces = {
@@ -20930,8 +20552,9 @@ sakmara_to_uraltau_road = {
 
 salamat_to_wadai_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		6859 #SALAMAT
+		22367 #MANGARA
 		6861 #DAR_SILA
 		6862 #ABECHE
 		6863 #WARA
@@ -21055,6 +20678,7 @@ sarasvata_mandala_to_bhumilka_road = {
 		3360
 		1134
 		3359
+		19506 # Ujjayanta
 		1266
 	}
 }
@@ -21065,11 +20689,14 @@ sarasvata_mandala_to_ludrava_road = {
 		3375
 		19491
 		3377
+		3370 # Vīramagāma
 		3371
 		19480
+		19476 # Pañcāsara
 		1292
 		19481
 		19483
+		3369 # Jhiñjhuvāḍā
 		3385
 		19442
 		1294
@@ -21088,11 +20715,14 @@ sarasvata_mandala_to_mandavyapura_road = {
 		3375
 		19491
 		3377
+		3370 # Vīramagāma
 		3371
 		19480
+		19476 # Pañcāsara
 		1292
 		19481
 		19483
+		3369 # Jhiñjhuvāḍā
 		3385
 		19442
 		1294
@@ -21112,10 +20742,13 @@ sarasvata_mandala_to_medapata_road = {
 		3375
 		19491
 		3377
+		3370 # Vīramagāma
 		3371
 		19479
 		19477
 		19478
+		3373 # Īḍar
+		19486 # Śāmaḷājī
 		3493
 		19421
 		1345
@@ -21388,20 +21021,6 @@ shanchan_to_siyuan_road = {
 		10448 #SHIZONG
 		10449 #TEMO
 		12260 #SIYUAN
-	}
-}
-
-shanzhou_2_to_jingzhao_road = {
-	tier = 1 # late_tang_south_north_route
-	provinces = { # Yusseter
-		12326 #SHAN
-		9073 #LINGBAO
-		12324 #HONGNONG
-		14218 #TONGGUAN
-		10418 #HUAYIN
-		13038 #ZHENG
-		12219 #LANTIAN
-		10430 #CHANGAN
 	}
 }
 
@@ -22093,6 +21712,9 @@ skardu_to_kasmira_road = {
 	tier = 0
 	provinces = {
 		9020 #SKARDU
+		9021 #STAK
+		20408 #BUNJI
+		9024 #ASTORE
 		20410 #DEOSAI
 		20409 #CHILAM
 		9025 #MINIMARG
@@ -22399,16 +22021,6 @@ suceava_to_marmaros_road = {
 		5036 #CAMPULUNG_MOLDOVENESC
 		3915 #BORSA
 		539 #MARAMAROSSZIGET
-	}
-}
-
-suining_to_chengdu_road = {
-	tier = 1
-	provinces = { # Yusseter
-		8755 #FANGYI
-		13019 #ANJU
-		12958 #YANGAN
-		12283 #CHENGDU
 	}
 }
 
@@ -22824,21 +22436,6 @@ tabriz_to_hamadan_road = {
 		18182 #WALAJ
 		17745 #BAHAR
 		4333 #HAMADAN
-	}
-}
-
-tabriz_to_hayk_road = {
-	tier = 0
-	provinces = {
-		4537 #TABRIZ
-		18266 #RUDQAT
-		4536 #MARAND
-		18267 #GARGAR
-		5787 #JUGHA
-		5785 #NAXCIVAN
-		672 #DVIN
-		5730 #TSALAKERT
-		681 #ANI
 	}
 }
 
@@ -23298,22 +22895,6 @@ tangiers_to_tlemcen_road = {
 	}
 }
 
-tanzhou_to_guangzhou_1_road = {
-	tier = 1
-	provinces = {
-		12989 #CHANGSHA
-		8969 #YOU
-		8968 #LEIYANG
-		13122 #YONGXING_1
-		8967 #ZIXING
-		8961 #GUIYANG
-		8963 #YANGSHAN
-		12982 #HUAIJI
-		12983 #QINGYUAN_1
-		8892 #NANHAI
-	}
-}
-
 tanzhou_to_hongzhou_road = {
 	tier = 0
 	provinces = {
@@ -23527,18 +23108,9 @@ tawang_to_zetang_road = {
 		20598 #BUM LA
 		9150 #CONA_TIBET
 		9151 #NARIYONG
+		9152 #NYAL
 		9229 #YUMBU_LAKHANG
 		9230 #ZETANG
-	}
-}
-
-tbilisi_to_hayk_road = {
-	tier = 0
-	provinces = {
-		5759 #TBILISI
-		5758 #DMANISI
-		5725 #DLIM
-		681 #ANI
 	}
 }
 
@@ -23553,18 +23125,6 @@ tbilisi_to_shirvan_road = {
 		5774 #KABALA
 		669 #SHEMAKHA
 		5771 #BAKU
-	}
-}
-
-tbilisi_to_tao_road = {
-	tier = 0
-	provinces = {
-		5759 #TBILISI
-		5758 #DMANISI
-		5725 #DLIM
-		5733 #ZARISKAT
-		680 #OLTISI
-		5737 #TORTOMI
 	}
 }
 
@@ -23694,27 +23254,6 @@ thaton_to_thai_phetchaburi_road = {
 		10821 #RATCHABURI
 		13706 #KHU_BUA
 		11437 #PRIBPRI
-	}
-}
-
-theodosiopolis_to_sebasteia_road = {
-	tier = 1
-	provinces = {
-		704 #THEODOSIOPOLIS
-		5695 #KELTZINE
-		5703 #SATALA
-		5702 #KHERANION
-		5704 #KAMISA
-		5602 #SEBASTEIA
-	}
-}
-
-theodosiopolis_to_tao_road = {
-	tier = 0
-	provinces = {
-		704 #THEODOSIOPOLIS
-		5709 #SPERI
-		5737 #TORTOMI
 	}
 }
 
@@ -24167,6 +23706,7 @@ tribandapura_to_delhi_road = {
 	provinces = {
 		1364 #TRIBANDAPURA
 		1352 #SARASVATI
+		19067 # Jodhkan
 		19058 #AGROHA
 		1366 #ASIGARH
 		3455 #ASIKA
@@ -24484,6 +24024,8 @@ uchangidurga_to_palakka_road = {
 		20801 #Koilakuṇṭla
 		21130 #MUDIVEMU
 		7817 #PUSPAGIRI
+		21132 #Vallūru
+		21136 #Siddhavaṭam
 		7844 #AHOBALAM
 		1122 #UDAYAGIRI
 	}
@@ -24531,24 +24073,11 @@ udabhanda_to_ghazna_road = {
 	}
 }
 
-udabhanda_to_kabul_road = {
-	tier = 1
-	provinces = {
-		1180 #UDABHANDA
-		19201 #SALATURA
-		3441 #NOWSHERA
-		1342 #PURUSHAPURA
-		19203 #JAM
-		4516 #NAGARAHARA
-		4508 #LAMGHAN
-		4504 #KABUL
-	}
-}
-
 udabhanda_to_kasmira_road = {
 	tier = 0
 	provinces = {
 		1180 #UDABHANDA
+		19205 # Chach
 		7947 #URAŚĀ
 		20391 #BABRAHĀN
 		20383 #BOLYĀSAKA
@@ -24556,6 +24085,7 @@ udabhanda_to_kasmira_road = {
 		20363 #VARĀHAMŪLA
 		20362 #SUYYAPURA
 		20360 #BAHURŪPA
+		20359 #JAYAPURA
 		3446 #PARIHASAPURA
 		1161 #SRINAGARA
 	}
@@ -24680,6 +24210,7 @@ ujjayini_to_sarasvata_mandala_road = {
 		1288
 		19282
 		3331
+		1149 # Dhārā
 		19288
 		1289
 		19296
@@ -24695,6 +24226,7 @@ ujjayini_to_vadodara_road = {
 		1288
 		19282
 		3331
+		1149 # Dhārā
 		19288
 		1289
 		19296
@@ -25059,8 +24591,12 @@ vidisa_to_kanyakubja_road = {
 		3318
 		19122
 		3972
+		1169 # Kālpī
 		1139
+		19124 # Bhitargaon
 		1275
+		19111 # Brahmāvarta
+		19110 # Bilvahari
 		1356
 	}
 }
@@ -25071,6 +24607,7 @@ vidisa_to_mahoba_road = {
 		1170
 		19356
 		19357
+		19358 # Baḍoh
 		3965
 		19561
 		19536
@@ -25085,6 +24622,7 @@ vidisa_to_mandapika_road = {
 	provinces = {
 		1170 #VIDISA
 		3321 #RAISIN
+		3324 # Bhojapura
 		3325 #ASHTA
 		19300
 		19329
@@ -25107,6 +24645,7 @@ vidisa_to_medapata_road = {
 		3335
 		19317
 		19312
+		3327 # Gāgroṇ
 		3326
 		19307
 		3328
@@ -25125,6 +24664,7 @@ vidisa_to_tripuri_road = {
 		1170
 		19356
 		19357
+		19358 # Baḍoh
 		3965
 		19561
 		1274
@@ -25216,6 +24756,7 @@ wadai_to_ayn_farah_road = {
 	provinces = {
 		18998 #MABA
 		6864 #WADAI
+		19001 #HAJAR_HADID
 		18986 #SINYAR
 		6865 #MASALIT
 		6891 #TUREIQ
@@ -25468,17 +25009,6 @@ xingqing_to_xingyuan_road = {
 	}
 }
 
-xingyuan_to_jingzhao_road = {
-	tier = 1
-	provinces = { # Yusseter
-		8788 #NANZHENG
-		13064 #CHENGGU
-		10134 #MEI
-		12218 #ZHOUZHI
-		10430 #CHANGAN
-	}
-}
-
 xingzhou_to_longde_road = {
 	tier = 0
 	provinces = { # Yusseter
@@ -25516,19 +25046,6 @@ xiningzhou_to_qilin_road = {
 		9414 #TONGKOR
 		9411 #HAEYAN
 		9511 #QILIN
-	}
-}
-
-xiningzhou_to_qinzhou_1_road = {
-	tier = 0
-	provinces = {
-		9418 #HUANGSHUI
-		9417 #LONGZHI
-		12368 #JINCHENG_1
-		12360 #DIDAO
-		12354 #WEIYUAN
-		12359 #LONGXI
-		12357 #CHENGJI
 	}
 }
 

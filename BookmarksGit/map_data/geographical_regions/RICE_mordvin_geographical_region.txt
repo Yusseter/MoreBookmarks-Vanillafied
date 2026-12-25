@@ -5,18 +5,22 @@ RICE_volga_river_region = {
 		d_opolye d_ryazan d_nizhny_novgorod
 		#Zaporizhia
 		d_don_valley
+		d_ashli
+		d_bilar
+		d_cheboksary
 		#Mordvinia
-		d_mordvinia d_voronezh d_chuvashia d_khopyor
+		d_voronezh d_oskol d_chuvashia d_elabuga d_khopyor d_mari
 		#Volga Bulgaria
-		d_volga_bulgaria d_kazan d_jalmat d_martyuba
+		d_volga_bulgaria d_juketau d_kazan d_jalmat c_sun c_dim d_martyuba
 		#Permia
 		d_perm d_ural d_udmurtia
 		#Caspian Steppe
-		d_itil d_pecheneg
+		d_itil d_atil d_uzen d_pecheneg d_yirgiz
 	
 		d_inva d_osa d_gajny d_sovkar d_kalmez d_vyatka # Yusseter
 	}
 	counties = {
-		c_beksima c_astrakhan c_azov c_manych c_sarkel
+		c_lachyk-uba c_penza c_sura c_yulovo c_rakcha c_purgas c_samar_VB c_buzuluk c_tuluchezeva
+		c_beksima c_astrakhan c_saksin c_azov c_manych c_sarkel c_aqsay c_sal c_manach c_ulqa c_yegerlik c_kakuigyr
 	}
 }

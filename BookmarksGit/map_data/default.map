@@ -62,7 +62,7 @@ sea_zones = RANGE { 10163 10166 }
 sea_zones = LIST { 8676 8677 }
 sea_zones = LIST { 8678 8679 }
 sea_zones = RANGE { 10167 10170 }
-sea_zones = RANGE { 8680 8682 }
+sea_zones = RANGE { 8680 8681 }
 
 #Indian Seas
 sea_zones = RANGE { 1382 1407 }
@@ -96,7 +96,9 @@ river_provinces = LIST { 944 }
 #Also removed a lot of modern reservoirs Paradox had on the map since whoever worked on the map couldn't be assed to spend 5 minutes looking at what they were adding
 
 river_provinces = RANGE { 9930 9952 }
-river_provinces = RANGE { 9954 10087 }
+river_provinces = RANGE { 9954 10017 }
+river_provinces = RANGE { 10019 10056 }
+river_provinces = RANGE { 10058 10087 }
 
 river_provinces = RANGE { 961 963 }
 river_provinces = LIST { 983 1026 1069 1076 1305 1348 }
@@ -161,7 +163,7 @@ river_provinces = LIST { 8577 8602 }
 ########
 # LAKES
 ########
-lakes = LIST { 943 956 957 979 1018 1486 3265 8736 8737 }
+lakes = LIST { 943 956 957 979 1018 1486 3265 8737 }
 lakes = RANGE { 10088 10090 }
 lakes = RANGE { 1472 1478 }
 lakes = LIST { 1483 1484 }
@@ -185,7 +187,7 @@ impassable_mountains = LIST { 790 }
 impassable_mountains = RANGE { 793 799 }
 impassable_mountains = RANGE { 801 807 }
 impassable_mountains = LIST { 1045 1046 }
-impassable_mountains = LIST { 1047 1048 }
+#impassable_mountains = LIST { 1047 1048 } # Yusseter
 impassable_mountains = LIST { 1334 }
 impassable_mountains = RANGE { 6583 6589 }
 impassable_mountains = RANGE { 6592 6600 }
@@ -194,7 +196,7 @@ impassable_mountains = RANGE { 6605 6607 }
 impassable_mountains = RANGE { 6416 6417 }
 impassable_mountains = RANGE { 6421 6422 }
 impassable_mountains = RANGE { 6424 6426 }
-impassable_mountains = RANGE { 6788 6790 }
+impassable_mountains = RANGE { 6788 6789 }
 impassable_mountains = RANGE { 6902 6904 }
 impassable_mountains = LIST { 6998 6999 }
 impassable_mountains = RANGE { 8089 8091 }
@@ -266,7 +268,7 @@ impassable_mountains = LIST { 281 299 899 902 935 971 3307 }
 #Siberia & Tartaria
 impassable_mountains = RANGE { 5859 5864 }
 impassable_mountains = LIST { 7055 7056 }
-impassable_mountains = RANGE { 7452 7454 }
+impassable_mountains = LIST { 7452 7454 }
 
 #Tarim Basin
 impassable_mountains = LIST { 1347 }
@@ -320,7 +322,7 @@ impassable_mountains = LIST { 10183 }
 
 # IMPASSABLE SEA ZONES
 # These sea provinces cannot be crossed/sailed
-impassable_seas = LIST { 976 978 984 998 1465 1467 8690 8701 }
+impassable_seas = LIST { 978 984 998 1467 8701 }
 
 # UNUSED PROVINCES
 # These provinces cause issues because they are passable land, but not part of any title.
@@ -331,7 +333,7 @@ impassable_seas = LIST { 976 978 984 998 1465 1467 8690 8701 }
 
 
 #Places Paradox made up in nearly uninhabited places like mountains and deserts to pad barony count that should actually be impassable/wasteland provinces
-impassable_mountains = LIST { 4267 4817 6981 8174 }
+impassable_mountains = LIST { 4267 4817 8174 }
 
 #Added impassable regions
 impassable_mountains = RANGE { 10156 10162 }
@@ -350,8 +352,8 @@ impassable_mountains = RANGE { 13422 13426 }
 # Yusseter: Source 3222 has no pixels in the current projection.
 impassable_mountains = LIST { 399 416 420 4024 4056 4224 4415 4512 4884 6304 7108 7113 7117 7267 7268 8153 8162 8167 8168 9040 9041 } # Yusseter
 #impassable_mountains = LIST { 399 416 420 3222 4024 4056 4071 4224 4415 4512 4884 5802 6304 7108 7113 7117 7267 7268 8153 8162 8167 8168 9040 9041 }
-impassable_mountains = LIST { 9069 9074 9084 9171 9184 9185 9193 9227 9236 9295 9360 9394 9468 11512 12001 12035 13430 13450 }
-impassable_mountains = RANGE { 13919 13920 }
+impassable_mountains = LIST { 9069 9074 9084 9171 9184 9185 9193 9227 9236 9360 9394 9468 11512 12001 12035 13430 13450 }
+impassable_mountains = LIST { 13919 }
 impassable_mountains = LIST { 13945 }
 impassable_mountains = LIST { 14099 }
 impassable_mountains = LIST { 14165 14166 }
@@ -485,7 +487,7 @@ impassable_seas = LIST { 13910 }
 #Various seas that get marked as impassable. Mainly for large expanses of ocean (ships going from Ireland to Iberia, for example, would generally stick to the French coast rather than go directly south into the open ocean) that shouldn't be traversable in this time period or other dangerous areas that were impassable till later advancements.
 impassable_seas = LIST { 991 }
 impassable_seas = RANGE { 8623 8625 }
-impassable_seas = LIST { 8689 10554 10817 13496 13506 13513 13514 13919 13920 14103 }
+impassable_seas = LIST { 10554 13496 13506 13513 13514 13919 14103 }
 # VANILLA EAST DEFAULT MAP BEGIN
 sea_zones = LIST { 8685 8686 8687 8688 8691 12574 12575 12576 12577 12578 12579 12580 12581 12582 12583 12584 12585 12586 12587 12588 12589 12590 12591 12592 12593 12594 12595 12596 12597 12598 12599 12600 }
 sea_zones = LIST { 12601 12602 12603 12604 12605 12606 12607 12608 12609 12610 12611 12612 12613 12614 12615 12616 12617 12618 12619 12620 12621 12622 12623 12624 12625 12626 12627 12628 12629 12630 12631 12632 }
@@ -661,3 +663,171 @@ impassable_mountains = LIST { 21617 } # Yusseter: 10552
 #sea_zones = LIST { 21617 }
 # Yusseter 1
 # MB Added End
+
+sea_zones = LIST { 8689 8690 10817 13920 21637 22900 22901 22902 22903 22904 22905 22906 } # Yusseter: 8689 8690 10817 13920 21477 23242 23243 23244 23245 23246 23249 23251
+sea_zones = LIST { 22907 22908 22909 22910 22911 22912 22913 22914 22915 22916 22917 22918 } # Yusseter: 23252 23254 23256 23257 23259 23260 23264 23265 23266 23267 23268 23269
+sea_zones = LIST { 22919 22920 22921 22922 22923 22924 22925 22926 22927 22928 22929 22930 } # Yusseter: 23270 23271 23272 23273 23274 23275 23276 23277 23278 23279 23280 23281
+sea_zones = LIST { 22931 22932 22933 22934 22935 22936 22938 22939 22940 22941 22942 22943 } # Yusseter: 23282 23283 23284 23285 23286 23287 23290 23291 23292 23293 23312 23313
+sea_zones = LIST { 22944 22945 22946 22947 22948 22949 22950 22951 22952 22953 22954 22955 } # Yusseter: 23314 23315 23319 23320 23321 23322 23323 23324 23325 23326 23327 23328
+sea_zones = LIST { 22956 22957 22958 22959 22960 22962 } # Yusseter: 23329 23349 23350 23351 23352 23357
+river_provinces = LIST { 23364 } # Carpathia round: Ialpug, Cahul, Velence, Vrana # Yusseter: 24060
+river_provinces = LIST { 23365 } # Yusseter: 24077
+impassable_seas = LIST { 22937 } # Arabia sea round: Bahr Larawi (north Arabian Sea) # Yusseter: 23288
+impassable_seas = LIST { 22961 } # North Atlantic sea round: Mar Tenebroso # Yusseter: 23354
+impassable_seas = LIST { 21633 21634 21635 21636 } # Yusseter: 21452 21453 21454 21466
+impassable_mountains = LIST { 5875 } # Zabolotye: the mires between the lower Tavda, the Tobol and the Irtysh, with the Konda-Tavda watershed # Yusseter: 5875
+impassable_mountains = LIST { 6674 } # The Gurma bush between the river and the hills of Hombori # Yusseter: 6674
+impassable_mountains = LIST { 6760 } # Awkār, the dune sea between Tishīt and the pools of Wagadu, crossed by no road al-Bakri knew # Yusseter: 6760
+impassable_mountains = LIST { 6797 } # Ed-Dkhaïna, the dunes between the salt coast of Awlīl and the road from Takrūr to Azuqqī # Yusseter: 6797
+impassable_mountains = LIST { 7193 } # Barlıq and Jayır # Yusseter: 7193
+impassable_mountains = LIST { 7204 } # Musari, the heights south of the Künges # Yusseter: 7204
+impassable_mountains = LIST { 7207 } # Eren Habırgha, east of the Sıchqan pass # Yusseter: 7207
+impassable_mountains = LIST { 7637 } # the Kantegir gorge and the West Sayan crest west of the Kem # Yusseter: 7637
+impassable_mountains = LIST { 7675 } # the Kazyr crest of the Eastern Sayan # Yusseter: 7675
+impassable_mountains = LIST { 7678 } # the Ergaki crest of the Western Sayan # Yusseter: 7678
+impassable_mountains = LIST { 7752 } # the taiga between the Chuna and the Angara # Yusseter: 7752
+impassable_mountains = LIST { 8736 10057 } # retired lakes without pixels (modern reservoirs and doubles); the game needs every id in a list or in a barony # Yusseter: 8736 10057
+impassable_mountains = LIST { 9065 } # The crest south of Gegye # Yusseter: 9065
+impassable_mountains = LIST { 9374 } # The eastern Dang La # Yusseter: 9374
+impassable_mountains = LIST { 10018 } # Iberia coast round: the Sierra del Costanazo above the Campo de Gómara # Yusseter: 10018
+impassable_mountains = LIST { 21669 } # The Zanskar crest west of the Baralacha pass # Yusseter: 21577
+impassable_mountains = LIST { 21696 21697 } # East Kham crests # Yusseter: 21604 21605
+impassable_mountains = LIST { 21719 } # The salt marsh of the eastern Tsaidam # Yusseter: 21632
+impassable_mountains = LIST { 21720 } # The Bayan Har range south of the Yellow River # Yusseter: 21633
+impassable_mountains = LIST { 21951 } # Tambaura, the long cliff between the Faleme and the Bafing, north of the Tumbin pass # Yusseter: 22234
+impassable_mountains = LIST { 21952 } # Tambaura, the cliff south of the Tumbin pass # Yusseter: 22235
+impassable_mountains = LIST { 22024 } # the tidal mangrove between the Benin river and Warri # Yusseter: 22307
+impassable_mountains = LIST { 22055 } # the crest of the Dan massif between Danane and Man # Yusseter: 22338
+impassable_mountains = LIST { 22251 } # The bush of the W along the Mekrou, where Barth was told of two days without a village # Yusseter: 22534
+impassable_mountains = LIST { 22266 } # The Gurma bush south of the road from Gao to Hombori: dunes and laterite, with water only in the season of rains # Yusseter: 22549
+impassable_mountains = LIST { 22346 } # The crest of the Mandara mountains between Oupay and the road up the Tsanaga # Yusseter: 22629
+impassable_mountains = LIST { 22420 } # Dry steppe between the road from Damergu to Marandet and the road from Tagaddā to Gobir # Yusseter: 22703
+impassable_mountains = LIST { 22445 } # The swamps behind the dunes where the Shabelle dies out short of the Juba # Yusseter: 22728
+impassable_mountains = LIST { 22455 } # The Haud west of the road by the wells of Walwal, bush without water # Yusseter: 22738
+impassable_mountains = LIST { 22477 } # The Doi between Wajeer and the Juba, red bush with nothing but rain pools # Yusseter: 22760
+impassable_mountains = LIST { 22499 } # The Yatta and the bush between the Sabaki and the Tana, without water # Yusseter: 22782
+impassable_mountains = LIST { 22510 } # The Taru desert north of the road, thorn without water # Yusseter: 22793
+impassable_mountains = LIST { 22511 } # The Taru desert south of the road, towards the Umba and the Mkomazi # Yusseter: 22794
+impassable_mountains = LIST { 22535 } # The plain between the Dawida hills and Kilimanjaro, with no stream for three days # Yusseter: 22818
+impassable_mountains = LIST { 22577 } # Asqaniya, the dry plain between the Dnieper and the Molochna # Yusseter: 22860
+impassable_mountains = LIST { 22649 22650 } # The Black Lands between the roads from Mājar and from the Qumā to the Volga delta, and their shore # Yusseter: 22932 22933
+impassable_mountains = LIST { 22693 } # The dunes of the Ryn south of the road from Saray to the Yayıq # Yusseter: 22976
+impassable_mountains = LIST { 22701 } # Jungar Alatau # Yusseter: 22984
+impassable_mountains = LIST { 22714 22715 22716 } # Trans-Ili Alatau and Küngey, Western Alatau, Kastek hills # Yusseter: 22997 22998 22999
+impassable_mountains = LIST { 22725 } # Sands north of the Ili # Yusseter: 23008
+impassable_mountains = LIST { 22733 } # Talki and Eren Habırgha, west of the Sıchqan pass # Yusseter: 23016
+impassable_mountains = LIST { 22741 } # Küngey Alatau, east of the Santash pass # Yusseter: 23024
+impassable_mountains = LIST { 22747 } # Jayır, east of the pass, and the desert below it # Yusseter: 23030
+impassable_mountains = LIST { 22764 } # Tarbaghatay, west of the Qabar pass # Yusseter: 23047
+impassable_mountains = LIST { 22806 22807 22808 } # Betpaqdala, the sands of Jetiqongyr by the Sarysu, Betpaqdala, between the Uvanas road and the Khan road, Betpaqdala, towards the Balkhash # Yusseter: 23089 23090 23091
+impassable_mountains = LIST { 22840 } # the ridge between the Miyas and the Tobyl # Yusseter: 23123
+impassable_mountains = LIST { 22849 } # the Ural watershed south of the Kesene road # Yusseter: 23132
+impassable_mountains = LIST { 22853 } # the salt marsh at the mouth of the Jem # Yusseter: 23136
+impassable_mountains = LIST { 22963 } # the Khangai crest east of the Köl Sayan pass, above the Orkhon head # Yusseter: 23375
+impassable_mountains = LIST { 22966 } # Baga Boγda, the bare summit east of the Valley of the Lakes # Yusseter: 23392
+impassable_mountains = LIST { 22969 } # Mongqol Elesün, the dune belt south of the Qara Usun and Dörgön lakes # Yusseter: 23422
+impassable_mountains = LIST { 22986 } # the West Sayan crest south of the Anï road (Kögmen) # Yusseter: 23465
+impassable_mountains = LIST { 23022 } # the Alatau crest between the Mrassu and the Abakan steppe # Yusseter: 23501
+impassable_mountains = LIST { 23023 } # the Kuznetsk Alatau crest between the Tom and the Üüs lakes # Yusseter: 23502
+impassable_mountains = LIST { 23024 } # the Abakan range between the Mrassu head, Altïn-Tuu and the Abakan valley # Yusseter: 23503
+impassable_mountains = LIST { 23050 } # the Kinzelyuk crest between the Agul and the Kazyr # Yusseter: 23535
+impassable_mountains = LIST { 23072 } # the mires of the Konda-Ob watershed between the Endyr heights and the upper Konda # Yusseter: 23598
+impassable_mountains = LIST { 23083 } # the mires between the Salym, the Yugan and the Demyanka # Yusseter: 23609
+impassable_mountains = LIST { 23213 } # Kokshaga woods # Yusseter: 23741
+impassable_mountains = LIST { 23219 } # Kerzhenets forest # Yusseter: 23747
+impassable_mountains = LIST { 23233 } # Alatyr woods # Yusseter: 23761
+impassable_mountains = LIST { 23298 } # Yamantaw # Yusseter: 23849
+impassable_mountains = LIST { 23305 } # Irämäl # Yusseter: 23856
+impassable_mountains = LIST { 23306 } # Taghanay # Yusseter: 23857
+impassable_mountains = LIST { 23389 } # Sierra de la Demanda # Yusseter: 24533
+impassable_mountains = LIST { 23408 } # Sierra de Tentudía crest, west of the Vía de la Plata # Yusseter: 24552
+impassable_mountains = LIST { 23443 23444 23445 23446 23447 } # Sierra Morena (Santa Eufemia, Madrona, Despeñaperros), Mágina, Cazorla # Yusseter: 24587 24588 24589 24590 24591
+impassable_mountains = LIST { 23476 } # Sierra de los Filabres # Yusseter: 24620
+impassable_mountains = LIST { 23477 } # Sierra de la Sagra # Yusseter: 24621
+impassable_mountains = LIST { 23531 } # the Villuercas, the crest between the Tajo and Alía # Yusseter: 24675
+impassable_mountains = LIST { 23532 } # the crest of the Montes de Toledo # Yusseter: 24676
+impassable_mountains = LIST { 23538 } # the crest of the Serranía de Cuenca # Yusseter: 24682
+impassable_mountains = LIST { 23561 } # Sierra de Jálama, the crest west of the Puerto de Perales # Yusseter: 24708
+impassable_mountains = LIST { 23626 } # Cantabrian crest from Pajares to the Picos (San Isidro, Tarna, Pontón) # Yusseter: 24778
+impassable_mountains = LIST { 23627 } # Sierra de Gistredo # Yusseter: 24779
+impassable_mountains = LIST { 23628 } # Serra Segundeira # Yusseter: 24780
+impassable_mountains = LIST { 23629 } # Montesinho and Coroa # Yusseter: 24781
+impassable_mountains = LIST { 23652 } # Sierra de Aralar to Velate # Yusseter: 24804
+impassable_mountains = LIST { 23653 } # Sierra de Gredos west of the Puerto del Pico # Yusseter: 24805
+impassable_mountains = LIST { 23654 } # Sierra de Guadarrama from Tablada to Somosierra # Yusseter: 24806
+impassable_mountains = LIST { 23655 } # Sierra de Ayllón east of Somosierra # Yusseter: 24807
+impassable_mountains = LIST { 23656 } # Sierra de Alba east of Piqueras # Yusseter: 24808
+impassable_mountains = LIST { 23657 } # Quinto Real, from Velate to Ibañeta # Yusseter: 24809
+impassable_mountains = LIST { 23658 } # Ortzanzurieta, east of Ibañeta # Yusseter: 24810
+impassable_mountains = LIST { 23684 } # the Besiberri crest between the Barravés and the Boí valleys # Yusseter: 24836
+impassable_mountains = LIST { 23711 } # the crest from the Puigmal over the Canigó to the Salines, between Conflent, Vallespir and the south # Yusseter: 24866
+impassable_mountains = LIST { 23712 } # the Albera crest between Rosselló and Empúries # Yusseter: 24867
+impassable_mountains = LIST { 23881 } # the Tanargue crest, north of the Regordane road (was part of 786) # Yusseter: 25042
+impassable_mountains = LIST { 23903 } # the open heath of the Grande Lande north of Labrit, hardly settled before the 19th century pine plantations # Yusseter: 25069
+impassable_mountains = LIST { 23914 } # the crest from the Orhy to the Somport, between Soule, Aspe and Roncal # Yusseter: 25080
+impassable_mountains = LIST { 23915 } # the crest between the Somport and the Portalet, between Aspe and Ossau # Yusseter: 25081
+impassable_mountains = LIST { 23919 } # the Maladeta crest east of the Gurgutes pass, between Aran and Benasque # Yusseter: 25085
+impassable_mountains = LIST { 23962 } # Écrins, between Briançon, La Mure, Gap and the Embrunais # Yusseter: 25134
+impassable_mountains = LIST { 23963 } # the Dévoluy between the Trièves, the Diois and Gap # Yusseter: 25135
+impassable_mountains = LIST { 23979 } # the Muveran and the Diablerets # Yusseter: 25151
+impassable_mountains = LIST { 23986 } # Mont Blanc # Yusseter: 25158
+impassable_mountains = LIST { 23999 } # the Jura crest between Les Verrières and Jougne # Yusseter: 25171
+impassable_mountains = LIST { 24081 } # Dartmoor, the crest inside the bounds of the Forest walked in 1240 # Yusseter: 25253
+impassable_mountains = LIST { 24132 } # the central Lake District fells, Scafell to Langdale (Cumbria) # Yusseter: 25304
+impassable_mountains = LIST { 24133 } # Cross Fell and Mickle Fell, the high Pennines # Yusseter: 25305
+impassable_mountains = LIST { 24134 } # the Cheviot # Yusseter: 25306
+impassable_mountains = LIST { 24135 } # the Border crest from Carter Fell to Peel Fell # Yusseter: 25307
+impassable_mountains = LIST { 24150 } # the Merrick, the crest between Carrick and Desnes # Yusseter: 25322
+impassable_mountains = LIST { 24151 } # Corserine, the Rhinns of Kells above the Glenkens # Yusseter: 25323
+impassable_mountains = LIST { 24163 } # the Cairngorms, from Ben Macdui to the hills above Strath Avon # Yusseter: 25335
+impassable_mountains = LIST { 24164 } # the Grampian crest from the Minigaig over Beinn a' Ghlò to Glas Maol # Yusseter: 25336
+impassable_mountains = LIST { 24165 } # the Mounth from Glas Maol by Lochnagar to Mount Keen # Yusseter: 25337
+impassable_mountains = LIST { 24166 } # Beinn Laoigh and its neighbours, where Druim Alban meets the heads of Loch Fyne and Loch Lomond # Yusseter: 25338
+impassable_mountains = LIST { 24187 } # the Fannich hills north of Strathbran # Yusseter: 25359
+impassable_mountains = LIST { 24188 } # Am Monadh Liath, between Loch Ness and Badenoch # Yusseter: 25360
+impassable_mountains = LIST { 24189 } # Ben Nevis, Rannoch Moor and Ben Alder, west of the Minigaig # Yusseter: 25361
+impassable_mountains = LIST { 24190 } # Ben More Assynt and the Reay Forest # Yusseter: 25362
+impassable_mountains = LIST { 24191 } # the Flow Country, the peat of Altnabreac and Knockfin # Yusseter: 25363
+impassable_mountains = LIST { 24200 } # the Ortler, east of Bormio # Yusseter: 25372
+impassable_mountains = LIST { 24201 } # the Tambo crest between the Mesolcina and the Valle San Giacomo # Yusseter: 25373
+impassable_mountains = LIST { 24204 } # Eastern Dolomites between Ampezzo and Comelico (Cristallo, Tre Cime) # Yusseter: 25376
+impassable_mountains = LIST { 24205 } # Monti della Laga, between Amatrice and Teramo # Yusseter: 25377
+impassable_mountains = LIST { 24231 } # the crest between the Kinzig and the Neckar, south of the Kniebis (was part of 782) # Yusseter: 25403
+impassable_mountains = LIST { 24232 } # the crest of the Kandel and the Rohrhardsberg, north of the Höllental (was part of 783) # Yusseter: 25404
+impassable_mountains = LIST { 24237 } # the crest from the Oberalp to the Tödi, cut off from the west Alps by Urseren and Airolo (was part of 3309) # Yusseter: 25409
+impassable_mountains = LIST { 24242 } # the crest of the northern Vosges, north of the Saverne road (was part of 780) # Yusseter: 25414
+impassable_mountains = LIST { 24243 } # the Ballon crest, south of the Bussang road (was part of 781) # Yusseter: 25415
+impassable_mountains = LIST { 24249 } # the crest between the Mallnitz and the Radstadt passes # Yusseter: 25422
+impassable_mountains = LIST { 24250 } # the Schladming crest between the Enns and the Lungau # Yusseter: 25423
+impassable_mountains = LIST { 24257 } # the crest between the Lech and the Stanzertal, up to the Hochvogel # Yusseter: 25430
+impassable_mountains = LIST { 24258 } # the crest from the Weisskugel to the Brenner # Yusseter: 25431
+impassable_mountains = LIST { 24260 } # the Adamello and Presanella south of the Tonale # Yusseter: 25433
+impassable_mountains = LIST { 24267 } # the Bernina crest south of the Bregaglia and the Upper Engadine # Yusseter: 25440
+impassable_mountains = LIST { 24268 } # the Avers heights between the Hinterrhein and the Septimer # Yusseter: 25441
+impassable_mountains = LIST { 24269 } # the crest between the Engadine and Livigno # Yusseter: 25442
+impassable_mountains = LIST { 24276 24277 24278 24279 } # ehre12: Göller, Rax and Schneeberg between the Mürz and the Schwarza; Stuhleck, Pretul and Fischbach Alps between the Mürz and the Feistritz; Montasch and Kanin, western Julian Alps; eastern Carnic Alps between the Plöcken and Pontebba # Yusseter: 25449 25450 25451 25452
+impassable_mountains = LIST { 24311 } # Chornohora (the Maramaros crest east of the Tatar pass) # Yusseter: 25484
+impassable_mountains = LIST { 24318 } # Low Beskid crest west of the Dukla pass (Busov to the Ondava head) # Yusseter: 25491
+impassable_mountains = LIST { 24319 } # Low Beskid crest east of the Dukla pass (the Laborec heights) # Yusseter: 25492
+impassable_mountains = LIST { 24327 } # The Radna mountains, between Radna and Máramaros # Yusseter: 25500
+impassable_mountains = LIST { 24328 } # Suhard, between Radna and Dorna # Yusseter: 25501
+impassable_mountains = LIST { 24329 } # Bucegi, between Brassó and the Prahova # Yusseter: 25502
+impassable_mountains = LIST { 24345 } # the Alborz crest between Nūr and Qaṣrān, from Ṭāliqān to the Haraz road # Yusseter: 25518
+impassable_mountains = LIST { 24347 } # the Zardah Kūh north of the Lur atabegs' road, cut off from 10205 by the pass # Yusseter: 25520
+impassable_mountains = LIST { 24352 } # Nagau, the crest between the Bolān and the Mūla (the north of the old Mūla 3029) # Yusseter: 25525
+impassable_mountains = LIST { 24367 } # the Balkan crest between the Shipka and the Tvarditsa road # Yusseter: 25540
+impassable_mountains = LIST { 24471 } # safr1: empty land cut off by the copper, delta and Zambezi roads # Yusseter: 26021
+impassable_mountains = LIST { 21618 21619 21620 21621 21623 21629 21630 21631 21632 21638 21721 21722 } # Yusseter: 3222 10203 10204 11051 14079 21402 21403 21404 21406 21542 21677 21679
+impassable_mountains = LIST { 21723 21724 21725 21726 21727 21728 21729 21730 21731 21732 21733 21734 } # Yusseter: 21680 21681 21683 21684 21685 21687 21688 21691 21693 21695 21696 21699
+impassable_mountains = LIST { 21735 21736 21737 21738 21739 21740 21741 21742 21743 21744 21745 21746 } # Yusseter: 21702 21705 21707 21708 21711 21712 21714 21715 21720 21721 21722 21723
+impassable_mountains = LIST { 21747 21748 21749 21750 21751 21752 21753 21754 21755 21756 21757 21758 } # Yusseter: 21726 21727 21729 21732 21733 21734 21737 21738 21740 21741 21743 21752
+impassable_mountains = LIST { 21759 21760 21761 21762 21763 21764 21765 21766 21767 21768 21769 21770 } # Yusseter: 21753 21756 21758 21761 21763 21764 21766 21767 21768 21771 21774 21778
+impassable_mountains = LIST { 21771 21772 21773 21774 21775 21776 21777 21778 21779 21780 21781 21782 } # Yusseter: 21779 21780 21781 21782 21783 21784 21788 21790 21793 21796 21798 21799
+impassable_mountains = LIST { 21783 21784 21785 21786 21787 21788 21789 21790 21791 21792 21793 21794 } # Yusseter: 21801 21803 21804 21806 21807 21808 21809 21810 21812 21813 21815 21816
+impassable_mountains = LIST { 21795 21796 21797 21798 21799 21800 21801 21802 21803 21804 21805 21806 } # Yusseter: 21817 21818 21819 21821 21824 21827 21830 21831 21842 21847 21850 21851
+impassable_mountains = LIST { 21807 21808 21809 21810 21811 21812 21813 21814 21815 21816 21817 21818 } # Yusseter: 21853 21854 21855 21857 21859 21862 21866 21868 21869 21870 21871 21872
+impassable_mountains = LIST { 21819 21820 21821 21822 21823 21824 21825 21826 21827 21828 21829 21830 } # Yusseter: 21873 21876 21877 21879 21881 21883 21886 21887 21889 21890 21892 21893
+impassable_mountains = LIST { 21831 21832 21833 21834 21835 21836 21837 21838 21839 21840 21841 21842 } # Yusseter: 21895 21896 21898 21899 21902 21905 21907 21910 21911 21915 21916 21918
+impassable_mountains = LIST { 21843 21844 21845 21846 21847 21848 21849 21850 21851 21852 21853 21854 } # Yusseter: 21920 21922 21924 21926 21929 21931 21933 21940 21942 21943 21946 21947
+impassable_mountains = LIST { 21855 21856 } # Yusseter: 21948 21952
+impassable_mountains = LIST { 976 1465 8682 9064 9361 9362 9368 9370 9371 9372 9373 } # Yusseter: The source no longer has land here; the numbers are unused.

@@ -104,7 +104,7 @@ RICE_greater_pamir_region = {
 		#k_transoxiana
 		d_badakhshan
 		#Maryul
-		d_ladakh d_zanskar d_baltiyul
+		d_ladakh d_zanskar d_purig d_baltiyul
 		#Kashmir
 		d_pamir #d_kasmira
 	
@@ -134,7 +134,7 @@ RICE_northern_tarim_basin = {
 
 RICE_greater_khotan_area = {
 	duchies = {
-		d_kashgar d_khotan d_aksai_chin d_baltiyul d_zanskar d_ladakh d_pamir d_badakhshan d_kucha
+		d_kashgar d_khotan d_aksai_chin d_baltiyul d_zanskar d_purig d_ladakh d_pamir d_badakhshan d_kucha
 	
 		d_aqsu d_yarkand d_giligitta d_loulan # Yusseter
 	}
@@ -149,17 +149,17 @@ RICE_former_tang_western_region = {
 	}
 	duchies = {
 		#Xia
-		d_langshan d_zhenfan d_liangzhou d_shanzhou d_qilin d_ganzhou d_yijinai d_guiyi d_aksay
+		d_langshan d_zhenfan d_liangzhou d_shanzhou d_qilin d_ganzhou d_suzhou d_yijinai d_guiyi d_shazhou d_aksay
 		#  k_dzungaria
 		d_kara_khoja d_naiman_gobi d_gurbantunggut d_altay 
 		# k_zhetysu
-		d_zhetysu d_alakol d_tarbagatai d_ili-alatau
+		d_zhetysu d_talkhir d_shivliq d_alakol d_tarbagatai d_pulad d_ili-alatau d_quyash
 		#k_transoxiana
 		d_soghd d_badakhshan d_khuttal d_osrushana d_ferghana
 		# k_syr_darya
 		d_muyunkum d_chah #d_syr_darya 
 		# Others
-		d_pamir d_baltiyul d_ladakh d_aksai_chin d_zanskar
+		d_pamir d_baltiyul d_ladakh d_aksai_chin d_zanskar d_purig
 	
 		d_qumul d_bukhara d_kish d_chaghaniyan d_farab d_giligitta # Yusseter
 	}
@@ -171,7 +171,7 @@ RICE_former_tang_western_region = {
 
 RICE_granada_region = {
 	duchies = {
-		d_granada
+		d_granada d_malaga d_almeria
 	}
 	counties = { # Yusseter
 		c_cabra
@@ -182,7 +182,7 @@ RICE_granada_region = {
 RICE_dunhuang_region = {
 	duchies = {
 		#Xia
-		d_langshan d_zhenfan d_liangzhou d_shanzhou d_qilin d_ganzhou d_yijinai d_guiyi d_aksay
+		d_langshan d_zhenfan d_liangzhou d_shanzhou d_qilin d_ganzhou d_suzhou d_yijinai d_guiyi d_shazhou d_aksay
 		#Dzungaria
 		#d_kara_khoja
 		#Khotan
@@ -222,7 +222,7 @@ RICE_distant_from_galicia_region = {
 
 RICE_brittany_horse_region = {
 	duchies = {
-		d_brittany d_lower_brittany d_poitou d_aquitaine d_anjou d_bourbon d_berry d_normandy d_alencon
+		d_brittany d_lower_brittany d_vannes d_penthievre d_poitou d_thouars d_aquitaine d_saintonge d_anjou d_touraine d_bourbon d_berry d_normandy d_alencon
 	
 		d_nantes # Yusseter
 	}
@@ -262,18 +262,21 @@ RICE_normandy_region = {
 
 
 RICE_northern_europe_region = {
+	counties = {
+		c_lachyk-uba c_penza c_sura c_yulovo c_rakcha c_purgas c_samar_VB c_buzuluk c_yar-calli c_yoshkar-ola c_arda c_ilet
+	}
 	regions = {
 		world_europe_west_britannia world_europe_west_germania world_europe_north world_europe_east # world_europe_west_francia
 	}
 	duchies = {
 		# Pontic Steppe
-		d_yedisan d_levedia d_don_valley d_crimea d_azov # d_alania d_ciscaucasia d_khazaria d_itil d_pecheneg
+		d_yedisan d_levedia d_sharukan d_don_valley d_crimea d_azov d_ashli d_bilar d_cheboksary # d_alania d_ciscaucasia d_khazaria d_itil d_pecheneg
 		# Volga Bulgaria
-		d_volga_bulgaria d_kazan d_voronezh d_mordvinia d_chuvashia #d_bashkiria d_khopyor d_ural d_udmurtia d_martyuba d_uraltau d_aqtobe d_jalmat d_vogulia d_perm
+		d_volga_bulgaria d_juketau d_kazan d_voronezh d_oskol d_chuvashia d_elabuga #d_bashkiria d_khopyor d_ural d_udmurtia d_martyuba d_uraltau d_aqtobe d_jalmat d_vogulia d_perm
 		# world_europe_west_francia
-		d_berry d_anjou d_normandy d_orleans d_champagne d_valois d_burgundy d_bar d_aquitaine d_gascogne d_poitou d_auvergne d_bourbon d_brittany d_lower_brittany d_upper_burgundy d_transjurania #d_brabant d_flanders
+		d_berry d_anjou d_touraine d_normandy d_orleans d_champagne d_valois d_burgundy d_macon d_bar d_aquitaine d_saintonge d_gascogne d_poitou d_thouars d_auvergne d_bourbon d_brittany d_lower_brittany d_vannes d_penthievre d_upper_burgundy d_transjurania d_little_burgundy d_basel #d_brabant d_flanders
 		
-		d_alencon d_blois d_nevers d_archreims d_artois d_flanders d_limousin
+		d_alencon d_blois d_nevers d_archreims d_artois d_boulogne d_flanders d_limousin
 	
 		d_nantes d_lille # Yusseter
 	}
@@ -281,14 +284,17 @@ RICE_northern_europe_region = {
 
 
 RICE_southern_europe_region = {
+	counties = {
+		c_albi c_gaillac c_lautrec c_mirepoix
+	}
 	regions = {
 		world_europe_west_iberia world_europe_south # world_asia_minor
 	}
 	duchies = {
 		# Anatolia
-		d_aegean_islands d_ephese d_opsikion d_cilicia d_cibyrrhaeot d_anatolia d_thracesia d_optimatoi d_bucellaria d_paphlagonia d_armeniac d_sebasteia d_charsianon d_cappadocia d_chaldia
+		d_aegean_islands d_ephese d_opsikion d_cilicia d_cibyrrhaeot d_rhodos d_anatolia d_thracesia d_optimatoi d_bucellaria d_paphlagonia d_armeniac d_sebasteia d_charsianon d_cappadocia d_chaldia
 		# world_europe_west_francia
-		d_toulouse d_languedoc d_provence d_savoie d_dauphine 
+		d_toulouse d_quercy d_languedoc d_provence d_venaissin d_savoie d_genevois d_dauphine d_valentinois d_vivarais 
 	
 		d_archipelago d_neokastra d_mylasa d_amaseia # Yusseter
 	
@@ -300,11 +306,11 @@ RICE_southern_europe_region = {
 RICE_greater_normandy_region = {
 	duchies = {
 		# k_francia
-		d_normandy d_flanders d_anjou d_artois
+		d_normandy d_flanders d_anjou d_touraine d_artois d_boulogne
 		# k_frisia
 		d_holland
 		# k_brittany
-		d_brittany d_lower_brittany
+		d_brittany d_lower_brittany d_vannes d_penthievre
 	
 		d_lille d_nantes # Yusseter
 	}
@@ -314,9 +320,9 @@ RICE_greater_normandy_region = {
 RICE_normandy_and_brittany = {
 	duchies = {
 		# k_francia
-		d_normandy d_anjou
+		d_normandy d_anjou d_touraine
 		# k_brittany
-		d_brittany d_lower_brittany
+		d_brittany d_lower_brittany d_vannes d_penthievre
 	
 		d_nantes # Yusseter
 	}
@@ -332,7 +338,7 @@ RICE_red_sea_region = {
 		d_danakil d_zaila d_sanaag
 		
 		#Ajuraan
-		d_hafun d_mogadishu
+		d_hafun d_mogadishu d_marka d_sayf
 
 		#Abyssinia
 		d_dahlaks
@@ -462,7 +468,7 @@ RICE_west_mediterranean_europe_region = {
 RICE_west_mediterranean_shoreline = { # Then check is_coastal_county = yes
 	duchies = {
 		d_mallorca
-		d_sevilla d_granada d_murcia d_valencia d_barcelona
+		d_sevilla d_granada d_malaga d_almeria d_murcia d_valencia d_barcelona
 		d_languedoc
 		#d_istria d_croatia d_dalmatia d_usora d_ragusa d_duklja d_dyrrachion d_cephalonia
 		#d_epirus d_achaia d_krete d_aegean_islands d_athens
@@ -472,7 +478,7 @@ RICE_west_mediterranean_shoreline = { # Then check is_coastal_county = yes
 		#d_cyrenaica d_syrte d_tripolitania 
 		d_gabes d_tunis d_kroumerie d_bejaia d_alger d_tlemcen d_rif
 		
-		d_catalunya_nova d_provence
+		d_catalunya_nova d_provence d_venaissin
 	
 		d_niebla d_sidonia d_xativa d_girona # Yusseter
 	
@@ -481,7 +487,6 @@ RICE_west_mediterranean_shoreline = { # Then check is_coastal_county = yes
 
 	regions = { world_europe_south_italy }
 	counties = { # Yusseter
-		c_cabra
 	}
 }
 
@@ -542,16 +547,16 @@ RICE_lands_near_sicily_region = {
 	}
 	duchies = {
 		#Italia
-		d_verona d_lombardia d_genoa d_romagna d_toscana d_pisa d_spoleto d_latium d_corsica d_sardinia d_venice d_piedmonte d_friuli
+		d_verona d_padova d_vicenza d_lombardia d_bergamo d_brescia d_cremona d_pavia d_genoa d_romagna d_bologna d_toscana d_pisa d_spoleto d_latium d_corsica d_sardinia d_venice d_piedmonte d_friuli
 		# West Egypt/East Libya
 		d_tripolitania d_cyrenaica
 		#Burgundy
-		d_provence d_savoie d_dauphine d_upper_burgundy d_transjurania
+		d_provence d_venaissin d_savoie d_genevois d_dauphine d_valentinois d_vivarais d_upper_burgundy d_transjurania d_little_burgundy d_basel
 		
-		d_siena_republic d_ancona d_lucca d_ferrara d_mantua_republic d_monferrato d_savona d_trent d_parma
+		d_ancona d_lucca d_arezzo d_siena d_maremma d_ferrara d_monferrato d_savona d_trent d_parma d_piacenza
 		
 	
-		d_treviso d_upper_lombardy d_emilia d_patrimonio d_campagna d_lunigiana # Yusseter
+		d_treviso d_upper_lombardy d_emilia d_mantova d_patrimonio d_campagna d_lunigiana # Yusseter
 	}
 	counties = { # Yusseter
 		c_ajadabiya c_awjila
@@ -625,9 +630,9 @@ RICE_hephthalite_influence_region = {
 		#Kashmir
 		d_pamir
 		#Guge
-		d_ngari d_kinnaur d_purang
+		d_ngari d_kinnaur d_gar d_purang
 		#Maryul
-		d_ladakh d_zanskar d_baltiyul d_aksai_chin d_rutog
+		d_ladakh d_zanskar d_purig d_baltiyul d_aksai_chin d_rutog
 	
 		d_giligitta # Yusseter
 	}
@@ -635,7 +640,7 @@ RICE_hephthalite_influence_region = {
 
 RICE_west_mediterranean = {
 	duchies = {
-		d_languedoc d_provence  d_algarve
+		d_languedoc d_provence d_venaissin d_algarve
 	}
 	regions = {
 
@@ -650,7 +655,7 @@ RICE_west_mediterranean = {
 
 	}
 	counties = { # Yusseter
-		c_beja c_moura c_alcacer_do_sal c_elvas c_portalegre
+		c_beja c_ourique c_moura c_serpa c_alcacer_do_sal c_elvas c_monsaraz c_yalbash c_portalegre c_avis c_setubal
 	}
 }
 
@@ -706,17 +711,20 @@ RICE_region_mesopotamia = {
  ###########################
 
 RICE_ivory_center_europe_region = {
+	counties = {
+		c_lachyk-uba c_penza c_sura c_yulovo c_rakcha c_purgas c_samar_VB c_buzuluk c_tuluchezeva c_uiska
+	}
 	regions = {
 		world_europe world_asia_minor #world_steppe_west
 	}
 	duchies = {
 		#Pontic Steppe
-		d_yedisan d_levedia d_don_valley d_khazaria d_ciscaucasia d_itil d_crimea d_alania d_azov d_pecheneg
+		d_yedisan d_levedia d_sharukan d_don_valley d_khazaria d_manach d_ciscaucasia d_itil d_atil d_uzen d_crimea d_alania d_azov d_pecheneg d_yirgiz
 		d_east_alania d_durdzuketi d_ghumik d_sarir
 		#Volga Bulgaria
-		d_volga_bulgaria d_kazan d_bashkiria d_voronezh d_mordvinia d_chuvashia d_khopyor d_ural d_udmurtia d_martyuba d_uraltau d_aqtobe d_jalmat d_vogulia d_perm		
+		d_volga_bulgaria d_juketau d_kazan d_bashkiria d_bilar d_cheboksary d_voronezh d_oskol d_chuvashia d_elabuga d_khopyor d_kumych d_mari d_ural d_udmurtia d_martyuba d_uraltau d_aqtobe d_qobda d_jalmat c_sun c_dim d_vogulia d_perm		
 	
-		d_pechera d_jugra d_samoyad # Yusseter
+		d_pechera d_jugra d_samoyad d_ashli # Yusseter
 	
 		d_gajny d_sovkar d_kalmez d_vyatka d_inva d_osa d_cilma d_izva d_shchugor d_ylydz d_pechora_jyv d_kolva d_adzva # Yusseter
 	}
@@ -728,15 +736,15 @@ RICE_skiing_region = {
 	}
 	duchies = {		
 		#Russia
-		d_novgorod d_vepsia d_luki d_kiev d_karachev d_novosil d_opolye d_nizhny_novgorod d_turov d_chernigov d_ryazan d_pereyaslavl d_novgorod-seversk d_moskva d_tver d_rostov d_toropec
+		d_novgorod d_vepsia d_luki d_kiev d_porosye d_karachev d_novosil d_opolye d_nizhny_novgorod d_turov d_chernigov d_ryazan d_pereyaslavl d_novgorod-seversk d_kursk d_moskva d_tver d_rostov d_toropec
 		#Bjarmaland
 		d_biarmia d_vologda d_chudia d_ustyug
 		#Dzungaria
 		d_altay d_kara_khoja d_gurbantunggut d_naiman_gobi
 		#Zhetysu
-		d_zhetysu d_alakol d_tarbagatai d_ili-alatau
+		d_zhetysu d_talkhir d_shivliq d_alakol d_tarbagatai d_pulad d_ili-alatau d_quyash
 	
-		d_vod d_rusa d_beloozero d_bezichi d_pronsk d_murom d_galich d_yaroslavl d_uglich d_smolensk d_obonezhye # Yusseter
+		d_vod d_rusa d_beloozero d_bezichi d_pronsk d_yelets d_murom d_galich d_kostroma d_yaroslavl d_uglich d_smolensk d_obonezhye # Yusseter
 	
 		d_qumul # Yusseter
 	}
@@ -745,7 +753,7 @@ RICE_skiing_region = {
 RICE_region_southerneastern_nigeria = {
 	duchies = {		
 		#Igbo-Benue
-		d_igboland d_nupe d_kwararafa
+		d_igboland d_isu d_ijaw d_ejagham d_igala d_nupe d_gbagyi d_kwararafa d_doma d_ngas
 	}
 }
 
@@ -763,9 +771,9 @@ RICE_upper_tibet = {
 		#Kashmir
 		d_pamir
 		#Guge
-		d_ngari d_kinnaur d_purang
+		d_ngari d_kinnaur d_gar d_purang
 		#Maryul
-		d_ladakh d_zanskar d_baltiyul d_aksai_chin d_rutog
+		d_ladakh d_zanskar d_purig d_baltiyul d_aksai_chin d_rutog
 	
 		d_giligitta # Yusseter
 	}
@@ -774,15 +782,15 @@ RICE_upper_tibet = {
 RICE_western_northern_tibet = {
 	duchies = {
 		#Ü
-		d_yarlung d_lhasa d_nagchu d_conyi
+		d_yarlung d_nyal d_lhodrak d_lhasa d_drigung d_nagchu
 		#Tsang
-		d_xigaze d_sagya d_ngamring d_nyima
+		d_xigaze d_shang d_sagya d_lato_lho d_ngamring d_gungthang d_nyima
 		#Amdo
-		d_xining d_tuyuhun d_nagormo d_amdo d_zadoi d_qumarleb
+		d_xining d_tuyuhun d_dulan d_nagormo d_amdo d_zadoi
 		#Guge
-		d_ngari d_kinnaur d_purang
+		d_ngari d_kinnaur d_gar d_purang
 		#Maryul
-		d_ladakh d_zanskar d_baltiyul d_aksai_chin d_rutog
+		d_ladakh d_zanskar d_purig d_baltiyul d_aksai_chin d_rutog
 		#Xia
 		d_qilin d_aksay
 	}
@@ -791,9 +799,9 @@ RICE_western_northern_tibet = {
 RICE_eastern_tibet = {
 	duchies = {
 		#Kham
-		d_qamdo d_boyul d_nyingchi d_nangqen d_lhatok d_lingtsang d_dege d_batang d_litang
+		d_qamdo d_khyungpo d_boyul d_nyingchi d_nangqen d_lhatok d_tresho d_lingtsang d_dege d_batang d_litang d_gyalthang
 		#Gyalrong
-		d_gyalrong d_chakla d_golog d_malho d_gainlho
+		d_gyalrong d_maozhou d_trika d_chakla d_chuchen d_tsakho d_ngawa d_golog d_malho d_gainlho
 		#Lhomon
 		d_bumthang d_paro d_monyul d_lhoyul d_dzayul
 	
@@ -804,7 +812,7 @@ RICE_eastern_tibet = {
 RICE_ladakh = {
 	duchies = {		
 		#Maryul
-		d_ladakh d_zanskar d_baltiyul
+		d_ladakh d_zanskar d_purig d_baltiyul
 	}
 }
 
@@ -823,14 +831,14 @@ RICE_northern_tibet = {
 		#Maryul
 		d_aksai_chin d_rutog
 		#Tsang
-		d_xigaze d_sagya d_ngamring d_nyima
+		d_xigaze d_shang d_sagya d_lato_lho d_ngamring d_gungthang d_nyima
 	}
 }
 
 RICE_qinghai_and_amdo = {
 	duchies = {
 		#Amdo
-		d_xining d_tuyuhun d_nagormo d_amdo d_zadoi d_qumarleb
+		d_xining d_tuyuhun d_dulan d_nagormo d_amdo d_zadoi
 	}
 }
 
@@ -857,13 +865,13 @@ RICE_pamir_and_tocharistan_region = {
 RICE_western_central_tibet_and_northern_india = {
 	duchies = {
 		#Ü
-		d_yarlung d_lhasa d_nagchu d_conyi
+		d_yarlung d_nyal d_lhodrak d_lhasa d_drigung d_nagchu
 		#Tsang
-		d_xigaze d_sagya d_ngamring d_nyima
+		d_xigaze d_shang d_sagya d_lato_lho d_ngamring d_gungthang d_nyima
 		#Guge
-		d_ngari d_kinnaur d_purang
+		d_ngari d_kinnaur d_gar d_purang
 		#Maryul
-		d_ladakh d_zanskar d_baltiyul d_aksai_chin d_rutog
+		d_ladakh d_zanskar d_purig d_baltiyul d_aksai_chin d_rutog
 		#Kashmir
 		d_pamir d_kasmira
 		#Himalaya
@@ -887,7 +895,7 @@ RICE_basic_terton_region = {
 		#k_transoxiana
 		d_badakhshan
 		#Xia
-		d_langshan d_zhenfan d_liangzhou d_shanzhou d_qilin d_ganzhou d_yijinai d_guiyi d_aksay
+		d_langshan d_zhenfan d_liangzhou d_shanzhou d_qilin d_ganzhou d_suzhou d_yijinai d_guiyi d_shazhou d_aksay
 		#Himalaya
 		d_kurmanchal d_khasa d_nepal d_limbuwan
 	
@@ -959,9 +967,9 @@ RICE_european_cochineal_ukraine_region = {
 		#k_galicia_volhynia
 		d_volhynia d_halych d_cherven_cities
 		#White Rus (western part of it)
-		d_grodno d_pinsk d_minsk d_polotsk
+		d_grodno d_novogrudok d_pinsk d_minsk d_polotsk
 		#Ruthenia (western part of it)
-		d_kiev d_turov
+		d_kiev d_porosye d_turov
 		#Moldavia
 		d_bukovina d_moldova d_bugeac
 		#Pontic Steppe
@@ -1000,6 +1008,9 @@ RICE_european_cochineal_region = {
 
 
 RICE_volga_dnieper_trade_region = {
+	counties = {
+		c_lachyk-uba c_penza c_sura c_yulovo c_rakcha c_purgas c_samar_VB c_buzuluk c_tuluchezeva c_uiska
+	}
 	regions = {
 		ghw_region_russia
 	}
@@ -1007,12 +1018,12 @@ RICE_volga_dnieper_trade_region = {
 		#Moldavia
 		d_bukovina d_moldova d_bugeac
 		#Pontic Steppe
-		d_yedisan d_levedia d_don_valley d_khazaria d_ciscaucasia d_itil d_crimea d_alania d_azov d_pecheneg
+		d_yedisan d_levedia d_sharukan d_don_valley d_khazaria d_manach d_ciscaucasia d_itil d_atil d_uzen d_crimea d_alania d_azov d_pecheneg d_yirgiz
 		d_east_alania d_durdzuketi d_ghumik d_sarir
 		#Volga Bulgaria
-		d_volga_bulgaria d_kazan d_bashkiria d_voronezh d_mordvinia d_chuvashia d_khopyor d_ural d_udmurtia d_martyuba d_uraltau d_aqtobe d_jalmat d_vogulia d_perm
+		d_volga_bulgaria d_juketau d_kazan d_bashkiria d_bilar d_cheboksary d_voronezh d_oskol d_chuvashia d_elabuga d_khopyor d_kumych d_mari d_ural d_udmurtia d_martyuba d_uraltau d_aqtobe d_qobda d_jalmat c_sun c_dim d_vogulia d_perm
 	
-		d_orhei d_pechera d_jugra d_samoyad d_vym d_sysola d_udora # Yusseter
+		d_orhei d_pechera d_jugra d_samoyad d_vym d_sysola d_udora d_ashli # Yusseter
 	
 		d_gajny d_sovkar d_kalmez d_vyatka d_inva d_osa d_cilma d_izva d_shchugor d_ylydz d_pechora_jyv d_kolva d_adzva d_luza d_kulom # Yusseter
 	}
@@ -1115,7 +1126,7 @@ RICE_malaysia_and_western_indonesia = {
 	}
 	duchies = {
 		#Indonesia
-		d_SUM_palembang d_SUM_jambi d_SUM_riau d_SUM_aceh d_SUM_minangkabau d_JAV_mataram d_JAV_taruma
+		d_SUM_palembang d_SUM_jambi d_SUM_riau d_kampar d_SUM_aceh d_SUM_minangkabau d_dharmasraya d_JAV_mataram d_JAV_taruma
 	}
 }
 
@@ -1125,7 +1136,7 @@ RICE_philippines_and_eastern_indonesia = {
 	}
 	duchies = {
 		#Indonesia
-		d_JAV_mataram d_JAV_taruma d_bali_sea d_lumajang
+		d_JAV_mataram d_JAV_taruma d_bali_sea d_lombok d_lumajang
 	}
 }
 

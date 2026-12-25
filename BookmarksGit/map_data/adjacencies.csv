@@ -2,39 +2,48 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 #ISLES;;;;;;;;
 9819;1693;sea;992;-1;-1;-1;-1;Skye-Lewis
 1692;1694;sea;696;-1;-1;-1;-1;Skye-Uists
-1711;1692;sea;696;-1;-1;-1;-1;Glenfinnan-Skye
-1693;1694;sea;992;-1;-1;-1;-1;Lewis-Uists
+10102;14992;sea;696;-1;-1;-1;-1;Glenelg-Skye
+1693;14994;sea;695;-1;-1;-1;-1;Harris-North Uist
+14994;1694;sea;695;-1;-1;-1;-1;North Uist-South Uist
 35;1691;sea;696;-1;-1;-1;-1;Mull-Ardnamurchon
-13;9815;sea;1019;-1;-1;-1;-1;Slemish-Arran
+24178;24179;sea;700;-1;-1;-1;-1;Lismore-Morvern
+24180;9820;sea;696;-1;-1;-1;-1;Arisaig-Eigg
+9818;24181;sea;696;-1;-1;-1;-1;Iona-Tiree
+15004;9815;sea;699;-1;-1;-1;-1;Glenarm-Kintyre
 9816;1690;sea;699;-1;-1;-1;-1;Slemish-Arran
 9814;9816;sea;699;-1;-1;-1;-1;Slemish-Arran
 1700;1689;sea;700;-1;-1;-1;-1;Slemish-Arran
 1692;9820;sea;696;-1;-1;-1;-1;Slemish-Arran
 9817;1689;sea;700;-1;-1;-1;-1;Slemish-Arran
+1732;1724;sea;994;-1;-1;-1;-1;Queensferry-Dunfermline
+1504;23812;river_large;628;-1;-1;-1;-1;Gravesend-Tilbury
 #BRITAIN;;;;;;;;
-1504;1515;river_large;628;-1;-1;-1;-1;Rochester-Maldon
-1527;1526;river_large;629;948;3303;-1;-1;London-Southwark
-1546;1549;sea;966;877;3242;880;3247;Portsmouth-Carisbrooke
-1667;1673;sea;1019;725;3445;730;3442;Caernarfon-Yns Mon
+1527;1526;river_large;629;948;3307;-1;-1;London-Southwark
+1589;24035;river_large;689;-1;-1;-1;-1;Hessle-Barton
+1530;1512;river_large;629;-1;-1;-1;-1;Westminster-Kingston
+1546;24015;sea;966;883;3245;883;3242;Portsmouth-Quarr
+1545;1549;sea;966;875;3252;876;3245;Southampton-Carisbrooke
+24013;1549;sea;966;862;3242;864;3240;Lymington-Yarmouth
+1554;24017;river_large;630;-1;-1;-1;-1;Wycombe-Windsor
+1667;1673;sea;708;730;3442;725;3445;Caernarfon-Yns Mon
+14930;14927;sea;709;-1;-1;-1;-1;Llan-faes-Bangor
+24111;1639;sea;709;-1;-1;-1;-1;Cartmel-Lancaster over Morecambe Sands
+1581;14938;sea;712;-1;-1;-1;-1;Aust-Chepstow
 1707;8;sea;693;820;3869;830;3881;Thurso-Kirkwall
 #Italy;;;;;;;;
 9761;9760;sea;1031;-1;-1;-1;-1;Ischia-Pozzuoli
 #IBERIA;;;;;;;;
-9774;1839;river_large;3250;536;2241;-1;-1;Faor-Ayamonte
-1833;1835;river_large;3252;570;2347;-1;-1;Zalaca-Badajoz
-1979;1995;river_large;3253;687;2270;-1;-1;Cabra-Cordoba
-1981;1993;river_large;3253;619;2244;-1;-1;Seville-Triana
 #FRANCE;;;;;;;;
-2016;2017;river_large;3247;1202;2655;-1;-1;Nimes-Arles
-2142;2144;river_large;3224;901;2785;-1;-1;Bordeaux-Blaye
-2261;2267;river_large;3227;922;2964;-1;-1;Saumur-Angers
-2175;2179;river_large;3234;992;3130;-1;-1;Harcourt-Rouen
 2151;2152;river_large;3226;-1;-1;-1;-1;Rais-Nantes
 2332;2181;river_large;3236;1034;3089;-1;-1;Montfort-Mantes
 2333;2357;river_large;3236;-1;-1;-1;-1;Paris-Saint-Denis
+2333;2356;river_large;3236;-1;-1;-1;-1;Paris-Gonesse
 #GERMANY;;;;;;;;
-2425;2103;river_large;3231;1271;3307;-1;-1;Tiel-Nijmegen
-2101;2677;river_large;3231;1327;3274;-1;-1;Moers-Essen
+2425;2103;river_large;3231;1282;3308;1280;3305;Tiel-Nijmegen
+2682;17333;river_large;3232;-1;-1;-1;-1;Neuss-Dusseldorf
+2088;2433;river_large;3232;-1;-1;-1;-1;Koln-Berg
+2087;2688;river_large;3233;-1;-1;-1;-1;Bonn-Siegburg
+2101;2435;river_large;3231;1327;3274;-1;-1;Moers-Wezel
 2802;2803;river_large;3237;-1;-1;-1;-1;Hamburg-Buxtehude
 2814;2899;river_large;3239;1601;3379;-1;-1;Havelberg-Weben
 16124;16131;river_large;13439;-1;-1;-1;-1;Rastede-Osterholz
@@ -50,11 +59,13 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 2525;2527;river_large;3243;1610;2737;-1;-1;Rovigo-Ferrara
 2627;2633;sea;10176;1864;2218;1855;2213;Reggio-Messina
 #SCANDINAVIA;;;;;;;;
-55;81;sea;1001;1518;3690;1517;3680;Lindholm-Aalborg
-73;433;sea;999;1641;3612;1647;3618;Helsingborg-Helsingora
+55;81;sea;683;1518;3690;1517;3680;Lindholm-Aalborg
+73;433;sea;999;1654;3607;1651;3607;Helsingborg-Helsingora
+1720;1726;sea;994;-1;-1;-1;-1;Dundee-Newport
 262;263;river_large;8558;-1;-1;-1;-1;Stolsheimen-Fjarland
 #BALTICS;;;;;;;;
 104;108;river_large;3241;-1;-1;-1;-1;Riga-Ikskila
+122;118;sea;638;2052;3563;2057;3566;Labiau-Memel (Memel Tief ferry)
 #POLAND;;;;;;;;
 4919;4922;river_large;1053;-1;-1;-1;-1;Wloclawek-Dobrzyn
 4940;529;river_large;1053;-1;-1;-1;-1;Gostynin-Plock
@@ -66,54 +77,67 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 # HUNGARY;;;;;;;;
 3610;518;river_large;8560;-1;-1;-1;-1;Vakovo-Bacs
 #GREECE;;;;;;;;
-3727;3726;sea;10179;2293;2290;2285;2286;Boudounitsa-Oreoi
-485;3730;sea;10180;2329;2260;2336;2262;Chalkis-Thebes
+3727;3726;sea;10179;2279;2287;2279;2291;Boudounitsa-Oreoi
+485;3730;sea;10180;2328;2266;2326;2264;Chalkis-Thebes
 3755;3756;sea;13939;2407;2215;2404;2219;Andros-Tinos
-484;3756;sea;13939;2430;2181;2424;2195;Naxos-Tinos
-484;3757;sea;13939;2433;2132;2435;2157;Naxos-Thera
+484;3756;sea;13939;2432;2181;2416;2206;Naxos-Tinos
+484;3757;sea;13939;2431;2164;2430;2132;Naxos-Thera
 488;3725;sea;8666;2303;2327;2324;2319;Demetrias-Skopelos
-3726;3725;sea;942;2315;2301;2325;2310;Oreoi-Skopelos
+3726;3725;sea;942;2310;2304;2326;2313;Oreoi-Skopelos
 #BALKANS;;;;;;;;
 #RUSSIA;;;;;;;;
 169;170;river_large;1006;2354;3837;-1;-1;Nyen
 5135;5134;river_large;1082;-1;-1;-1;-1;Haradok-Vitebsk
 5138;5154;river_large;1085;-1;-1;-1;-1;Ladoga-Kirishi
 5137;5254;river_large;8569;-1;-1;-1;-1;Novgorod-Svolensk
-5143;5162;river_large;8570;-1;-1;-1;-1;Rusa-Kholm
 5161;5151;river_large;1087;-1;-1;-1;-1;Luki-Nevel
 5160;193;river_large;8571;-1;-1;-1;-1;Podporozhye-Aunus
+19934;24314;river_large;1106;-1;-1;-1;-1;Tud-Osechen
 5173;5164;river_large;8578;-1;-1;-1;-1;Tver-Torzhok
+5173;24315;river_large;8578;-1;-1;-1;-1;Tver-Otroch
 5247;5251;river_large;8580;-1;-1;-1;-1;Plyos-Kostroma
-584;585;river_large;1098;-1;-1;-1;-1;NizhnyNovgorod-Gorodets
-584;5235;river_large;8574;-1;-1;-1;-1;NizhnyNovgorod-Pavlovo
+19840;585;river_large;1098;-1;-1;-1;-1;SolnaGorodtse-Gorodets
+17044;5235;river_large;8574;-1;-1;-1;-1;Gorokhovets-NizhnyNovgorod
 5253;580;river_large;1102;-1;-1;-1;-1;VaskinaPolyana-Ryazan
 5253;5228;river_large;1099;-1;-1;-1;-1;VaskinaPolyana-PereyaslavlRyazanski
-5238;5228;river_large;1099;-1;-1;-1;-1;Yegoryevsk-PereyaslavlRyazanski
+19992;5228;river_large;1099;-1;-1;-1;-1;Solotcha-PerejaslavlRjazanskij
 5204;5208;river_large;1074;-1;-1;-1;-1;Trubetsk-Lokot
 5119;5225;river_large;8565;2450;3371;-1;-1;Babruysk-Cherykaw
-547;555;river_large;1072;-1;-1;-1;-1;Kiev-Pereyaslavl
 #BJARMALAND;;;;;;;;
 5156;5816;river_large;1101;-1;-1;-1;-1;Beloozero-Ostrov
+19842;5824;river_large;1100;-1;-1;-1;-1;Andoga-Vologda
 5798;5799;river_large;5855;-1;-1;-1;-1;Kholmogory-Arkhangelsk
 5840;5841;river_large;5857;-1;-1;-1;-1;Kotlas-Usyorga
+22565;512;river_large;1056;-1;-1;-1;-1;Mayaq-Cetatea Alba
 #PONTIC STEPPE;;;;;;;;
-5268;512;river_large;1056;-1;-1;-1;-1;Odessa-Cetatea Alba
 5257;5021;river_large;1057;-1;-1;-1;-1;Ladyzyn-Soroca
 5263;5189;river_large;1071;-1;-1;-1;-1;Cherkassy-Voin
-5274;557;river_large;8563;-1;-1;-1;-1;Dnipro-Khortytsia
-5269;558;river_large;1070;-1;-1;-1;-1;Kherson-Oleshye
-562;598;sea;8670;2920;2804;2932;2804;Kerch-Tmutarkan (Kerch strait)
-5291;595;river_large;8584;-1;-1;-1;-1;Siyahtepe-Sarysyn
+5274;22572;river_large;8563;-1;-1;-1;-1;Aeyfor-Krarion
+22568;22572;river_large;8563;-1;-1;-1;-1;Protolche-Krarion
+5269;22573;river_large;1070;-1;-1;-1;-1;Singul-Oleshye
+22570;22574;river_large;1070;-1;-1;-1;-1;Tavan-Eski-Tavan
+5273;5278;river_large;1070;-1;-1;-1;-1;Mikitin Rog-Rogachiq
+562;598;sea;8670;2919;2804;2928;2801;Kerch-Tmutarkan (Kerch strait)
+5291;22612;river_large;8584;-1;-1;-1;-1;Ulugh Bukum-Qizil Tagh
+22603;22607;river_large;1090;-1;-1;-1;-1;Khopyor ford
+5291;22600;river_large;8584;-1;-1;-1;-1;Terkli ford
 5290;607;river_large;1090;-1;-1;-1;-1;Golden Hills-Sarkel
-596;597;river_large;8585;-1;-1;-1;-1;Tana-Azov
-604;620;river_large;1092;-1;-1;-1;-1;Khazaran-Itil
-595;619;river_large;1093;-1;-1;-1;-1;Sarysyn-Saray
+596;22578;river_large;8585;-1;-1;-1;-1;Contebe-Azaq
+5311;22634;river_large;1092;-1;-1;-1;-1;Hajji Tarkhan-Aq-Saray
+5334;619;river_large;1092;-1;-1;-1;-1;Chibaqari-Saray
+5311;22636;river_large;1092;-1;-1;-1;-1;Hajji Tarkhan-Sumerkent
+595;22630;river_large;1093;-1;-1;-1;-1;Sarisin-Aq-Tobe
+22722;7317;river_large;1305;-1;-1;-1;-1;Qaramergen-Toqirauin
+23207;590;river_large;1097;-1;-1;-1;-1;Tumer-Shupashkar
+23196;611;river_large;8581;-1;-1;-1;-1;ZurOtak-Qazan
 #VOLGA BULGARIA;;;;;;;;
-588;590;river_large;1097;-1;-1;-1;-1;Yoshkar-Ola-Cheboksary
-614;611;river_large;8581;-1;-1;-1;-1;Ashli-Kazan
 614;610;river_large;1096;-1;-1;-1;-1;Ashli-Bolghar
+591;23167;river_large;1096;-1;-1;-1;-1;Symbir-Baran
 5411;609;river_large;8582;-1;-1;-1;-1;Banja-Sumar
-592;5347;river_large;1103;-1;-1;-1;-1;Saratov-Engels
+592;22662;river_large;1103;-1;-1;-1;-1;Ukek-Aqsu
+5350;23245;river_large;1091;-1;-1;-1;-1;Voronozh-Usman
+23252;5371;river_large;1091;-1;-1;-1;-1;Mayatskoye-Ikorets
+5369;22678;river_large;1095;-1;-1;-1;-1;Teresh-Yelash-Yirghiz
 593;5287;river_large;1090;-1;-1;-1;-1;Khopyor-Kazanskaya
 610;5397;river_large;8577;-1;-1;-1;-1;Bolghar-Kashan
 5408;5403;river_large;5510;-1;-1;-1;-1;Yar Calli-Elabuga
@@ -122,14 +146,13 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 #EGYPT;;;;;;;;
 6067;6068;river_large;6029;-1;-1;-1;-1;Al-Ushmunain-Ansina
 #SUB-SAHARAN AFRICA;;;;;;;;
-8115;8087;river_large;8092;1533;571;-1;-1;Bonny-Nembe
-8086;8111;river_large;8093;1534;632;-1;-1;Ode Itseriki-Onitsha
-8085;6548;river_large;8094;1491;772;-1;-1;Kyadya-Bida
-6553;6915;river_large;6796;1393;891;-1;-1;Yauri-Kaoje
-6570;6714;river_large;6796;1285;965;-1;-1;Rozi-Pekinga
-6577;6579;river_large;6794;1088;1149;-1;-1;Gao-Koima
-6608;6670;river_large;6793;921;1158;-1;-1;Kabara-Bangu
-6620;6647;river_large;6791;821;1050;-1;-1;Mara-Kaniana
+8115;8087;river_large;8092;1533;568;-1;-1;Abua-Isomabou
+8086;8111;river_large;8093;1535;644;-1;-1;Ala-Aguleri
+6553;22147;river_large;6796;1403;879;-1;-1;Yauri-Laru
+22228;6714;river_large;6796;1281;969;-1;-1;Bumba-Pekinga
+6577;6579;river_large;6794;1094;1141;-1;-1;Gao-Koima
+22207;6670;river_large;6793;919;1158;-1;-1;Kabara-Benga
+6620;21959;river_large;6791;812;1048;-1;-1;Diagha-Pondori
 #MESOPOTAMIA;;;;;;;;
 4822;4823;river_large;6127;3464;2011;-1;-1;Kaskar-An-Numaniya
 6008;6021;river_large;6128;3530;1944;-1;-1;Nahr Simmara-Matara Iraq
@@ -146,7 +169,6 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 927;931;river_large;8600;-1;-1;-1;-1;Bhubaneswar-Athgarh
 #BURMA;;;;;;;;
 #MB#;;;;;;;;
-2497;2530;river_large;3244;-1;-1;-1;-1;Mantua Crossing
 #Asia;;;;;;;;
 #From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 #Japan;;;;;;;;
@@ -214,51 +236,52 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 # MB Added
 15875;15874;sea;683;1480;3663;1477;3666;Skive-Nykobing Mors
 15889;15891;sea;643;1628;3539;1630;3538;Vordingborg-Stege
-15889;67;sea;999;1618;3534;1617;3526;Vordingborg-Nykobing
+15889;67;sea;643;1618;3534;1617;3526;Vordingborg-Nykobing
 15892;69;sea;999;1559;3562;1583;3567;Nyborg-Slagelse
-15896;68;sea;999;1560;3530;1571;3526;Langeland-Nakskov
-15446;257;sea;986;1365;3915;1364;3916;Sund-Bjorgvin
+15896;68;sea;644;1560;3530;1571;3526;Langeland-Nakskov
 15452;256;river_large;8559;-1;-1;-1;-1;Njardarlog-Kvinnherad
 15463;261;river_large;8558;-1;-1;-1;-1;Lavik-Gula
-15475;15474;sea;665;1437;4066;1438;4064;Ulfsteinn-Volda
+15475;15474;sea;665;1429;4065;1429;4062;Ulfsteinn-Volda
 15475;15476;sea;665;1418;4069;1417;4067;Ulfsteinn-Vanylven
+15448;258;sea;986;1363;3939;1365;3940;Herdla-Hamre
+15454;255;river_large;8559;-1;-1;-1;-1;Kvam-Kinsarvik
 15485;15486;sea;665;1508;4119;1508;4116;Aedey-Aure
 15486;15484;sea;665;1496;4112;1495;4110;Aure-Frei
+269;15482;sea;665;1508;4100;1510;4102;Tingvoll-Surnadal
 15488;15500;sea;664;1566;4139;1568;4137;Yrjar-Agdanes
 15488;272;sea;664;1556;4147;1548;4139;Yrjar-Hitrar
 15489;272;sea;664;1541;4127;1539;4129;Hefni-Hitrar
 15490;15501;sea;664;1579;4126;1582;4122;Rissa-Birgsa
 15493;15492;sea;664;1600;4129;1599;4122;Lagatun-Hladir
 15494;15493;sea;664;1605;4140;1608;4136;Lexuvik-Lagatun
-15519;273;sea;1472;1621;4160;1622;4155;Beitstadr-Eyin
+15519;273;sea;664;1621;4160;1622;4155;Beitstadr-Eyin
 15525;274;sea;664;1657;4262;1661;4259;Vega-Torgar
-15539;15537;sea;662;1764;4446;1763;4445;Andarnes-Hadsel
-15544;386;sea;1472;1721;4099;1733;4094;Sunne-Freysey
+15539;15538;sea;662;1764;4447;1760;4447;Andarnes-Bø
+15544;386;sea;1472;1732;4091;1739;4091;Sunne-Freysey
 15690;2488;river_large;3246;-1;-1;-1;-1;Codogno-Piacenza
-15711;2491;river_large;3245;1513;2746;-1;-1;Busseto-Cremona
+15711;2491;river_large;3245;-1;-1;-1;-1;Busseto-Cremona
 180;216;sea;634;2017;3913;1971;3894;Rauma-Sund
-227;228;sea;999;1511;3576;1514;3573;Taulov-Middelfart
+227;228;sea;999;1514;3580;1515;3578;Taulov-Middelfart
 2475;2487;river_large;3246;-1;-1;-1;-1;Pavia-Voghera
-307;314;sea;1003;1827;3659;1836;3657;Kalmar-Borgholm
+307;314;sea;636;1827;3659;1836;3657;Kalmar-Borgholm
 344;217;sea;1005;1909;3887;1945;3883;Osthammar-Jomala
-67;15898;sea;999;1606;3510;1614;3511;Nykobing-Alholm
+67;15898;sea;644;1612;3517;1610;3517;Nykobing-Alholm
 6;14997;sea;960;679;4112;678;4109;Thorshofn-Kirkjubour
 # MB Added End
 # MB Added
-10147;107;river_large;3241;-1;-1;-1;-1;Uxkull-Mitau
 10270;10269;sea;3229;1176;3288;1175;3286;Zierikzee-Goes
 10270;17371;sea;3230;1189;3291;1189;3289;Zierikzee-Tholen
 103;133;river_large;1081;-1;-1;-1;-1;Kokenhusen-Selburg
+135;133;river_large;1081;-1;-1;-1;-1;Kreuzburg-Selburg
+136;24285;river_large;1081;-1;-1;-1;-1;Jersika-Dignaja
+10147;108;river_large;3241;-1;-1;-1;-1;Uxkull-Sloka
 117;88;sea;639;2086;3707;2075;3723;Dundaga-Kaarma
-135;150;river_large;1081;-1;-1;-1;-1;Kreuzburg-Akniste
-136;150;river_large;1081;-1;-1;-1;-1;Jersika-Dignaja
 137;150;river_large;1081;-1;-1;-1;-1;Duagavpils-Oknist
 17213;9763;sea;1031;-1;-1;-1;-1;Capri-Sorrento
-17286;17285;sea;1032;-1;-1;-1;-1;Lipari-Milazzo
+15348;1839;river_large;3250;532;2247;537;2247;Castro Marim-Ayamonte
 17361;2412;sea;973;1237;3405;1244;3415;Schagen-Wadeilannen
 17390;16136;sea;1000;-1;-1;-1;-1;Blexen-Stotel
 16139;16134;river_large;3237;-1;-1;-1;-1;Wilster-Kehdingen
-16140;2797;sea;1000;-1;-1;-1;-1;Lunden-Meldorf
 16155;16147;river_large;3238;-1;-1;-1;-1;Boizenburg-Bleckede
 16573;16578;river_large;1066;-1;-1;-1;-1;Adony-Solt
 16575;522;river_large;1066;-1;-1;-1;-1;Buda-Pest
@@ -281,15 +304,15 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 17038;5175;river_large;1105;-1;-1;-1;-1;Ksnyatin-Kashin
 2104;10321;river_large;3231;-1;-1;-1;-1;Kleve-Emmerik
 2112;10269;sea;3229;1165;3285;1169;3283;Middelburg-Goes
-2113;2401;sea;3230;1201;3289;1196;3306;Bergen op Zoom-Brielle
-2402;17366;sea;3230;1217;3305;1216;3304;Dort-Strijen
+2402;17366;sea;3230;1217;3307;1217;3302;Dort-Strijen
 2411;2412;sea;973;-1;-1;-1;-1;Fronekere-Wadeilannen
+9667;16146;river_large;3238;-1;-1;-1;-1;Lauenburg-Artlenburg
 2413;2412;sea;973;1293;3420;1294;3427;Leeuwarden-Wadeilannen
-2620;3711;sea;1038;-1;-1;-1;-1;Otranto-Avlonas
-2646;17296;sea;1034;-1;-1;-1;-1;Malta-Scalambri
 2652;17158;sea;8637;1480;2466;1481;2449;Bonifacio-Longone
 2810;16848;sea;13845;1666;3484;1669;3484;Strelasund (Stralsund-Altefähr)
 2830;2831;river_large;1052;-1;-1;-1;-1;Danzig-Wislana
+2817;15266;river_large;10084;-1;-1;-1;-1;Wolgast-Usedom (Peenestrom)
+15266;2818;river_large;10084;-1;-1;-1;-1;Usedom-Wolin (Swina)
 2906;3171;river_large;3240;-1;-1;-1;-1;Magdeburg-Burg
 3194;2834;river_large;1052;-1;-1;-1;-1;Tczew-Malbork(Marienburg)
 3196;3198;river_large;1052;-1;-1;-1;-1;Swiecie-Chelmno(Kulm)
@@ -332,11 +355,10 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 5095;17016;river_large;1083;-1;-1;-1;-1;Chornobyl-Brjagin
 5127;17030;river_large;1078;-1;-1;-1;-1;Rsha-Krasnyj
 5156;5817;river_large;1100;-1;-1;-1;-1;Beloozero-Kirillov
-5157;5824;river_large;1100;-1;-1;-1;-1;Cherepovets-Vologda
 5219;5223;river_large;1078;-1;-1;-1;-1;Dorogobuzh-Vop
-5235;585;river_large;1098;-1;-1;-1;-1;Nizhny-Gorodets
 536;5064;river_large;8562;-1;-1;-1;-1;Galich-Zvenigorod
 571;17042;river_large;1105;-1;-1;-1;-1;Uglich-Uleyma
+5235;19976;river_large;1098;-1;-1;-1;-1;NizhnyNovgorod-Kerzhenets
 572;5828;river_large;8579;-1;-1;-1;-1;Yaroslavl-Vyatskoye
 578;5229;river_large;8575;-1;-1;-1;-1;Kolomna-Rostislavl
 581;5234;river_large;1102;-1;-1;-1;-1;Murom-Veletma
@@ -347,15 +369,24 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 89;91;sea;639;2087;3770;2088;3773;Valjala-Hiiumaa
 92;91;sea;646;2110;3792;2106;3789;Haapsalu-Hiiumaa
 93;90;sea;632;2130;3768;2127;3766;Lihula-Muhu
-9667;2893;river_large;3238;-1;-1;-1;-1;Lauenburg-Artlenburg
 # MB Added End
 # MB Added
 8712;21177;sea;8683;4911;859;4901;855;Tiladummati-Malosmadulu
-21177;1360;sea;8683;4946;828;4949;819;Malosmadulu-Male
-1360;21178;sea;8683;4953;747;4934;742;Male-Mulaku
-21178;21179;sea;8683;4940;692;4946;675;Mulaku-Haddunmati
+21177;1360;sea;1467;4946;828;4949;819;Malosmadulu-Male
+1360;21178;sea;22900;4953;747;4934;742;Male-Mulaku
+21178;21179;sea;22900;4940;692;4946;675;Mulaku-Haddunmati
 1845;4682;sea;954;652;2153;658;2142;Algeciras-Sabta
 1844;18720;sea;954;646;2149;651;2139;Tarifa-Qasr al-Majaz
+23415;1995;river_large;3254;-1;-1;-1;-1;Castro del Rio-Cordoba
+1981;23402;river_large;3253;620;2241;617;2242;Seville-Triana
+1981;23398;river_large;3253;624;2246;617;2246;Seville-Alcala del Rio
+1980;23398;river_large;3254;631;2253;632;2259;Carmona-Cantillana
+2273;23815;river_large;3228;-1;-1;-1;-1;Tours-Langeais
+2261;23822;river_large;3227;-1;-1;-1;-1;Saumur-Bourgueil
+2267;23820;river_large;3227;-1;-1;-1;-1;Angers-Ponts-de-Cé
+15169;2179;river_large;3234;-1;-1;-1;-1;Elbeuf-Rouen
+15424;14697;river_large;3234;-1;-1;-1;-1;Pont-Audemer-Tancarville
+2330;14899;river_large;3235;-1;-1;-1;-1;Vernon-Les Andelys
 3751;16933;sea;1111;2464;2349;2463;2343;Alexandria Troas-Methymna
 495;3749;sea;947;2485;2426;2492;2420;Kalliopolis-Lampsakos
 496;5565;sea;947;2593;2469;2602;2465;Constantinople-Chalcedon
@@ -364,22 +395,23 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 5129;19903;river_large;626;-1;-1;-1;-1;Polotesk-Belchitsa
 19899;5130;river_large;3242;-1;-1;-1;-1;Druja-Osveja
 19739;19740;river_large;8569;-1;-1;-1;-1;Rakoma-Gorodishche
-19934;5164;river_large;1106;-1;-1;-1;-1;Tud-Torzhok
-5173;19827;river_large;8578;-1;-1;-1;-1;Tver-Belgorodok
+19748;5162;river_large;8570;-1;-1;-1;-1;Kur-Kholm
 19833;5176;river_large;1105;-1;-1;-1;-1;UstShekhsna-Mologa
 19822;17020;river_large;1104;-1;-1;-1;-1;Vereia-Ljubutesk
 19919;568;river_large;1078;-1;-1;-1;-1;Gnezdovo-Smolensk
 19782;554;river_large;1073;2518;3248;-1;-1;Morovijsk-Chernigov
-5122;554;river_large;1077;2492;3244;-1;-1;Rechytsa-Chernigov
+17016;553;river_large;1077;-1;-1;-1;-1;Brjagin-Ljubech
 547;19779;river_large;8564;2499;3188;-1;-1;Kiev-Shestovitsa
+19938;555;river_large;1072;-1;-1;-1;-1;Zarub-Perejaslavl
 547;19946;river_large;8564;-1;-1;-1;-1;Kiev-Gorodets
 17428;5437;river_large;5511;-1;-1;-1;-1;Siva-Byrgynda
 849;18744;sea;8622;159;1725;135;1741;Galdar-Adeje
-18745;8714;sea;8622;179;1721;230;1725;Telde-Maxorata
+18745;8714;sea;8622;179;1721;232;1725;Telde-Maxorata
 8714;8715;sea;8622;246;1756;250;1762;Fuerteventura-Lanzarote
 8713;18742;sea;8622;116;1742;107;1736;Taoro-Gomera
 18742;18743;sea;8622;98;1732;75;1721;Gomera-Hierro
 18741;18742;sea;8622;80;1758;99;1739;LaPalma-Gomera
+4575;18859;sea;8648;1616;1991;1623;1984;Safaqis-Qarqanna
 18046;6047;river_large;6026;-1;-1;-1;-1;al-Mansura-Talkha
 18004;6057;river_large;6028;-1;-1;-1;-1;Fustat-Jiza
 18032;18029;river_large;6027;-1;-1;-1;-1;Fuwwa-al-Atf
@@ -399,18 +431,18 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 17694;4827;river_large;6126;3401;2052;-1;-1;al-Madain-Sarsar
 6020;6016;river_large;6128;3556;1922;-1;-1;al-Ubulla-Bayan
 6017;6019;river_large;6128;3578;1916;-1;-1;Abbadan-Nahr Abil-Khasib
-6157;6156;sea;10167;3675;1704;3688;1704;Al-Khatt-Uwal
-6150;6156;sea;10167;3702;1683;3694;1694;Murwab-Uwal
-4186;4187;sea;1393;3958;1780;3950;1768;Shahru-Laft (Strait of Hormuz)
-6132;4187;sea;1393;3965;1734;3948;1753;Kumzar-Laft (Strait of Hormuz)
-6282;8340;sea;1385;3388;1025;3373;1023;Al-Mandab-Assab
-6282;8341;sea;1385;3399;1022;3385;1004;Al-Mandab-Awbuk
+6157;6156;sea;10168;3675;1704;3688;1704;Al-Khatt-Uwal
+6150;6156;sea;10168;3702;1683;3694;1694;Murwab-Uwal
+4186;4187;sea;22920;3958;1780;3950;1768;Shahru-Laft (Strait of Hormuz)
+6132;4187;sea;22919;3965;1734;3948;1753;Kumzar-Laft (Strait of Hormuz)
+6282;8340;sea;22918;3388;1025;3373;1023;Al-Mandab-Assab
+6282;8341;sea;8674;3399;1022;3385;1004;Al-Mandab-Awbuk
 6110;6222;sea;10164;3041;1441;3150;1444;Aydhab-Jidda
 6377;6222;sea;10165;-1;-1;-1;-1;Sawakin-Jidda
-6109;17573;sea;10163;2920;1600;3098;1546;al-Qusayr-Yanbu
+6109;17573;sea;10169;2920;1600;3098;1546;al-Qusayr-Yanbu
 8286;8280;sea;10166;3208;1153;3212;1154;Buri-Dahlak Kebir
-19533;19518;sea;1397;4699;1657;4705;1650;Bhachau-Maliya
-19271;3400;river_large;8681;4546;1718;-1;-1;Sakro-Lohrani
+19533;19518;sea;1412;4699;1657;4705;1650;Bhachau-Maliya
+19271;3400;river_large;1307;4546;1718;-1;-1;Sakro-Lohrani
 19272;19274;river_large;1307;4558;1751;-1;-1;Jhim-Jewar
 3971;19532;sea;1397;4686;1708;4686;1687;Nagar Parkar-Rav
 3401;3397;river_large;1307;4562;1773;-1;-1;Manjabari-Nirun
@@ -434,7 +466,6 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 1233;858;river_large;456;-1;-1;-1;-1;Triveni-Kumarahatta ferry
 1243;842;river_large;456;5583;1824;-1;-1;Saktipura-Karnasuvarna
 20120;839;river_large;1312;-1;-1;-1;-1;Jalangi-Naohata
-1325;846;river_large;1316;-1;-1;-1;-1;Madhupur-Sherpur
 20181;20190;river_large;8603;-1;-1;-1;-1;Kamarupanagara-Pragjyotisapura
 814;20191;river_large;8603;-1;-1;-1;-1;Hajo-Pandu
 20188;1246;river_large;8603;-1;-1;-1;-1;Jogighopa-Goalpara
@@ -449,9 +480,9 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 20038;20060;river_large;8602;-1;-1;-1;-1;Baliya-Buxar
 17643;17646;sea;1391;-1;-1;-1;-1;al-Hashish-al-Masira
 17669;17667;sea;8673;-1;-1;-1;-1;Jazan-Farasan
-17869;4186;sea;1393;-1;-1;-1;-1;Jarūn-Sūrū
-17869;4187;sea;1393;-1;-1;-1;-1;Jarūn-Lāft
-6131;17869;sea;1393;-1;-1;-1;-1;Julfār-Jarūn
+17869;4186;sea;22920;-1;-1;-1;-1;Jarūn-Sūrū
+17869;4187;sea;22920;-1;-1;-1;-1;Jarūn-Lāft
+6131;17869;sea;22920;-1;-1;-1;-1;Julfār-Jarūn
 17870;4191;sea;8678;-1;-1;-1;-1;Kīsh-Hūzū
 6156;17870;sea;8678;-1;-1;-1;-1;Uwāl-Kīsh
 17871;4191;sea;8678;-1;-1;-1;-1;Lāwān-Hūzū
@@ -464,18 +495,18 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 1328;19136;river_large;1314;-1;-1;-1;-1;Prayaga-Jhusi
 1283;1282;river_large;1314;-1;-1;-1;-1;Asni-Dalmau
 1275;19129;river_large;1314;-1;-1;-1;-1;Jajmau-Unnao
-8280;18617;sea;10166;3207;1161;3200;1133;Dahlak al-Kabir-Awan
-8280;6279;sea;1385;3220;1156;3359;1118;Dahlak al-Kabir-Ghalafiqa
+8280;18617;sea;10166;3207;1161;3197;1134;Dahlak al-Kabir-Awan
+8280;6279;sea;10166;3220;1156;3363;1114;Dahlak al-Kabir-Ghalafiqa
 3424;3423;river_large;8591;-1;-1;-1;-1;Ajodhan-Abohar
 3414;3417;river_large;8588;-1;-1;-1;-1;Alipur-Nigaha
 19254;19252;river_large;1309;-1;-1;-1;-1;Khizmor-Ubauro
-19526;3375;sea;8682;4789;1585;4797;1621;Ghogha-Khambhat
+19526;3375;sea;22905;4789;1585;4797;1621;Ghogha-Khambhat
 19532;3369;sea;1397;4712;1670;4736;1671;Rav-Jhinjhuvada
 747;5649;sea;13941;2581;2185;2582;2183;Strobilos-Knidos
 19756;19761;river_large;1106;-1;-1;-1;-1;Sterzh-Volgo
-19836;5157;river_large;1100;-1;-1;-1;-1;Cherepovesi-Suda
-20149;20025;river_large;1316;-1;-1;-1;-1;Atiya-Shahzadpur
+19836;19842;river_large;1100;-1;-1;-1;-1;Cherepovesi-Andoga
 20278;1129;river_large;8600;-1;-1;-1;-1;Caudvara-Kataka
+1129;931;river_large;8600;-1;-1;-1;-1;Kataka-Athgarh
 20311;20293;river_large;8601;-1;-1;-1;-1;Dhrtipura-Gandharadi
 3989;20287;river_large;8601;-1;-1;-1;-1;Kontalanda-Jayapura
 3994;20293;river_large;8601;-1;-1;-1;-1;Yayatinagara-Gandharadi
@@ -501,6 +532,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 13591;13610;river_large;12518;-1;-1;-1;-1;-1
 9550;13887;river_large;8610;-1;-1;-1;-1;Pagan-Pakokku
 13871;9568;river_large;8610;-1;-1;-1;-1;Ava-Sagaing
+2497;15801;river_large;3244;-1;-1;-1;-1;Mantua Crossing
 13642;10814;river_large;12516;-1;-1;-1;-1;Tuek_Phos-Kampong_Thma
 13660;13655;river_large;12525;-1;-1;-1;-1;Ugrapura-Tbong_Khmum
 10933;13603;river_large;12528;-1;-1;-1;-1;Thala_Borivat-Phnom_Preah_Theat
@@ -575,6 +607,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 11361;14023;sea;12719;7085;563;7073;550;Sampang-Hujung Galuh
 11348;11346;sea;12715;6977;573;6969;576;Lwaram-Keling
 14004;14050;sea;12741;6692;570;6677;579;Banten-Palas Pasemah
+24457;24454;sea;21851;-1;-1;-1;-1;Lukuga-Ujiji
 11324;11323;sea;12721;6757;752;6709;745;Belitung-Bangka
 11323;11304;sea;12717;6685;723;6672;704;Bangka-Rawa Timur
 11322;14055;sea;12722;6618;752;6616;738;Kota Kapur-Baros
@@ -595,7 +628,101 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 11136;11135;sea;12710;-1;-1;-1;-1;Sawuku-Tanah_Bumbu
 14037;11368;sea;12744;-1;-1;-1;-1;Lombokmirah-Taliwang
 14044;11370;sea;12745;-1;-1;-1;-1;Bima-Ruteng
-21327;9586;sea;8685;-1;-1;-1;-1;Man_Aung-Ramree
+21327;9586;sea;8690;-1;-1;-1;-1;Man_Aung-Ramree
 13970;21381;sea;12768;-1;-1;-1;-1;Mawlamyine-Bilu_Kyun
+21966;6645;river_large;6791;753;1040;-1;-1;Sana-Farko
+6613;21974;river_large;6792;864;1133;-1;-1;Kouga-Dirma
+8270;8274;river_large;8702;208;949;-1;-1;Oio-Guinala
+8245;8259;river_large;8612;146;1024;-1;-1;Niumi-Kombo
+8243;8262;river_large;8612;187;1027;-1;-1;Badibu-Kiang
+8261;8268;river_large;1317;197;990;-1;-1;Jase-Birassu (Sedhiou)
+8260;8276;river_large;1317;158;985;-1;-1;Foni-Bichangor
+22012;8108;river_large;8093;1532;691;-1;-1;Ekperi-Idah
+6916;6569;river_large;6796;1350;916;-1;-1;Illo-Kyanga
+6718;22386;river_large;8095;1396;848;-1;-1;Busa-Macupa
+22152;22156;river_large;8093;1530;605;-1;-1;Akarai-Uli
+22164;8087;river_large;8092;1531;560;-1;-1;Nembe-Isomabou
+22165;8087;river_large;8092;1518;568;-1;-1;Apoi-Isomabou
+22173;8077;river_large;8093;1531;709;-1;-1;Itobe crossing
+8085;22180;river_large;8094;1476;773;-1;-1;Nupeko ferry
+6913;6908;river_large;8095;1420;793;-1;-1;Jebba ferry
+8078;22175;river_large;8093;1523;745;-1;-1;Budon-Igu
+6581;6582;river_large;6793;986;1171;-1;-1;Tiraqqa-Ararus
+6580;22214;river_large;6793;1059;1168;-1;-1;Burem-Tawsa
+22217;22218;river_large;6794;1133;1111;-1;-1;Bara-Kerey Gurma
+6575;22255;river_large;6794;1149;1105;-1;-1;Ansongho ferry
+6572;22255;river_large;6795;1148;1085;-1;-1;Kukiya ferry
+22223;6688;river_large;6795;1232;1021;-1;-1;Karey Guru-Garbey Kuru
+6715;22227;river_large;6796;1315;941;-1;-1;Birnin Lafiya-Yelu
+14668;14666;sea;22940;3317;393;3323;394;Kiponozi-Lamu
+14668;22487;sea;22940;3331;408;3336;404;Kiponozi-Manda
+14666;22487;sea;22940;3336;396;3340;397;Lamu-Manda
+22487;14663;sea;22940;3346;403;3347;409;Manda-Pate
+14665;14663;sea;22940;3336;418;3343;419;Boni-Pate
+14679;22493;sea;12040;3168;113;3192;121;Saadani-Mwanakombo
+14684;22492;sea;12040;3170;92;3195;98;Kaole-Shangani
+15315;23943;river_large;3247;1203;2670;-1;-1;Beaucaire-Tarascon
+23940;2017;river_large;3247;1205;2649;-1;-1;Camargue-Arles
+14858;15206;river_large;3247;1213;2681;-1;-1;Villeneuve-Avignon
+15203;14876;river_large;3247;1203;2711;-1;-1;Saint-Saturnin-du-Port-Lapalud
+24208;17365;sea;3230;1208;3296;1208;3299;Goedereede-Gervliet
+24208;10270;sea;3230;1188;3301;1185;3300;Goedereede-Zierikzee
+23889;2144;river_large;3223;895;2792;899;2792;Castelnau-Blaye
+2142;2143;river_large;3223;903;2765;907;2765;Bordeaux-La Sauve
+14804;2146;sea;8618;868;2852;872;2849;Oléron-Royan
+14820;23906;river_large;3224;947;2735;945;2732;Marmande-Casteljaloux
+2141;2146;sea;8618;877;2826;879;2831;Lesparre-Royan
+23891;2198;river_large;3224;935;2743;933;2740;La Réole-Bazas
+23888;14805;river_large;3224;914;2752;916;2755;Barsac-Benauges
+15923;15925;sea;959;1888;3841;1888;3838;Vallentuna-Alsno
+15925;15929;sea;959;1891;3829;1891;3827;Alsno-Stockholm
+19761;19933;river_large;1106;-1;-1;-1;-1;Klichen-Zhenja
+5227;24314;river_large;1106;-1;-1;-1;-1;Rzhevka-Osechen
+5214;5217;river_large;1104;-1;-1;-1;-1;Belev-Odoev
 # Yusseter 1
+1750;1838;river_large;3250;-1;-1;-1;-1;Mertola-Serpa
+1750;23412;river_large;3250;-1;-1;-1;-1;Mertola-Alfayat De La Pena
+1751;1838;river_large;3251;-1;-1;-1;-1;Beja-Serpa
+1776;15349;river_large;3251;-1;-1;-1;-1;Elvas-Olivienza
+1834;1835;river_large;3252;-1;-1;-1;-1;Merida-Badajoz
+1834;15350;river_large;3252;-1;-1;-1;-1;Merida-Montanchez
+1835;15349;river_large;3251;-1;-1;-1;-1;Badajoz-Olivienza
+1837;23542;river_large;3251;-1;-1;-1;-1;Moura-Vidigueira
+1837;23544;river_large;3251;-1;-1;-1;-1;Moura-Portel
+1837;23545;river_large;3251;-1;-1;-1;-1;Moura-Monsaraz
+1838;23542;river_large;3251;-1;-1;-1;-1;Serpa-Vidigueira
+1996;23567;river_large;3252;-1;-1;-1;-1;Medellin-Miajadas
+2793;2837;river_large;13439;-1;-1;-1;-1;Bremen-Bruchhausen
+2793;2839;river_large;13439;-1;-1;-1;-1;Bremen-Hoya
+2793;16123;river_large;13439;-1;-1;-1;-1;Bremen-Hude
+2794;2839;river_large;13439;-1;-1;-1;-1;Verden-Hoya
+2823;16817;river_large;13445;-1;-1;-1;-1;Szczecin-Kolbacz
+2839;16132;river_large;13439;-1;-1;-1;-1;Hoya-Ottersberg
+2840;2844;river_large;13441;-1;-1;-1;-1;Minden-Lippe
+2840;16117;river_large;13441;-1;-1;-1;-1;Minden-Petershagen
+2844;16125;river_large;13441;-1;-1;-1;-1;Lippe-Rinteln
+2845;2912;river_large;13441;-1;-1;-1;-1;Schauenburg-Homburg
+2845;16129;river_large;13441;-1;-1;-1;-1;Schauenburg-Sternberg
+2846;16119;river_large;13440;-1;-1;-1;-1;Wolpe-Nienburg
+2909;15237;river_large;13442;-1;-1;-1;-1;Schwalenberg-Corvey
+2910;16161;river_large;13442;-1;-1;-1;-1;Everstein-Hallermund
+2912;16161;river_large;13441;-1;-1;-1;-1;Homburg-Hallermund
+2915;15237;river_large;13442;-1;-1;-1;-1;Hofgeismar-Corvey
+2915;16167;river_large;13442;-1;-1;-1;-1;Hofgeismar-Nienover
+2919;16250;river_large;13443;-1;-1;-1;-1;Gleichenstein-Eschwege
+2920;16251;river_large;13443;-1;-1;-1;-1;Gottingen-Witzenhausen
+15349;23545;river_large;3251;-1;-1;-1;-1;Olivienza-Monsaraz
+15350;15351;river_large;3252;-1;-1;-1;-1;Montanchez-Alange
+15351;23567;river_large;3252;-1;-1;-1;-1;Alange-Miajadas
+16117;16119;river_large;13440;-1;-1;-1;-1;Petershagen-Nienburg
+16117;16120;river_large;13440;-1;-1;-1;-1;Petershagen-Stolzenau
+16123;16131;river_large;13439;-1;-1;-1;-1;Hude-Osterholz
+16125;16129;river_large;13441;-1;-1;-1;-1;Rinteln-Sternberg
+16131;17390;river_large;13439;-1;-1;-1;-1;Osterholz-Blexen
+16189;16250;river_large;13443;-1;-1;-1;-1;Heiligenstadt-Eschwege
+16189;16251;river_large;13443;-1;-1;-1;-1;Heiligenstadt-Witzenhausen
+23545;23565;river_large;3251;-1;-1;-1;-1;Monsaraz-Alconchel
+2797;16140;sea;1000;-1;-1;-1;-1;Ditmarschen-Lunden
+15856;15857;sea;1000;-1;-1;-1;-1;Strand Frisia-For
+15857;15858;sea;1000;-1;-1;-1;-1;For-Sild
 -1;-1;;-1;-1;-1;-1;-1;

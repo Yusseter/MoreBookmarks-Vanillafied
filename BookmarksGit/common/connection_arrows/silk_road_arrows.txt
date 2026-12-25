@@ -55,7 +55,7 @@ second = {
 	arrow_type = "silkRoadArrow"
 	provinces = {
 		1448 # Dunhuang
-		7996
+		7999
 		7990
 		7989
 		7988
@@ -103,12 +103,13 @@ third = {
 		618
 		5317
 		5313
-		620 # Itil
-		605 # Beksima
+		620 # Atil
+		619 # Saray
+		605 # Tortanlı
 		5315
-		607 # Sarkel
-		597 # Azak/Azov
-		5337
+		607 # Sharkil
+		22578 # Azaq # Yusseter: 22861
+		5289 # Shaqraq
 		598 # Tmutarakan
 		5297
 		5299
@@ -164,12 +165,14 @@ fourth = {
 		9300
 		9299
 		9298
-		9297
+		9295
 		9294
 		9293
-		9257
-		9241
-		9238 # Potala, capital of c_lhasa
+		9255 # Nagchu
+		9256 # Barom
+		21641 # Reting # Yusseter: 21549
+		9242 # Phenyul
+		9237 # Lhasa, capital of c_lhasa
 	}
 }
 
@@ -178,8 +181,9 @@ fifth = {
 	is_primary = yes
 	arrow_type = "silkRoadArrow"
 	provinces = {
-		9238 # Potala, capital of c_lhasa
-		9232
+		9237 # Lhasa, capital of c_lhasa
+		9245 # Chushur
+		21644 # Pede on Yamdrok # Yusseter: 21552
 		9197
 		9194
 		9190
@@ -190,7 +194,8 @@ fifth = {
 		9082
 		9075
 		9071
-		9086
+		21674 # Barkha, under Tise # Yusseter: 21582
+		9086 # Tirthapuri
 		9054
 		9056
 		9038
@@ -199,10 +204,12 @@ fifth = {
 		9002 # Leh
 		9014
 		9016
-		9047
+		21668 # Baralacha # Yusseter: 21576
+		9047 # Kardang
 		7946
 		3434
 		3432
+		19172 # Kalānaur
 		1362 # Lahur
 	}
 }
@@ -214,7 +221,6 @@ sixth = {
 	provinces = {
 		1362 # Lahur
 		1192
-		3428
 		1341
 		3442
 		1342
@@ -225,7 +231,7 @@ sixth = {
 		4344
 		4343
 		4232
-		4231
+		24397 # Yusseter: 25570
 		4226
 		4225
 		4215 # Herat
@@ -292,7 +298,7 @@ eighth = {
 		9616
 		1438
 		7958
-		7959
+		21215
 		1439 # Kashgar
 	}
 }
@@ -442,7 +448,8 @@ fifthteenth = {
 		# Yusseter 1
 		7074 # Beijing
 		7077
-		7114
+		8891 # Yusseter: 7114
+		12390 # Yusseter
 		12446
 		10360
 		10363
@@ -587,6 +594,138 @@ twentythird = {
 	}
 }
 
+twentyfourth = {
+	arrow_type = "silkRoadArrow"
+	provinces = { # Yusseter
+		13817 # Vân Đồn
+		10847 # Vạn Ninh
+		10848 # Tân Yên
+		10857 # Động Giáp
+		10849 # Tây Bình
+		13843 # Văn Châu
+		10565 # Xianchuan
+		10553 # Rangjiang
+		9049 # Ruhe
+		9051 # Xuanhua
+		8840 # Wuyaun
+		12371 # Yongding
+		9057 # Ningpu
+		12372 # Laibin
+		12315 # Wuxian
+		12314 # Yangshou
+		12128 # Lipu
+		12126 # Lingui
+		8957 # Xiāngyuán
+		8956 # Línglíng
+		8955 # Qiyang
+		8970 # Hengyang
+	}
+}
+
+twentyfifth = {
+	arrow_type = "silkRoadArrow"
+	provinces = { # Yusseter
+		9051 # Xuanhua
+		8840 # Wuyaun
+		10420 # Lingshan
+		8778 # Hépǔ
+		12298 # Dalian
+		8913 # Linglu
+		8912 # Lianjiang
+		8914 # Shilong
+		8910 # Dianbai
+		8918 # Luoshui
+		8919 # Yángchūn
+		8920 # Fulin
+		8922 # Yongshun
+		8923 # Pingxing
+		8892 # Nanhai
+	}
+}
+
+twentysixth = {
+	arrow_type = "silkRoadArrow"
+	provinces = { # Yusseter
+		10884 # Kunmimg
+		10883 # Nuodan
+		10882 # Zhūtí
+		12271 # Dong'an
+		12294 # Qìngfú
+		12289 # Qiánwéi
+		12288 # Lǒngyòu
+		12486 # Tongyi
+		12452 # Pujiang
+		12283 # Chéngdū
+	}
+}
+
+twentyseventh = {
+	arrow_type = "silkRoadArrow"
+	provinces = { # Yusseter
+		7074 # Ji
+		12172 # Changping
+		12403 # Huairong
+		13127 # Shùnshèng
+		12131 # Sāndàn
+		12129 # Yúnzhōng
+		13068 # Huairen
+		10429 # Mayi
+		13044 # Shanyang
+		12134 # Shenwu
+		13047 # Langu
+		12135 # Héhé
+		13139 # Datong
+		13078 # Jinghua
+		13076 # Jinsu
+		13075 # Heiqing
+		13156 # Zhongshouxiang
+		10455 # Tiāndéjūn
+		9538 # Yǒngfēng
+		12973 # Yongfeng
+		9537 # Wuluhai
+		9539 # Dengkou
+		12961 # Tānliángchéng
+		12158 # Dìngyuǎn
+		12960 # Luōbǎo
+		12957 # Baojing
+		12159 # Língwǔ
+		13140 # Ānlè
+		12160 # Míngshā
+		13087 # Weijing
+		12959 # Fēng'ān
+		12962 # Wūlán
+		12349 # Tiandu
+		12348 # Huìníngxiàn
+		12352 # Huining
+		12368 # Jincheng
+	}
+}
+
+twentyeighth = {
+	arrow_type = "silkRoadArrow"
+	provinces = { # Yusseter
+		12368 # Jincheng
+		9417 # Chuānkǒu
+		9419 # Guǎngwēixiàn
+		9424 # Chentsa
+		9425 # Trika
+		9432 # Mangra
+		9433 # Gabasumdo
+		9438 # Lúgān
+		9451 # Ngawa
+		9450 # Qara Belchir
+		9449 # Pema
+		9448 # Kuòjí
+		9350 # Tromsa Genma
+		9348 # Drentang
+		21690 # Bida
+		9306 # Thrangu
+		21691 # Chöling
+		9303 # Lhatok
+		9302 # Chamdo
+	}
+}
+
 
 # Added
 
@@ -601,7 +740,7 @@ twentythird = {
 twentyninth = {
 	arrow_type = "silkRoadArrow"
 	provinces = {
-		9493 # Suzhou
+		9494 # Suzhou
 		9504
 		9506 # Yijinai/the Black City
 		9508
@@ -610,16 +749,69 @@ twentyninth = {
 		1446 # Turpan
 		7455
 		1449
-		7197
-		7194
-		1425 # Almaliq
-		7168
-		7164 # Almaty
-		7161
+		7197 # Dinkabalıq
+		7196 # Pulad
+		22726 # Almalıq # Yusseter: 23009
+		1426 # Qayalıq
+		7164 # Talkhir
+		22719 # Suq-Töbe # Yusseter: 23002
 		7154 # Balasagun
 		7141 # Taraz
 		7139
 		1431 # Otrar
+	}
+}
+
+thirtieth = {
+	arrow_type = "silkRoadArrow"
+	provinces = { # Yusseter
+		8802 # Jinjiang
+		8820 # Xianyou
+		12949 # Xinghua
+		8822 # Yongtai
+		8821 # Gutian
+		10335 # Fuan
+		12379 # Angu
+		8832 # Yongjia
+		8835 # Qingtian
+		8833 # Lishui
+		10384 # Songyang
+		12956 # Xujiang
+		12338 # Yushan
+		622 # Shangrao
+		955 # Yiyang
+		952 # Guixi
+		13101 # Yihuang
+		403 # Linchuan
+		13098 # Fengcheng
+		12993 # Qingjiang
+		9459 # Xing'an
+		8992 # Xinyu
+		13109 # Fenyi
+		9329 # Yichun
+		8972 # Liúyáng
+		12988 # Xiangtan
+		12989 # Changsha
+	}
+}
+
+thirtyfirst = {
+	arrow_type = "silkRoadArrow"
+	provinces = { # Yusseter
+		8802 # Jinjiang
+		383 # Huichuan
+		12952 # Changtai
+		8806 # Longxi
+		8807 # Longyan
+		8808 # Shanghang
+		13117 # Songyuan
+		8895 # Chengxiang
+		8899 # Xingning
+		12999 # Changle
+		8898 # Leixiang
+		8904 # Wengyuan
+		13130 # Shixing
+		8905 # Qujiang
 	}
 }
 
@@ -632,7 +824,7 @@ thirtysecond = {
 		9005
 		9031
 		9033
-		9034
+		21255
 		1440 # Khotan
 	}
 }
@@ -662,6 +854,27 @@ thirtyfourth = {
 		1438
 		7957
 		7956
+	}
+}
+
+thirtyfifth = {
+	arrow_type = "silkRoadArrow"
+	provinces = { # Yusseter
+		13047 # Langu
+		12137 # Yifang
+		14226 # Lóufánxiàn
+		12143 # Jiaocheng
+		12239 # Xihe
+		12245 # Lingshi
+		12242 # Huòyì
+		12247 # Linfen
+		12400 # Quwo
+		12443 # Zhengping
+		12442 # Lóngmén
+		10403 # Hexi
+		12223 # Píngyí
+		10418 # Huáyīn
+		14218 # Tóngguān
 	}
 }
 
@@ -798,10 +1011,8 @@ fourtyfifth = {
 		5905
 		4896
 		762
-		761
-		5635
-		5636
-		5673
+		5628
+		5675
 		759 # Ikonion
 	}
 }
@@ -815,9 +1026,11 @@ fourtysixth = {
 		5980
 		5971
 		5974
-		6032
+		6037
 		6035
 		6039
+		18049
+		18005
 		6042 # Cairo
 	}
 }
@@ -827,7 +1040,7 @@ fourtyseventh = {
 	provinces = {
 		4828 # Baghdad
 		4826
-		5993
+		17704
 		6000
 		6168
 		6172
@@ -878,7 +1091,7 @@ fifthieth = {
 		6072
 		6070
 		6067
-		6062
+		18052
 		6042 # Cairo
 	}
 }
@@ -889,5 +1102,138 @@ fiftyfirst = {
 		6042 # Cairo
 		6055
 		6053 # Alexandria
+	}
+}
+
+fiftysecond = {
+	arrow_type = "silkRoadArrow"
+	provinces = { # Yusseter
+		11490 # Yúnnán
+		10869 # Dali
+		13806 # Luóméi
+		10899 # Shèngxiāng
+		13865 # Mang Chang
+		10901 # Yǒngchāng
+		13800 # Qióngdàn
+		11473 # Nándiàn
+		11481 # Yāxī
+		10991 # Téngchōng
+		14153 # Waingmaw
+		10988 # Ngasaunggyan
+		13954 # Kaungsin
+		21362 # Kaungton
+		13955 # Shwegu
+		9643 # Hinthamaw
+		11072 # Tagàung
+		21351 # Kyanhnyat
+		9641 # Singū
+		13958 # Madàya
+		9558 # Taungbyone
+		9561 # Singaing
+		21309 # Myinsaing
+		9559 # Kyauksè
+		9560 # Pinle
+		9557 # Myingyan
+		9552 # Nyāung-Ū
+		13882 # Myinkabā
+		9550 # Pukaṃ
+		13873 # Salè
+		13875 # Magwe
+		9575 # Myingun
+		9634 # Paukkaung
+		9588 # Śrī Kṣetra
+		9589 # Okpho
+		21337 # Lètpadan
+		9635 # Tharrawaddy
+		9598 # Hlegu
+		13965 # Dagon
+		9597 # Lagunbyin
+		9596 # Bago
+		13967 # Payagyi
+		13966 # Pankyaw
+		11055 # Phyu
+		9638 # Shwegyin
+		9637 # Sittaung
+		13968 # Taikkala
+		13969 # Donwun
+		9627 # Sadhuim
+		9629 # Hpa-an
+		13970 # Mawlamyine
+		10995 # Dawna
+		10997 # Wakharu
+		13974 # Nong Lu
+		13975 # Thong Pha Phum
+		13709 # Jayasiṃhapurī
+		13708 # Kanchanaburi
+		13707 # Don Ta Phet
+		13713 # Kamphaeng Saen
+		10911 # Nakhon Chai Si
+		10950 # Phra Pradaeng
+		13731 # Ban Talat Khwan
+		13663 # Dong Lakhon
+		13665 # Sri Mahosot
+		13664 # Kabin Buri
+		10993 # Phrom Hod
+		13609 # Khao Lon
+		13606 # Baos Sbov
+		11438 # Saṅkhaha
+		10816 # Nokor Pheas
+		13589 # Yaśodharapura
+	}
+}
+
+fiftythird = {
+	arrow_type = "silkRoadArrow"
+	provinces = { # Yusseter
+		10916 # Preah Trapeang
+		13813 # Me Sa
+		13651 # Long Hor
+		10915 # Phsar Dek
+		10922 # Mot Chrouk
+		10809 # Vikrānta
+		10810 # Peam Barach
+		10811 # Angkor Chey
+		10815 # Caturmukha
+		13644 # Dviradapura
+		13643 # Longvek
+		13642 # Tuek Phos
+		10928 # Kampong Chhnang
+		13640 # Banteay Dei
+		10927 # Pursat
+		13615 # Malyāṅ
+		10932 # Banan
+		13612 # Jayakṣetra
+		13610 # Narendragrāma
+		13591 # Phnom Krom
+		13589 # Yaśodharapura
+		
+	}
+}
+
+fiftyfourth = {
+	arrow_type = "silkRoadArrow"
+	provinces = { # Yusseter
+		11072 # Tagàung
+		9645 # Wuntho
+		10989 # Pinlebu
+		13914 # Paungbyin
+		9658 # Thaungdut
+		21356 # Aimol Pass
+		826 # Kaṅglā
+		827 # Khoupum
+		20254 # Bhuban
+		853 # Salachāpāḍa
+		20252 # Hailākāndi
+		20250 # Dharmanagar
+		20249 # Uṇakoṭi
+		831 # Kamalpur
+		20255 # Chhamanu
+		9657 # Rāṅgāmāṭi
+		829 # Candranātha
+		1318 # Devaparvata
+		1131 # Karmānta
+		834 # Chāndpur
+		1319 # Vikramapura
+		
 	}
 }

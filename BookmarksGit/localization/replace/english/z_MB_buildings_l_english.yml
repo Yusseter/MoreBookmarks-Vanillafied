@@ -21,6 +21,13 @@
  building_constantinople_market_02: "Sprawling Bazaar of Constantinople"
  building_constantinople_market_02_desc: "The unrivaled mistress of trade, Constantinople stands at the confluence of continents. As the ultimate western terminus of the Silk Road, this market receives the great caravans and maritime fleets of the East, controlling the flow of luxury goods into all of Europe and the Mediterranean. Its wealth is matched only by its strategic importance."
  
+ building_type_angkor_market_01: "$building_angkor_market_01$"
+ building_type_angkor_market_01_desc: "$building_angkor_market_01_desc$"
+ building_angkor_market_01: "Bazaar of Angkor"
+ building_angkor_market_01_desc: "Situated at the heart of the great Khmer Empire, this bazaar serves as the bustling commercial center of the peninsula. Goods flow through the royal cities and into its markets, connecting the wealth of inland Southeast Asia to the maritime world."
+ building_angkor_market_02: "Sprawling Bazaar of Angkor"
+ building_angkor_market_02_desc: "Situated at the heart of the great Khmer Empire, this bazaar serves as the bustling commercial center of the peninsula. Goods flow through the royal cities and into its markets, connecting the wealth of inland Southeast Asia to the maritime world."
+ 
 ########################################################################################################################MB
  #Bronze works
  building_type_wap_bronze_industry_01: "Bronze Work Industry"
@@ -1230,3 +1237,11 @@
  building_type_port_yaffa_01_desc: "#F The ancient port of Yaffa is one that has been frequented since Roman rule, and is mentioned by name in famous historic texts such as the Hebrew Bible, the Book of Jonah, and the works of Josephus. The port has historically served as the region's most prominent source of fish, and through trade, bolsters the local economy.#!"
  building_port_yaffa_01: "$building_type_port_yaffa_01$"
  building_port_yaffa_01_desc: "$building_type_port_yaffa_01_desc$"
+ building_type_great_mosque_of_kilwa_01: "$building_great_mosque_of_kilwa_01$"
+ building_type_great_mosque_of_kilwa_01_desc: "$building_great_mosque_of_kilwa_01_desc$"
+ building_great_mosque_of_kilwa_01: "Great Mosque of Kilwa"
+ building_great_mosque_of_kilwa_01_desc: "The first stone mosque of Kilwa was burnt about 1020. Its successor, the north hall, raised its flat coral roof on rows of wooden posts and was patched and widened through the 13th century."
+ building_type_great_mosque_of_kilwa_02: "$building_great_mosque_of_kilwa_02$"
+ building_type_great_mosque_of_kilwa_02_desc: "$building_great_mosque_of_kilwa_02_desc$"
+ building_great_mosque_of_kilwa_02: "Domed Great Mosque of Kilwa"
+ building_great_mosque_of_kilwa_02_desc: "Al-Ḥasan b. Sulaymān added a southern hall roofed with domes and vaults of coral, the finest building on the coast when Ibn Baṭṭūṭa prayed there in 1331."

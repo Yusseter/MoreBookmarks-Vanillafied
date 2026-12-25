@@ -977,113 +977,134 @@ ancona_to_spoleto_road = {
 	}
 }
 
-angkor_borey_to_binh_long_road = {
-	tier = 0
-	provinces = {
-		10811 #ANGKOR_BOREY
-		12515 #RIVER_MEKONG
-		10809 #VYADHAPURA
-	}
-}
+#angkor_borey_to_binh_long_road = { # Yusseter
+#	tier = 0
+#	provinces = {
+#		10811 #ANGKOR_BOREY
+#		12515 #RIVER_MEKONG
+#		10809 #VYADHAPURA
+#	}
+#}
 
 angkor_borey_to_ca_mau_road = {
 	tier = 0
-	provinces = {
-		10811 #ANGKOR_BOREY
-		10810 #MAHA_ROSEI
-		10813 #OC_EO
+	provinces = { # Yusseter
+		10811 #ANGKOR_CHEY
+		10810 #AN_GIANG
+		10813 #KOTTINAGARA
+		13812 #KE_MOT
 		10912 #CA_MAU
 	}
 }
 
 angkor_borey_to_lop_buri_road = {
 	tier = 0
-	provinces = {
-		10811 #ANGKOR_BOREY
-		10815 #PHNOM_PENH
+	provinces = { # Yusseter
+		10811 #ANGKOR_CHEY
+		10815 #CHATURMUKHA
 		10928 #KAMPONG_CHHNANG
 		10927 #PURSAT
-		10932 #BATTAMBANG
-		10993 #SA_KAEO
-		12511 #DONG_SI_MAHOSOT
-		10950 #BANGKOK
+		10932 #BANAN
+		13610 #EK_PHNOM
+		13607 #NEANG
+		10993 #PHROM_HOD
+		12511 #NONG_SARAI
+		13663 #LABLAE
+		13731 #BAN_TALAT_KHWAN
+		10950 #PHRA_PRADAENG
 		10911 #NAKHON_PATHOM
 	}
 }
 
 angkor_to_angkor_borey_road = {
 	tier = 0
-	provinces = {
-		10816 #ANGKOR
+	provinces = { # Yusseter
+		10816 #NOKOR_PHEAS
 		12518 #RIVER_TONLE_SAP
-		10932 #BATTAMBANG
+		13610 #EK_PHNOM
+		10932 #BANAN
 		10927 #PURSAT
 		10928 #KAMPONG_CHHNANG
-		10815 #PHNOM_PENH
-		10811 #ANGKOR_BOREY
+		10815 #CHATURMUKHA
+		10811 #ANGKOR_CHEY
 	}
 }
 
-angkor_to_binh_long_road = {
-	tier = 0
-	provinces = {
-		10816 #ANGKOR
-		10819 #TRIBHUVANAMAHESHVARA
-		10803 #PREAH_KHAN
-		10814 #HANCHEI
-		12525 #RIVER_MEKONG
-		10808 #INDRAPURA_KHMER
-		10809 #VYADHAPURA
-	}
-}
+#angkor_to_binh_long_road = { # Yusseter
+#	tier = 0
+#	provinces = {
+#		10816 #ANGKOR
+#		10819 #TRIBHUVANAMAHESHVARA
+#		10803 #PREAH_KHAN
+#		10814 #HANCHEI
+#		12525 #RIVER_MEKONG
+#		10808 #INDRAPURA_KHMER
+#		10809 #VYADHAPURA
+#	}
+#}
 
 angkor_to_canasha_road = {
 	tier = 0
-	provinces = {
-		10816 #ANGKOR
-		11438 #KRUNG_POI_PET
-		10937 #KHORAT
-		11442 #PHIMAI
-		12512 #CANASAPURA
+	provinces = { # Yusseter
+		10816 #NOKOR_PHEAS
+		11438 #PHNOM_SROK
+		13306 #CHHMAR
+		13595 #MEANRITH
+		11388 #NANG_RONG
+		10937 #THA_CHANG
+		11442 #DAN_CHUAN
+		13577 #CHAIYAPHUM
 	}
 }
 
 angkor_to_lop_buri_road = {
 	tier = 0
-	provinces = {
-		10816 #ANGKOR
-		11438 #KRUNG_POI_PET
-		10993 #SA_KAEO
-		12511 #DONG_SI_MAHOSOT
-		10950 #BANGKOK
+	provinces = { # Yusseter
+		10816 #NOKOR_PHEAS
+		11438 #PHNOM_SROK
+		13306 #CHHMAR
+		13606 #BAOS_SBOV
+		10993 #PHROM_HOD
+		12511 #NONG_SARAI
+		13663 #LABLAE
+		13731 #BAN_TALAT_KHWAN
+		10950 #PHRA_PRADAENG
 		10911 #NAKHON_PATHOM
 	}
 }
 
 angkor_to_ratanakiri_road = {
 	tier = 0
-	provinces = {
-		10816 #ANGKOR
-		10819 #TRIBHUVANAMAHESHVARA
-		10803 #PREAH_KHAN
+	provinces = { # Yusseter
+		10816 #NOKOR_PHEAS
+		10819 #KBAL_SPEAN
+		10908 #KHVAV
+		10803 #ANDET
+		13656 #SAMBOR_PREI_KUK
+		13657 #BALANGK
 		10804 #SAMBHUPURA
 		12528 #RIVER_MEKONG
-		10805 #STUNG_TRENG
-		10931 #RATANAKIRI
+		10805 #TA_VEANG
+		10931 #IA_KRAI
 	}
 }
 
 angkor_to_sanasomboon_road = {
 	tier = 0
-	provinces = {
-		10816 #ANGKOR
-		11438 #KRUNG_POI_PET
-		10943 #SURIN
+	provinces = { # Yusseter
+		10816 #NOKOR_PHEAS
+		11438 #PHNOM_SROK
+		13306 #CHHMAR
+		13605 #AMPIL
+		13668 #TALUNG
+		13315 #KUUPATAI
 		12532 #RIVER_MUN
-		10957 #MAHA_SARAKHAM
-		11439 #PHON_SAI
-		10940 #UBON_RATCHATHANI
-		11440 #SANASOMBOON
+		10957 #WAPI_PATHUM
+		13742 #SUANG
+		11439 #LOENG_NOK_THA
+		10940 #BUPHUPALA_NIKHOM
+		13680 #KHONG_CHIAM
+		11440 #THAPANGTHONG
 	}
 }
 
@@ -4267,100 +4288,99 @@ bono_to_lobi_road = {
 
 bor_banjar_to_bor_sambas_road = {
 	tier = 0
-	provinces = {
-		11134 #BOR_BANJAR
-		11132 #BOR_KATINGAN
-		11129 #BOR_SAMPIT
-		11128 #BOR_KOTA_WARINGIN
-		11126 #BOR_WARAU
-		11125 #BOR_SUKADANA
-		11123 #BOR_SAMEDANG
-		11122 #BOR_MEMPAWAH
-		11121 #BOR_LANDAK
-		11119 #BOR_SAMBAS
+	provinces = { # Yusseter
+		11134 #KANDANGAN
+		11132 #KUALA_KAPUAS
+		11129 #BAAMANG
+		11128 #SERUYAN_HILIR
+		11126 #TANJUNGPURA
+		11125 #SUKADANA
+		11123 #KARIMATA
+		11122 #PINYUH
+		11121 #BENGKAYANG
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_brunei_to_bor_martapura_road = {
 	tier = 0
-	provinces = {
-		11102 #BOR_BRUNEI
-		11101 #BOR_PAPAR
-		11163 #BOR_DUSUN
-		11154 #BOR_SELAMBAN
-		11153 #BOR_TANJUNG_SELOR
-		11151 #BOR_SAMBILIONG
-		11149 #BOR_SANGKIRA
-		11145 #BOR_BONTANG
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11102 #LONG_SERIDAN
+		11101 #PULO_TIGAH
+		11163 #KONINGAU
+		11154 #MALINAU
+		11153 #TIDUNG
+		11151 #SAMBALIUNG
+		11149 #BENGALON
+		11148 #SANGATA
+		11144 #SEMBOJA
 	}
 }
 
 bor_brunei_to_bor_santubong_road = {
 	tier = 0
-	provinces = {
-		11102 #BOR_BRUNEI
-		11103 #BOR_SERIA
-		11105 #BOR_MIRI
-		11106 #BOR_BINTULU
-		11109 #BOR_MELANO
-		11110 #BOR_SIBU
-		11111 #BOR_SIGALANG
-		11117 #BOR_SEDU
-		11118 #BOR_SANTUBONG
+	provinces = { # Yusseter
+		11102 #LONG_SERIDAN
+		11103 #BURUNE
+		11105 #MIRI
+		11106 #SIBUTI
+		11109 #MELANAU
+		11110 #SIBU
+		11111 #KUTA_LINGGA
+		11117 #SEDU
+		11118 #SANTUBONG
 	}
 }
 
 bor_brunei_to_phi_lanao_road = {
 	tier = 0
-	provinces = {
-		11102 #BOR_BRUNEI
-		11101 #BOR_PAPAR
-		11164 #BOR_KUDAT
-		11161 #BOR_MARUDU
-		11160 #BOR_KINABATANGAN
-		11158 #BOR_LAHAD_DATU
-		11088 #PHI_TAWI_TAWI
-		11086 #PHI_SULUG
-		11085 #PHI_MATANGAL
-		11084 #PHI_BOLONG
-		11083 #PHI_KUMALARANG
-		11082 #PHI_TUKURAN
-		11081 #PHI_MARAHUI
-		11080 #PHI_TUBOK
+	provinces = { # Yusseter
+		11102 #LONG_SERIDAN
+		11101 #PULO_TIGAH
+		11164 #PERTAN
+		11161 #TOMBORUNGAN
+		11160 #KINABATANGAN
+		11158 #LAHAD_DATU
+		11088 #JAWI_JAWI
+		11086 #MAIMBUNG
+		11085 #TAGIMA
+		11084 #SAMBOANGAN
+		11083 #KUMALARANG
+		11082 #DAPITAN
+		11081 #BANOI
+		11080 #UNAYAN
 	}
 }
 
 bor_brunei_to_phi_taytay_road = {
 	tier = 0
-	provinces = {
-		11102 #BOR_BRUNEI
-		11101 #BOR_PAPAR
-		11164 #BOR_KUDAT
-		11161 #BOR_MARUDU
-		11046 #PHI_BALABAC
-		11045 #PHI_PALA_WAN
-		11044 #PHI_TAGBANWA
-		11043 #PHI_TAYTAY
+	provinces = { # Yusseter
+		11102 #LONG_SERIDAN
+		11101 #PULO_TIGAH
+		11164 #PERTAN
+		11161 #TOMBORUNGAN
+		11046 #BALABAK
+		11045 #IPOLOT
+		11043 #ABORLAN
 	}
 }
 
 bor_martapura_to_bor_banjar_road = {
 	tier = 0
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
-		11141 #BOR_SEPUNANG
-		11138 #BOR_PASIR
-		11139 #BOR_KOTA_RADEN
-		11134 #BOR_BANJAR
+	provinces = { # Yusseter
+		11144 #SEMBOJA
+		11141 #PENAJAM
+		11138 #KERANG
+		11139 #AMUNTAI
+		11134 #KANDANGAN
 	}
 }
 
 bor_santubong_to_bor_sambas_road = {
 	tier = 0
-	provinces = {
-		11118 #BOR_SANTUBONG
-		11119 #BOR_SAMBAS
+	provinces = { # Yusseter
+		11118 #SANTUBONG
+		11119 #LEMUKUTAN
 	}
 }
 
@@ -4807,34 +4827,43 @@ burugu_aallar_to_stoyanka_road = {
 	}
 }
 
-ca_mau_to_binh_long_road = {
-	tier = 0
-	provinces = {
-		10912 #CA_MAU
-		10913 #SOC_TRANG
-		10916 #THANH_PHU
-		10922 #KIEN_PHONG
-		10809 #VYADHAPURA
-	}
-}
+#ca_mau_to_binh_long_road = { # Yusseter
+#	tier = 0
+#	provinces = {
+#		10912 #CA_MAU
+#		10913 #SOC_TRANG
+#		10916 #THANH_PHU
+#		10922 #KIEN_PHONG
+#		10809 #VYADHAPURA
+#	}
+#}
 
 ca_mau_to_vijaya_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10912 #CA_MAU
+		13811 #BAC_LIEU
 		10913 #SOC_TRANG
 		12513 #RIVER_MEKONG
-		10916 #THANH_PHU
-		10915 #BA_TRI
-		10914 #BINH_DAI
-		10917 #GO_CONG
-		10920 #PHUOC_TUY
-		10921 #BINH_TUY
-		10834 #MALITHIT
-		10825 #PANDURANGA
-		10826 #KAUTHARA
-		11093 #NHAN
-		10832 #AYA_RU
+		10916 #TRAH_PUNG
+		10915 #SADEK
+		10914 #UU_KAN
+		10917 #CAY_GAO
+		13814 #BA_RIA
+		10920 #KRAONG
+		11387 #DA_GUI
+		14146 #MALITHIT
+		13692 #JRIN
+		10834 #PARIK
+		13691 #BAL_BATSINANG
+		13689 #HAMU_LINANG
+		13690 #VIRAPURA
+		10825 #BAL_SRI_BANAY
+		13688 #KAM_RANH
+		10826 #MADAHURA
+		11093 #AIA_RU
+		10832 #HAREK_KAH
+		14137 #YANG_MTIAN
 		10827 #VIJAYA
 	}
 }
@@ -4955,22 +4984,27 @@ cammin_to_stettin_road = {
 
 canasha_to_sanasomboon_road = {
 	tier = 0
-	provinces = {
-		12512 #CANASAPURA
-		11442 #PHIMAI
-		10957 #MAHA_SARAKHAM
-		11439 #PHON_SAI
-		10940 #UBON_RATCHATHANI
-		11440 #SANASOMBOON
+	provinces = { # Yusseter
+		13577 #CHAIYAPHUM
+		11442 #DAN_CHUAN
+		13672 #NONG_KONG_KAEO
+		10957 #WAPI_PATHUM
+		13742 #SUANG
+		11439 #LOENG_NOK_THA
+		10940 #BUPHUPALA_NIKHOM
+		13680 #KHONG_CHIAM
+		11440 #THAPANGTHONG
 	}
 }
 
 canasha_to_sukhothai_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
+		13577 #CHAIYAPHUM
 		12512 #CANASAPURA
-		10956 #PHETCHABUN
-		10954 #PHICHIT
+		10956 #NONG_PHAI
+		10954 #PHUM
+		13303 #PHITSANULOK
 		10961 #SUKHOTHAI
 	}
 }
@@ -5590,10 +5624,12 @@ cherven_to_volodymyr_road = {
 
 chiang_rung_to_tonghai_road = {
 	tier = 0
-	provinces = {
-		10894 #CHIANG_RUNG
-		10892 #MOENG_HING
-		11483 #CHIANG_TONG
+	provinces = { # Yusseter
+		11333 #CHIANG_HUNG
+		10894 #MENG_YANG_NOI
+		10892 #MENG_HING
+		11483 #TUNG_LANG
+		13802 #HOHOXE
 		10890 #QIXI
 		11477 #JIANSHUI
 		10891 #TONGHAI
@@ -5602,9 +5638,11 @@ chiang_rung_to_tonghai_road = {
 
 chiang_rung_to_yinsheng_road = {
 	tier = 0
-	provinces = {
-		10894 #CHIANG_RUNG
-		10892 #MOENG_HING
+	provinces = { # Yusseter
+		11333 #CHIANG_HUNG
+		10894 #MENG_YANG_NOI
+		10892 #MENG_HING
+		13836 #MANG_XIE
 		10903 #LUOTUO
 		10864 #WEIYUAN_1
 		11488 #KAINAN
@@ -5614,14 +5652,17 @@ chiang_rung_to_yinsheng_road = {
 
 chiang_rung_to_yongchang_yongchang_road = {
 	tier = 0
-	provinces = {
-		10894 #CHIANG_RUNG
-		10892 #MOENG_HING
+	provinces = { # Yusseter
+		11333 #CHIANG_HUNG
+		10894 #MENG_YANG_NOI
+		10892 #MENG_HING
+		13836 #MANG_XIE
 		10903 #LUOTUO
 		10864 #WEIYUAN_1
-		12544 #LINCANG
-		10900 #YONGCHANG_QINGDIAN
-		10901 #YONGCHANG_YONGCHANG
+		12544 #LA_GA
+		13805 #CHANGNING
+		10900 #DANG_BIONG
+		10901 #YONGCHANG
 	}
 }
 
@@ -6339,10 +6380,12 @@ dali_to_yinsheng_road = {
 
 dali_to_yongchang_yongchang_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10869 #DALI_1
-		10899 #YONGCHANG_SHENGXIANG
-		10901 #YONGCHANG_YONGCHANG
+		13806 #MIU_LANG_KION
+		10899 #SHENGXIANG
+		13805 #CHANGNING
+		10901 #YONGCHANG
 	}
 }
 
@@ -8985,11 +9028,13 @@ goalpara_to_takon_road = { # Yusseter
 		20254 #MB_PRAG3_BHUBAN
 		827 #KHOUPUM
 		826 #KANGLA
-		9658 #HSAWNGHSUP
-		9622 #MAUKKADAW
-		9646 #MYEDU
-		9645 #HTIGYAING
-		9643 #TAKON
+		21356 #TAMU_PASS
+		9658 #THAUNGDUT
+		13914 #PAUNGBYIN
+		10989 #PINLEBU
+		9645 #WUNTHO
+		9646 #SITHA
+		11072 #TAKON
 	}
 }
 
@@ -9761,22 +9806,22 @@ hadramawt_to_taizz_road = {
 
 hai_dong_to_lam_tay_road = {
 	tier = 0
-	provinces = {
-		10847 #HAI_DONG
-		10848 #LAN_SONG
-		10849 #VAN_ASIA
-		10854 #THUONG_NGUYEN
-		10855 #LAM_TAY
+	provinces = { # Yusseter
+		10847 #AN_BANG
+		10848 #TAN_YEN
+		10849 #VINH_BINH
+		10854 #BAC_KAN
+		11206 #MEO_VAC
 	}
 }
 
 hai_dong_to_siyuan_road = {
 	tier = 0
 	provinces = { # Yusseter
-		10847 #HAI_DONG
-		10848 #LAN_SONG
-		10850 #NUNG
-		10851 #QUANG_NGUYEN
+		10847 #AN_BANG
+		10848 #TAN_YEN
+		10850 #TU_LANG
+		10851 #THONG_NONG
 		11468 #SIGANG
 		10521 #DONGJIAN
 		12260 #SIYUAN
@@ -9785,22 +9830,27 @@ hai_dong_to_siyuan_road = {
 
 hai_dong_to_thang_long_road = {
 	tier = 0
-	provinces = {
-		10847 #HAI_DONG
-		10846 #TAN_HUNG
+	provinces = { # Yusseter
+		10847 #AN_BANG
+		13817 #VAN_DON
+		10846 #AN_LAO
+		13820 #LUY_LAU
 		10861 #THANG_LONG
 	}
 }
 
 hai_dong_to_tonghai_road = {
 	tier = 0
-	provinces = {
-		10847 #HAI_DONG
-		10848 #LAN_SONG
-		10849 #VAN_ASIA
-		10856 #PHU_LUONG
-		10859 #TAM_GIANG
-		10862 #CHAU_PHONG
+	provinces = { # Yusseter
+		10847 #AN_BANG
+		10848 #TAN_YEN
+		10849 #VINH_BINH
+		14149 #KHOUI_SAP
+		10856 #HIEP_HOA
+		10859 #TUYEN_QUANG
+		11280 #YEN_BINH
+		11292 #VAN_YEN
+		13848 #TU_LONG
 		12508 #AYUE
 		11478 #MUZE
 		11477 #JIANSHUI
@@ -9811,7 +9861,7 @@ hai_dong_to_tonghai_road = {
 hai_dong_to_yongzhou_1_road = {
 	tier = 0
 	provinces = { # Yusseter
-		10847 #HAI_DONG
+		10847 #AN_BANG
 		9049 #RUHE
 		9051 #XUANHUA
 	}
@@ -10014,33 +10064,45 @@ harima_to_yamashiro_road = {
 
 haripunjaya_to_luang_prabang_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11441 #HARIPUNJAYA
+		13736 #MAE_ON
+		13737 #DOI_SAKET
+		13579 #CHIANG_DAO
 		12856 #PHRAO
-		12501 #CHIANG_RAI
-		10962 #CHIANG_KLANG
-		12503 #SAINYABULI
-		10893 #LUANG_PRABANG
+		12501 #PA_PO
+		13784 #WIANG_LO
+		10962 #LAE
+		13576 #SAYABURI
+		13758 #HONG_SA
+		11308 #LUANG_PRABANG
 	}
 }
 
 haripunjaya_to_mongnai_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11441 #HARIPUNJAYA
-		12856 #PHRAO
-		10896 #MONG_HANG
-		10970 #MONGNAI
+		13736 #MAE_ON
+		13737 #DOI_SAKET
+		13579 #CHIANG_DAO
+		10896 #MONGKYAWT
+		13764 #MONGPAN
+		14151 #MONGNAI
 	}
 }
 
 haripunjaya_to_sriksetra_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11441 #HARIPUNJAYA
-		11450 #CHIANG_MAI
-		11494 #PAI
-		11496 #KAREN
+		13781 #HANG_SAT
+		11450 #CHANG_KHOENG
+		11494 #BAN_DON
+		13574 #KHUN_YUAM
+		21377 #BAWLAKE
+		13575 #LOIKAW
+		11496 #DEMOSO
 		9593 #TOUNGOO
 		9595 #SWA
 		9588 #SRIKSETRA
@@ -10049,39 +10111,53 @@ haripunjaya_to_sriksetra_road = {
 
 haripunjaya_to_sukhothai_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11441 #HARIPUNJAYA
-		12856 #PHRAO
-		10952 #LAMPANG
-		12854 #SI_SATCHANALAI
+		13736 #MAE_ON
+		13737 #DOI_SAKET
+		13579 #CHIANG_DAO
+		10952 #CHAE_HOM
+		11418 #LAMPANG
+		12854 #LAN_KHOI
+		13293 #SI_SATCHANALAI
+		13724 #SAWANKHALOK
 		10961 #SUKHOTHAI
 	}
 }
 
 haripunjaya_to_thai_phetchaburi_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11441 #HARIPUNJAYA
-		11447 #MUEANG_TAK
-		10955 #KAMPHAENG_PHET
-		12851 #THAP_CHUMPHON
-		10968 #CHAN_SEN
-		12852 #U_THONG
-		10821 #KHU_BUA
-		11437 #THAI_PHETCHABURI
+		13727 #MAE_LAN
+		11447 #BAN_TAK
+		10955 #KOSAMPHI
+		11419 #HUAI_NAM_HOM
+		12851 #PHAYUHA_KHIRI
+		13718 #U_THAI
+		11480 #CHAINATBURI
+		10968 #SINGHAPURA
+		13578 #SUVARNAPURA_TH
+		13713 #KAMPAENG_SAEN
+		10821 #RATCHABURI
+		13706 #KHU_BUA
+		11437 #PRIBPRI
 	}
 }
 
 haripunjaya_to_thaton_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11441 #HARIPUNJAYA
 		11495 #CHOM_THONG
-		11497 #HOT
+		13728 #HANG_DONG
+		11497 #THA_SONG_YANG
 		11449 #HLAINGBWE
+		9630 #BIKALAENG
 		9637 #SITTAUNG
-		9638 #SHWEGYIN
-		9636 #PHYU
+		9638 #NYAUNGLEBIN
+		11055 #PHYU
+		13966 #THONGWA
 		9596 #PEGU
 	}
 }
@@ -10094,10 +10170,11 @@ haruppeswara_to_momauk_road = { # Yusseter
 		809 #GHUGUHA_DOL
 		1177 #KUNDINA
 		10488 #PATKAI
-		10984 #DANAI
-		10989 #MYITKYINA
-		10988 #WAINGMAW
-		10987 #MOMAUK
+		13957 #UTIRI_PALE
+		10984 #BUMHPABUM
+		10985 #MONGKAWNG
+		14153 #LISHUI
+		10988 #LAIZAR
 	}
 }
 
@@ -10928,14 +11005,15 @@ idatarainadu_to_taradavadi_road = {
 
 ido_bali_to_ido_galiyao_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11366 #IDO_BEDULU
-		11367 #IDO_LOMBOK
-		11368 #IDO_TALIWANG
-		11369 #IDO_BIMA
-		11370 #IDO_BAJO
-		11371 #IDO_ENDEH
-		11372 #IDO_LARANTUKA
+		14038 #IDO_LOMBOK
+		11368 #TALIWANG
+		14046 #SAMAWA
+		11369 #DOMPO
+		11370 #RUTENG
+		11371 #SURISINA
+		11372 #SIKA
 		11373 #IDO_LEMBATA
 		11374 #IDO_GALIYAO
 	}
@@ -10943,29 +11021,31 @@ ido_bali_to_ido_galiyao_road = {
 
 ido_bali_to_jav_mataram_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11366 #IDO_BEDULU
-		11364 #IDO_JEMBRANA
-		11359 #JAV_BLAMBANGAN
-		11360 #JAV_SITUBONDO
-		11357 #JAV_PASURUHAN
-		11356 #JAV_KAHURIPAN
-		11355 #JAV_DAHA
-		11352 #JAV_ANJUKLADANG
-		11350 #JAV_WWATAN
-		11343 #JAV_MATARAM
+		14042 #BALAMBANGAN
+		13286 #MERUBETIRI
+		11360 #PASIRPUTIH
+		11357 #ARGAPURA
+		11356 #TUMAPEL
+		13283 #LODAYA
+		11352 #KELING
+		14022 #WWATAN
+		14021 #JAGARAGA
+		13281 #LAWU
+		14020 #WARAK
+		13279 #MATARAM
 	}
 }
 
 ido_galiyao_to_ido_sonba_i_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11374 #IDO_GALIYAO
-		11375 #IDO_ALOR
-		11388 #IDO_DILI
-		11387 #IDO_INSANA
-		11384 #IDO_SORBIAN
-		11383 #IDO_KUPANG
+		11375 #KALABAHI
+		11386 #ATAMBUA
+		11385 #AMFOAN
+		11383 #KUPANG
 	}
 }
 
@@ -11081,43 +11161,62 @@ iliq_to_qayaliq_road = {
 
 indrapura_to_nghe_an_road = {
 	tier = 0
-	provinces = {
-		10830 #DONG_DUONG
-		10831 #MY_SON
+	provinces = { # Yusseter
+		10830 #KHANG
+		14140 #INDRAPURA
+		10831 #SEKONG
 		10828 #SIMHAPURA
-		10833 #HVE
-		10836 #MA_LINH
-		10837 #DIA_LY
-		10838 #BO_CHINH
-		12509 #NGHE_AN_2
-		10839 #NGHE_AN
-		12545 #TRA_LAN
-		11492 #LAM_SON
-		10858 #HOANG_GIANG
-		10843 #NAM_DINH
+		14142 #DARONG
+		10833 #KANDARPAPURA
+		14141 #AMARENDRAPURA
+		14145 #NAVAP
+		10836 #VISNUPURA_VN
+		11179 #BAL_DIL
+		10837 #ULIK
+		14135 #KURUNG
+		10838 #CAM_XUYEN
+		12509 #HA_TINH
+		13854 #HUONG_SON
+		10839 #THANH_CHUONG
+		13855 #DO_LUONG
+		12545 #BAN_KHANG
+		13824 #TAY_DO
+		11492 #SAM_TAY
+		10858 #DUONG_XAM
+		13825 #KIM_BANG
+		10843 #TUC_MAC
 	}
 }
 
 indrapura_to_sanasomboon_road = {
 	tier = 0
-	provinces = {
-		10830 #DONG_DUONG
-		10831 #MY_SON
+	provinces = { # Yusseter
+		10830 #KHANG
+		14140 #INDRAPURA
+		10831 #SEKONG
 		10828 #SIMHAPURA
-		10833 #HVE
-		10836 #MA_LINH
-		11464 #TAN_XUYEN
-		11465 #SALO_TAI
-		11440 #SANASOMBOON
+		14142 #DARONG
+		10833 #KANDARPAPURA
+		14141 #AMARENDRAPURA
+		14145 #NAVAP
+		10836 #VISNUPURA_VN
+		11464 #UU_TUT
+		13308 #SEPONH
+		13686 #NONG
+		11465 #ASSAPHONE
+		13705 #SONBURI
+		11440 #THAPANGTHONG
 	}
 }
 
 indrapura_to_vijaya_road = {
 	tier = 0
-	provinces = {
-		10830 #DONG_DUONG
-		10829 #QUANG_NGAI
-		12510 #BANH_IT
+	provinces = { # Yusseter
+		10830 #KHANG
+		10829 #HARIPURA
+		14138 #BAHNAR
+		13687 #MAHAPARVATA
+		12510 #VIDYANAPURA
 		10827 #VIJAYA
 	}
 }
@@ -11533,28 +11632,37 @@ jaunpur_to_mithila_road = {
 
 jav_mataram_to_jav_sunda_road = {
 	tier = 0
-	provinces = {
-		11343 #JAV_MATARAM
-		11347 #JAV_KUWU
-		11345 #JAV_POH_PITU
-		11344 #JAV_DIENG
-		11336 #JAV_CIREBON
-		11335 #JAV_CIMANUK
-		11333 #JAV_BATUJAYA
-		11328 #JAV_TUGU
-		11330 #JAV_PAKUAN_PAJAJARAN
+	provinces = { # Yusseter
+		13279 #MATARAM
+		11345 #MERBABU
+		11347 #PANUNGGALAN
+		14031 #GARUNG
+		14029 #WATUHUMALANG
+		14030 #PANARABAN
+		11344 #PAMALI
+		13278 #GUNATIGA
+		11336 #PATAPAN
+		14015 #MANUK
+		11335 #PAMANUKAN
+		11328 #BATUJAYA
+		13273 #SUNDAPURA
+		14006 #KALAPA
+		14008 #PAKUANPAJAJARAN
+		11330 #PULASARI
 	}
 }
 
 jav_sunda_to_sum_palembang_road = {
 	tier = 0
-	provinces = {
-		11330 #JAV_PAKUAN_PAJAJARAN
-		11326 #JAV_BANTEN
-		11308 #SUM_PALAS_PASEMAH
-		11306 #SUM_TULANGBAWANG
-		11305 #SUM_MESUJI
-		11302 #SUM_MINANGA_TAMWAN
+	provinces = { # Yusseter
+		11330 #PULASARI
+		11326 #BANTENGIRANG
+		11309 #NATAR
+		14051 #SEKAMPUNG
+		14052 #BUMI_NABUNG
+		11306 #TULANG_BAWANG
+		12985 #MESUJI_RAYA
+		11302 #PURNAJAYA
 		11296 #SUM_PALEMBANG
 	}
 }
@@ -11768,21 +11876,23 @@ jianchuan_to_litang_road = {
 
 jianchuan_to_momauk_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10875 #JIANCHUAN
 		10870 #YUNLONG
-		10990 #CHIHPWI
-		10988 #WAINGMAW
-		10987 #MOMAUK
+		10990 #TRIANG_BANG
+		21364 #TSAWLAW
+		14153 #LISHUI
+		10988 #LAIZAR
 	}
 }
 
 jianchuan_to_yongchang_yongchang_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10875 #JIANCHUAN
 		10870 #YUNLONG
-		10901 #YONGCHANG_YONGCHANG
+		13865 #MANG_CHANG
+		10901 #YONGCHANG
 	}
 }
 
@@ -15163,29 +15273,33 @@ laksmanavati_to_pundravardhana_road = {
 
 lam_tay_to_nghe_an_road = {
 	tier = 0
-	provinces = {
-		10855 #LAM_TAY
-		10859 #TAM_GIANG
-		10860 #QUOC_OAI
-		10858 #HOANG_GIANG
-		10843 #NAM_DINH
+	provinces = { # Yusseter
+		11206 #MEO_VAC
+		10859 #TUYEN_QUANG
+		11280 #YEN_BINH
+		11282 #DA_BAC
+		13825 #KIM_BANG
+		10843 #TUC_MAC
 	}
 }
 
 lam_tay_to_thang_long_road = {
 	tier = 0
-	provinces = {
-		10855 #LAM_TAY
-		10856 #PHU_LUONG
+	provinces = { # Yusseter
+		11206 #MEO_VAC
+		10856 #HIEP_HOA
+		14149 #KHOUI_SAP
 		10861 #THANG_LONG
 	}
 }
 
 lam_tay_to_tonghai_road = {
 	tier = 0
-	provinces = {
-		10855 #LAM_TAY
-		10862 #CHAU_PHONG
+	provinces = { # Yusseter
+		11206 #MEO_VAC
+		10859 #TUYEN_QUANG
+		11292 #VAN_YEN
+		13848 #TU_LONG
 		12508 #AYUE
 		11478 #MUZE
 		11477 #JIANSHUI
@@ -15903,33 +16017,43 @@ lombardia_to_verona_road = {
 
 lop_buri_to_canasha_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10911 #NAKHON_PATHOM
-		12852 #U_THONG
-		10994 #AYUTHIA
-		10910 #SRI_THEP
+		13578 #SUVARNAPURA_TH
+		10994 #BANG_PAHAN
+		14154 #AYUTTHAYA
+		13662 #CHAN_THUEK
+		13750 #RAENG_KHOI
+		11384 #CHAI_BADAN
+		10910 #SI_THEP
 		12512 #CANASAPURA
+		13577 #CHAIYAPHUM
 	}
 }
 
 lop_buri_to_sukhothai_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10911 #NAKHON_PATHOM
-		12852 #U_THONG
-		10994 #AYUTHIA
-		10822 #LOP_BURI
-		10954 #PHICHIT
+		13578 #SUVARNAPURA_TH
+		10994 #BANG_PAHAN
+		14154 #AYUTTHAYA
+		13662 #CHAN_THUEK
+		10822 #SAMRONG_CHAI
+		13748 #CHUM_SAENG
+		10954 #PHUM
+		13303 #PHITSANULOK
 		10961 #SUKHOTHAI
 	}
 }
 
 lop_buri_to_thai_phetchaburi_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10911 #NAKHON_PATHOM
-		10821 #KHU_BUA
-		11437 #THAI_PHETCHABURI
+		10821 #RATCHABURI
+		13706 #KHU_BUA
+		11437 #PRIBPRI
 	}
 }
 
@@ -15947,78 +16071,106 @@ lothian_to_northumberland_road = {
 
 luang_prabang_to_canasha_road = {
 	tier = 0
-	provinces = {
-		10893 #LUANG_PRABANG
-		12503 #SAINYABULI
-		10945 #MUANG_THONG
-		10818 #SRIDEB
-		10956 #PHETCHABUN
+	provinces = { # Yusseter
+		11308 #LUANG_PRABANG
+		13758 #HONG_SA
+		13576 #SAYABURI
+		12503 #PHIANG
+		13757 #KEN_THAO
+		10945 #DAN_SAI
+		10818 #LOM_KAO
+		13716 #LOM_SAK
+		13717 #PHETCHABUN
+		10956 #NONG_PHAI
 		12512 #CANASAPURA
+		13577 #CHAIYAPHUM
 	}
 }
 
 luang_prabang_to_chiang_rung_road = {
 	tier = 0
-	provinces = {
-		10893 #LUANG_PRABANG
-		11467 #MUANG_NGOI
-		12541 #MUANG_SING
-		11482 #MOENG_LONG
-		10894 #CHIANG_RUNG
+	provinces = { # Yusseter
+		11308 #LUANG_PRABANG
+		11467 #PAK_OU
+		12541 #TAKKA_SILA
+		13839 #MENG_LAA
+		13503 #MENG_WAEN
+		13803 #YIPANG
+		11333 #CHIANG_HUNG
 	}
 }
 
 luang_prabang_to_nghe_an_road = {
 	tier = 0
-	provinces = {
-		10893 #LUANG_PRABANG
-		10967 #MUANG_SOUY
-		12543 #MUANG_KHOUN
-		12545 #TRA_LAN
-		11492 #LAM_SON
-		10858 #HOANG_GIANG
-		10843 #NAM_DINH
+	provinces = { # Yusseter
+		11308 #LUANG_PRABANG
+		10893 #PHOU_KHOUN
+		10967 #PHONXAY
+		13832 #PHOU_KOUT
+		12543 #PHUAN
+		13833 #NONG_HET
+		13857 #KY_SON
+		12545 #BAN_KHANG
+		13824 #TAY_DO
+		11492 #SAM_TAY
+		10858 #DUONG_XAM
+		13825 #KIM_BANG
+		10843 #TUC_MAC
 	}
 }
 
 luang_prabang_to_sanasomboon_road = {
 	tier = 0
-	provinces = {
-		10893 #LUANG_PRABANG
-		10946 #BAN_PANG
-		10820 #VIEN_CHAN
-		10947 #NONG_KHAI
-		11443 #KU_KAEO
-		10909 #MUANG_FA_DAET
-		11439 #PHON_SAI
-		10940 #UBON_RATCHATHANI
-		11440 #SANASOMBOON
+	provinces = { # Yusseter
+		11308 #LUANG_PRABANG
+		13759 #CHOMPHET
+		12503 #PHIANG
+		10946 #XANAKHARM
+		10820 #CHANTABULI
+		11146 #THOULAKHOM
+		10947 #THA_BO
+		13868 #PHEN
+		13296 #UDON_THANI
+		11443 #THA_WA
+		10909 #KUT_BAK
+		11380 #FA_DAET
+		13317 #ROI_ET
+		11439 #LOENG_NOK_THA
+		10940 #BUPHUPALA_NIKHOM
+		13680 #KHONG_CHIAM
+		11440 #THAPANGTHONG
 	}
 }
 
 luang_prabang_to_sukhothai_road = {
 	tier = 0
-	provinces = {
-		10893 #LUANG_PRABANG
-		12503 #SAINYABULI
-		10945 #MUANG_THONG
-		10963 #SAWANGKABURI
+	provinces = { # Yusseter
+		11308 #LUANG_PRABANG
+		13758 #HONG_SA
+		13576 #SAYABURI
+		12503 #PHIANG
+		13757 #KEN_THAO
+		10945 #DAN_SAI
+		10963 #BAN_YAENG
+		13722 #MATUM
 		10961 #SUKHOTHAI
 	}
 }
 
 luang_prabang_to_yongchang_yongchang_road = {
 	tier = 0
-	provinces = {
-		10893 #LUANG_PRABANG
-		11467 #MUANG_NGOI
-		11484 #MUANG_U
-		11483 #CHIANG_TONG
+	provinces = { # Yusseter
+		11308 #LUANG_PRABANG
+		11467 #PAK_OU
+		12541 #TAKKA_SILA
+		11484 #MUANG_LAY
+		11483 #TUNG_LANG
 		10904 #BURI_2
 		10864 #WEIYUAN_1
-		12544 #LINCANG
-		10900 #YONGCHANG_QINGDIAN
-		10901 #YONGCHANG_YONGCHANG
+		12544 #LA_GA
+		13805 #CHANGNING
+		10900 #DANG_BIONG
+		10901 #YONGCHANG
 	}
 }
 
@@ -16621,46 +16773,54 @@ mait_to_zaila_road = {
 
 mal_pahang_to_sum_jambi_road = {
 	tier = 0
-	provinces = {
-		11397 #MAL_TUMASIK
-		11398 #MAL_JOHOR
-		11399 #MAL_PENAWAR
-		11277 #SUM_TANJUNGPINANG
-		11278 #SUM_LINGGA
-		11279 #SUM_KAMPE
-		11295 #SUM_VOTABURA
-		11294 #SUM_JAMBI
+	provinces = { # Yusseter
+		11397 #TEMASIK
+		11401 #JOHOR
+		11399 #KOTA_TINGGI
+		11277 #BATAM
+		11278 #LINGGA
+		11279 #BINTAN
+		11294 #BANYUASIN
+		11295 #MUARA_MERANG
+		11297 #KELUANG
+		14095 #TERLANGU
+		11296 #SUM_PALEMBANG
 	}
 }
 
 mal_patani_to_mal_pahang_road = {
 	tier = 0
-	provinces = {
-		11429 #THAI_CHAIYA
-		11426 #THAI_TRANG
-		11423 #THAI_MARDELANG
-		11415 #MAL_SAIBURI
-		11414 #MAL_PATANI
-		11413 #MAL_MENARA
-		11412 #MAL_KELANTAN
-		11410 #MAL_TINGGANO
-		11407 #MAL_INDERAPURA
-		11404 #MAL_SEGAMAT
-		11402 #MAL_GELANGGI
-		11400 #MAL_ENDAU
-		11398 #MAL_JOHOR
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11429 #BAN_NA
+		11426 #WIANG_SA
+		13302 #THUNG_YAI
+		11423 #MARDELONG
+		13775 #RATTAPHUM
+		13280 #CHENOK
+		13298 #TIBA
+		11414 #PATTANI
+		11413 #NARATHIWAT
+		11412 #KELANTAN
+		11410 #GUA_MUSANG
+		11407 #JERANTUT
+		11404 #MARAN_BERA
+		11402 #ROMPIN
+		11400 #MERSING
+		11401 #JOHOR
+		11397 #TEMASIK
 	}
 }
 
 mal_patani_to_thai_phetchaburi_road = {
 	tier = 0
-	provinces = {
-		11429 #THAI_CHAIYA
-		11434 #THAI_CHUMPON
-		11435 #THAI_SINGKHON
-		11436 #THAI_NA_RANG
-		11437 #THAI_PHETCHABURI
+	provinces = { # Yusseter
+		11429 #BAN_NA
+		13779 #CHAIYA
+		11434 #UTHOMPORN
+		11435 #SINGKHON
+		13712 #TANANGSI
+		11436 #KUIBURI
+		11437 #PRIBPRI
 	}
 }
 
@@ -17562,11 +17722,12 @@ mogadishu_to_jubba_road = {
 
 momauk_to_yongchang_yongchang_road = {
 	tier = 0
-	provinces = {
-		10987 #MOMAUK
-		11480 #BUMANGDIAN
-		11473 #KOKANG
-		10901 #YONGCHANG_YONGCHANG
+	provinces = { # Yusseter
+		10988 #LAIZAR
+		11481 #YAXI
+		13950 #MANG_SHUEA
+		11473 #ZHAN_DA
+		10901 #YONGCHANG
 	}
 }
 
@@ -17612,74 +17773,96 @@ monferrato_to_savoie_road = {
 
 mongnai_to_luang_prabang_road = {
 	tier = 0
-	provinces = {
-		10970 #MONGNAI
-		10896 #MONG_HANG
-		10898 #CHIANG_SAEN
-		12501 #CHIANG_RAI
-		10962 #CHIANG_KLANG
-		12503 #SAINYABULI
-		10893 #LUANG_PRABANG
+	provinces = { # Yusseter
+		14151 #MONGNAI
+		13764 #MONGPAN
+		10896 #MONGKYAWT
+		10898 #FANG
+		12501 #PA_PO
+		13784 #WIANG_LO
+		10962 #LAE
+		13576 #SAYABURI
+		13758 #HONG_SA
+		11308 #LUANG_PRABANG
 	}
 }
 
 mongnai_to_momauk_road = {
 	tier = 0
-	provinces = {
-		10970 #MONGNAI
-		10972 #MONGNAWN
-		11486 #MONGHSU
-		10976 #HSENWI
-		10987 #MOMAUK
+	provinces = { # Yusseter
+		14151 #MONGNAI
+		10970 #KENG_TAWNG
+		10972 #MONGNAWNG
+		13795 #KYETHI
+		13573 #MONGYAI
+		21373 #NAMTU
+		11486 #LASHIO
+		13953 #HSENWI
+		10976 #KUTKAI
+		13954 #BHAMO
+		10988 #LAIZAR
 	}
 }
 
 mongnai_to_pagan_road = {
 	tier = 0
-	provinces = {
-		10970 #MONGNAI
-		10965 #NYAUNGSHWE
+	provinces = { # Yusseter
+		14151 #MONGNAI
+		13767 #MONGPAWNG
+		10965 #MONGPING
+		21309 #MYINSAING
 		9559 #KYAUKSE
 		9560 #MAINGMAW
 		9552 #NYAUNG_U
+		13882 #MYINKABA
 		9550 #PAGAN
 	}
 }
 
 mongnai_to_sriksetra_road = {
 	tier = 0
-	provinces = {
-		10970 #MONGNAI
-		10965 #NYAUNGSHWE
-		9570 #YAWNGHWE
-		9571 #YAMETHIN
-		9572 #SHWEMYO
-		9634 #TAUNGDWINGYI
+	provinces = { # Yusseter
+		14151 #MONGNAI
+		13767 #MONGPAWNG
+		10965 #MONGPING
+		9570 #MYELAT
+		13872 #BINNAKA
+		21313 #NYAUNGYAN
+		9572 #THALAINGMA
+		9634 #PAUKKAUNG
 		9588 #SRIKSETRA
 	}
 }
 
 mongnai_to_takon_road = {
 	tier = 0
-	provinces = {
-		10970 #MONGNAI
-		10965 #NYAUNGSHWE
-		9561 #MEKKHAYA
-		9640 #MADAYA
-		9642 #MOMEIK
-		9643 #TAKON
+	provinces = { # Yusseter
+		14151 #MONGNAI
+		13767 #MONGPAWNG
+		10965 #MONGPING
+		21309 #MYINSAING
+		9561 #MYITNGE
+		9640 #MONGLONG
+		9642 #MOGOK
+		21368 #MOLO
+		11072 #TAKON
 	}
 }
 
 mongnai_to_yongchang_yongchang_road = {
 	tier = 0
-	provinces = {
-		10970 #MONGNAI
-		10972 #MONGNAWN
-		11486 #MONGHSU
-		10897 #ASIAN_WA
-		10900 #YONGCHANG_QINGDIAN
-		10901 #YONGCHANG_YONGCHANG
+	provinces = { # Yusseter
+		14151 #MONGNAI
+		10970 #KENG_TAWNG
+		10972 #MONGNAWNG
+		13795 #KYETHI
+		13573 #MONGYAI
+		21372 #KENG_LON
+		13863 #TANGYANG
+		13799 #HOPANG
+		10897 #KOKANG
+		10900 #DANG_BIONG
+		10901 #YONGCHANG
 	}
 }
 
@@ -18340,37 +18523,49 @@ nedersticht_to_osnabruck_road = {
 
 nghe_an_to_sanasomboon_road = {
 	tier = 0
-	provinces = {
-		10843 #NAM_DINH
-		10858 #HOANG_GIANG
-		11492 #LAM_SON
-		12545 #TRA_LAN
-		10839 #NGHE_AN
-		12509 #NGHE_AN_2
-		10838 #BO_CHINH
-		10837 #DIA_LY
-		10836 #MA_LINH
-		11464 #TAN_XUYEN
-		11465 #SALO_TAI
-		11440 #SANASOMBOON
+	provinces = { # Yusseter
+		10843 #TUC_MAC
+		13825 #KIM_BANG
+		10858 #DUONG_XAM
+		11492 #SAM_TAY
+		13824 #TAY_DO
+		12545 #BAN_KHANG
+		13855 #DO_LUONG
+		10839 #THANH_CHUONG
+		13854 #HUONG_SON
+		12509 #HA_TINH
+		10838 #CAM_XUYEN
+		14135 #KURUNG
+		10837 #ULIK
+		11179 #BAL_DIL
+		10836 #VISNUPURA_VN
+		11464 #UU_TUT
+		13308 #SEPONH
+		13686 #NONG
+		11465 #ASSAPHONE
+		13705 #SONBURI
+		11440 #THAPANGTHONG
 	}
 }
 
 nghe_an_to_thang_long_road = {
 	tier = 0
-	provinces = {
-		10843 #NAM_DINH
+	provinces = { # Yusseter
+		10843 #TUC_MAC
+		11199 #PHO_HIEN
 		10861 #THANG_LONG
 	}
 }
 
 nghe_an_to_tonghai_road = {
 	tier = 0
-	provinces = {
-		10843 #NAM_DINH
-		10858 #HOANG_GIANG
-		11445 #SON_LA
-		11500 #MUONG_LAY
+	provinces = { # Yusseter
+		10843 #TUC_MAC
+		13825 #KIM_BANG
+		13826 #MUANG_WAT
+		11445 #PHU_YEN
+		13849 #CAM_DUONG
+		11500 #MUANG_CHAN
 		12508 #AYUE
 		11478 #MUZE
 		11477 #JIANSHUI
@@ -18960,26 +19155,29 @@ oyo_to_savalu_road = {
 
 pagan_to_sriksetra_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9550 #PAGAN
-		9574 #PEIKTHANOMYO
-		9575 #MAGWE
-		9634 #TAUNGDWINGYI
+		13873 #SALE
+		9574 #NATMAUK
+		9575 #MYINGUN
+		9634 #PAUKKAUNG
 		9588 #SRIKSETRA
 	}
 }
 
 pagan_to_takon_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9550 #PAGAN
+		13882 #MYINKABA
 		9552 #NYAUNG_U
-		9557 #PINYA
-		9556 #AVA
-		9558 #TAUNGBYON
-		9640 #MADAYA
-		9642 #MOMEIK
-		9643 #TAKON
+		9557 #MYINGYAN
+		9556 #REMYO
+		9558 #TAUNGBYONE
+		9640 #MONGLONG
+		9642 #MOGOK
+		21368 #MOLO
+		11072 #TAKON
 	}
 }
 
@@ -19258,99 +19456,99 @@ perm_to_yekaterinburg_road = {
 
 phi_butuan_to_phi_lanao_road = {
 	tier = 0
-	provinces = {
-		11075 #PHI_BUTUAN
-		11076 #PHI_TAGOLOAN
-		11079 #PHI_MASIU
-		11080 #PHI_TUBOK
+	provinces = { # Yusseter
+		11075 #BUTUAN
+		11076 #HIMOLOGAN
+		11079 #MASIU
+		11080 #UNAYAN
 	}
 }
 
 phi_butuan_to_phi_panay_road = {
 	tier = 0
-	provinces = {
-		11075 #PHI_BUTUAN
-		11076 #PHI_TAGOLOAN
-		11081 #PHI_MARAHUI
-		11082 #PHI_TUKURAN
-		11056 #PHI_KATUGASAN
-		11055 #PHI_SIARO
-		11059 #PHI_NABINGKALAN
-		11060 #PHI_BINALBAGAN
-		11062 #PHI_IRONG_IRONG
+	provinces = { # Yusseter
+		11075 #BUTUAN
+		11076 #HIMOLOGAN
+		11081 #BANOI
+		11082 #DAPITAN
+		11056 #SIALO
+		11054 #SUGBU
+		11059 #SIGAY
+		11060 #BINALBAGAN
+		11062 #OTON
 	}
 }
 
 phi_cagayan_valley_to_phi_pangasinan_road = {
 	tier = 0
-	provinces = {
-		11011 #PHI_CAGAYAN
-		11010 #PHI_KALINGA
-		11014 #PHI_BENGUET
-		11017 #PHI_PANTABAGAN
-		11006 #PHI_BINALATONGAN
+	provinces = { # Yusseter
+		11011 #KARIG
+		11010 #KALINGA
+		11014 #BAYOMBONG
+		11017 #KAFAGWAY
+		11006 #LINGAYEN
 	}
 }
 
 phi_cagayan_valley_to_phi_tondo_road = {
 	tier = 0
-	provinces = {
-		11011 #PHI_CAGAYAN
-		11012 #PHI_ILONGOT
-		11015 #PHI_TAGALAO
-		11016 #PHI_PALANA
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11011 #KARIG
+		11012 #KASIGURAN
+		11015 #KASIBU
+		11016 #UMIRAY
+		11021 #TONDO
 	}
 }
 
 phi_lanao_to_phi_panay_road = {
 	tier = 0
-	provinces = {
-		11080 #PHI_TUBOK
-		11081 #PHI_MARAHUI
-		11082 #PHI_TUKURAN
-		11056 #PHI_KATUGASAN
-		11055 #PHI_SIARO
-		11059 #PHI_NABINGKALAN
-		11060 #PHI_BINALBAGAN
-		11062 #PHI_IRONG_IRONG
+	provinces = { # Yusseter
+		11080 #UNAYAN
+		11081 #BANOI
+		11082 #DAPITAN
+		11056 #SIALO
+		11054 #SUGBU
+		11059 #SIGAY
+		11060 #BINALBAGAN
+		11062 #OTON
 	}
 }
 
 phi_pangasinan_to_phi_tondo_road = {
 	tier = 0
-	provinces = {
-		11006 #PHI_BINALATONGAN
-		11017 #PHI_PANTABAGAN
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11006 #LINGAYEN
+		11017 #KAFAGWAY
+		11021 #TONDO
 	}
 }
 
 phi_taytay_to_phi_tondo_road = {
 	tier = 0
-	provinces = {
-		11043 #PHI_TAYTAY
-		11041 #PHI_JAMAYAN
-		11039 #PHI_DONGON
-		11040 #PHI_BONGABONG
-		11037 #PHI_PINAMALAYAN
-		11025 #PHI_BATANGAN
-		11024 #PHI_MAYNILA
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11043 #ABORLAN
+		11041 #TAYTAY_2
+		11039 #ILIN
+		11040 #BONGABONG
+		11037 #MINOLO
+		11025 #BALAYAN
+		11024 #MAYNILA
+		11021 #TONDO
 	}
 }
 
 phi_tondo_to_phi_panay_road = {
 	tier = 0
-	provinces = {
-		11021 #PHI_TONDO
-		11024 #PHI_MAYNILA
-		11025 #PHI_BATANGAN
-		11037 #PHI_PINAMALAYAN
-		11040 #PHI_BONGABONG
+	provinces = { # Yusseter
+		11021 #TONDO
+		11024 #MAYNILA
+		11025 #BALAYAN
+		11037 #MINOLO
+		11040 #BONGABONG
 		11036 #PHI_DONBLON
-		11064 #PHI_AKEAN
-		11062 #PHI_IRONG_IRONG
+		11064 #AKEAN
+		11062 #OTON
 	}
 }
 
@@ -20210,22 +20408,26 @@ rashka_to_zachlumia_road = {
 
 ratanakiri_to_binh_long_road = {
 	tier = 0
-	provinces = {
-		10931 #RATANAKIRI
-		10929 #MONDULKIRI
-		10807 #KRACHEH_NOKOR
-		10930 #SVAY_RIENG
-		10809 #VYADHAPURA
+	provinces = { # Yusseter
+		10931 #IA_KRAI
+		10929 #MONDUL_KIRI
+		10807 #CHHLOUNG
+		12507 #MEMOT
+		13655 #TBONG_KHMUM
+		13652 #KIRI_VONG
+		10809 #ANGKOR_BOREI
+		12515 #RIVER_MEKONG
+		10811 #ANGKOR_CHEY
 	}
 }
 
 ratanakiri_to_vijaya_road = {
 	tier = 0
-	provinces = {
-		10931 #RATANAKIRI
-		10999 #PLEI_DOCH
-		10925 #PLEIKU
-		12880 #TAY_SON
+	provinces = { # Yusseter
+		10931 #IA_KRAI
+		10999 #YANG_PRONG
+		10925 #DRANG_LAI
+		12880 #TURONG
 		10827 #VIJAYA
 	}
 }
@@ -20568,10 +20770,11 @@ rima_to_momauk_road = { # Yusseter
 		9175 #RIMA
 		9168 #HAWAI
 		10488 #PATKAI
-		10984 #DANAI
-		10989 #MYITKYINA
-		10988 #WAINGMAW
-		10987 #MOMAUK
+		13957 #UTIRI_PALE
+		10984 #BUMHPABUM
+		10985 #MONGKAWNG
+		14153 #LISHUI
+		10988 #LAIZAR
 	}
 }
 
@@ -20792,11 +20995,11 @@ sanaa_to_taizz_road = {
 
 sanasomboon_to_ratanakiri_road = {
 	tier = 0
-	provinces = {
-		11440 #SANASOMBOON
+	provinces = { # Yusseter
+		11440 #THAPANGTHONG
 		11460 #SALAVAN
-		11459 #ATTAPEU
-		10931 #RATANAKIRI
+		11459 #SAYSETHA
+		10931 #IA_KRAI
 	}
 }
 
@@ -22189,173 +22392,191 @@ suining_to_chengdu_road = {
 	}
 }
 
-sum_jambi_to_sum_minangkabau_road = {
-	tier = 0
-	provinces = {
-		11294 #SUM_JAMBI
-		11293 #SUM_TUMBESI
-		11292 #SUM_LAHAT
-		11312 #SUM_BENGKULU
-		11313 #SUM_MUKO_MUKO
-		11314 #SUM_INDERAJATI
-		11315 #SUM_PADANG
-	}
-}
+#sum_jambi_to_sum_minangkabau_road = { # Yusseter
+#	tier = 0
+#	provinces = {
+#		11294 #SUM_JAMBI
+#		11293 #SUM_TUMBESI
+#		11292 #SUM_LAHAT
+#		11312 #SUM_BENGKULU
+#		11313 #SUM_MUKO_MUKO
+#		11314 #SUM_INDERAJATI
+#		11315 #SUM_PADANG
+#	}
+#}
 
-sum_jambi_to_sum_muara_takus_road = {
-	tier = 0
-	provinces = {
-		11294 #SUM_JAMBI
-		11288 #SUM_TUNGKAL
-		11287 #SUM_KUALA_KUANTAN
-		11286 #SUM_GUDAHIRI
-		11283 #SUM_KUNTU
-		11271 #SUM_KAHWAS
-		11270 #SUM_MUARA_TAKUS
-	}
-}
+#sum_jambi_to_sum_muara_takus_road = { # Yusseter
+#	tier = 0
+#	provinces = {
+#		11294 #SUM_JAMBI
+#		11288 #SUM_TUNGKAL
+#		11287 #SUM_KUALA_KUANTAN
+#		11286 #SUM_GUDAHIRI
+#		11283 #SUM_KUNTU
+#		11271 #SUM_KAHWAS
+#		11270 #SUM_MUARA_TAKUS
+#	}
+#}
 
-sum_jambi_to_sum_palembang_road = {
-	tier = 0
-	provinces = {
-		11294 #SUM_JAMBI
-		11297 #SUM_SALEKAR
-		11296 #SUM_PALEMBANG
-	}
-}
+#sum_jambi_to_sum_palembang_road = { # Yusseter
+#	tier = 0
+#	provinces = {
+#		11294 #SUM_JAMBI
+#		11297 #SUM_SALEKAR
+#		11296 #SUM_PALEMBANG
+#	}
+#}
 
 sum_lambri_to_sum_minangkabau_road = {
 	tier = 0
-	provinces = {
-		11254 #SUM_LAMURI
-		11255 #SUM_SAMUDRA
-		11256 #SUM_PASAI
-		11257 #SUM_PERLAK
-		11258 #SUM_TAMIANG
-		11260 #SUM_ARU
-		11319 #SUM_SINGKIL
-		11318 #SUM_BARUS
-		11317 #SUM_BATAN
-		11316 #SUM_TIKU
-		11315 #SUM_PADANG
+	provinces = { # Yusseter
+		11254 #LAMURI
+		14065 #PEDIR
+		14072 #TANGSE
+		14071 #SAMALANGA
+		11255 #TAKENGON
+		14070 #PASANGAN
+		14069 #PASAI
+		11256 #JAMBU_AYER
+		11257 #PERLAK
+		14063 #LANGSA
+		11258 #TAMIANG
+		11260 #ARU
+		11319 #DAIRI
+		13271 #SINGKIL
+		14073 #PAKPAK_BHARAT
+		11318 #SIBOLGA
+		13270 #TAPANULI_TENGAH
+		11317 #PADANG_SIDEMPUAN
+		11316 #MANINJAU
+		11315 #PADANG_PARIAMAN
 	}
 }
 
-sum_lambri_to_sum_muara_takus_road = {
-	tier = 0
-	provinces = {
-		11254 #SUM_LAMURI
-		11255 #SUM_SAMUDRA
-		11256 #SUM_PASAI
-		11257 #SUM_PERLAK
-		11258 #SUM_TAMIANG
-		11259 #SUM_MEDAN
-		11261 #SUM_KEMANG
-		11262 #SUM_TANJUNG
-		11263 #SUM_PANAI
-		11266 #SUM_KALOWANG
-		11265 #SUM_ROKAN_HILIR
-		11270 #SUM_MUARA_TAKUS
-	}
-}
+#sum_lambri_to_sum_muara_takus_road = { # Yusseter
+#	tier = 0
+#	provinces = {
+#		11254 #SUM_LAMURI
+#		11255 #SUM_SAMUDRA
+#		11256 #SUM_PASAI
+#		11257 #SUM_PERLAK
+#		11258 #SUM_TAMIANG
+#		11259 #SUM_MEDAN
+#		11261 #SUM_KEMANG
+#		11262 #SUM_TANJUNG
+#		11263 #SUM_PANAI
+#		11266 #SUM_KALOWANG
+#		11265 #SUM_ROKAN_HILIR
+#		11270 #SUM_MUARA_TAKUS
+#	}
+#}
 
-sum_minangkabau_to_sum_muara_takus_road = {
-	tier = 0
-	provinces = {
-		11315 #SUM_PADANG
-		11316 #SUM_TIKU
-		11270 #SUM_MUARA_TAKUS
-	}
-}
+#sum_minangkabau_to_sum_muara_takus_road = { # Yusseter
+#	tier = 0
+#	provinces = {
+#		11315 #SUM_PADANG
+#		11316 #SUM_TIKU
+#		11270 #SUM_MUARA_TAKUS
+#	}
+#}
 
 sum_minangkabau_to_sum_palembang_road = {
 	tier = 0
-	provinces = {
-		11315 #SUM_PADANG
-		11314 #SUM_INDERAJATI
-		11313 #SUM_MUKO_MUKO
-		11312 #SUM_BENGKULU
-		11299 #SUM_TANAH_ABANG
-		11298 #SUM_MUSI
+	provinces = { # Yusseter
+		11315 #PADANG_PARIAMAN
+		14106 #PAINAN
+		11314 #KERINCI
+		11313 #INDERAPURA
+		13160 #TANEK_REDJANG
+		14105 #KETAUN
+		11312 #BENGKULU
+		11299 #EMPAT_LAWANG
+		12946 #LAHAT
+		11298 #MUARA_LAKITAN
 		11296 #SUM_PALEMBANG
 	}
 }
 
 suma_gorontalo_to_suma_banggai_road = {
 	tier = 0
-	provinces = {
-		11210 #SUL_GORONTALO
-		11208 #SUL_BOLANGO
-		11207 #SUL_DONDA
-		11206 #SUL_PARIGI
-		11201 #SUL_POSO
-		11200 #SUL_PANGA
-		11199 #SUL_WAYA
-		11195 #SUL_LUWUK
-		11194 #SUL_BALANTAK
-		11193 #SUL_BANGGAI
+	provinces = { # Yusseter
+		11210 #TILAMUTA
+		14158 #BUOL
+		11208 #LAMBUNU
+		11207 #TINOMBO
+		14122 #PALU
+		14123 #MALAKOSA
+		14129 #PAMONA
+		11201 #POSO
+		11200 #KOLONODALE
+		11198 #BETURUBE
+		11195 #LUWUK
+		11194 #AMPANA
+		11193 #SALAKAN
 	}
 }
 
 suma_konawe_to_suma_banggai_road = {
 	tier = 0
-	provinces = {
-		11183 #SUL_RAHAMBUU
-		11181 #SUL_PANO
-		11180 #SUL_TAMBOA
-		11200 #SUL_PANGA
-		11199 #SUL_WAYA
-		11195 #SUL_LUWUK
-		11194 #SUL_BALANTAK
-		11193 #SUL_BANGGAI
+	provinces = { # Yusseter
+		11183 #TINANGGEA
+		11181 #MARSAOLEH
+		11180 #BETELEME
+		11200 #KOLONODALE
+		11198 #BETURUBE
+		11195 #LUWUK
+		11194 #AMPANA
+		11193 #SALAKAN
 	}
 }
 
 suma_konawe_to_suma_luwu_road = {
 	tier = 0
-	provinces = {
-		11183 #SUL_RAHAMBUU
-		11182 #SUL_TOWUTI
-		11179 #SUL_MALILI
-		11178 #SUL_USSU
-		11177 #SUL_MALANGKE
+	provinces = { # Yusseter
+		11183 #TINANGGEA
+		11182 #ASERA
+		11178 #MALILI
+		11177 #SADAN
 	}
 }
 
 suma_luwu_to_suma_banggai_road = {
 	tier = 0
-	provinces = {
-		11177 #SUL_MALANGKE
-		11178 #SUL_USSU
-		11200 #SUL_PANGA
-		11199 #SUL_WAYA
-		11195 #SUL_LUWUK
-		11194 #SUL_BALANTAK
-		11193 #SUL_BANGGAI
+	provinces = { # Yusseter
+		11177 #SADAN
+		11178 #MALILI
+		11200 #KOLONODALE
+		11198 #BETURUBE
+		11195 #LUWUK
+		11194 #AMPANA
+		11193 #SALAKAN
 	}
 }
 
 suma_luwu_to_suma_gorontalo_road = {
 	tier = 0
-	provinces = {
-		11177 #SUL_MALANGKE
-		11178 #SUL_USSU
-		11200 #SUL_PANGA
-		11201 #SUL_POSO
-		11206 #SUL_PARIGI
-		11207 #SUL_DONDA
-		11208 #SUL_BOLANGO
-		11210 #SUL_GORONTALO
+	provinces = { # Yusseter
+		11177 #SADAN
+		11178 #MALILI
+		11200 #KOLONODALE
+		11201 #POSO
+		14129 #PAMONA
+		14123 #MALAKOSA
+		14122 #PALU
+		11207 #TINOMBO
+		11208 #LAMBUNU
+		14158 #BUOL
+		11210 #TILAMUTA
 	}
 }
 
 suma_seram_to_suma_banggai_road = {
 	tier = 0
-	provinces = {
-		11218 #MAL_AMBWAN
-		11217 #MAL_BURU
-		11216 #MAL_SULA
-		11193 #SUL_BANGGAI
+	provinces = { # Yusseter
+		11218 #AMBON
+		11217 #NAMROLE
+		11216 #SANANA
+		11193 #SALAKAN
 	}
 }
 
@@ -22910,10 +23131,10 @@ tamentit_to_tirakka_road = {
 
 takon_to_momauk_road = {
 	tier = 0
-	provinces = {
-		9643 #TAKON
-		10986 #SHWEGU
-		10987 #MOMAUK
+	provinces = { # Yusseter
+		11072 #TAKON
+		10986 #SINBO
+		10988 #LAIZAR
 	}
 }
 
@@ -23419,28 +23640,39 @@ terektai_to_ob_road = {
 
 thaton_to_sriksetra_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9596 #PEGU
-		9636 #PHYU
+		13966 #THONGWA
+		11055 #PHYU
+		9595 #SWA
 		9588 #SRIKSETRA
 	}
 }
 
 thaton_to_thai_phetchaburi_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9596 #PEGU
-		9636 #PHYU
-		9638 #SHWEGYIN
+		13966 #THONGWA
+		11055 #PHYU
+		9638 #NYAUNGLEBIN
 		9637 #SITTAUNG
+		9630 #BIKALAENG
 		11449 #HLAINGBWE
-		10964 #MAE_SOT
-		10955 #KAMPHAENG_PHET
-		12851 #THAP_CHUMPHON
-		10968 #CHAN_SEN
-		12852 #U_THONG
-		10821 #KHU_BUA
-		11437 #THAI_PHETCHABURI
+		11497 #THA_SONG_YANG
+		13729 #MAE_RAMAT
+		10964 #PHO_PHA
+		10955 #KOSAMPHI
+		11419 #HUAI_NAM_HOM
+		12851 #PHAYUHA_KHIRI
+		13718 #U_THAI
+		11480 #CHAINATBURI
+		10968 #SINGHAPURA
+		13578 #SUVARNAPURA_TH
+		13713 #KAMPAENG_SAEN
+		10821 #RATCHABURI
+		13706 #KHU_BUA
+		11437 #PRIBPRI
 	}
 }
 
@@ -24588,8 +24820,10 @@ vaisali_to_bikrampur_road = { # Yusseter
 	tier = 0
 	provinces = {
 		9576 #VAISALI
-		9580 #AKYAB
+		10657 #AKYAB
+		9580 #MAUNGDAW
 		9581 #RAMU
+		13581 #CHAKARIA
 		9582 #DIANGA
 		828 #CHATIGAMA
 	}
@@ -24597,15 +24831,18 @@ vaisali_to_bikrampur_road = { # Yusseter
 
 vaisali_to_pagan_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9576 #VAISALI
 		9577 #LAUNGGYET
+		10646 #MYEBON
+		13580 #THANPHANBIN
 		9587 #AN
 		9564 #NGAPE
-		9562 #MINBU
+		9562 #SAGU
 		9563 #SALIN
-		9553 #TANTKYITAUNG
-		9554 #MYITCHE
+		13884 #TANTKYITAUNG
+		10465 #PAUK
+		9554 #PAKHAN
 		8610 #RIVER_IRRAWADDY
 		9550 #PAGAN
 	}
@@ -24613,10 +24850,13 @@ vaisali_to_pagan_road = {
 
 vaisali_to_sriksetra_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		9576 #VAISALI
 		9577 #LAUNGGYET
+		10646 #MYEBON
+		13580 #THANPHANBIN
 		9587 #AN
+		13959 #MINDON
 		9590 #THAYETMYO
 		9588 #SRIKSETRA
 	}
@@ -24933,16 +25173,20 @@ vienna_to_salzburg_road = {
 
 vijaya_to_binh_long_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		10827 #VIJAYA
-		12880 #TAY_SON
-		10925 #PLEIKU
-		10999 #PLEI_DOCH
-		11000 #EA_SUP
-		10929 #MONDULKIRI
-		10807 #KRACHEH_NOKOR
-		10930 #SVAY_RIENG
-		10809 #VYADHAPURA
+		12880 #TURONG
+		10925 #DRANG_LAI
+		10999 #YANG_PRONG
+		11000 #KRONG_BUK
+		10929 #MONDUL_KIRI
+		10807 #CHHLOUNG
+		12507 #MEMOT
+		13655 #TBONG_KHMUM
+		13652 #KIRI_VONG
+		10809 #ANGKOR_BOREI
+		12515 #RIVER_MEKONG
+		10811 #ANGKOR_CHEY
 	}
 }
 
@@ -25593,10 +25837,12 @@ yingchuan_to_xiangyang_road = {
 
 yinsheng_to_yongchang_yongchang_road = {
 	tier = 0
-	provinces = {
+	provinces = { # Yusseter
 		11476 #MENGGU
-		10899 #YONGCHANG_SHENGXIANG
-		10901 #YONGCHANG_YONGCHANG
+		13807 #MA_SHY
+		10899 #SHENGXIANG
+		13805 #CHANGNING
+		10901 #YONGCHANG
 	}
 }
 

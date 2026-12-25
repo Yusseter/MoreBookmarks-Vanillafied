@@ -168,48 +168,48 @@ bal_solbin_to_tamna_sea_road = {
 bor_brunei_to_bor_santubong_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11102 #BOR_BRUNEI
+	provinces = { # Yusseter
+		11102 #LONG_SERIDAN
 		12757 #SEA_SOUTH_CHINA
 		12756 #SEA_SOUTH_CHINA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_brunei_to_bor_sambas_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11119 #BOR_SAMBAS
+	provinces = { # Yusseter
+		11119 #LEMUKUTAN
 		12735 #SEA_NATUNA
 		12736 #SEA_NORTH_NATUNA
 		12756 #SEA_SOUTH_CHINA
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_mal_patani_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12756 #SEA_SOUTH_CHINA
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_mal_pahang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12762 #SEA_SOUTH_CHINA
@@ -217,119 +217,119 @@ bor_brunei_to_mal_pahang_sea_road = {
 		12737 #SEA_NORTH_NATUNA
 		12756 #SEA_SOUTH_CHINA
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_phi_butuan_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11075 #PHI_BUTUAN
+	provinces = { # Yusseter
+		11075 #BUTUAN
 		12663 #SEA_BOHOL
 		12669 #SEA_SULU
 		12671 #SEA_SULU
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_phi_cagayan_valley_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11011 #PHI_CAGAYAN
+	provinces = { # Yusseter
+		11011 #KARIG
 		12636 #SEA_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_phi_pangasinan_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11006 #PHI_BINALATONGAN
+	provinces = { # Yusseter
+		11006 #LINGAYEN
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_phi_lanao_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11080 #PHI_TUBOK
+	provinces = { # Yusseter
+		11080 #UNAYAN
 		12668 #SEA_MORO_GULF
 		12669 #SEA_SULU
 		12671 #SEA_SULU
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_phi_taytay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11043 #PHI_TAYTAY
+	provinces = { # Yusseter
+		11043 #ABORLAN
 		12628 #SEA_WEST_PHILIPPINE
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_phi_tondo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11021 #TONDO
 		12627 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_phi_panay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11062 #PHI_IRONG_IRONG
+	provinces = { # Yusseter
+		11062 #OTON
 		12662 #SEA_VISAYAN
 		12669 #SEA_SULU
 		12671 #SEA_SULU
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11102 #BOR_BRUNEI
+	provinces = { # Yusseter
+		11102 #LONG_SERIDAN
 		12757 #SEA_SOUTH_CHINA
 		12671 #SEA_SULU
 		12672 #SEA_SULU
 		12674 #SEA_CELEBES
 		12675 #SEA_CELEBES
-		11210 #SUL_GORONTALO
+		11210 #TILAMUTA
 	}
 }
 
 bor_brunei_to_angkor_borey_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10811 #ANGKOR_BOREY
+	provinces = { # Yusseter
+		10811 #ANGKOR_CHEY
 		12515 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12513 #RIVER_MEKONG
@@ -337,77 +337,77 @@ bor_brunei_to_angkor_borey_sea_road = {
 		12737 #SEA_NORTH_NATUNA
 		12756 #SEA_SOUTH_CHINA
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_ca_mau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10912 #CA_MAU
 		12732 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12756 #SEA_SOUTH_CHINA
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_hai_dong_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10847 #HAI_DONG
+	provinces = { # Yusseter
+		10847 #AN_BANG
 		12746 #SEA_GULF_OF_TONKIN
 		12752 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_huizhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12629 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10830 #DONG_DUONG
+	provinces = { # Yusseter
+		10830 #KHANG
 		12754 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_guangzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12629 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
@@ -415,36 +415,36 @@ bor_brunei_to_hoanya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
 	provinces = { # Yusseter
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12749 #SEA_SOUTH_CHINA
 		12629 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_nghe_an_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10843 #NAM_DINH
+	provinces = { # Yusseter
+		10843 #TUC_MAC
 		12747 #SEA_GULF_OF_TONKIN
 		12753 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_quanzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8802 #JINJIANG
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
@@ -452,39 +452,39 @@ bor_brunei_to_quanzhou_sea_road = {
 		12629 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		12930 #SHECHENG
 		12751 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10827 #VIJAYA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_brunei_to_fuzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10432 #MIN
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
@@ -492,55 +492,55 @@ bor_brunei_to_fuzhou_1_sea_road = {
 		12629 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_banjar_to_bor_santubong_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11118 #BOR_SANTUBONG
+	provinces = { # Yusseter
+		11118 #SANTUBONG
 		12736 #SEA_NORTH_NATUNA
 		12735 #SEA_NATUNA
 		12720 #SEA_KARIMATA_STRAIT
 		12714 #SEA_JAVA
 		12712 #SEA_JAVA
-		11134 #BOR_BANJAR
+		11134 #KANDANGAN
 	}
 }
 
 bor_banjar_to_bor_sambas_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11119 #BOR_SAMBAS
+	provinces = { # Yusseter
+		11119 #LEMUKUTAN
 		12735 #SEA_NATUNA
 		12720 #SEA_KARIMATA_STRAIT
 		12714 #SEA_JAVA
 		12712 #SEA_JAVA
-		11134 #BOR_BANJAR
+		11134 #KANDANGAN
 	}
 }
 
 bor_banjar_to_ido_bali_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11366 #IDO_BEDULU
 		12744 #SEA_INDIAN_OCEAN
 		12718 #SEA_BALI
 		12711 #SEA_JAVA
 		12712 #SEA_JAVA
-		11134 #BOR_BANJAR
+		11134 #KANDANGAN
 	}
 }
 
 bor_banjar_to_ido_galiyao_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11134 #BOR_BANJAR
+	provinces = { # Yusseter
+		11134 #KANDANGAN
 		12712 #SEA_JAVA
 		12710 #SEA_JAVA
 		12708 #SEA_JAVA
@@ -553,152 +553,152 @@ bor_banjar_to_ido_galiyao_sea_road = {
 bor_banjar_to_ido_sonba_i_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11134 #BOR_BANJAR
+	provinces = { # Yusseter
+		11134 #KANDANGAN
 		12712 #SEA_JAVA
 		12710 #SEA_JAVA
 		12708 #SEA_JAVA
 		12704 #SEA_FLORES
 		12703 #SEA_FLORES
 		12699 #SEA_SAVU
-		11383 #IDO_KUPANG
+		11383 #KUPANG
 	}
 }
 
 bor_banjar_to_jav_mataram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11343 #JAV_MATARAM
+	provinces = { # Yusseter
+		13279 #MATARAM
 		12742 #SEA_INDIAN_OCEAN
 		12741 #SEA_SUNDA_STRAIT
 		12716 #SEA_JAVA
 		12714 #SEA_JAVA
 		12712 #SEA_JAVA
-		11134 #BOR_BANJAR
+		11134 #KANDANGAN
 	}
 }
 
 bor_banjar_to_jav_sunda_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11330 #JAV_PAKUAN_PAJAJARAN
+	provinces = { # Yusseter
+		11330 #PULASARI
 		12741 #SEA_SUNDA_STRAIT
 		12716 #SEA_JAVA
 		12714 #SEA_JAVA
 		12712 #SEA_JAVA
-		11134 #BOR_BANJAR
+		11134 #KANDANGAN
 	}
 }
 
 bor_banjar_to_mal_pahang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12735 #SEA_NATUNA
 		12720 #SEA_KARIMATA_STRAIT
 		12714 #SEA_JAVA
 		12712 #SEA_JAVA
-		11134 #BOR_BANJAR
+		11134 #KANDANGAN
 	}
 }
 
 bor_banjar_to_sum_minangkabau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11315 #SUM_PADANG
+	provinces = { # Yusseter
+		11315 #PADANG_PARIAMAN
 		12739 #SEA_INDIAN_OCEAN
 		12740 #SEA_INDIAN_OCEAN
 		12741 #SEA_SUNDA_STRAIT
 		12716 #SEA_JAVA
 		12714 #SEA_JAVA
 		12712 #SEA_JAVA
-		11134 #BOR_BANJAR
+		11134 #KANDANGAN
 	}
 }
 
 bor_banjar_to_sum_palembang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11296 #SUM_PALEMBANG
 		12722 #SEA_BANGKA_STRAIT
 		12717 #SEA_JAVA
 		12714 #SEA_JAVA
 		12712 #SEA_JAVA
-		11134 #BOR_BANJAR
+		11134 #KANDANGAN
 	}
 }
 
 bor_banjar_to_suma_konawe_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11134 #BOR_BANJAR
+	provinces = { # Yusseter
+		11134 #KANDANGAN
 		12712 #SEA_JAVA
 		12710 #SEA_JAVA
 		12708 #SEA_JAVA
 		12704 #SEA_FLORES
 		12690 #SEA_BANDA
 		12689 #SEA_BANDA
-		11183 #SUL_RAHAMBUU
+		11183 #TINANGGEA
 	}
 }
 
 bor_banjar_to_suma_luwu_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11134 #BOR_BANJAR
+	provinces = { # Yusseter
+		11134 #KANDANGAN
 		12712 #SEA_JAVA
 		12710 #SEA_JAVA
 		12708 #SEA_JAVA
 		12704 #SEA_FLORES
 		12701 #SEA_GULF_OF_BONI
 		12702 #SEA_GULF_OF_BONI
-		11177 #SUL_MALANGKE
+		11177 #SADAN
 	}
 }
 
 bor_banjar_to_suma_seram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11134 #BOR_BANJAR
+	provinces = { # Yusseter
+		11134 #KANDANGAN
 		12712 #SEA_JAVA
 		12710 #SEA_JAVA
 		12708 #SEA_JAVA
 		12704 #SEA_FLORES
 		12690 #SEA_BANDA
 		12691 #SEA_BANDA
-		11218 #MAL_AMBWAN
+		11218 #AMBON
 	}
 }
 
 bor_banjar_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11134 #BOR_BANJAR
+	provinces = { # Yusseter
+		11134 #KANDANGAN
 		12712 #SEA_JAVA
 		12710 #SEA_JAVA
 		12707 #SEA_MAKASSAR_STRAIT
 		12706 #SEA_MAKASSAR_STRAIT
 		12675 #SEA_CELEBES
-		11210 #SUL_GORONTALO
+		11210 #TILAMUTA
 	}
 }
 
 bor_banjar_to_angkor_borey_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10811 #ANGKOR_BOREY
+	provinces = { # Yusseter
+		10811 #ANGKOR_CHEY
 		12515 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12513 #RIVER_MEKONG
@@ -708,15 +708,15 @@ bor_banjar_to_angkor_borey_sea_road = {
 		12720 #SEA_KARIMATA_STRAIT
 		12714 #SEA_JAVA
 		12712 #SEA_JAVA
-		11134 #BOR_BANJAR
+		11134 #KANDANGAN
 	}
 }
 
 bor_banjar_to_ca_mau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11134 #BOR_BANJAR
+	provinces = { # Yusseter
+		11134 #KANDANGAN
 		12712 #SEA_JAVA
 		12714 #SEA_JAVA
 		12720 #SEA_KARIMATA_STRAIT
@@ -730,203 +730,203 @@ bor_banjar_to_ca_mau_sea_road = {
 bor_banjar_to_nias_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11251 #NIAS
+	provinces = { # Yusseter
+		11251 #LUAHA
 		12739 #SEA_INDIAN_OCEAN
 		12740 #SEA_INDIAN_OCEAN
 		12741 #SEA_SUNDA_STRAIT
 		12716 #SEA_JAVA
 		12714 #SEA_JAVA
 		12712 #SEA_JAVA
-		11134 #BOR_BANJAR
+		11134 #KANDANGAN
 	}
 }
 
 bor_santubong_to_bor_sambas_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11119 #BOR_SAMBAS
+	provinces = { # Yusseter
+		11119 #LEMUKUTAN
 		12735 #SEA_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_jav_sunda_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11330 #JAV_PAKUAN_PAJAJARAN
+	provinces = { # Yusseter
+		11330 #PULASARI
 		12741 #SEA_SUNDA_STRAIT
 		12716 #SEA_JAVA
 		12714 #SEA_JAVA
 		12720 #SEA_KARIMATA_STRAIT
 		12735 #SEA_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_mal_patani_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_mal_pahang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12735 #SEA_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_phi_butuan_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11075 #PHI_BUTUAN
+	provinces = { # Yusseter
+		11075 #BUTUAN
 		12663 #SEA_BOHOL
 		12669 #SEA_SULU
 		12671 #SEA_SULU
 		12757 #SEA_SOUTH_CHINA
 		12756 #SEA_SOUTH_CHINA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_phi_pangasinan_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11006 #PHI_BINALATONGAN
+	provinces = { # Yusseter
+		11006 #LINGAYEN
 		12626 #SEA_WEST_PHILIPPINE
 		12629 #SEA_WEST_PHILIPPINE
 		12758 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_phi_lanao_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11080 #PHI_TUBOK
+	provinces = { # Yusseter
+		11080 #UNAYAN
 		12668 #SEA_MORO_GULF
 		12669 #SEA_SULU
 		12671 #SEA_SULU
 		12757 #SEA_SOUTH_CHINA
 		12756 #SEA_SOUTH_CHINA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_phi_taytay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11043 #PHI_TAYTAY
+	provinces = { # Yusseter
+		11043 #ABORLAN
 		12628 #SEA_WEST_PHILIPPINE
 		12757 #SEA_SOUTH_CHINA
 		12756 #SEA_SOUTH_CHINA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_phi_tondo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11021 #TONDO
 		12627 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
 		12757 #SEA_SOUTH_CHINA
 		12756 #SEA_SOUTH_CHINA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_phi_panay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11062 #PHI_IRONG_IRONG
+	provinces = { # Yusseter
+		11062 #OTON
 		12662 #SEA_VISAYAN
 		12669 #SEA_SULU
 		12671 #SEA_SULU
 		12757 #SEA_SOUTH_CHINA
 		12756 #SEA_SOUTH_CHINA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_sum_palembang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11296 #SUM_PALEMBANG
 		12722 #SEA_BANGKA_STRAIT
 		12721 #SEA_KARIMATA_STRAIT
 		12720 #SEA_KARIMATA_STRAIT
 		12735 #SEA_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_angkor_borey_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10811 #ANGKOR_BOREY
+	provinces = { # Yusseter
+		10811 #ANGKOR_CHEY
 		12515 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12513 #RIVER_MEKONG
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_ca_mau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10912 #CA_MAU
 		12732 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_huizhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
@@ -934,28 +934,28 @@ bor_santubong_to_huizhou_1_sea_road = {
 		12758 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10830 #DONG_DUONG
+	provinces = { # Yusseter
+		10830 #KHANG
 		12754 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_guangzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
@@ -963,15 +963,15 @@ bor_santubong_to_guangzhou_1_sea_road = {
 		12758 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_quanzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11118 #BOR_SANTUBONG
+	provinces = { # Yusseter
+		11118 #SANTUBONG
 		12736 #SEA_NORTH_NATUNA
 		12737 #SEA_NORTH_NATUNA
 		12758 #SEA_SOUTH_CHINA
@@ -985,49 +985,49 @@ bor_santubong_to_quanzhou_sea_road = {
 bor_santubong_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		12930 #SHECHENG
 		12751 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_thai_phetchaburi_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11437 #THAI_PHETCHABURI
+	provinces = { # Yusseter
+		11437 #PRIBPRI
 		12728 #SEA_GULF_OF_SIAM
 		12729 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_santubong_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10827 #VIJAYA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 bor_sambas_to_ido_bali_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11366 #IDO_BEDULU
 		12744 #SEA_INDIAN_OCEAN
 		12719 #SEA_BALI
@@ -1035,211 +1035,211 @@ bor_sambas_to_ido_bali_sea_road = {
 		12714 #SEA_JAVA
 		12720 #SEA_KARIMATA_STRAIT
 		12735 #SEA_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_jav_mataram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11343 #JAV_MATARAM
+	provinces = { # Yusseter
+		13279 #MATARAM
 		12742 #SEA_INDIAN_OCEAN
 		12741 #SEA_SUNDA_STRAIT
 		12716 #SEA_JAVA
 		12714 #SEA_JAVA
 		12720 #SEA_KARIMATA_STRAIT
 		12735 #SEA_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_jav_sunda_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11330 #JAV_PAKUAN_PAJAJARAN
+	provinces = { # Yusseter
+		11330 #PULASARI
 		12741 #SEA_SUNDA_STRAIT
 		12716 #SEA_JAVA
 		12714 #SEA_JAVA
 		12720 #SEA_KARIMATA_STRAIT
 		12735 #SEA_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_mal_patani_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_mal_pahang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12735 #SEA_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_phi_butuan_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11075 #PHI_BUTUAN
+	provinces = { # Yusseter
+		11075 #BUTUAN
 		12663 #SEA_BOHOL
 		12669 #SEA_SULU
 		12671 #SEA_SULU
 		12757 #SEA_SOUTH_CHINA
 		12756 #SEA_SOUTH_CHINA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_phi_pangasinan_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11006 #PHI_BINALATONGAN
+	provinces = { # Yusseter
+		11006 #LINGAYEN
 		12626 #SEA_WEST_PHILIPPINE
 		12629 #SEA_WEST_PHILIPPINE
 		12758 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_phi_lanao_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11080 #PHI_TUBOK
+	provinces = { # Yusseter
+		11080 #UNAYAN
 		12668 #SEA_MORO_GULF
 		12669 #SEA_SULU
 		12671 #SEA_SULU
 		12757 #SEA_SOUTH_CHINA
 		12756 #SEA_SOUTH_CHINA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_phi_taytay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11043 #PHI_TAYTAY
+	provinces = { # Yusseter
+		11043 #ABORLAN
 		12628 #SEA_WEST_PHILIPPINE
 		12757 #SEA_SOUTH_CHINA
 		12756 #SEA_SOUTH_CHINA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_phi_tondo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11021 #TONDO
 		12627 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
 		12757 #SEA_SOUTH_CHINA
 		12756 #SEA_SOUTH_CHINA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_phi_panay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11062 #PHI_IRONG_IRONG
+	provinces = { # Yusseter
+		11062 #OTON
 		12662 #SEA_VISAYAN
 		12669 #SEA_SULU
 		12671 #SEA_SULU
 		12757 #SEA_SOUTH_CHINA
 		12756 #SEA_SOUTH_CHINA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_sum_minangkabau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11119 #BOR_SAMBAS
+	provinces = { # Yusseter
+		11119 #LEMUKUTAN
 		12735 #SEA_NATUNA
 		12720 #SEA_KARIMATA_STRAIT
 		12714 #SEA_JAVA
 		12716 #SEA_JAVA
 		12741 #SEA_SUNDA_STRAIT
 		12740 #SEA_INDIAN_OCEAN
-		11315 #SUM_PADANG
+		11315 #PADANG_PARIAMAN
 	}
 }
 
 bor_sambas_to_sum_palembang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11296 #SUM_PALEMBANG
 		12722 #SEA_BANGKA_STRAIT
 		12721 #SEA_KARIMATA_STRAIT
 		12720 #SEA_KARIMATA_STRAIT
 		12735 #SEA_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_angkor_borey_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10811 #ANGKOR_BOREY
+	provinces = { # Yusseter
+		10811 #ANGKOR_CHEY
 		12515 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12513 #RIVER_MEKONG
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_ca_mau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10912 #CA_MAU
 		12732 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_huizhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
@@ -1247,28 +1247,28 @@ bor_sambas_to_huizhou_1_sea_road = {
 		12758 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10830 #DONG_DUONG
+	provinces = { # Yusseter
+		10830 #KHANG
 		12754 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_guangzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
@@ -1276,49 +1276,49 @@ bor_sambas_to_guangzhou_1_sea_road = {
 		12758 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		12930 #SHECHENG
 		12751 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_thai_phetchaburi_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11437 #THAI_PHETCHABURI
+	provinces = { # Yusseter
+		11437 #PRIBPRI
 		12728 #SEA_GULF_OF_SIAM
 		12729 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_sambas_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10827 #VIJAYA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
@@ -1338,21 +1338,21 @@ ido_bali_to_ido_galiyao_sea_road = {
 ido_bali_to_ido_sonba_i_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11366 #IDO_BEDULU
 		12744 #SEA_INDIAN_OCEAN
 		12745 #SEA_INDIAN_OCEAN
 		12700 #SEA_SAVU
 		12698 #SEA_TIMOR
-		11383 #IDO_KUPANG
+		11383 #KUPANG
 	}
 }
 
 ido_bali_to_jav_mataram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11343 #JAV_MATARAM
+	provinces = { # Yusseter
+		13279 #MATARAM
 		12742 #SEA_INDIAN_OCEAN
 		12743 #SEA_INDIAN_OCEAN
 		12744 #SEA_INDIAN_OCEAN
@@ -1363,8 +1363,8 @@ ido_bali_to_jav_mataram_sea_road = {
 ido_bali_to_jav_sunda_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11330 #JAV_PAKUAN_PAJAJARAN
+	provinces = { # Yusseter
+		11330 #PULASARI
 		12741 #SEA_SUNDA_STRAIT
 		12742 #SEA_INDIAN_OCEAN
 		12743 #SEA_INDIAN_OCEAN
@@ -1376,14 +1376,14 @@ ido_bali_to_jav_sunda_sea_road = {
 ido_bali_to_sum_minangkabau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11366 #IDO_BEDULU
 		12744 #SEA_INDIAN_OCEAN
 		12743 #SEA_INDIAN_OCEAN
 		12742 #SEA_INDIAN_OCEAN
 		12741 #SEA_SUNDA_STRAIT
 		12740 #SEA_INDIAN_OCEAN
-		11315 #SUM_PADANG
+		11315 #PADANG_PARIAMAN
 	}
 }
 
@@ -1405,7 +1405,7 @@ ido_bali_to_sum_palembang_sea_road = {
 ido_bali_to_suma_konawe_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11366 #IDO_BEDULU
 		12744 #SEA_INDIAN_OCEAN
 		12718 #SEA_BALI
@@ -1413,14 +1413,14 @@ ido_bali_to_suma_konawe_sea_road = {
 		12703 #SEA_FLORES
 		12690 #SEA_BANDA
 		12689 #SEA_BANDA
-		11183 #SUL_RAHAMBUU
+		11183 #TINANGGEA
 	}
 }
 
 ido_bali_to_suma_luwu_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11366 #IDO_BEDULU
 		12744 #SEA_INDIAN_OCEAN
 		12718 #SEA_BALI
@@ -1428,14 +1428,14 @@ ido_bali_to_suma_luwu_sea_road = {
 		12704 #SEA_FLORES
 		12701 #SEA_GULF_OF_BONI
 		12702 #SEA_GULF_OF_BONI
-		11177 #SUL_MALANGKE
+		11177 #SADAN
 	}
 }
 
 ido_bali_to_suma_seram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11366 #IDO_BEDULU
 		12744 #SEA_INDIAN_OCEAN
 		12718 #SEA_BALI
@@ -1443,14 +1443,14 @@ ido_bali_to_suma_seram_sea_road = {
 		12703 #SEA_FLORES
 		12690 #SEA_BANDA
 		12691 #SEA_BANDA
-		11218 #MAL_AMBWAN
+		11218 #AMBON
 	}
 }
 
 ido_bali_to_nias_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11366 #IDO_BEDULU
 		12744 #SEA_INDIAN_OCEAN
 		12743 #SEA_INDIAN_OCEAN
@@ -1458,25 +1458,25 @@ ido_bali_to_nias_sea_road = {
 		12741 #SEA_SUNDA_STRAIT
 		12740 #SEA_INDIAN_OCEAN
 		12739 #SEA_INDIAN_OCEAN
-		11251 #NIAS
+		11251 #LUAHA
 	}
 }
 
 ido_galiyao_to_ido_sonba_i_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11374 #IDO_GALIYAO
 		12699 #SEA_SAVU
-		11383 #IDO_KUPANG
+		11383 #KUPANG
 	}
 }
 
 ido_galiyao_to_jav_mataram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11343 #JAV_MATARAM
+	provinces = { # Yusseter
+		13279 #MATARAM
 		12742 #SEA_INDIAN_OCEAN
 		12743 #SEA_INDIAN_OCEAN
 		12744 #SEA_INDIAN_OCEAN
@@ -1490,8 +1490,8 @@ ido_galiyao_to_jav_mataram_sea_road = {
 ido_galiyao_to_suma_ternate_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11229 #MAL_TERNATE
+	provinces = { # Yusseter
+		11229 #TERNATE
 		12680 #SEA_MOLUCCA
 		12684 #SEA_CERAM
 		12691 #SEA_BANDA
@@ -1504,8 +1504,8 @@ ido_galiyao_to_suma_ternate_sea_road = {
 ido_galiyao_to_suma_konawe_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11183 #SUL_RAHAMBUU
+	provinces = { # Yusseter
+		11183 #TINANGGEA
 		12689 #SEA_BANDA
 		12690 #SEA_BANDA
 		12703 #SEA_FLORES
@@ -1516,8 +1516,8 @@ ido_galiyao_to_suma_konawe_sea_road = {
 ido_galiyao_to_suma_luwu_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11177 #SUL_MALANGKE
+	provinces = { # Yusseter
+		11177 #SADAN
 		12702 #SEA_GULF_OF_BONI
 		12701 #SEA_GULF_OF_BONI
 		12690 #SEA_BANDA
@@ -1529,8 +1529,8 @@ ido_galiyao_to_suma_luwu_sea_road = {
 ido_galiyao_to_suma_seram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11218 #MAL_AMBWAN
+	provinces = { # Yusseter
+		11218 #AMBON
 		12683 #SEA_CERAM
 		12684 #SEA_CERAM
 		12691 #SEA_BANDA
@@ -1543,8 +1543,8 @@ ido_galiyao_to_suma_seram_sea_road = {
 ido_galiyao_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11210 #SUL_GORONTALO
+	provinces = { # Yusseter
+		11210 #TILAMUTA
 		12675 #SEA_CELEBES
 		12706 #SEA_MAKASSAR_STRAIT
 		12707 #SEA_MAKASSAR_STRAIT
@@ -1558,8 +1558,8 @@ ido_galiyao_to_suma_gorontalo_sea_road = {
 ido_galiyao_to_suma_banggai_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11193 #SUL_BANGGAI
+	provinces = { # Yusseter
+		11193 #SALAKAN
 		12687 #SEA_BANDA
 		12689 #SEA_BANDA
 		12690 #SEA_BANDA
@@ -1571,171 +1571,173 @@ ido_galiyao_to_suma_banggai_sea_road = {
 ido_galiyao_to_sran_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11374 #IDO_GALIYAO
 		12699 #SEA_SAVU
 		12694 #SEA_BANDA
 		12691 #SEA_BANDA
 		12692 #SEA_BANDA
 		12829 #SEA_CERAM
-		12838 #KAIMANA
+		12682 #SEA_CERAM
+		12835 #SAMATE
 	}
 }
 
 ido_sonba_i_to_jav_mataram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11343 #JAV_MATARAM
+	provinces = { # Yusseter
+		13279 #MATARAM
 		12742 #SEA_INDIAN_OCEAN
 		12743 #SEA_INDIAN_OCEAN
 		12744 #SEA_INDIAN_OCEAN
 		12745 #SEA_INDIAN_OCEAN
 		12700 #SEA_SAVU
 		12698 #SEA_TIMOR
-		11383 #IDO_KUPANG
+		11383 #KUPANG
 	}
 }
 
 ido_sonba_i_to_suma_ternate_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11229 #MAL_TERNATE
+	provinces = { # Yusseter
+		11229 #TERNATE
 		12680 #SEA_MOLUCCA
 		12684 #SEA_CERAM
 		12691 #SEA_BANDA
 		12694 #SEA_BANDA
 		12699 #SEA_SAVU
-		11383 #IDO_KUPANG
+		11383 #KUPANG
 	}
 }
 
 ido_sonba_i_to_suma_konawe_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11183 #SUL_RAHAMBUU
+	provinces = { # Yusseter
+		11183 #TINANGGEA
 		12689 #SEA_BANDA
 		12690 #SEA_BANDA
 		12694 #SEA_BANDA
 		12699 #SEA_SAVU
-		11383 #IDO_KUPANG
+		11383 #KUPANG
 	}
 }
 
 ido_sonba_i_to_suma_luwu_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11177 #SUL_MALANGKE
+	provinces = { # Yusseter
+		11177 #SADAN
 		12702 #SEA_GULF_OF_BONI
 		12701 #SEA_GULF_OF_BONI
 		12690 #SEA_BANDA
 		12694 #SEA_BANDA
 		12699 #SEA_SAVU
-		11383 #IDO_KUPANG
+		11383 #KUPANG
 	}
 }
 
 ido_sonba_i_to_suma_seram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11218 #MAL_AMBWAN
+	provinces = { # Yusseter
+		11218 #AMBON
 		12683 #SEA_CERAM
 		12684 #SEA_CERAM
 		12691 #SEA_BANDA
 		12694 #SEA_BANDA
 		12699 #SEA_SAVU
-		11383 #IDO_KUPANG
+		11383 #KUPANG
 	}
 }
 
 ido_sonba_i_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11383 #IDO_KUPANG
+	provinces = { # Yusseter
+		11383 #KUPANG
 		12698 #SEA_TIMOR
 		12697 #SEA_TIMOR
 		12694 #SEA_BANDA
 		12691 #SEA_BANDA
 		12687 #SEA_BANDA
 		12685 #SEA_GULF_OF_TOMINI
-		11210 #SUL_GORONTALO
+		11210 #TILAMUTA
 	}
 }
 
 ido_sonba_i_to_suma_banggai_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11193 #SUL_BANGGAI
+	provinces = { # Yusseter
+		11193 #SALAKAN
 		12687 #SEA_BANDA
 		12691 #SEA_BANDA
 		12694 #SEA_BANDA
 		12699 #SEA_SAVU
-		11383 #IDO_KUPANG
+		11383 #KUPANG
 	}
 }
 
 ido_sonba_i_to_sran_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11383 #IDO_KUPANG
+	provinces = { # Yusseter
+		11383 #KUPANG
 		12698 #SEA_TIMOR
 		12697 #SEA_TIMOR
 		12696 #SEA_ARAFURA
 		12692 #SEA_BANDA
 		12829 #SEA_CERAM
-		12838 #KAIMANA
+		12682 #SEA_CERAM
+		12835 #SAMATE
 	}
 }
 
 jav_mataram_to_jav_sunda_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11343 #JAV_MATARAM
+	provinces = { # Yusseter
+		13279 #MATARAM
 		12742 #SEA_INDIAN_OCEAN
 		12741 #SEA_SUNDA_STRAIT
-		11330 #JAV_PAKUAN_PAJAJARAN
+		11330 #PULASARI
 	}
 }
 
 jav_mataram_to_sum_lambri_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11343 #JAV_MATARAM
+	provinces = { # Yusseter
+		13279 #MATARAM
 		12742 #SEA_INDIAN_OCEAN
 		12741 #SEA_SUNDA_STRAIT
 		12740 #SEA_INDIAN_OCEAN
 		12739 #SEA_INDIAN_OCEAN
 		12738 #SEA_INDIAN_OCEAN
-		11254 #SUM_LAMURI
+		11254 #LAMURI
 	}
 }
 
 jav_mataram_to_sum_minangkabau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11343 #JAV_MATARAM
+	provinces = { # Yusseter
+		13279 #MATARAM
 		12742 #SEA_INDIAN_OCEAN
 		12741 #SEA_SUNDA_STRAIT
 		12740 #SEA_INDIAN_OCEAN
-		11315 #SUM_PADANG
+		11315 #PADANG_PARIAMAN
 	}
 }
 
 jav_mataram_to_sum_palembang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11343 #JAV_MATARAM
+	provinces = { # Yusseter
+		13279 #MATARAM
 		12742 #SEA_INDIAN_OCEAN
 		12741 #SEA_SUNDA_STRAIT
 		12716 #SEA_JAVA
@@ -1748,45 +1750,45 @@ jav_mataram_to_sum_palembang_sea_road = {
 jav_mataram_to_nias_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11343 #JAV_MATARAM
+	provinces = { # Yusseter
+		13279 #MATARAM
 		12742 #SEA_INDIAN_OCEAN
 		12741 #SEA_SUNDA_STRAIT
 		12740 #SEA_INDIAN_OCEAN
 		12739 #SEA_INDIAN_OCEAN
-		11251 #NIAS
+		11251 #LUAHA
 	}
 }
 
 jav_sunda_to_sum_lambri_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11330 #JAV_PAKUAN_PAJAJARAN
+	provinces = { # Yusseter
+		11330 #PULASARI
 		12741 #SEA_SUNDA_STRAIT
 		12740 #SEA_INDIAN_OCEAN
 		12739 #SEA_INDIAN_OCEAN
 		12738 #SEA_INDIAN_OCEAN
-		11254 #SUM_LAMURI
+		11254 #LAMURI
 	}
 }
 
 jav_sunda_to_sum_minangkabau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11330 #JAV_PAKUAN_PAJAJARAN
+	provinces = { # Yusseter
+		11330 #PULASARI
 		12741 #SEA_SUNDA_STRAIT
 		12740 #SEA_INDIAN_OCEAN
-		11315 #SUM_PADANG
+		11315 #PADANG_PARIAMAN
 	}
 }
 
 jav_sunda_to_sum_palembang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11330 #JAV_PAKUAN_PAJAJARAN
+	provinces = { # Yusseter
+		11330 #PULASARI
 		12741 #SEA_SUNDA_STRAIT
 		12716 #SEA_JAVA
 		12717 #SEA_JAVA
@@ -1798,34 +1800,34 @@ jav_sunda_to_sum_palembang_sea_road = {
 jav_sunda_to_nias_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11330 #JAV_PAKUAN_PAJAJARAN
+	provinces = { # Yusseter
+		11330 #PULASARI
 		12741 #SEA_SUNDA_STRAIT
 		12740 #SEA_INDIAN_OCEAN
 		12739 #SEA_INDIAN_OCEAN
-		11251 #NIAS
+		11251 #LUAHA
 	}
 }
 
 mal_patani_to_mal_pahang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12762 #SEA_SOUTH_CHINA
 		12734 #SEA_NATUNA
 		12723 #SEA_BERHALA_STRAIT
-		11397 #MAL_TUMASIK
+		11397 #TEMASIK
 	}
 }
 
 mal_patani_to_phi_pangasinan_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
@@ -1833,30 +1835,30 @@ mal_patani_to_phi_pangasinan_sea_road = {
 		12758 #SEA_SOUTH_CHINA
 		12629 #SEA_WEST_PHILIPPINE
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 mal_patani_to_phi_taytay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 mal_patani_to_phi_tondo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
@@ -1864,14 +1866,14 @@ mal_patani_to_phi_tondo_sea_road = {
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
-		11021 #PHI_TONDO
+		11021 #TONDO
 	}
 }
 
 mal_patani_to_sum_palembang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11296 #SUM_PALEMBANG
 		12722 #SEA_BANGKA_STRAIT
 		12723 #SEA_BERHALA_STRAIT
@@ -1879,30 +1881,30 @@ mal_patani_to_sum_palembang_sea_road = {
 		12762 #SEA_SOUTH_CHINA
 		12731 #SEA_GULF_OF_SIAM
 		12730 #SEA_GULF_OF_SIAM
-		11429 #THAI_CHAIYA
+		11429 #BAN_NA
 	}
 }
 
 mal_patani_to_angkor_borey_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12513 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12515 #RIVER_MEKONG
-		10811 #ANGKOR_BOREY
+		10811 #ANGKOR_CHEY
 	}
 }
 
 mal_patani_to_ca_mau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12732 #SEA_GULF_OF_SIAM
@@ -1913,8 +1915,8 @@ mal_patani_to_ca_mau_sea_road = {
 mal_patani_to_huizhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
@@ -1929,23 +1931,23 @@ mal_patani_to_huizhou_1_sea_road = {
 mal_patani_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12759 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
-		10830 #DONG_DUONG
+		10830 #KHANG
 	}
 }
 
 mal_patani_to_guangzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
@@ -1960,8 +1962,8 @@ mal_patani_to_guangzhou_1_sea_road = {
 mal_patani_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
@@ -1975,19 +1977,19 @@ mal_patani_to_yazhou_sea_road = {
 mal_patani_to_thai_phetchaburi_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12728 #SEA_GULF_OF_SIAM
-		11437 #THAI_PHETCHABURI
+		11437 #PRIBPRI
 	}
 }
 
 mal_patani_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11429 #THAI_CHAIYA
+	provinces = { # Yusseter
+		11429 #BAN_NA
 		12730 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
@@ -2000,8 +2002,8 @@ mal_patani_to_vijaya_sea_road = {
 mal_pahang_to_phi_pangasinan_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12762 #SEA_SOUTH_CHINA
@@ -2010,15 +2012,15 @@ mal_pahang_to_phi_pangasinan_sea_road = {
 		12758 #SEA_SOUTH_CHINA
 		12629 #SEA_WEST_PHILIPPINE
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 mal_pahang_to_phi_taytay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12762 #SEA_SOUTH_CHINA
@@ -2026,15 +2028,15 @@ mal_pahang_to_phi_taytay_sea_road = {
 		12737 #SEA_NORTH_NATUNA
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 mal_pahang_to_phi_tondo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12762 #SEA_SOUTH_CHINA
@@ -2043,26 +2045,26 @@ mal_pahang_to_phi_tondo_sea_road = {
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
-		11021 #PHI_TONDO
+		11021 #TONDO
 	}
 }
 
 mal_pahang_to_sum_palembang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11296 #SUM_PALEMBANG
 		12722 #SEA_BANGKA_STRAIT
 		12723 #SEA_BERHALA_STRAIT
-		11397 #MAL_TUMASIK
+		11397 #TEMASIK
 	}
 }
 
 mal_pahang_to_angkor_borey_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12762 #SEA_SOUTH_CHINA
@@ -2070,15 +2072,15 @@ mal_pahang_to_angkor_borey_sea_road = {
 		12513 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12515 #RIVER_MEKONG
-		10811 #ANGKOR_BOREY
+		10811 #ANGKOR_CHEY
 	}
 }
 
 mal_pahang_to_ca_mau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12762 #SEA_SOUTH_CHINA
@@ -2090,8 +2092,8 @@ mal_pahang_to_ca_mau_sea_road = {
 mal_pahang_to_huizhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12762 #SEA_SOUTH_CHINA
@@ -2107,8 +2109,8 @@ mal_pahang_to_huizhou_1_sea_road = {
 mal_pahang_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12762 #SEA_SOUTH_CHINA
@@ -2116,15 +2118,15 @@ mal_pahang_to_indrapura_sea_road = {
 		12759 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
-		10830 #DONG_DUONG
+		10830 #KHANG
 	}
 }
 
 mal_pahang_to_guangzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12762 #SEA_SOUTH_CHINA
@@ -2140,8 +2142,8 @@ mal_pahang_to_guangzhou_1_sea_road = {
 mal_pahang_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12762 #SEA_SOUTH_CHINA
@@ -2156,23 +2158,23 @@ mal_pahang_to_yazhou_sea_road = {
 mal_pahang_to_thai_phetchaburi_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12762 #SEA_SOUTH_CHINA
 		12731 #SEA_GULF_OF_SIAM
 		12729 #SEA_GULF_OF_SIAM
 		12728 #SEA_GULF_OF_SIAM
-		11437 #THAI_PHETCHABURI
+		11437 #PRIBPRI
 	}
 }
 
 mal_pahang_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11397 #MAL_TUMASIK
+	provinces = { # Yusseter
+		11397 #TEMASIK
 		12723 #SEA_BERHALA_STRAIT
 		12734 #SEA_NATUNA
 		12762 #SEA_SOUTH_CHINA
@@ -2186,158 +2188,158 @@ mal_pahang_to_vijaya_sea_road = {
 phi_butuan_to_phi_cagayan_valley_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11011 #PHI_CAGAYAN
+	provinces = { # Yusseter
+		11011 #KARIG
 		12636 #SEA_PHILIPPINE
 		12637 #SEA_PHILIPPINE
 		12638 #SEA_PHILIPPINE
 		12640 #SEA_PHILIPPINE
 		12664 #SEA_BOHOL
-		11075 #PHI_BUTUAN
+		11075 #BUTUAN
 	}
 }
 
 phi_butuan_to_phi_pangasinan_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11006 #PHI_BINALATONGAN
+	provinces = { # Yusseter
+		11006 #LINGAYEN
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
 		12661 #SEA_SIBUYAN
 		12662 #SEA_VISAYAN
 		12663 #SEA_BOHOL
-		11075 #PHI_BUTUAN
+		11075 #BUTUAN
 	}
 }
 
 phi_butuan_to_phi_lanao_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11080 #PHI_TUBOK
+	provinces = { # Yusseter
+		11080 #UNAYAN
 		12668 #SEA_MORO_GULF
 		12669 #SEA_SULU
 		12663 #SEA_BOHOL
-		11075 #PHI_BUTUAN
+		11075 #BUTUAN
 	}
 }
 
 phi_butuan_to_phi_taytay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11043 #PHI_TAYTAY
+	provinces = { # Yusseter
+		11043 #ABORLAN
 		12628 #SEA_WEST_PHILIPPINE
 		12670 #SEA_SULU
 		12669 #SEA_SULU
 		12663 #SEA_BOHOL
-		11075 #PHI_BUTUAN
+		11075 #BUTUAN
 	}
 }
 
 phi_butuan_to_phi_tondo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11021 #TONDO
 		12627 #SEA_WEST_PHILIPPINE
 		12661 #SEA_SIBUYAN
 		12662 #SEA_VISAYAN
 		12663 #SEA_BOHOL
-		11075 #PHI_BUTUAN
+		11075 #BUTUAN
 	}
 }
 
 phi_butuan_to_phi_panay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11062 #PHI_IRONG_IRONG
+	provinces = { # Yusseter
+		11062 #OTON
 		12662 #SEA_VISAYAN
 		12663 #SEA_BOHOL
-		11075 #PHI_BUTUAN
+		11075 #BUTUAN
 	}
 }
 
 phi_butuan_to_suma_ternate_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11075 #PHI_BUTUAN
+	provinces = { # Yusseter
+		11075 #BUTUAN
 		12663 #SEA_BOHOL
 		12664 #SEA_BOHOL
 		12640 #SEA_PHILIPPINE
 		12641 #SEA_PHILIPPINE
 		12665 #SEA_PACIFIC_OCEAN
 		12681 #SEA_MOLUCCA
-		11229 #MAL_TERNATE
+		11229 #TERNATE
 	}
 }
 
 phi_butuan_to_suma_seram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11218 #MAL_AMBWAN
+	provinces = { # Yusseter
+		11218 #AMBON
 		12683 #SEA_CERAM
 		12681 #SEA_MOLUCCA
 		12665 #SEA_PACIFIC_OCEAN
 		12641 #SEA_PHILIPPINE
 		12640 #SEA_PHILIPPINE
 		12664 #SEA_BOHOL
-		11075 #PHI_BUTUAN
+		11075 #BUTUAN
 	}
 }
 
 phi_butuan_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11075 #PHI_BUTUAN
+	provinces = { # Yusseter
+		11075 #BUTUAN
 		12663 #SEA_BOHOL
 		12669 #SEA_SULU
 		12672 #SEA_SULU
 		12674 #SEA_CELEBES
 		12675 #SEA_CELEBES
-		11210 #SUL_GORONTALO
+		11210 #TILAMUTA
 	}
 }
 
 phi_butuan_to_sran_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		12838 #KAIMANA
+	provinces = { # Yusseter
+		12835 #SAMATE
 		12682 #SEA_CERAM
 		12827 #HALMAHERA SEA
 		12666 #SEA_PACIFIC_OCEAN
 		12641 #SEA_PHILIPPINE
 		12640 #SEA_PHILIPPINE
 		12664 #SEA_BOHOL
-		11075 #PHI_BUTUAN
+		11075 #BUTUAN
 	}
 }
 
 phi_butuan_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10645 #SIMAJIRI
+	provinces = { # Yusseter
+		10645 #CHUUZAN
 		12633 #SEA_PHILIPPINE
 		12632 #SEA_PHILIPPINE
 		12637 #SEA_PHILIPPINE
 		12638 #SEA_PHILIPPINE
 		12640 #SEA_PHILIPPINE
 		12664 #SEA_BOHOL
-		11075 #PHI_BUTUAN
+		11075 #BUTUAN
 	}
 }
 
 phi_butuan_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10827 #VIJAYA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
@@ -2345,130 +2347,130 @@ phi_butuan_to_vijaya_sea_road = {
 		12670 #SEA_SULU
 		12669 #SEA_SULU
 		12663 #SEA_BOHOL
-		11075 #PHI_BUTUAN
+		11075 #BUTUAN
 	}
 }
 
 phi_cagayan_valley_to_phi_pangasinan_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11006 #PHI_BINALATONGAN
+	provinces = { # Yusseter
+		11006 #LINGAYEN
 		12626 #SEA_WEST_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
 phi_cagayan_valley_to_phi_taytay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11011 #PHI_CAGAYAN
+	provinces = { # Yusseter
+		11011 #KARIG
 		12636 #SEA_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_cagayan_valley_to_phi_tondo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11021 #TONDO
 		12627 #SEA_WEST_PHILIPPINE
 		12626 #SEA_WEST_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
 phi_cagayan_valley_to_phi_panay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11011 #PHI_CAGAYAN
+	provinces = { # Yusseter
+		11011 #KARIG
 		12636 #SEA_PHILIPPINE
 		12637 #SEA_PHILIPPINE
 		12638 #SEA_PHILIPPINE
 		12639 #SEA_PHILIPPINE
 		12662 #SEA_VISAYAN
-		11062 #PHI_IRONG_IRONG
+		11062 #OTON
 	}
 }
 
 phi_cagayan_valley_to_suma_ternate_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11011 #PHI_CAGAYAN
+	provinces = { # Yusseter
+		11011 #KARIG
 		12636 #SEA_PHILIPPINE
 		12637 #SEA_PHILIPPINE
 		12638 #SEA_PHILIPPINE
 		12641 #SEA_PHILIPPINE
 		12665 #SEA_PACIFIC_OCEAN
 		12681 #SEA_MOLUCCA
-		11229 #MAL_TERNATE
+		11229 #TERNATE
 	}
 }
 
 phi_cagayan_valley_to_hai_dong_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10847 #HAI_DONG
+	provinces = { # Yusseter
+		10847 #AN_BANG
 		12746 #SEA_GULF_OF_TONKIN
 		12752 #SEA_SOUTH_CHINA
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12625 #SEA_LUZON_STRAIT
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
 phi_cagayan_valley_to_huizhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12625 #SEA_LUZON_STRAIT
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
 phi_cagayan_valley_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10830 #DONG_DUONG
+	provinces = { # Yusseter
+		10830 #KHANG
 		12754 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12625 #SEA_LUZON_STRAIT
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
 phi_cagayan_valley_to_guangzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12625 #SEA_LUZON_STRAIT
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
@@ -2476,19 +2478,19 @@ phi_cagayan_valley_to_hoanya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
 	provinces = { # Yusseter
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 		12636 #SEA_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
 phi_cagayan_valley_to_iyo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10506 #IYO
 		12610 #SEA_SETO_NAIKAI
 		12647 #SEA_HYUGA
@@ -2496,53 +2498,53 @@ phi_cagayan_valley_to_iyo_sea_road = {
 		12632 #SEA_PHILIPPINE
 		12637 #SEA_PHILIPPINE
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
 phi_cagayan_valley_to_quanzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8802 #JINJIANG
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12625 #SEA_LUZON_STRAIT
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
 phi_cagayan_valley_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		12930 #SHECHENG
 		12751 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12625 #SEA_LUZON_STRAIT
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
 phi_cagayan_valley_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11011 #PHI_CAGAYAN
+	provinces = { # Yusseter
+		11011 #KARIG
 		12636 #SEA_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12634 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
 phi_cagayan_valley_to_satsuma_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10559 #IZUMI_SATSUMA
 		12645 #SEA_ARIAKE
 		12616 #SEA_EAST_CHINA
@@ -2550,7 +2552,7 @@ phi_cagayan_valley_to_satsuma_sea_road = {
 		12632 #SEA_PHILIPPINE
 		12637 #SEA_PHILIPPINE
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
@@ -2558,7 +2560,7 @@ phi_cagayan_valley_to_tamna_sea_road = {
 	tier = 0
 	spline_asset_id = 1
 	provinces = { # Yusseter
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 		12636 #SEA_PHILIPPINE
 		12637 #SEA_PHILIPPINE
 		12632 #SEA_PHILIPPINE
@@ -2572,34 +2574,34 @@ phi_cagayan_valley_to_tamna_sea_road = {
 phi_cagayan_valley_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10827 #VIJAYA
 		12755 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12625 #SEA_LUZON_STRAIT
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
 phi_cagayan_valley_to_fuzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10432 #MIN
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12625 #SEA_LUZON_STRAIT
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
 phi_cagayan_valley_to_yuezhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8828 #KUAIJI
 		12622 #SEA_HANGZHOU_BAY
 		12618 #SEA_EAST_CHINA
@@ -2607,14 +2609,14 @@ phi_cagayan_valley_to_yuezhou_sea_road = {
 		12634 #SEA_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
 phi_cagayan_valley_to_hangzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8841 #QIANTANG
 		12622 #SEA_HANGZHOU_BAY
 		12618 #SEA_EAST_CHINA
@@ -2622,65 +2624,65 @@ phi_cagayan_valley_to_hangzhou_sea_road = {
 		12634 #SEA_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12636 #SEA_PHILIPPINE
-		11011 #PHI_CAGAYAN
+		11011 #KARIG
 	}
 }
 
 phi_pangasinan_to_phi_lanao_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11006 #PHI_BINALATONGAN
+	provinces = { # Yusseter
+		11006 #LINGAYEN
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
 		12670 #SEA_SULU
 		12669 #SEA_SULU
 		12668 #SEA_MORO_GULF
-		11080 #PHI_TUBOK
+		11080 #UNAYAN
 	}
 }
 
 phi_pangasinan_to_phi_taytay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11006 #PHI_BINALATONGAN
+	provinces = { # Yusseter
+		11006 #LINGAYEN
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_pangasinan_to_phi_tondo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11021 #TONDO
 		12627 #SEA_WEST_PHILIPPINE
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 phi_pangasinan_to_phi_panay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11006 #PHI_BINALATONGAN
+	provinces = { # Yusseter
+		11006 #LINGAYEN
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
 		12661 #SEA_SIBUYAN
 		12662 #SEA_VISAYAN
-		11062 #PHI_IRONG_IRONG
+		11062 #OTON
 	}
 }
 
 phi_pangasinan_to_angkor_borey_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10811 #ANGKOR_BOREY
+	provinces = { # Yusseter
+		10811 #ANGKOR_CHEY
 		12515 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12513 #RIVER_MEKONG
@@ -2689,14 +2691,14 @@ phi_pangasinan_to_angkor_borey_sea_road = {
 		12758 #SEA_SOUTH_CHINA
 		12629 #SEA_WEST_PHILIPPINE
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 phi_pangasinan_to_ca_mau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10912 #CA_MAU
 		12732 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
@@ -2704,58 +2706,58 @@ phi_pangasinan_to_ca_mau_sea_road = {
 		12758 #SEA_SOUTH_CHINA
 		12629 #SEA_WEST_PHILIPPINE
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 phi_pangasinan_to_hai_dong_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10847 #HAI_DONG
+	provinces = { # Yusseter
+		10847 #AN_BANG
 		12746 #SEA_GULF_OF_TONKIN
 		12752 #SEA_SOUTH_CHINA
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 phi_pangasinan_to_huizhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 phi_pangasinan_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10830 #DONG_DUONG
+	provinces = { # Yusseter
+		10830 #KHANG
 		12754 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 phi_pangasinan_to_guangzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
@@ -2763,73 +2765,73 @@ phi_pangasinan_to_hoanya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
 	provinces = { # Yusseter
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 		12626 #SEA_WEST_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
 phi_pangasinan_to_nghe_an_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10843 #NAM_DINH
+	provinces = { # Yusseter
+		10843 #TUC_MAC
 		12747 #SEA_GULF_OF_TONKIN
 		12746 #SEA_GULF_OF_TONKIN
 		12752 #SEA_SOUTH_CHINA
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 phi_pangasinan_to_quanzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8802 #JINJIANG
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12625 #SEA_LUZON_STRAIT
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 phi_pangasinan_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		12930 #SHECHENG
 		12751 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 phi_pangasinan_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11006 #PHI_BINALATONGAN
+	provinces = { # Yusseter
+		11006 #LINGAYEN
 		12626 #SEA_WEST_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12634 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
 phi_pangasinan_to_satsuma_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11006 #PHI_BINALATONGAN
+	provinces = { # Yusseter
+		11006 #LINGAYEN
 		12626 #SEA_WEST_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12634 #SEA_PHILIPPINE
@@ -2843,33 +2845,33 @@ phi_pangasinan_to_satsuma_sea_road = {
 phi_pangasinan_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10827 #VIJAYA
 		12755 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 phi_pangasinan_to_fuzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10432 #MIN
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12625 #SEA_LUZON_STRAIT
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 phi_pangasinan_to_yuezhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8828 #KUAIJI
 		12622 #SEA_HANGZHOU_BAY
 		12618 #SEA_EAST_CHINA
@@ -2877,14 +2879,14 @@ phi_pangasinan_to_yuezhou_sea_road = {
 		12634 #SEA_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 phi_pangasinan_to_hangzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8841 #QIANTANG
 		12622 #SEA_HANGZHOU_BAY
 		12618 #SEA_EAST_CHINA
@@ -2892,136 +2894,136 @@ phi_pangasinan_to_hangzhou_sea_road = {
 		12634 #SEA_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12626 #SEA_WEST_PHILIPPINE
-		11006 #PHI_BINALATONGAN
+		11006 #LINGAYEN
 	}
 }
 
 phi_lanao_to_phi_taytay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11043 #PHI_TAYTAY
+	provinces = { # Yusseter
+		11043 #ABORLAN
 		12628 #SEA_WEST_PHILIPPINE
 		12670 #SEA_SULU
 		12669 #SEA_SULU
 		12668 #SEA_MORO_GULF
-		11080 #PHI_TUBOK
+		11080 #UNAYAN
 	}
 }
 
 phi_lanao_to_phi_tondo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11021 #TONDO
 		12627 #SEA_WEST_PHILIPPINE
 		12670 #SEA_SULU
 		12669 #SEA_SULU
 		12668 #SEA_MORO_GULF
-		11080 #PHI_TUBOK
+		11080 #UNAYAN
 	}
 }
 
 phi_lanao_to_phi_panay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11062 #PHI_IRONG_IRONG
+	provinces = { # Yusseter
+		11062 #OTON
 		12662 #SEA_VISAYAN
 		12669 #SEA_SULU
 		12668 #SEA_MORO_GULF
-		11080 #PHI_TUBOK
+		11080 #UNAYAN
 	}
 }
 
 phi_lanao_to_suma_ternate_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11080 #PHI_TUBOK
+	provinces = { # Yusseter
+		11080 #UNAYAN
 		12668 #SEA_MORO_GULF
 		12667 #SEA_DAVAO_GULF
 		12665 #SEA_PACIFIC_OCEAN
 		12681 #SEA_MOLUCCA
-		11229 #MAL_TERNATE
+		11229 #TERNATE
 	}
 }
 
 phi_lanao_to_suma_konawe_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11080 #PHI_TUBOK
+	provinces = { # Yusseter
+		11080 #UNAYAN
 		12668 #SEA_MORO_GULF
 		12667 #SEA_DAVAO_GULF
 		12679 #SEA_MOLUCCA
 		12680 #SEA_MOLUCCA
 		12687 #SEA_BANDA
 		12689 #SEA_BANDA
-		11183 #SUL_RAHAMBUU
+		11183 #TINANGGEA
 	}
 }
 
 phi_lanao_to_suma_seram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11080 #PHI_TUBOK
+	provinces = { # Yusseter
+		11080 #UNAYAN
 		12668 #SEA_MORO_GULF
 		12667 #SEA_DAVAO_GULF
 		12665 #SEA_PACIFIC_OCEAN
 		12681 #SEA_MOLUCCA
 		12683 #SEA_CERAM
-		11218 #MAL_AMBWAN
+		11218 #AMBON
 	}
 }
 
 phi_lanao_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11080 #PHI_TUBOK
+	provinces = { # Yusseter
+		11080 #UNAYAN
 		12668 #SEA_MORO_GULF
 		12667 #SEA_DAVAO_GULF
 		12679 #SEA_MOLUCCA
 		12675 #SEA_CELEBES
-		11210 #SUL_GORONTALO
+		11210 #TILAMUTA
 	}
 }
 
 phi_lanao_to_suma_banggai_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11080 #PHI_TUBOK
+	provinces = { # Yusseter
+		11080 #UNAYAN
 		12668 #SEA_MORO_GULF
 		12667 #SEA_DAVAO_GULF
 		12679 #SEA_MOLUCCA
 		12680 #SEA_MOLUCCA
 		12687 #SEA_BANDA
-		11193 #SUL_BANGGAI
+		11193 #SALAKAN
 	}
 }
 
 phi_lanao_to_sran_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11080 #PHI_TUBOK
+	provinces = { # Yusseter
+		11080 #UNAYAN
 		12668 #SEA_MORO_GULF
 		12667 #SEA_DAVAO_GULF
 		12665 #SEA_PACIFIC_OCEAN
 		12666 #SEA_PACIFIC_OCEAN
 		12827 #HALMAHERA SEA
 		12682 #SEA_CERAM
-		12838 #KAIMANA
+		12835 #SAMATE
 	}
 }
 
 phi_lanao_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10827 #VIJAYA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
@@ -3029,67 +3031,67 @@ phi_lanao_to_vijaya_sea_road = {
 		12670 #SEA_SULU
 		12669 #SEA_SULU
 		12668 #SEA_MORO_GULF
-		11080 #PHI_TUBOK
+		11080 #UNAYAN
 	}
 }
 
 phi_taytay_to_phi_tondo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11021 #TONDO
 		12627 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_taytay_to_phi_panay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11043 #PHI_TAYTAY
+	provinces = { # Yusseter
+		11043 #ABORLAN
 		12628 #SEA_WEST_PHILIPPINE
 		12670 #SEA_SULU
 		12669 #SEA_SULU
-		11062 #PHI_IRONG_IRONG
+		11062 #OTON
 	}
 }
 
 phi_taytay_to_suma_ternate_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11229 #MAL_TERNATE
+	provinces = { # Yusseter
+		11229 #TERNATE
 		12680 #SEA_MOLUCCA
 		12679 #SEA_MOLUCCA
 		12667 #SEA_DAVAO_GULF
 		12668 #SEA_MORO_GULF
 		12669 #SEA_SULU
 		12670 #SEA_SULU
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_taytay_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11043 #PHI_TAYTAY
+	provinces = { # Yusseter
+		11043 #ABORLAN
 		12628 #SEA_WEST_PHILIPPINE
 		12671 #SEA_SULU
 		12672 #SEA_SULU
 		12674 #SEA_CELEBES
 		12675 #SEA_CELEBES
-		11210 #SUL_GORONTALO
+		11210 #TILAMUTA
 	}
 }
 
 phi_taytay_to_angkor_borey_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10811 #ANGKOR_BOREY
+	provinces = { # Yusseter
+		10811 #ANGKOR_CHEY
 		12515 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12513 #RIVER_MEKONG
@@ -3097,75 +3099,75 @@ phi_taytay_to_angkor_borey_sea_road = {
 		12737 #SEA_NORTH_NATUNA
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_taytay_to_ca_mau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10912 #CA_MAU
 		12732 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_taytay_to_hai_dong_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10847 #HAI_DONG
+	provinces = { # Yusseter
+		10847 #AN_BANG
 		12746 #SEA_GULF_OF_TONKIN
 		12752 #SEA_SOUTH_CHINA
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12629 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_taytay_to_huizhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12629 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_taytay_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10830 #DONG_DUONG
+	provinces = { # Yusseter
+		10830 #KHANG
 		12754 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_taytay_to_guangzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12629 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
@@ -3173,131 +3175,131 @@ phi_taytay_to_hoanya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
 	provinces = { # Yusseter
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 		12628 #SEA_WEST_PHILIPPINE
 		12629 #SEA_WEST_PHILIPPINE
 		12749 #SEA_SOUTH_CHINA
 		12624 #SEA_TAIWAN_STRAIT
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
 phi_taytay_to_nghe_an_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10843 #NAM_DINH
+	provinces = { # Yusseter
+		10843 #TUC_MAC
 		12747 #SEA_GULF_OF_TONKIN
 		12753 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_taytay_to_quanzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8802 #JINJIANG
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12749 #SEA_SOUTH_CHINA
 		12629 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_taytay_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		12930 #SHECHENG
 		12751 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12629 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_taytay_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11043 #PHI_TAYTAY
+	provinces = { # Yusseter
+		11043 #ABORLAN
 		12628 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
 		12626 #SEA_WEST_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12634 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
 phi_taytay_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10827 #VIJAYA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_taytay_to_fuzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10432 #MIN
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12749 #SEA_SOUTH_CHINA
 		12629 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 phi_tondo_to_phi_panay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11021 #TONDO
 		12627 #SEA_WEST_PHILIPPINE
 		12661 #SEA_SIBUYAN
 		12662 #SEA_VISAYAN
-		11062 #PHI_IRONG_IRONG
+		11062 #OTON
 	}
 }
 
 phi_tondo_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11021 #TONDO
 		12627 #SEA_WEST_PHILIPPINE
 		12628 #SEA_WEST_PHILIPPINE
 		12671 #SEA_SULU
 		12672 #SEA_SULU
 		12674 #SEA_CELEBES
 		12675 #SEA_CELEBES
-		11210 #SUL_GORONTALO
+		11210 #TILAMUTA
 	}
 }
 
 phi_tondo_to_angkor_borey_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10811 #ANGKOR_BOREY
+	provinces = { # Yusseter
+		10811 #ANGKOR_CHEY
 		12515 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12513 #RIVER_MEKONG
@@ -3306,14 +3308,14 @@ phi_tondo_to_angkor_borey_sea_road = {
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
-		11021 #PHI_TONDO
+		11021 #TONDO
 	}
 }
 
 phi_tondo_to_ca_mau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10912 #CA_MAU
 		12732 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
@@ -3321,62 +3323,62 @@ phi_tondo_to_ca_mau_sea_road = {
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
-		11021 #PHI_TONDO
+		11021 #TONDO
 	}
 }
 
 phi_tondo_to_hai_dong_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10847 #HAI_DONG
+	provinces = { # Yusseter
+		10847 #AN_BANG
 		12746 #SEA_GULF_OF_TONKIN
 		12752 #SEA_SOUTH_CHINA
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
-		11021 #PHI_TONDO
+		11021 #TONDO
 	}
 }
 
 phi_tondo_to_huizhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
-		11021 #PHI_TONDO
+		11021 #TONDO
 	}
 }
 
 phi_tondo_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10830 #DONG_DUONG
+	provinces = { # Yusseter
+		10830 #KHANG
 		12754 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
-		11021 #PHI_TONDO
+		11021 #TONDO
 	}
 }
 
 phi_tondo_to_guangzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
-		11021 #PHI_TONDO
+		11021 #TONDO
 	}
 }
 
@@ -3384,148 +3386,148 @@ phi_tondo_to_hoanya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
 	provinces = { # Yusseter
-		11021 #PHI_TONDO
+		11021 #TONDO
 		12627 #SEA_WEST_PHILIPPINE
 		12626 #SEA_WEST_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
 phi_tondo_to_quanzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8802 #JINJIANG
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12625 #SEA_LUZON_STRAIT
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
-		11021 #PHI_TONDO
+		11021 #TONDO
 	}
 }
 
 phi_tondo_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		12930 #SHECHENG
 		12751 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
-		11021 #PHI_TONDO
+		11021 #TONDO
 	}
 }
 
 phi_tondo_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11021 #PHI_TONDO
+	provinces = { # Yusseter
+		11021 #TONDO
 		12627 #SEA_WEST_PHILIPPINE
 		12626 #SEA_WEST_PHILIPPINE
 		12625 #SEA_LUZON_STRAIT
 		12634 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
 phi_tondo_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10827 #VIJAYA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
-		11021 #PHI_TONDO
+		11021 #TONDO
 	}
 }
 
 phi_tondo_to_fuzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10432 #MIN
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12625 #SEA_LUZON_STRAIT
 		12626 #SEA_WEST_PHILIPPINE
 		12627 #SEA_WEST_PHILIPPINE
-		11021 #PHI_TONDO
+		11021 #TONDO
 	}
 }
 
 phi_panay_to_suma_ternate_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11062 #PHI_IRONG_IRONG
+	provinces = { # Yusseter
+		11062 #OTON
 		12662 #SEA_VISAYAN
 		12639 #SEA_PHILIPPINE
 		12638 #SEA_PHILIPPINE
 		12641 #SEA_PHILIPPINE
 		12665 #SEA_PACIFIC_OCEAN
 		12681 #SEA_MOLUCCA
-		11229 #MAL_TERNATE
+		11229 #TERNATE
 	}
 }
 
 phi_panay_to_suma_seram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11218 #MAL_AMBWAN
+	provinces = { # Yusseter
+		11218 #AMBON
 		12683 #SEA_CERAM
 		12680 #SEA_MOLUCCA
 		12679 #SEA_MOLUCCA
 		12667 #SEA_DAVAO_GULF
 		12668 #SEA_MORO_GULF
 		12669 #SEA_SULU
-		11062 #PHI_IRONG_IRONG
+		11062 #OTON
 	}
 }
 
 phi_panay_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11062 #PHI_IRONG_IRONG
+	provinces = { # Yusseter
+		11062 #OTON
 		12662 #SEA_VISAYAN
 		12669 #SEA_SULU
 		12672 #SEA_SULU
 		12674 #SEA_CELEBES
 		12675 #SEA_CELEBES
-		11210 #SUL_GORONTALO
+		11210 #TILAMUTA
 	}
 }
 
 phi_panay_to_suma_banggai_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11193 #SUL_BANGGAI
+	provinces = { # Yusseter
+		11193 #SALAKAN
 		12687 #SEA_BANDA
 		12680 #SEA_MOLUCCA
 		12679 #SEA_MOLUCCA
 		12667 #SEA_DAVAO_GULF
 		12668 #SEA_MORO_GULF
 		12669 #SEA_SULU
-		11062 #PHI_IRONG_IRONG
+		11062 #OTON
 	}
 }
 
 phi_panay_to_angkor_borey_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10811 #ANGKOR_BOREY
+	provinces = { # Yusseter
+		10811 #ANGKOR_CHEY
 		12515 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12513 #RIVER_MEKONG
@@ -3535,14 +3537,14 @@ phi_panay_to_angkor_borey_sea_road = {
 		12757 #SEA_SOUTH_CHINA
 		12671 #SEA_SULU
 		12669 #SEA_SULU
-		11062 #PHI_IRONG_IRONG
+		11062 #OTON
 	}
 }
 
 phi_panay_to_huizhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
@@ -3550,29 +3552,29 @@ phi_panay_to_huizhou_1_sea_road = {
 		12627 #SEA_WEST_PHILIPPINE
 		12661 #SEA_SIBUYAN
 		12662 #SEA_VISAYAN
-		11062 #PHI_IRONG_IRONG
+		11062 #OTON
 	}
 }
 
 phi_panay_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10830 #DONG_DUONG
+	provinces = { # Yusseter
+		10830 #KHANG
 		12754 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
 		12670 #SEA_SULU
 		12669 #SEA_SULU
-		11062 #PHI_IRONG_IRONG
+		11062 #OTON
 	}
 }
 
 phi_panay_to_guangzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
@@ -3580,15 +3582,15 @@ phi_panay_to_guangzhou_1_sea_road = {
 		12627 #SEA_WEST_PHILIPPINE
 		12661 #SEA_SIBUYAN
 		12662 #SEA_VISAYAN
-		11062 #PHI_IRONG_IRONG
+		11062 #OTON
 	}
 }
 
 phi_panay_to_quanzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11062 #PHI_IRONG_IRONG
+	provinces = { # Yusseter
+		11062 #OTON
 		12662 #SEA_VISAYAN
 		12661 #SEA_SIBUYAN
 		12627 #SEA_WEST_PHILIPPINE
@@ -3602,7 +3604,7 @@ phi_panay_to_quanzhou_sea_road = {
 phi_panay_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		12930 #SHECHENG
 		12751 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
@@ -3610,54 +3612,54 @@ phi_panay_to_yazhou_sea_road = {
 		12627 #SEA_WEST_PHILIPPINE
 		12661 #SEA_SIBUYAN
 		12662 #SEA_VISAYAN
-		11062 #PHI_IRONG_IRONG
+		11062 #OTON
 	}
 }
 
 phi_panay_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11062 #PHI_IRONG_IRONG
+	provinces = { # Yusseter
+		11062 #OTON
 		12662 #SEA_VISAYAN
 		12639 #SEA_PHILIPPINE
 		12638 #SEA_PHILIPPINE
 		12637 #SEA_PHILIPPINE
 		12632 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
 phi_panay_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10827 #VIJAYA
 		12755 #SEA_SOUTH_CHINA
 		12758 #SEA_SOUTH_CHINA
 		12628 #SEA_WEST_PHILIPPINE
 		12670 #SEA_SULU
 		12669 #SEA_SULU
-		11062 #PHI_IRONG_IRONG
+		11062 #OTON
 	}
 }
 
 sum_lambri_to_sum_minangkabau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11254 #SUM_LAMURI
+	provinces = { # Yusseter
+		11254 #LAMURI
 		12738 #SEA_INDIAN_OCEAN
 		12739 #SEA_INDIAN_OCEAN
-		11315 #SUM_PADANG
+		11315 #PADANG_PARIAMAN
 	}
 }
 
 sum_lambri_to_sum_palembang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11296 #SUM_PALEMBANG
 		12722 #SEA_BANGKA_STRAIT
 		12723 #SEA_BERHALA_STRAIT
@@ -3665,26 +3667,26 @@ sum_lambri_to_sum_palembang_sea_road = {
 		12725 #SEA_STRAIT_OF_MALACCA
 		12726 #SEA_STRAIT_OF_MALACCA
 		12769 #SEA_ANDAMAN
-		11254 #SUM_LAMURI
+		11254 #LAMURI
 	}
 }
 
 sum_lambri_to_nias_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11254 #SUM_LAMURI
+	provinces = { # Yusseter
+		11254 #LAMURI
 		12738 #SEA_INDIAN_OCEAN
 		12739 #SEA_INDIAN_OCEAN
-		11251 #NIAS
+		11251 #LUAHA
 	}
 }
 
 sum_lambri_to_thaton_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11254 #SUM_LAMURI
+	provinces = { # Yusseter
+		11254 #LAMURI
 		12738 #SEA_INDIAN_OCEAN
 		12769 #SEA_ANDAMAN
 		8691 #SEA_ANDAMAN
@@ -3709,43 +3711,43 @@ sriksetra_to_thaton_sea_road = {
 marakele_to_sum_lamuri_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11248 #MARAKELE
 		8687 #SEA_ANDAMAN
 		12769 #SEA_ANDAMAN
-		11254 #SUM_LAMURI
+		11254 #LAMURI
 	}
 }
 
 sum_minangkabau_to_sum_palembang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11296 #SUM_PALEMBANG
 		12722 #SEA_BANGKA_STRAIT
 		12717 #SEA_JAVA
 		12716 #SEA_JAVA
 		12741 #SEA_SUNDA_STRAIT
 		12740 #SEA_INDIAN_OCEAN
-		11315 #SUM_PADANG
+		11315 #PADANG_PARIAMAN
 	}
 }
 
 sum_minangkabau_to_nias_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11315 #SUM_PADANG
+	provinces = { # Yusseter
+		11315 #PADANG_PARIAMAN
 		12739 #SEA_INDIAN_OCEAN
-		11251 #NIAS
+		11251 #LUAHA
 	}
 }
 
 sum_minangkabau_to_thaton_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11315 #SUM_PADANG
+	provinces = { # Yusseter
+		11315 #PADANG_PARIAMAN
 		12739 #SEA_INDIAN_OCEAN
 		12738 #SEA_INDIAN_OCEAN
 		12769 #SEA_ANDAMAN
@@ -3758,7 +3760,7 @@ sum_minangkabau_to_thaton_sea_road = {
 sum_palembang_to_angkor_borey_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11296 #SUM_PALEMBANG
 		12722 #SEA_BANGKA_STRAIT
 		12723 #SEA_BERHALA_STRAIT
@@ -3768,7 +3770,7 @@ sum_palembang_to_angkor_borey_sea_road = {
 		12513 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12515 #RIVER_MEKONG
-		10811 #ANGKOR_BOREY
+		10811 #ANGKOR_CHEY
 	}
 }
 
@@ -3789,7 +3791,7 @@ sum_palembang_to_ca_mau_sea_road = {
 sum_palembang_to_nias_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		11296 #SUM_PALEMBANG
 		12722 #SEA_BANGKA_STRAIT
 		12717 #SEA_JAVA
@@ -3797,272 +3799,278 @@ sum_palembang_to_nias_sea_road = {
 		12741 #SEA_SUNDA_STRAIT
 		12740 #SEA_INDIAN_OCEAN
 		12739 #SEA_INDIAN_OCEAN
-		11251 #NIAS
+		11251 #LUAHA
 	}
 }
 
 suma_ternate_to_suma_konawe_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11183 #SUL_RAHAMBUU
+	provinces = { # Yusseter
+		11183 #TINANGGEA
 		12689 #SEA_BANDA
 		12687 #SEA_BANDA
 		12680 #SEA_MOLUCCA
-		11229 #MAL_TERNATE
+		11229 #TERNATE
 	}
 }
 
 suma_ternate_to_suma_luwu_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11177 #SUL_MALANGKE
+	provinces = { # Yusseter
+		11177 #SADAN
 		12702 #SEA_GULF_OF_BONI
 		12701 #SEA_GULF_OF_BONI
 		12690 #SEA_BANDA
 		12689 #SEA_BANDA
 		12687 #SEA_BANDA
 		12680 #SEA_MOLUCCA
-		11229 #MAL_TERNATE
+		11229 #TERNATE
 	}
 }
 
 suma_ternate_to_suma_seram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11229 #MAL_TERNATE
+	provinces = { # Yusseter
+		11229 #TERNATE
 		12680 #SEA_MOLUCCA
 		12683 #SEA_CERAM
-		11218 #MAL_AMBWAN
+		11218 #AMBON
 	}
 }
 
 suma_ternate_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11210 #SUL_GORONTALO
+	provinces = { # Yusseter
+		11210 #TILAMUTA
 		12675 #SEA_CELEBES
 		12679 #SEA_MOLUCCA
 		12680 #SEA_MOLUCCA
-		11229 #MAL_TERNATE
+		11229 #TERNATE
 	}
 }
 
 suma_ternate_to_suma_banggai_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11193 #SUL_BANGGAI
+	provinces = { # Yusseter
+		11193 #SALAKAN
 		12687 #SEA_BANDA
 		12680 #SEA_MOLUCCA
-		11229 #MAL_TERNATE
+		11229 #TERNATE
 	}
 }
 
 suma_ternate_to_sran_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11229 #MAL_TERNATE
+	provinces = { # Yusseter
+		11229 #TERNATE
 		12680 #SEA_MOLUCCA
 		12683 #SEA_CERAM
 		12829 #SEA_CERAM
-		12838 #KAIMANA
+		12682 #SEA_CERAM
+		12835 #SAMATE
 	}
 }
 
 suma_konawe_to_suma_luwu_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11177 #SUL_MALANGKE
+	provinces = { # Yusseter
+		11177 #SADAN
 		12702 #SEA_GULF_OF_BONI
 		12701 #SEA_GULF_OF_BONI
 		12690 #SEA_BANDA
 		12689 #SEA_BANDA
-		11183 #SUL_RAHAMBUU
+		11183 #TINANGGEA
 	}
 }
 
 suma_konawe_to_suma_seram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11183 #SUL_RAHAMBUU
+	provinces = { # Yusseter
+		11183 #TINANGGEA
 		12689 #SEA_BANDA
 		12691 #SEA_BANDA
-		11218 #MAL_AMBWAN
+		11218 #AMBON
 	}
 }
 
 suma_konawe_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11183 #SUL_RAHAMBUU
+	provinces = { # Yusseter
+		11183 #TINANGGEA
 		12689 #SEA_BANDA
 		12687 #SEA_BANDA
 		12685 #SEA_GULF_OF_TOMINI
-		11210 #SUL_GORONTALO
+		11210 #TILAMUTA
 	}
 }
 
 suma_konawe_to_suma_banggai_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11183 #SUL_RAHAMBUU
+	provinces = { # Yusseter
+		11183 #TINANGGEA
 		12689 #SEA_BANDA
 		12687 #SEA_BANDA
-		11193 #SUL_BANGGAI
+		11193 #SALAKAN
 	}
 }
 
 suma_konawe_to_sran_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11183 #SUL_RAHAMBUU
+	provinces = { # Yusseter
+		11183 #TINANGGEA
 		12689 #SEA_BANDA
 		12691 #SEA_BANDA
 		12692 #SEA_BANDA
 		12829 #SEA_CERAM
-		12838 #KAIMANA
+		12682 #SEA_CERAM
+		12835 #SAMATE
 	}
 }
 
 suma_luwu_to_suma_seram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11177 #SUL_MALANGKE
+	provinces = { # Yusseter
+		11177 #SADAN
 		12702 #SEA_GULF_OF_BONI
 		12701 #SEA_GULF_OF_BONI
 		12690 #SEA_BANDA
 		12691 #SEA_BANDA
-		11218 #MAL_AMBWAN
+		11218 #AMBON
 	}
 }
 
 suma_luwu_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11177 #SUL_MALANGKE
+	provinces = { # Yusseter
+		11177 #SADAN
 		12702 #SEA_GULF_OF_BONI
 		12701 #SEA_GULF_OF_BONI
 		12690 #SEA_BANDA
 		12689 #SEA_BANDA
 		12687 #SEA_BANDA
 		12685 #SEA_GULF_OF_TOMINI
-		11210 #SUL_GORONTALO
+		11210 #TILAMUTA
 	}
 }
 
 suma_luwu_to_suma_banggai_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11177 #SUL_MALANGKE
+	provinces = { # Yusseter
+		11177 #SADAN
 		12702 #SEA_GULF_OF_BONI
 		12701 #SEA_GULF_OF_BONI
 		12690 #SEA_BANDA
 		12689 #SEA_BANDA
 		12687 #SEA_BANDA
-		11193 #SUL_BANGGAI
+		11193 #SALAKAN
 	}
 }
 
 suma_luwu_to_sran_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11177 #SUL_MALANGKE
+	provinces = { # Yusseter
+		11177 #SADAN
 		12702 #SEA_GULF_OF_BONI
 		12701 #SEA_GULF_OF_BONI
 		12690 #SEA_BANDA
 		12691 #SEA_BANDA
 		12692 #SEA_BANDA
 		12829 #SEA_CERAM
-		12838 #KAIMANA
+		12682 #SEA_CERAM
+		12835 #SAMATE
 	}
 }
 
 suma_seram_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11210 #SUL_GORONTALO
+	provinces = { # Yusseter
+		11210 #TILAMUTA
 		12675 #SEA_CELEBES
 		12679 #SEA_MOLUCCA
 		12680 #SEA_MOLUCCA
 		12683 #SEA_CERAM
-		11218 #MAL_AMBWAN
+		11218 #AMBON
 	}
 }
 
 suma_seram_to_suma_banggai_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11193 #SUL_BANGGAI
+	provinces = { # Yusseter
+		11193 #SALAKAN
 		12687 #SEA_BANDA
 		12684 #SEA_CERAM
-		11218 #MAL_AMBWAN
+		11218 #AMBON
 	}
 }
 
 suma_seram_to_sran_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11218 #MAL_AMBWAN
+	provinces = { # Yusseter
+		11218 #AMBON
 		12683 #SEA_CERAM
 		12829 #SEA_CERAM
-		12838 #KAIMANA
+		12682 #SEA_CERAM
+		12835 #SAMATE
 	}
 }
 
 suma_gorontalo_to_suma_banggai_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11210 #SUL_GORONTALO
+	provinces = { # Yusseter
+		11210 #TILAMUTA
 		12675 #SEA_CELEBES
 		12679 #SEA_MOLUCCA
 		12680 #SEA_MOLUCCA
 		12687 #SEA_BANDA
-		11193 #SUL_BANGGAI
+		11193 #SALAKAN
 	}
 }
 
 suma_gorontalo_to_sran_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11210 #SUL_GORONTALO
+	provinces = { # Yusseter
+		11210 #TILAMUTA
 		12675 #SEA_CELEBES
 		12679 #SEA_MOLUCCA
 		12680 #SEA_MOLUCCA
 		12683 #SEA_CERAM
 		12829 #SEA_CERAM
-		12838 #KAIMANA
+		12682 #SEA_CERAM
+		12835 #SAMATE
 	}
 }
 
 suma_banggai_to_sran_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11193 #SUL_BANGGAI
+	provinces = { # Yusseter
+		11193 #SALAKAN
 		12687 #SEA_BANDA
 		12680 #SEA_MOLUCCA
 		12683 #SEA_CERAM
 		12829 #SEA_CERAM
-		12838 #KAIMANA
+		12682 #SEA_CERAM
+		12835 #SAMATE
 	}
 }
 
@@ -5959,22 +5967,22 @@ ancona_to_verona_sea_road = {
 angkor_borey_to_ca_mau_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10912 #CA_MAU
 		12732 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12513 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12515 #RIVER_MEKONG
-		10811 #ANGKOR_BOREY
+		10811 #ANGKOR_CHEY
 	}
 }
 
 angkor_borey_to_hai_dong_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10847 #HAI_DONG
+	provinces = { # Yusseter
+		10847 #AN_BANG
 		12746 #SEA_GULF_OF_TONKIN
 		12752 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
@@ -5984,14 +5992,14 @@ angkor_borey_to_hai_dong_sea_road = {
 		12513 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12515 #RIVER_MEKONG
-		10811 #ANGKOR_BOREY
+		10811 #ANGKOR_CHEY
 	}
 }
 
 angkor_borey_to_huizhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		12750 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
@@ -6001,15 +6009,15 @@ angkor_borey_to_huizhou_1_sea_road = {
 		12513 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12515 #RIVER_MEKONG
-		10811 #ANGKOR_BOREY
+		10811 #ANGKOR_CHEY
 	}
 }
 
 angkor_borey_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10811 #ANGKOR_BOREY
+	provinces = { # Yusseter
+		10811 #ANGKOR_CHEY
 		12515 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12513 #RIVER_MEKONG
@@ -6017,14 +6025,14 @@ angkor_borey_to_indrapura_sea_road = {
 		12759 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
-		10830 #DONG_DUONG
+		10830 #KHANG
 	}
 }
 
 angkor_borey_to_guangzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		12750 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
@@ -6034,15 +6042,15 @@ angkor_borey_to_guangzhou_1_sea_road = {
 		12513 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12515 #RIVER_MEKONG
-		10811 #ANGKOR_BOREY
+		10811 #ANGKOR_CHEY
 	}
 }
 
 angkor_borey_to_nghe_an_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10843 #NAM_DINH
+	provinces = { # Yusseter
+		10843 #TUC_MAC
 		12747 #SEA_GULF_OF_TONKIN
 		12753 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
@@ -6052,15 +6060,15 @@ angkor_borey_to_nghe_an_sea_road = {
 		12513 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12515 #RIVER_MEKONG
-		10811 #ANGKOR_BOREY
+		10811 #ANGKOR_CHEY
 	}
 }
 
 angkor_borey_to_quanzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10811 #ANGKOR_BOREY
+	provinces = { # Yusseter
+		10811 #ANGKOR_CHEY
 		12515 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12513 #RIVER_MEKONG
@@ -6077,7 +6085,7 @@ angkor_borey_to_quanzhou_sea_road = {
 angkor_borey_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		12930 #SHECHENG
 		12751 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
@@ -6086,15 +6094,15 @@ angkor_borey_to_yazhou_sea_road = {
 		12513 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12515 #RIVER_MEKONG
-		10811 #ANGKOR_BOREY
+		10811 #ANGKOR_CHEY
 	}
 }
 
 angkor_borey_to_thai_phetchaburi_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11437 #THAI_PHETCHABURI
+	provinces = { # Yusseter
+		11437 #PRIBPRI
 		12728 #SEA_GULF_OF_SIAM
 		12729 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
@@ -6102,15 +6110,15 @@ angkor_borey_to_thai_phetchaburi_sea_road = {
 		12513 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12515 #RIVER_MEKONG
-		10811 #ANGKOR_BOREY
+		10811 #ANGKOR_CHEY
 	}
 }
 
 angkor_borey_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10811 #ANGKOR_BOREY
+	provinces = { # Yusseter
+		10811 #ANGKOR_CHEY
 		12515 #RIVER_MEKONG
 		12514 #RIVER_MEKONG
 		12513 #RIVER_MEKONG
@@ -7387,8 +7395,8 @@ qatif_to_socotra_sea_road = {
 ca_mau_to_hai_dong_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10847 #HAI_DONG
+	provinces = { # Yusseter
+		10847 #AN_BANG
 		12746 #SEA_GULF_OF_TONKIN
 		12752 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
@@ -7416,14 +7424,14 @@ ca_mau_to_huizhou_1_sea_road = {
 ca_mau_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10912 #CA_MAU
 		12732 #SEA_GULF_OF_SIAM
 		12760 #SEA_SOUTH_CHINA
 		12759 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
-		10830 #DONG_DUONG
+		10830 #KHANG
 	}
 }
 
@@ -7444,8 +7452,8 @@ ca_mau_to_guangzhou_1_sea_road = {
 ca_mau_to_nghe_an_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10843 #NAM_DINH
+	provinces = { # Yusseter
+		10843 #TUC_MAC
 		12747 #SEA_GULF_OF_TONKIN
 		12753 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
@@ -7472,8 +7480,8 @@ ca_mau_to_yazhou_sea_road = {
 ca_mau_to_thai_phetchaburi_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11437 #THAI_PHETCHABURI
+	provinces = { # Yusseter
+		11437 #PRIBPRI
 		12728 #SEA_GULF_OF_SIAM
 		12729 #SEA_GULF_OF_SIAM
 		12732 #SEA_GULF_OF_SIAM
@@ -12563,7 +12571,7 @@ harima_to_iyo_sea_road = {
 harima_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10594 #SHIKAMA
 		12612 #SEA_SETO_NAIKAI
 		12648 #SEA_TOSA_BAY
@@ -12571,7 +12579,7 @@ harima_to_ucinaa_sea_road = {
 		12630 #SEA_PHILIPPINE
 		12631 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -15404,7 +15412,7 @@ gyeongju_to_ucinaa_sea_road = {
 		12616 #SEA_EAST_CHINA
 		12617 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -15776,37 +15784,37 @@ ras_hafun_to_zanzibar_sea_road = {
 hai_dong_to_huizhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		12750 #SEA_SOUTH_CHINA
 		12752 #SEA_SOUTH_CHINA
 		12746 #SEA_GULF_OF_TONKIN
-		10847 #HAI_DONG
+		10847 #AN_BANG
 	}
 }
 
 hai_dong_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10847 #HAI_DONG
+	provinces = { # Yusseter
+		10847 #AN_BANG
 		12746 #SEA_GULF_OF_TONKIN
 		12747 #SEA_GULF_OF_TONKIN
 		12753 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
-		10830 #DONG_DUONG
+		10830 #KHANG
 	}
 }
 
 hai_dong_to_guangzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		12750 #SEA_SOUTH_CHINA
 		12752 #SEA_SOUTH_CHINA
 		12746 #SEA_GULF_OF_TONKIN
-		10847 #HAI_DONG
+		10847 #AN_BANG
 	}
 }
 
@@ -15814,32 +15822,32 @@ hai_dong_to_hoanya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
 	provinces = { # Yusseter
-		10847 #HAI_DONG
+		10847 #AN_BANG
 		12746 #SEA_GULF_OF_TONKIN
 		12752 #SEA_SOUTH_CHINA
 		12750 #SEA_SOUTH_CHINA
 		12748 #SEA_SOUTH_CHINA
 		12624 #SEA_TAIWAN_STRAIT
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
 hai_dong_to_nghe_an_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10847 #HAI_DONG
+	provinces = { # Yusseter
+		10847 #AN_BANG
 		12746 #SEA_GULF_OF_TONKIN
 		12747 #SEA_GULF_OF_TONKIN
-		10843 #NAM_DINH
+		10843 #TUC_MAC
 	}
 }
 
 hai_dong_to_quanzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8802 #JINJIANG
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
@@ -15847,27 +15855,27 @@ hai_dong_to_quanzhou_sea_road = {
 		12750 #SEA_SOUTH_CHINA
 		12752 #SEA_SOUTH_CHINA
 		12746 #SEA_GULF_OF_TONKIN
-		10847 #HAI_DONG
+		10847 #AN_BANG
 	}
 }
 
 hai_dong_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		12930 #SHECHENG
 		12751 #SEA_SOUTH_CHINA
 		12752 #SEA_SOUTH_CHINA
 		12746 #SEA_GULF_OF_TONKIN
-		10847 #HAI_DONG
+		10847 #AN_BANG
 	}
 }
 
 hai_dong_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10847 #HAI_DONG
+	provinces = { # Yusseter
+		10847 #AN_BANG
 		12746 #SEA_GULF_OF_TONKIN
 		12752 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
@@ -15879,7 +15887,7 @@ hai_dong_to_vijaya_sea_road = {
 hai_dong_to_fuzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10432 #MIN
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
@@ -15887,7 +15895,7 @@ hai_dong_to_fuzhou_1_sea_road = {
 		12750 #SEA_SOUTH_CHINA
 		12752 #SEA_SOUTH_CHINA
 		12746 #SEA_GULF_OF_TONKIN
-		10847 #HAI_DONG
+		10847 #AN_BANG
 	}
 }
 
@@ -16537,7 +16545,7 @@ yangzhou_to_hoanya_sea_road = {
 		12618 #SEA_EAST_CHINA
 		12620 #SEA_EAST_CHINA
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
@@ -16591,7 +16599,7 @@ yangzhou_to_quanzhou_sea_road = {
 yangzhou_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8933 #JIANGDU
 		10464 #RIVER_YANGTZE
 		12602 #SEA_YELLOW_SEA
@@ -16600,7 +16608,7 @@ yangzhou_to_ucinaa_sea_road = {
 		12618 #SEA_EAST_CHINA
 		12617 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -16679,12 +16687,12 @@ yangzhou_to_hangzhou_sea_road = {
 huizhou_1_to_indrapura_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		12750 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
-		10830 #DONG_DUONG
+		10830 #KHANG
 	}
 }
 
@@ -16707,20 +16715,20 @@ huizhou_1_to_hoanya_sea_road = {
 		12748 #SEA_SOUTH_CHINA
 		12624 #SEA_TAIWAN_STRAIT
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
 huizhou_1_to_nghe_an_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		12750 #SEA_SOUTH_CHINA
 		12752 #SEA_SOUTH_CHINA
 		12746 #SEA_GULF_OF_TONKIN
 		12747 #SEA_GULF_OF_TONKIN
-		10843 #NAM_DINH
+		10843 #TUC_MAC
 	}
 }
 
@@ -16751,14 +16759,14 @@ huizhou_1_to_yazhou_sea_road = {
 huizhou_1_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8900 #GUISHAN
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12625 #SEA_LUZON_STRAIT
 		12634 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -16819,12 +16827,12 @@ vestisland_to_orkney_sea_road = {
 indrapura_to_guangzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		12750 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
-		10830 #DONG_DUONG
+		10830 #KHANG
 	}
 }
 
@@ -16832,73 +16840,73 @@ indrapura_to_hoanya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
 	provinces = { # Yusseter
-		10830 #DONG_DUONG
+		10830 #KHANG
 		12754 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12624 #SEA_TAIWAN_STRAIT
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
 indrapura_to_nghe_an_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10843 #NAM_DINH
+	provinces = { # Yusseter
+		10843 #TUC_MAC
 		12747 #SEA_GULF_OF_TONKIN
 		12753 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
-		10830 #DONG_DUONG
+		10830 #KHANG
 	}
 }
 
 indrapura_to_quanzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8802 #JINJIANG
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12749 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
-		10830 #DONG_DUONG
+		10830 #KHANG
 	}
 }
 
 indrapura_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		12930 #SHECHENG
 		12751 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
-		10830 #DONG_DUONG
+		10830 #KHANG
 	}
 }
 
 indrapura_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10830 #DONG_DUONG
+	provinces = { # Yusseter
+		10830 #KHANG
 		12754 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12625 #SEA_LUZON_STRAIT
 		12634 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
 indrapura_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10830 #DONG_DUONG
+	provinces = { # Yusseter
+		10830 #KHANG
 		12754 #SEA_SOUTH_CHINA
 		12755 #SEA_SOUTH_CHINA
 		10827 #VIJAYA
@@ -16908,14 +16916,14 @@ indrapura_to_vijaya_sea_road = {
 indrapura_to_fuzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10432 #MIN
 		12623 #SEA_TAIWAN_STRAIT
 		12624 #SEA_TAIWAN_STRAIT
 		12749 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
-		10830 #DONG_DUONG
+		10830 #KHANG
 	}
 }
 
@@ -17090,7 +17098,7 @@ jeonju_to_iyo_sea_road = {
 jeonju_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		9953 #GORYEO_JEOLLA_JEONJU
 		12598 #SEA_YELLOW_SEA
 		12597 #SEA_YELLOW_SEA
@@ -17098,7 +17106,7 @@ jeonju_to_ucinaa_sea_road = {
 		12616 #SEA_EAST_CHINA
 		12617 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -17200,7 +17208,7 @@ jiangning_to_hoanya_sea_road = {
 		12618 #SEA_EAST_CHINA
 		12620 #SEA_EAST_CHINA
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
@@ -17257,7 +17265,7 @@ jiangning_to_quanzhou_sea_road = {
 jiangning_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10331 #JIANGNING
 		10456 #RIVER_YANGTZE
 		10464 #RIVER_YANGTZE
@@ -17267,7 +17275,7 @@ jiangning_to_ucinaa_sea_road = {
 		12618 #SEA_EAST_CHINA
 		12617 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -17359,7 +17367,7 @@ jinju_to_hoanya_sea_road = {
 		12618 #SEA_EAST_CHINA
 		12620 #SEA_EAST_CHINA
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
@@ -17412,7 +17420,7 @@ jinju_to_ucinaa_sea_road = {
 		12616 #SEA_EAST_CHINA
 		12617 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -18228,20 +18236,20 @@ guangzhou_1_to_hoanya_sea_road = {
 		12748 #SEA_SOUTH_CHINA
 		12624 #SEA_TAIWAN_STRAIT
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
 guangzhou_1_to_nghe_an_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		12750 #SEA_SOUTH_CHINA
 		12752 #SEA_SOUTH_CHINA
 		12746 #SEA_GULF_OF_TONKIN
 		12747 #SEA_GULF_OF_TONKIN
-		10843 #NAM_DINH
+		10843 #TUC_MAC
 	}
 }
 
@@ -18272,14 +18280,14 @@ guangzhou_1_to_yazhou_sea_road = {
 guangzhou_1_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8892 #NANHAI
 		12750 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12625 #SEA_LUZON_STRAIT
 		12634 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -18314,7 +18322,7 @@ hoanya_to_quanzhou_sea_road = {
 	provinces = { # Yusseter
 		8802 #JINJIANG
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
@@ -18327,7 +18335,7 @@ hoanya_to_yazhou_sea_road = {
 		12749 #SEA_SOUTH_CHINA
 		12624 #SEA_TAIWAN_STRAIT
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
@@ -18335,12 +18343,12 @@ hoanya_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
 	provinces = { # Yusseter
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 		12623 #SEA_TAIWAN_STRAIT
 		12620 #SEA_EAST_CHINA
 		12621 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -18355,7 +18363,7 @@ hoanya_to_satsuma_sea_road = {
 		12618 #SEA_EAST_CHINA
 		12620 #SEA_EAST_CHINA
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
@@ -18370,7 +18378,7 @@ hoanya_to_tamna_sea_road = {
 		12618 #SEA_EAST_CHINA
 		12620 #SEA_EAST_CHINA
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
@@ -18384,7 +18392,7 @@ hoanya_to_vijaya_sea_road = {
 		12749 #SEA_SOUTH_CHINA
 		12624 #SEA_TAIWAN_STRAIT
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
@@ -18394,7 +18402,7 @@ hoanya_to_fuzhou_1_sea_road = {
 	provinces = { # Yusseter
 		10432 #MIN
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
@@ -18407,7 +18415,7 @@ hoanya_to_yuezhou_sea_road = {
 		12618 #SEA_EAST_CHINA
 		12620 #SEA_EAST_CHINA
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
@@ -18420,7 +18428,7 @@ hoanya_to_hangzhou_sea_road = {
 		12618 #SEA_EAST_CHINA
 		12620 #SEA_EAST_CHINA
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
@@ -19314,7 +19322,7 @@ naju_to_ucinaa_sea_road = {
 		12616 #SEA_EAST_CHINA
 		12617 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -19389,14 +19397,14 @@ naju_to_hangzhou_sea_road = {
 iyo_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10506 #IYO
 		12610 #SEA_SETO_NAIKAI
 		12647 #SEA_HYUGA
 		12630 #SEA_PHILIPPINE
 		12631 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -19525,8 +19533,8 @@ aydhab_to_zaila_sea_road = {
 nghe_an_to_quanzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10843 #NAM_DINH
+	provinces = { # Yusseter
+		10843 #TUC_MAC
 		12747 #SEA_GULF_OF_TONKIN
 		12746 #SEA_GULF_OF_TONKIN
 		12752 #SEA_SOUTH_CHINA
@@ -19540,21 +19548,21 @@ nghe_an_to_quanzhou_sea_road = {
 nghe_an_to_yazhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		12930 #SHECHENG
 		12751 #SEA_SOUTH_CHINA
 		12752 #SEA_SOUTH_CHINA
 		12746 #SEA_GULF_OF_TONKIN
 		12747 #SEA_GULF_OF_TONKIN
-		10843 #NAM_DINH
+		10843 #TUC_MAC
 	}
 }
 
 nghe_an_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10843 #NAM_DINH
+	provinces = { # Yusseter
+		10843 #TUC_MAC
 		12747 #SEA_GULF_OF_TONKIN
 		12753 #SEA_SOUTH_CHINA
 		12754 #SEA_SOUTH_CHINA
@@ -19566,8 +19574,8 @@ nghe_an_to_vijaya_sea_road = {
 nias_to_thaton_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11251 #NIAS
+	provinces = { # Yusseter
+		11251 #LUAHA
 		12739 #SEA_INDIAN_OCEAN
 		12738 #SEA_INDIAN_OCEAN
 		12769 #SEA_ANDAMAN
@@ -20279,13 +20287,13 @@ quanzhou_to_yazhou_sea_road = {
 quanzhou_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8802 #JINJIANG
 		12623 #SEA_TAIWAN_STRAIT
 		12620 #SEA_EAST_CHINA
 		12621 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -20646,14 +20654,14 @@ malbork_to_upland_sea_road = {
 yazhou_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		12930 #SHECHENG
 		12751 #SEA_SOUTH_CHINA
 		12749 #SEA_SOUTH_CHINA
 		12625 #SEA_LUZON_STRAIT
 		12634 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -20938,13 +20946,13 @@ rohana_to_vengipura_sea_road = {
 ucinaa_to_satsuma_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10559 #IZUMI_SATSUMA
 		12645 #SEA_ARIAKE
 		12616 #SEA_EAST_CHINA
 		12617 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -20958,14 +20966,14 @@ ucinaa_to_tamna_sea_road = {
 		12616 #SEA_EAST_CHINA
 		12617 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
 ucinaa_to_ise_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10756 #ANO
 		12650 #SEA_ENSHU
 		12653 #SEA_PACIFIC_OCEAN
@@ -20973,14 +20981,14 @@ ucinaa_to_ise_sea_road = {
 		12630 #SEA_PHILIPPINE
 		12631 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
 ucinaa_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10827 #VIJAYA
 		12755 #SEA_SOUTH_CHINA
 		12751 #SEA_SOUTH_CHINA
@@ -20988,27 +20996,27 @@ ucinaa_to_vijaya_sea_road = {
 		12625 #SEA_LUZON_STRAIT
 		12634 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
 ucinaa_to_fuzhou_1_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10432 #MIN
 		12623 #SEA_TAIWAN_STRAIT
 		12620 #SEA_EAST_CHINA
 		12621 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
 ucinaa_to_aki_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10575 #KAMO
 		12611 #SEA_SETO_NAIKAI
 		12610 #SEA_SETO_NAIKAI
@@ -21016,33 +21024,33 @@ ucinaa_to_aki_sea_road = {
 		12630 #SEA_PHILIPPINE
 		12631 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
 ucinaa_to_yuezhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8828 #KUAIJI
 		12622 #SEA_HANGZHOU_BAY
 		12618 #SEA_EAST_CHINA
 		12617 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
 ucinaa_to_hangzhou_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		8841 #QIANTANG
 		12622 #SEA_HANGZHOU_BAY
 		12618 #SEA_EAST_CHINA
 		12617 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -22057,8 +22065,8 @@ tripolitana_to_tunis_sea_road = {
 thai_phetchaburi_to_vijaya_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11437 #THAI_PHETCHABURI
+	provinces = { # Yusseter
+		11437 #PRIBPRI
 		12728 #SEA_GULF_OF_SIAM
 		12729 #SEA_GULF_OF_SIAM
 		12731 #SEA_GULF_OF_SIAM
@@ -22232,197 +22240,197 @@ yuezhou_to_hangzhou_sea_road = {
 bor_martapura_to_phi_tondo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12706 #SEA_MAKASSAR_STRAIT
 		12674 #SEA_CELEBES
 		12672 #SEA_SULU
 		12669 #SEA_SULU
 		12670 #SEA_SULU
 		12627 #SEA_WEST_PHILIPPINE
-		11021 #PHI_TONDO
+		11021 #TONDO
 	}
 }
 
 bor_martapura_to_phi_taytay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12706 #SEA_MAKASSAR_STRAIT
 		12674 #SEA_CELEBES
 		12672 #SEA_SULU
 		12671 #SEA_SULU
-		11043 #PHI_TAYTAY
+		11043 #ABORLAN
 	}
 }
 
 bor_martapura_to_phi_panay_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12706 #SEA_MAKASSAR_STRAIT
 		12674 #SEA_CELEBES
 		12672 #SEA_SULU
 		12669 #SEA_SULU
-		11062 #PHI_IRONG_IRONG
+		11062 #OTON
 	}
 }
 
 bor_martapura_to_phi_butuan_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12706 #SEA_MAKASSAR_STRAIT
 		12674 #SEA_CELEBES
 		12672 #SEA_SULU
 		12669 #SEA_SULU
 		12663 #SEA_BOHOL
-		11075 #PHI_BUTUAN
+		11075 #BUTUAN
 	}
 }
 
 bor_martapura_to_phi_lanao_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12706 #SEA_MAKASSAR_STRAIT
 		12674 #SEA_CELEBES
 		12673 #SEA_CELEBES
 		12668 #SEA_MORO_GULF
-		11080 #PHI_TUBOK
+		11080 #UNAYAN
 	}
 }
 
 bor_martapura_to_bor_brunei_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12706 #SEA_MAKASSAR_STRAIT
 		12674 #SEA_CELEBES
 		12672 #SEA_SULU
 		12671 #SEA_SULU
 		12757 #SEA_SOUTH_CHINA
-		11102 #BOR_BRUNEI
+		11102 #LONG_SERIDAN
 	}
 }
 
 bor_martapura_to_bor_sambas_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12707 #SEA_MAKASSAR_STRAIT
 		12710 #SEA_JAVA
 		12712 #SEA_JAVA
 		12714 #SEA_JAVA
 		12720 #SEA_KARIMATA_STRAIT
 		12735 #SEA_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 bor_martapura_to_bor_banjar_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12707 #SEA_MAKASSAR_STRAIT
 		12710 #SEA_JAVA
 		12712 #SEA_JAVA
-		11134 #BOR_BANJAR
+		11134 #KANDANGAN
 	}
 }
 
 bor_martapura_to_suma_luwu_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12707 #SEA_MAKASSAR_STRAIT
 		12708 #SEA_JAVA
 		12704 #SEA_FLORES
 		12701 #SEA_GULF_OF_BONI
 		12702 #SEA_GULF_OF_BONI
-		11177 #SUL_MALANGKE
+		11177 #SADAN
 	}
 }
 
 bor_martapura_to_suma_konawe_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12707 #SEA_MAKASSAR_STRAIT
 		12708 #SEA_JAVA
 		12704 #SEA_FLORES
 		12690 #SEA_BANDA
 		12689 #SEA_BANDA
-		11183 #SUL_RAHAMBUU
+		11183 #TINANGGEA
 	}
 }
 
 bor_martapura_to_suma_banggai_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12706 #SEA_MAKASSAR_STRAIT
 		12675 #SEA_CELEBES
 		12679 #SEA_MOLUCCA
 		12680 #SEA_MOLUCCA
 		12687 #SEA_BANDA
-		11193 #SUL_BANGGAI
+		11193 #SALAKAN
 	}
 }
 
 bor_martapura_to_suma_gorontalo_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12706 #SEA_MAKASSAR_STRAIT
 		12675 #SEA_CELEBES
-		11210 #SUL_GORONTALO
+		11210 #TILAMUTA
 	}
 }
 
 bor_martapura_to_suma_seram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12706 #SEA_MAKASSAR_STRAIT
 		12675 #SEA_CELEBES
 		12679 #SEA_MOLUCCA
 		12680 #SEA_MOLUCCA
 		12683 #SEA_CERAM
-		11218 #MAL_AMBWAN
+		11218 #AMBON
 	}
 }
 
 bor_martapura_to_suma_ternate_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12706 #SEA_MAKASSAR_STRAIT
 		12675 #SEA_CELEBES
 		12679 #SEA_MOLUCCA
 		12680 #SEA_MOLUCCA
-		11229 #MAL_TERNATE
+		11229 #TERNATE
 	}
 }
 
 bor_martapura_to_sum_palembang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12707 #SEA_MAKASSAR_STRAIT
 		12710 #SEA_JAVA
 		12712 #SEA_JAVA
@@ -22436,38 +22444,38 @@ bor_martapura_to_sum_palembang_sea_road = {
 bor_martapura_to_jav_sunda_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12707 #SEA_MAKASSAR_STRAIT
 		12710 #SEA_JAVA
 		12712 #SEA_JAVA
 		12714 #SEA_JAVA
 		12716 #SEA_JAVA
 		12741 #SEA_SUNDA_STRAIT
-		11330 #JAV_PAKUAN_PAJAJARAN
+		11330 #PULASARI
 	}
 }
 
 bor_martapura_to_jav_mataram_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12707 #SEA_MAKASSAR_STRAIT
 		12710 #SEA_JAVA
 		12711 #SEA_JAVA
 		12718 #SEA_BALI
 		12744 #SEA_INDIAN_OCEAN
 		12743 #SEA_INDIAN_OCEAN
-		11343 #JAV_MATARAM
+		13279 #MATARAM
 	}
 }
 
 bor_martapura_to_ido_bali_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12707 #SEA_MAKASSAR_STRAIT
 		12710 #SEA_JAVA
 		12711 #SEA_JAVA
@@ -22480,8 +22488,8 @@ bor_martapura_to_ido_bali_sea_road = {
 bor_martapura_to_ido_galiyao_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12707 #SEA_MAKASSAR_STRAIT
 		12708 #SEA_JAVA
 		12704 #SEA_FLORES
@@ -22493,29 +22501,30 @@ bor_martapura_to_ido_galiyao_sea_road = {
 bor_martapura_to_ido_sonba_i_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12707 #SEA_MAKASSAR_STRAIT
 		12708 #SEA_JAVA
 		12704 #SEA_FLORES
 		12703 #SEA_FLORES
 		12699 #SEA_SAVU
-		11383 #IDO_KUPANG
+		11383 #KUPANG
 	}
 }
 
 bor_martapura_to_sran_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11144 #BOR_KUTAI_LOMAN
+	provinces = { # Yusseter
+		11144 #SEMBOJA
 		12706 #SEA_MAKASSAR_STRAIT
 		12675 #SEA_CELEBES
 		12679 #SEA_MOLUCCA
 		12680 #SEA_MOLUCCA
 		12683 #SEA_CERAM
 		12829 #SEA_CERAM
-		12838 #KAIMANA
+		12682 #SEA_CERAM
+		12835 #SAMATE
 	}
 }
 
@@ -24093,7 +24102,7 @@ shimosa_to_harima_sea_road = {
 shimosa_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10768 #CHIBA
 		12651 #SEA_SURUGA_BAY
 		12653 #SEA_PACIFIC_OCEAN
@@ -24101,7 +24110,7 @@ shimosa_to_ucinaa_sea_road = {
 		12630 #SEA_PHILIPPINE
 		12631 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -25111,7 +25120,7 @@ nakhon_pathom_to_ca_mau_sea_road = {
 nakhon_pathom_to_bor_santubong_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10911 #NAKHON_PATHOM
 		12728 #SEA_GULF_OF_SIAM
 		12729 #SEA_GULF_OF_SIAM
@@ -25119,14 +25128,14 @@ nakhon_pathom_to_bor_santubong_sea_road = {
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11118 #BOR_SANTUBONG
+		11118 #SANTUBONG
 	}
 }
 
 nakhon_pathom_to_bor_sambas_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10911 #NAKHON_PATHOM
 		12728 #SEA_GULF_OF_SIAM
 		12729 #SEA_GULF_OF_SIAM
@@ -25134,14 +25143,14 @@ nakhon_pathom_to_bor_sambas_sea_road = {
 		12760 #SEA_SOUTH_CHINA
 		12737 #SEA_NORTH_NATUNA
 		12736 #SEA_NORTH_NATUNA
-		11119 #BOR_SAMBAS
+		11119 #LEMUKUTAN
 	}
 }
 
 nakhon_pathom_to_mal_pahang_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10911 #NAKHON_PATHOM
 		12728 #SEA_GULF_OF_SIAM
 		12729 #SEA_GULF_OF_SIAM
@@ -25149,28 +25158,28 @@ nakhon_pathom_to_mal_pahang_sea_road = {
 		12762 #SEA_SOUTH_CHINA
 		12734 #SEA_NATUNA
 		12723 #SEA_BERHALA_STRAIT
-		11397 #MAL_TUMASIK
+		11397 #TEMASIK
 	}
 }
 
 nakhon_pathom_to_mal_patani_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10911 #NAKHON_PATHOM
 		12728 #SEA_GULF_OF_SIAM
 		12730 #SEA_GULF_OF_SIAM
-		11429 #THAI_CHAIYA
+		11429 #BAN_NA
 	}
 }
 
 nakhon_pathom_to_thai_phetchaburi_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10911 #NAKHON_PATHOM
 		12728 #SEA_GULF_OF_SIAM
-		11437 #THAI_PHETCHABURI
+		11437 #PRIBPRI
 	}
 }
 
@@ -25514,7 +25523,7 @@ chikuzen_to_hoanya_sea_road = {
 		12618 #SEA_EAST_CHINA
 		12620 #SEA_EAST_CHINA
 		12623 #SEA_TAIWAN_STRAIT
-		10644 #TAIWAN_CHANGHUA
+		10644 #BUNUN
 	}
 }
 
@@ -25699,14 +25708,14 @@ chikuzen_to_harima_sea_road = {
 chikuzen_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10529 #HAKATA
 		12596 #SEA_KOREA_STRAIT
 		12615 #SEA_EAST_CHINA
 		12616 #SEA_EAST_CHINA
 		12617 #SEA_EAST_CHINA
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -27697,7 +27706,7 @@ sagami_to_harima_sea_road = {
 sagami_to_ucinaa_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
+	provinces = { # Yusseter
 		10765 #KAMAKURA
 		12651 #SEA_SURUGA_BAY
 		12653 #SEA_PACIFIC_OCEAN
@@ -27705,7 +27714,7 @@ sagami_to_ucinaa_sea_road = {
 		12630 #SEA_PHILIPPINE
 		12631 #SEA_PHILIPPINE
 		12633 #SEA_PHILIPPINE
-		10645 #SIMAJIRI
+		10645 #CHUUZAN
 	}
 }
 
@@ -28382,8 +28391,8 @@ pagan_to_sriksetra_sea_road = {
 takon_to_pagan_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		9643 #TAKON
+	provinces = { # Yusseter
+		11072 #TAKON
 		8611 #RIVER_IRRAWADDY
 		8610 #RIVER_IRRAWADDY
 		9550 #PAGAN
@@ -28551,39 +28560,39 @@ huaizhou_to_huazhou_sea_road = {
 	}
 }
 
-vyadhapura_to_angkor_borey_sea_road = {
-	tier = 0
-	spline_asset_id = 1
-	provinces = {
-		10809 #VYADHAPURA
-		12515 #RIVER_MEKONG
-		10811 #ANGKOR_BOREY
-	}
-}
+#vyadhapura_to_angkor_borey_sea_road = { # Yusseter
+#	tier = 0
+#	spline_asset_id = 1
+#	provinces = {
+#		10809 #VYADHAPURA
+#		12515 #RIVER_MEKONG
+#		10811 #ANGKOR_BOREY
+#	}
+#}
 
 angkor_to_angkor_borey_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		10816 #ANGKOR
+	provinces = { # Yusseter
+		10816 #NOKOR_PHEAS
 		12517 #RIVER_TONLE_SAP
 		12516 #RIVER_TONLE_SAP
 		12515 #RIVER_MEKONG
-		10811 #ANGKOR_BOREY
+		10811 #ANGKOR_CHEY
 	}
 }
 
 sanasomboon_to_angkor_borey_sea_road = {
 	tier = 0
 	spline_asset_id = 1
-	provinces = {
-		11440 #SANASOMBOON
+	provinces = { # Yusseter
+		11440 #THAPANGTHONG
 		12529 #RIVER_MEKONG
 		12528 #RIVER_MEKONG
 		12527 #RIVER_MEKONG
 		12525 #RIVER_MEKONG
 		12515 #RIVER_MEKONG
-		10811 #ANGKOR_BOREY
+		10811 #ANGKOR_CHEY
 	}
 }
 

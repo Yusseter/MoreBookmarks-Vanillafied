@@ -706,6 +706,7 @@ trade_good_horses = {
 		c_EM_ononum
 		c_EM_yujuelu
 		c_EM_khiltsaiz
+		c_julop_china # stand-in: no herd or farm record on the Nercha taiga; Mongol herders of the forest edge
 		c_EM_shilka
 		c_EM_urtolgod
 		c_EM_tsetsen
@@ -1147,6 +1148,8 @@ trade_good_horses = {
 		c_eman_urehokto
 		c_eman_turma
 		c_SW_hailar
+		c_chiya_china # stand-in: Evenk reindeer herders; no farming or herding record
+		c_lotan_china # stand-in: Evenk reindeer herders; no farming or herding record
 
 		c_lxj_fengzhou # Yusseter: c_langshan
 		c_langshan
@@ -7888,6 +7891,8 @@ trade_good_fish = {
 		c_eman_molihewen
 		c_eman_boli
 		c_SW_heiheguo
+		c_chiya_china
+		c_lotan_china
 		c_SW_shanbeiguo
 		c_SW_damoguo
 		c_SW_ruzhejiang
@@ -9768,6 +9773,7 @@ trade_good_furs = {
 		c_muya
 		c_bargajan
 		c_EM_khiltsaiz
+		c_julop_china
 		c_SW_talbai
 		c_EM_shilka
 		c_EM_yujuelu
@@ -9812,6 +9818,8 @@ trade_good_furs = {
 		c_SW_heiheguo
 		c_SW_powoguo
 		c_SW_heiergun
+		c_chiya_china
+		c_lotan_china
 		c_SW_mengwuo
 		c_eman_boli
 		c_eman_molihewen
@@ -19142,6 +19150,7 @@ trade_good_wood = {
 		c_EM_shilka
 		c_SW_talbai
 		c_EM_khiltsaiz
+		c_julop_china
 		c_ulan_ude
 
 		c_bargajan
@@ -20034,6 +20043,8 @@ trade_good_wood = {
 
 		c_SW_heiergun
 		c_SW_ergunia
+		c_chiya_china
+		c_lotan_china
 
 
 		c_eman_molihewen

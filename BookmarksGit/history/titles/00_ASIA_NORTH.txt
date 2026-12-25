@@ -47182,6 +47182,77 @@ c_EM_khiltsaiz = {
 	}
 
 }
+c_julop_china = { # Julop
+	720.1.1 = {
+		holder = MongolNew191 # Bodonchar
+		government = herder_government
+	}
+	758.9.24 = {
+		holder = MongolNew192 # Bartan
+	}
+	760.1.1 = {
+	}
+	787.11.15 = {
+		holder = MongolNew193 # Tumen
+	}
+	814.8.30 = {
+		holder = MongolNew194 # Khabul
+	}
+	843.2.17 = {
+		holder = MongolNew195 # Ambaghai
+	}
+	872.12.3 = {
+		holder = MongolNew196 # Khutula
+	}
+	900.7.26 = {
+		holder = MongolNew197 # Yesugei
+	}
+	929.1.19 = {
+		holder = MongolNew198 # Temujin
+	}
+	957.10.8 = {
+		holder = MongolNew201 # Jochi (eldest son)
+	}
+	986.6.14 = {
+		holder = MongolNew205 # Batu
+	}
+	1015.9.18 = {
+		holder = MongolNew207 # Berke
+	}
+	1044.8.9 = {
+		holder = MongolNew208 # Tokhta
+	}
+	1073.1.17 = {
+		holder = MongolNew209 # Nogai
+	}
+	1101.7.28 = {
+		holder = MongolNew210 # Tokhtamis
+	}
+	1130.3.6 = {
+		holder = MongolNew211 # Edigey
+	}
+	1158.8.14 = {
+		holder = MongolNew212 # Baybugha
+	}
+	1187.2.20 = {
+		holder = MongolNew213 # Neguder
+	}
+	1215.9.25 = {
+		holder = MongolNew214 # Talabuga
+	}
+	1244.6.3 = {
+		holder = MongolNew215 # Baltychak
+	}
+	1273.11.12 = {
+		holder = MongolNew216 # Arughtai
+	}
+	1301.5.19 = {
+		holder = MongolNew217 # Khashin
+	}
+	1330.1.28 = {
+		holder = MongolNew218 # Ulankhatai (extends beyond 1337)
+	}
+}
 
 c_SW_talbai = {
 
@@ -50221,6 +50292,131 @@ c_SW_hailar = {
 	
 	1324.10.19 = {
 		holder = MongolNew873  # Shidibala (extends beyond 1337)
+	}
+}
+c_chiya_china = { # Chiya
+	760.1.1 = {
+		holder = NSteppeMB220 government = nomad_government
+	}
+	820.1.1 = {
+		holder = NSteppeMB221 # Songolik
+	}
+	840.1.1 = {
+		holder = NSteppeMB222 # Tamnargun
+	}
+	860.1.1 = {
+		holder = NSteppeMB223 # Salaman
+	}
+	900.1.1 = {
+		holder = NSteppeMB224 # Bombogor
+	}
+	930.1.1 = {
+		holder = NSteppeMB225 # Ayargun
+	}
+	955.1.1 = {
+		holder = NSteppeMB226 # Ganavul
+	}
+	980.1.1 = {
+		holder = NSteppeMB227 # Yurgen
+	}
+	1005.1.1 = {
+		holder = NSteppeMB228 # Sakhar
+	}
+	1040.1.1 = {
+		holder = NSteppeMB229 # Gidargun
+	}
+	1070.1.1 = {
+		holder = NSteppeMB230 # Ulgen
+	}
+	1100.1.1 = {
+		holder = NSteppeMB231 # Uren
+	}
+	1115.1.1 = {
+		holder = NSteppeMB232 # Shaomin
+	}
+	1140.1.1 = {
+		holder = NSteppeMB233 # Harpas
+	}
+	1180.1.1 = {
+		holder = NSteppeMB234 # Kadanai
+	}
+	1210.1.1 = {
+		holder = NSteppeMB235 # Ayatmar
+	}
+	1250.1.1 = {
+		holder = NSteppeMB236 # Liben
+	}
+	1300.1.1 = {
+		holder = NSteppeMB237 # Nyurgun
+	}
+	1325.1.1 = {
+		holder = NSteppeMB238 # Berke
+	}
+}
+c_lotan_china = { # Lotan
+	730.1.1 = {
+		government = herder_government
+		holder = EastSteppe1833 # Ulgen
+	}
+	769.11.24 = {
+		holder = EastSteppe1834 # Kagan
+	}
+	798.3.7 = {
+		holder = EastSteppe1835 # Berke
+	}
+	827.9.15 = {
+		holder = EastSteppe1836 # Chagandar
+	}
+	854.12.22 = {
+		holder = EastSteppe1837 # Tamnar
+	}
+	883.4.8 = {
+		holder = EastSteppe1838 # Nyurgun
+	}
+	912.7.17 = {
+		holder = EastSteppe1839 # Gevan
+	}
+	940.11.29 = {
+		holder = EastSteppe1840 # Harpas
+	}
+	969.5.12 = {
+		holder = EastSteppe1841 # Songolik
+	}
+	998.9.24 = {
+		holder = EastSteppe1842 # Ayatmar
+	}
+	1027.2.6 = {
+		holder = EastSteppe1843 # Kagankan
+	}
+	1056.6.19 = {
+		holder = EastSteppe1844 # Dular
+	}
+	1085.10.3 = {
+		holder = EastSteppe1845 # Altanay
+	}
+	1114.3.27 = {
+		holder = EastSteppe1846 # Berkenchi
+	}
+	1143.7.8 = {
+		holder = EastSteppe1847 # Gugdaul
+	}
+	1171.11.15 = {
+		holder = EastSteppe1848 # Jinfu
+	}
+	1200.4.22 = {
+		holder = EastSteppe1849 # Chekaren
+	}
+	1229.8.5 = {
+		holder = EastSteppe1851 # Kostoku
+	}
+	1258.5.17 = {
+		holder = EastSteppe1854 # Magankan
+	}
+	1288.11.7 = {
+		holder = EastSteppe1858 # Ardany
+	}
+	1318.7.28 = {
+		holder = EastSteppe1862 # Yurgen
 	}
 }
 d_LIAO_linhuang = {

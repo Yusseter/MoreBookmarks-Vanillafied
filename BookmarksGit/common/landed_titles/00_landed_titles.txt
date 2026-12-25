@@ -97604,6 +97604,26 @@ e_mongolia = { # Localized as Mongolia
 				}
 			}
 
+			c_julop_china = { # Localized as Julop
+				color = { 104 119 254 }
+
+                b_amyid_china = { # Localized as Amyid
+                    province = 14167 # Yusseter: 12490
+
+                    color = { 209 125 105 }
+                }
+                b_nertschin_china = { # Localized as Nercha
+                    province = 14168 # Yusseter: 12527
+
+                    color = { 209 125 105 }
+                }
+                b_chorna_china = { # Localized as Chorna
+                    province = 14169 # Yusseter: 12556
+
+                    color = { 209 125 105 }
+                }
+            }
+
 		}
 	}
 
@@ -211583,6 +211603,70 @@ e_andong = { # Localized as Āndōng
 				}
 			}
 		}
+
+		d_argun_china = { # Localized as Ergüne
+			color = { 20 82 240 }
+
+			capital = c_chiya_china 
+
+            #c_argun_china = {
+			#	color = { 18 89 179 }
+			#
+            #    b_erguna_china = {
+            #        province = 12379
+			#
+            #        color = { 197 162 133 }
+            #    }
+            #    b_borjia_china = {
+            #        province = 12235
+			#
+            #        color = { 20 162 133 }
+            #    }
+            #    b_imu_china = {
+            #        province = 12352
+			#
+            #        color = { 197 162 133 }
+            #    }
+            #}
+            c_chiya_china = { # Localized as Chiya
+				color = { 63 77 201 }
+
+                b_chiya_china = { # Localized as Chiya
+                    province = 14170 # Yusseter: 12455
+
+                    color = { 20 225 150 }
+                }
+                b_amazar_china = { # Localized as Amazar
+                    province = 14171 # Yusseter: 12686
+
+                    color = { 20 225 150 }
+                }
+                b_yaksa_china = { # Localized as Yaksa
+                    province = 14172 # Yusseter: 12669
+
+                    color = { 160 100 10 }
+                }
+            }
+			c_lotan_china = { # Localized as Lotan
+				color = { 33 34 123 }
+
+                b_luotan_china = { # Localized as Luotan
+                    province = 14173 # Yusseter: 12184
+
+                    color = { 180 120 10 }
+                }
+                b_holuhotom_china = { # Localized as Holuhotom
+                    province = 14174 # Yusseter: 12511
+
+                    color = { 180 120 10 }
+                }
+                b_geya_china = { # Localized as Geya
+                    province = 14175 # Yusseter: 12325
+
+                    color = { 180 120 10 }
+                }
+            }
+        }
 
 	}
 

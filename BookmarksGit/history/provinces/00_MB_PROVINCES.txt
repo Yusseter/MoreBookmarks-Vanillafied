@@ -87904,6 +87904,19 @@ rite = armenian_rite
 	holding = none
 }
 
+### County: Julop (c_julop_china)
+14167 = { # Julop - Amyid # Yusseter: 12490
+	rite = etugen
+	culture = mongol
+	holding = herder_holding
+}
+14168 = { # Julop - Nercha # Yusseter: 12527
+	holding = none
+}
+14169 = { # Julop - Chorna # Yusseter: 12556
+	holding = none
+}
+
 11603 = {	#Gasunur
 	holding = none
 }
@@ -87974,6 +87987,32 @@ rite = armenian_rite
 }
 
 11615 = {	#Hailarekh
+	holding = none
+}
+
+### County: Chiya (c_chiya_china)
+14170 = { # Chiya - Chiya # Yusseter: 12455
+	rite = bugaism
+	culture = evenk
+	holding = nomad_holding
+}
+14171 = { # Chiya - Amazar # Yusseter: 12686
+	holding = none
+}
+14172 = { # Chiya - Yaksa # Yusseter: 12669
+	holding = none
+}
+
+### County: Lotan (c_lotan_china)
+14173 = { # Lotan - Luotan # Yusseter: 12184
+	culture = evenk
+	rite = bugaism
+	holding = herder_holding
+}
+14174 = { # Lotan - Holuhotom # Yusseter: 12511
+	holding = none
+}
+14175 = { # Lotan - Geya # Yusseter: 12325
 	holding = none
 }
 

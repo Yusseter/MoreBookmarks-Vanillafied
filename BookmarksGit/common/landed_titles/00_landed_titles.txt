@@ -101766,7 +101766,8 @@ e_tartaria = { # Localized as Desht-i Kipchak
 		d_jinghiz = {
 			color = { 232 219 244 }
 
-			capital = c_jinghiz # Yusseter: c_semey # Yusseter: Optional, reback for projection
+			capital = c_semey
+			#capital = c_jinghiz # Yusseter: c_semey # Yusseter: Optional, reback for projection
 			
 			disable_regnal_numbers = yes
 

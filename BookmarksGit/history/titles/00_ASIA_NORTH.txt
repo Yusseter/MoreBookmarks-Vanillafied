@@ -55388,8 +55388,8 @@ c_BAL_southyongwon = {
 	}
 	1300.1.1 = {
 		holder = MB_end_jurchen1340m4_1 # continuation of the hua jurchen name line
- } # Yusseter: Optional, reback
-	1330.1.1 = { holder = jurchen1340M6 } # Yusseter: Optional, reback
+	}
+	#1330.1.1 = { holder = jurchen1340M6 } # Yusseter: Optional, reback
 
 }
 c_BAL_namhae = {

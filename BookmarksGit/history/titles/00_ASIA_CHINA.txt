@@ -15689,8 +15689,8 @@ c_weizhou_2 = {
 	763.1.1 = { liege = e_tibet
 		government = clan_government
 	}
-	757.1.1 = { holder = wujun_lu_339 } # Yusseter: Optional, reback
-	#763.1.1 = { holder = bodpa0001 } # Yusseter: Optional, reback
+	#757.1.1 = { holder = wujun_lu_339 } # Yusseter: Optional, reback
+	763.1.1 = { holder = bodpa0001 }
 	854.1.1 = {
 		government = celestial_government
 	}

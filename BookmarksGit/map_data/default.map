@@ -429,11 +429,7 @@ impassable_mountains = RANGE { 13840 13841 }
 impassable_mountains = RANGE { 14101 14102 }
 impassable_mountains = RANGE { 14623 14627 }
 impassable_mountains = RANGE { 14643 14660 }
-impassable_mountains = RANGE { 17119 17120 }
 impassable_mountains = RANGE { 17130 17135 }
-impassable_mountains = RANGE { 17445 17446 }
-impassable_mountains = RANGE { 17453 17456 }
-impassable_mountains = RANGE { 17465 17480 }
 impassable_mountains = RANGE { 18292 18349 }
 impassable_mountains = RANGE { 18363 18397 }
 impassable_mountains = RANGE { 19994 20004 }
@@ -448,8 +444,20 @@ impassable_mountains = RANGE { 21194 21195 }
 impassable_mountains = RANGE { 21197 21201 }
 impassable_mountains = RANGE { 21208 21209 }
 impassable_mountains = RANGE { 21308 21393 }
-impassable_mountains = LIST { 3222 9834 13344 13427 13468 13502 13505 13507 13512 13572 13617 13639 13801 13867 13874 13876 13880 13885 13894 13909 13915 13918 13923 13944 13952 14035 14097 14104 17868 20211 20270 21180 }
+impassable_mountains = LIST { 3222 13344 13427 13468 13502 13505 13507 13512 13572 13617 13639 13801 13867 13874 13876 13880 13885 13894 13909 13915 13918 13923 13944 13952 14035 14097 14104 17868 20211 20270 21180 }
 impassable_mountains = LIST { 21204 }
+impassable_mountains = RANGE { 12945 12945 }
+impassable_mountains = RANGE { 12985 12985 }
+impassable_mountains = RANGE { 12987 12987 }
+impassable_mountains = RANGE { 13129 13129 }
+impassable_mountains = RANGE { 13134 13134 }
+impassable_mountains = RANGE { 13158 13158 }
+impassable_mountains = RANGE { 13160 13160 }
+impassable_mountains = RANGE { 13270 13313 }
+impassable_mountains = RANGE { 13315 13343 }
+impassable_mountains = RANGE { 13345 13354 }
+impassable_mountains = RANGE { 13356 13358 }
+impassable_mountains = RANGE { 13363 13364 }
 # Yusseter 1
 # TECH PLACEHOLDER PROVINCES END
 

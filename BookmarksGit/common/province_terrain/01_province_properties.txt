@@ -579,6 +579,7 @@
 558 ={ winter_severity_bias = 0.5 } #Oleshye
 559 ={ winter_severity_bias = 0.4 } #Kalos Limen
 560 ={ winter_severity_bias = 0.55 } #Chersonesus
+17119 ={ winter_severity_bias = 0.55 } #Kalamita
 561 ={ winter_severity_bias = 0.55 } #Theodosia
 562 ={ winter_severity_bias = 0.3 } #Kerch
 563 ={ winter_severity_bias = 0.45 } #Taganrog
@@ -697,7 +698,18 @@
 672 ={ winter_severity_bias = 0.8 } #Dvin
 673 ={ winter_severity_bias = 0.4 } #Nukhpata
 674 ={ winter_severity_bias = 0.3 } #Derbent
+17456 ={ winter_severity_bias = 0.3 } #Tivak
+17455 ={ winter_severity_bias = 0.3 } #Marāgha
+17454 ={ winter_severity_bias = 0.3 } #Khuchni
+17453 ={ winter_severity_bias = 0.3 } #Dāgh-bārī
 675 ={ winter_severity_bias = 0.75 } #Kumukh
+17479 ={ winter_severity_bias = 0.75 } #Botlikh
+17478 ={ winter_severity_bias = 0.75 } #Andi
+17477 ={ winter_severity_bias = 0.75 } #Gotsatl
+17476 ={ winter_severity_bias = 0.75 } #Gunib
+17475 ={ winter_severity_bias = 0.75 } #Datuna
+17474 ={ winter_severity_bias = 0.75 } #Tanusi
+17473 ={ winter_severity_bias = 0.75 } #Khunzakh
 676 ={ winter_severity_bias = 0.4 } #Telavi
 677 ={ winter_severity_bias = 0.2 } #Batumi
 678 ={ winter_severity_bias = 0.4 } #Trebizond
@@ -5376,6 +5388,14 @@
 5302 ={ winter_severity_bias = 0.75 } #Tatartopa
 5303 ={ winter_severity_bias = 0.4 } #Besinada
 5304 ={ winter_severity_bias = 0.3 } #Balanjar
+17472 ={ winter_severity_bias = 0.3 } #Amuzgi
+17471 ={ winter_severity_bias = 0.3 } #Zirīhgarān
+17470 ={ winter_severity_bias = 0.3 } #Bāshlī
+17469 ={ winter_severity_bias = 0.3 } #Majālis
+17468 ={ winter_severity_bias = 0.3 } #Qalʿat Quraysh
+17467 ={ winter_severity_bias = 0.3 } #Urkarakh
+17466 ={ winter_severity_bias = 0.3 } #Aqūsha
+17465 ={ winter_severity_bias = 0.3 } #Levashi
 5305 ={ winter_severity_bias = 0.5 } #Samander
 5306 ={ winter_severity_bias = 0.6 } #Durdzukia
 5307 ={ winter_severity_bias = 0.4 } #Kizlyar
@@ -5413,7 +5433,10 @@
 5339 ={ winter_severity_bias = 0.4 } #Chamchev
 5340 ={ winter_severity_bias = 0.4 } #Yergolyk
 5341 ={ winter_severity_bias = 0.25 } #Kuba
+17446 ={ winter_severity_bias = 0.25 } #Shabaran
+17445 ={ winter_severity_bias = 0.25 } #Mihyariyya
 5342 ={ winter_severity_bias = 0.5 } #Sambalut
+17480 ={ winter_severity_bias = 0.5 } #Untsukul
 5343 ={ winter_severity_bias = 0.4 } #Samiran
 5344 ={ winter_severity_bias = 0.4 } #Majar
 5345 ={ winter_severity_bias = 0.4 } #Chyorny Yar
@@ -10825,6 +10848,8 @@
 9831 ={ winter_severity_bias = 0.0 } #Oropioi
 9832 ={ winter_severity_bias = 0.4 } #Kimmerikon
 9833 ={ winter_severity_bias = 0.8 } #Sougdaia
+17120 ={ winter_severity_bias = 0.8 } #Solchat
+9834 ={ winter_severity_bias = 0.8 } #Alouston
 9835 ={ winter_severity_bias = 0.8 } #Mangup
 9836 ={ winter_severity_bias = 0.8 } #Yamboli
 9837 ={ winter_severity_bias = 0.8 } #Yalta
@@ -19045,142 +19070,47 @@
 13859 ={ winter_severity_bias = 0.0 } #sea_alboran
 13920 ={ winter_severity_bias = 0.0 } #Bay of Bengal
 # Yusseter 0
-12787 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21341
-12788 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21342
-12789 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21332
-12790 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21333
-12791 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21343
-12792 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21344
-12793 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21349
-12795 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21350
-12796 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21351
-12797 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21352
-12798 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21353
-12800 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21354
-12801 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21355
-12802 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21356
-12803 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21357
-12804 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21358
-12805 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21359
-12806 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21360
-12807 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21361
-12808 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21362
-12826 = { winter_severity_bias = 0.45 } # Yusseter: MPE_21365
-12882 = { winter_severity_bias = 0.45 } # Yusseter: MPE_21367
-12883 = { winter_severity_bias = 0.45 } # Yusseter: MPE_21368
-12884 = { winter_severity_bias = 0.55 } # Yusseter: MPE_21369
-12885 = { winter_severity_bias = 0.55 } # Yusseter: MPE_21370
-12886 = { winter_severity_bias = 0.55 } # Yusseter: MPE_21371
-12887 = { winter_severity_bias = 0.55 } # Yusseter: MPE_21372
-12889 = { winter_severity_bias = 0.55 } # Yusseter: MPE_21373
-12890 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21374
-12891 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21375
-12892 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21376
-12893 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21377
-12894 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21378
-12895 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21379
-12896 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21380
-12897 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21381
-12898 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21383
-12899 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21384
-12923 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21386
-12924 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21387
-12925 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21388
-12945 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21389
-12985 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21390
-12987 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21391
-13129 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21392
-13134 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21393
-13158 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21394
-13160 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21395
-13270 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21396
-13271 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21397
-13272 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21398
-13273 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21399
-13274 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21400
-13275 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21401
-13276 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21402
-13277 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21403
-13278 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21404
-13279 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21405
-13280 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21406
-13281 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21407
-13282 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21408
-13283 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21409
-13284 = { winter_severity_bias = 0.60 } # Yusseter: MPE_21410
-13285 = { winter_severity_bias = 0.60 } # Yusseter: MPE_21411
-13286 = { winter_severity_bias = 0.60 } # Yusseter: MPE_21412
-13287 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21413
-13288 = { winter_severity_bias = 0.60 } # Yusseter: MPE_21414
-13289 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21415
-13290 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21416
-13291 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21417
-13292 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21418
-13293 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21419
-13294 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21420
-13295 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21422
-13296 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21424
-13297 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21425
-13298 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21426
-13299 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21427
-13300 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21428
-13301 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21429
-13302 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21430
-13303 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21431
-13304 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21432
-13305 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21433
-13306 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21434
-13307 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21435
-13308 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21436
-13309 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21437
-13310 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21438
-13311 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21439
-13312 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21440
-13313 = { winter_severity_bias = 0.20 } # Yusseter: MPE_21441
-13315 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21443
-13316 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21444
-13317 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21445
-13318 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21446
-13319 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21447
-13320 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21448
-13321 = { winter_severity_bias = 0.40 } # Yusseter: MPE_21449
-13322 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21450
-13323 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21451
-13324 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21452
-13325 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21453
-13326 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21454
-13327 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21456
-13328 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21457
-13329 = { winter_severity_bias = 0.60 } # Yusseter: MPE_21458
-13330 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21459
-13331 = { winter_severity_bias = 0.50 } # Yusseter: MPE_21460
-13332 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21461
-13333 = { winter_severity_bias = 0.60 } # Yusseter: MPE_21462
-13334 = { winter_severity_bias = 0.75 } # Yusseter: MPE_21463
-13335 = { winter_severity_bias = 0.60 } # Yusseter: MPE_21464
-13336 = { winter_severity_bias = 0.60 } # Yusseter: MPE_21465
-13337 = { winter_severity_bias = 0.30 } # Yusseter: MPE_21467
-13338 = { winter_severity_bias = 0.30 } # Yusseter: MPE_21468
-13339 = { winter_severity_bias = 0.30 } # Yusseter: MPE_21469
-13340 = { winter_severity_bias = 0.30 } # Yusseter: MPE_21470
-13341 = { winter_severity_bias = 0.30 } # Yusseter: MPE_21471
-13342 = { winter_severity_bias = 0.30 } # Yusseter: MPE_21473
-13343 = { winter_severity_bias = 0.30 } # Yusseter: MPE_21475
-13345 = { winter_severity_bias = 0.30 } # Yusseter: MPE_21476
-13346 = { winter_severity_bias = 0.30 } # Yusseter: MPE_21477
-13347 = { winter_severity_bias = 0.30 } # Yusseter: MPE_21478
-13348 = { winter_severity_bias = 0.25 } # Yusseter: MPE_21479
-13349 = { winter_severity_bias = 0.25 } # Yusseter: MPE_21481
-13350 = { winter_severity_bias = 0.25 } # Yusseter: MPE_21482
-13351 = { winter_severity_bias = 0.25 } # Yusseter: MPE_21483
-13352 = { winter_severity_bias = 0.30 } # Yusseter: MPE_21484
-13353 = { winter_severity_bias = 0.25 } # Yusseter: MPE_21485
-13354 = { winter_severity_bias = 0.30 } # Yusseter: MPE_22825
-13356 = { winter_severity_bias = 0.30 } # Yusseter: MPE_22827
-13357 = { winter_severity_bias = 0.30 } # Yusseter: MPE_22828
-13358 = { winter_severity_bias = 0.30 } # Yusseter: MPE_22829
-13363 = { winter_severity_bias = 0.55 } # Yusseter: MPE_22834
-13364 = { winter_severity_bias = 0.55 } # Yusseter: MPE_22835
+12787 ={ winter_severity_bias = 0.4 } #Urup # Yusseter: 17272
+12788 ={ winter_severity_bias = 0.5 } #Kyafar # Yusseter: 17273
+12789 ={ winter_severity_bias = 0.5 } #Pregradnaya # Yusseter: 17274
+12790 ={ winter_severity_bias = 0.6 } #Moshchevaya Balka # Yusseter: 17275
+12791 ={ winter_severity_bias = 0.5 } #Zelenchuk # Yusseter: 17276
+12792 ={ winter_severity_bias = 0.6 } #Arkhyz # Yusseter: 17277
+12793 ={ winter_severity_bias = 0.5 } #Khumara # Yusseter: 17278
+12795 ={ winter_severity_bias = 0.5 } #Shoana # Yusseter: 17279
+12796 ={ winter_severity_bias = 0.5 } #Senty # Yusseter: 17280
+12797 ={ winter_severity_bias = 0.6 } #Teberda # Yusseter: 17281
+12798 ={ winter_severity_bias = 0.6 } #Uchkulan # Yusseter: 17282
+12800 ={ winter_severity_bias = 0.2 } #Ubin # Yusseter: 17284
+12801 ={ winter_severity_bias = 0.2 } #Abin # Yusseter: 17285
+12802 ={ winter_severity_bias = 0.2 } #Myskhako # Yusseter: 17286
+12803 ={ winter_severity_bias = 0.2 } #Maurolaco # Yusseter: 17287
+12804 ={ winter_severity_bias = 0.2 } #Dzhubga # Yusseter: 17288
+12805 ={ winter_severity_bias = 0.2 } #Pshish # Yusseter: 17289
+12806 ={ winter_severity_bias = 0.2 } #Pshekh # Yusseter: 17290
+12807 ={ winter_severity_bias = 0.2 } #Myekuape # Yusseter: 17291
+12808 ={ winter_severity_bias = 0.4 } #Khadzhokh # Yusseter: 17292
+12826 ={ winter_severity_bias = 0.2 } #Nikopsis # Yusseter: 17293
+12882 ={ winter_severity_bias = 0.2 } #Tuapse # Yusseter: 17294
+12883 ={ winter_severity_bias = 0.2 } #Godlik # Yusseter: 17295
+12884 ={ winter_severity_bias = 0.4 } #Lower Dzhulat # Yusseter: 17299
+12885 ={ winter_severity_bias = 0.5 } #Baksan # Yusseter: 17300
+12886 ={ winter_severity_bias = 0.75 } #Digoria # Yusseter: 17301
+12887 ={ winter_severity_bias = 0.5 } #Alagir # Yusseter: 17302
+12889 ={ winter_severity_bias = 0.75 } #Kurtat # Yusseter: 17303
+12890 ={ winter_severity_bias = 0.75 } #Dargavs # Yusseter: 17304
+12891 ={ winter_severity_bias = 0.75 } #Lars # Yusseter: 17305
+12892 ={ winter_severity_bias = 0.75 } #Targim # Yusseter: 17306
+12893 ={ winter_severity_bias = 0.5 } #Tkhaba-Yerdy # Yusseter: 17307
+12894 ={ winter_severity_bias = 0.75 } #Erzi # Yusseter: 17308
+12895 ={ winter_severity_bias = 0.75 } #Dzheyrakh # Yusseter: 17309
+12896 ={ winter_severity_bias = 0.5 } #Yessentuki # Yusseter: 17310
+12897 ={ winter_severity_bias = 0.5 } #Kurai # Yusseter: 17311
+12898 ={ winter_severity_bias = 0.4 } #Goity # Yusseter: 17312
+12899 ={ winter_severity_bias = 0.4 } #Argun # Yusseter: 17313
+12923 ={ winter_severity_bias = 0.75 } #Shatoy # Yusseter: 17314
+12924 ={ winter_severity_bias = 0.75 } #Itum-Kali # Yusseter: 17315
+12925 ={ winter_severity_bias = 0.75 } #Sharoy # Yusseter: 17316
 13439 ={ winter_severity_bias = 0.0 } #river_weser # Yusseter
 13440 ={ winter_severity_bias = 0.0 } #river_weser # Yusseter
 13441 ={ winter_severity_bias = 0.0 } #river_weser # Yusseter

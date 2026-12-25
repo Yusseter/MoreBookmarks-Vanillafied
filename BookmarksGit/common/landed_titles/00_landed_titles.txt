@@ -50472,11 +50472,10 @@ e_byzantium = { # Localized as Byzantine Empire
 			name_list_persian_turkish_anatolian = cn_canik
 		}
 
-		d_cherson = { # # Localized as Cherson # Yusseter: MPE Add 1 consistency repaired
+		d_cherson = { # Localized as Chersōn
 
 			color = { 105 50 158 }
 
-			capital = c_kerch
 			cultural_names = {
 				name_list_roman = cn_chersonesus
 				name_list_russian = cn_korsun
@@ -50494,8 +50493,11 @@ e_byzantium = { # Localized as Byzantine Empire
 				name_list_tuscan_early = cn_sarsona
 			}
 
-			c_kerch = { #re localized as Cherson # Localized as Cherson # Yusseter: Main mod c_cherson/c_kerch identity kept
+			capital = c_kerch
+
+			c_kerch = { # Localized as Chersōn
 				color = { 124 52 63 }
+
 				cultural_names = {
 					name_list_russian = cn_korsun
 					name_list_russian_early = cn_korsun
@@ -50512,10 +50514,11 @@ e_byzantium = { # Localized as Byzantine Empire
 					name_list_tuscan_early = cn_sarsona
 				}
 
-				b_chersonesus = { #Cherson and Theodoro. Counties would be too small with the CK3 barony system # Localized as Chersonesus # Yusseter: MPE semantic remap c_cherson_to_c_kerch
+				b_chersonesus = { # Localized as Chersōn
 					province = 560
 
 					color = { 124 52 63 }
+
 					cultural_names = {
 						name_list_russian = cn_korsun
 						name_list_russian_early = cn_korsun
@@ -50533,21 +50536,31 @@ e_byzantium = { # Localized as Byzantine Empire
 					}
 
 				}
-				b_mangup = { # Localized as Phoros # Yusseter: MPE alias donor MPE_22832
-					province = 9835
+				b_kalamita = { # Localized as Kalamita # Inkerman at the head of the Chersōn bay, with the cave monastery of St Clement
+					province = 17119
 
 					color = { 124 52 63 }
+
 					cultural_names = {
-						name_list_tatar = cn_mangup
-						name_list_cuman = cn_mangup
-						name_list_crimean = cn_mangup
+						name_list_venetian = cn_calamita
+						name_list_venetian_early = cn_calamita
+						name_list_italian = cn_calamita
+						name_list_italian_early = cn_calamita
+						name_list_ligurian = cn_calamita
+						name_list_ligurian_early = cn_calamita
+						name_list_tuscan = cn_calamita
+						name_list_tuscan_early = cn_calamita
+						name_list_tatar = cn_inkerman
+						name_list_cuman = cn_inkerman
+						name_list_crimean = cn_inkerman
 					}
 
 				}
-				b_yamboli = { # Localized as Yamboli # Yusseter: MPE alias donor MPE_22831
+				b_yamboli = { # Localized as Symbolon
 					province = 9836
 
 					color = { 124 52 63 }
+
 					cultural_names = {
 						name_list_venetian = cn_cembalo
 						name_list_venetian_early = cn_cembalo
@@ -50563,10 +50576,38 @@ e_byzantium = { # Localized as Byzantine Empire
 					}
 
 				}
-				b_yalta = { # Localized as Gialita # Yusseter: MPE alias donor MPE_22830
+			}
+			c_gothia = { # Localized as Gotthia
+				color = { 120 96 140 }
+
+				cultural_names = {
+					name_list_venetian = cn_gotia
+					name_list_venetian_early = cn_gotia
+					name_list_italian = cn_gotia
+					name_list_italian_early = cn_gotia
+					name_list_ligurian = cn_gotia
+					name_list_ligurian_early = cn_gotia
+					name_list_tuscan = cn_gotia
+					name_list_tuscan_early = cn_gotia
+				}
+
+				b_mangup = { # Localized as Doros
+					province = 9835
+
+					color = { 124 52 63 }
+
+					cultural_names = {
+						name_list_tatar = cn_mangup
+						name_list_cuman = cn_mangup
+						name_list_crimean = cn_mangup
+					}
+
+				}
+				b_yalta = { # Localized as Gialita
 					province = 9837
 
 					color = { 124 52 63 }
+
 					cultural_names = {
 						name_list_venetian = cn_jalita
 						name_list_venetian_early = cn_jalita
@@ -50584,37 +50625,33 @@ e_byzantium = { # Localized as Byzantine Empire
 				}
 			}
 
-			c_theodosia = { # # Localized as Theodosia # Yusseter: MPE alias b_soldaia replaced by b_sukdak
+			c_theodosia = { # Localized as Sougdaia
 				color = { 100 52 63 }
 
 				cultural_names = {
-					name_list_roman = cn_theodosia
-					name_list_greek = cn_theodosia
-					name_list_italian = cn_theodosia
-					name_list_cisalpine = cn_theodosia
-					name_list_sicilian = cn_theodosia
-					name_list_sardinian = cn_theodosia
 					name_list_venetian = cn_soldaia
+					name_list_venetian_early = cn_soldaia
+					name_list_italian = cn_soldaia
 					name_list_italian_early = cn_soldaia
 					name_list_ligurian = cn_soldaia
 					name_list_ligurian_early = cn_soldaia
 					name_list_tuscan = cn_soldaia
 					name_list_tuscan_early = cn_soldaia
-					name_list_venetian_early = cn_soldaia
-					name_list_crimean = cn_sudaq
+					name_list_tatar = cn_sudaq
 					name_list_cuman = cn_sudaq
+					name_list_crimean = cn_sudaq
+					name_list_russian = cn_surozh
+					name_list_russian_early = cn_surozh
 					name_list_novgorodian = cn_surozh
 					name_list_novgorodian_early = cn_surozh
 					name_list_old_east_slavic = cn_surozh
-					name_list_russian = cn_surozh
-					name_list_russian_early = cn_surozh
-					name_list_tatar = cn_sudaq
 				}
 
-				b_sukdak = { # Localized as Sougdaia # Yusseter: MPE alias donor MPE_22833
+				b_sukdak = { # Localized as Sougdaia
 					province = 9833
 
 					color = { 124 52 63 }
+
 					cultural_names = {
 						name_list_venetian = cn_soldaia
 						name_list_venetian_early = cn_soldaia
@@ -50635,35 +50672,33 @@ e_byzantium = { # Localized as Byzantine Empire
 					}
 
 				}
-				b_theodosia = { # Localized as Theodosia # Yusseter: MPE_561
+
+				b_theodosia = { # Localized as Theodosia
 					province = 561
 
+					color = { 124 52 63 }
+
 					cultural_names = {
-						name_list_roman = cn_theodosia
-						name_list_greek = cn_theodosia
-						name_list_italian = cn_theodosia
-						name_list_cisalpine = cn_theodosia
-						name_list_sicilian = cn_theodosia
-						name_list_sardinian = cn_theodosia
-						name_list_cuman = cn_kefe
-						name_list_tatar = cn_kefe
 						name_list_venetian = cn_caffa
-						name_list_crimean = cn_kefe
-						name_list_italian_early = cn_caffa
-						name_list_ligurian = cn_caffa
-						name_list_ligurian_early = cn_caffa
-						name_list_tuscan = cn_caffa
-						name_list_tuscan_early = cn_caffa
 						name_list_venetian_early = cn_caffa
+						name_list_italian = cn_caffa
+						name_list_ligurian_early = cn_caffa
+						name_list_ligurian = cn_caffa
+						name_list_tuscan_early = cn_caffa
+						name_list_tuscan = cn_caffa
+						name_list_italian_early = cn_caffa
+						name_list_tatar = cn_kefe
+						name_list_cuman = cn_kefe
+						name_list_crimean = cn_kefe
 					}
 
-					color = { 124 52 63 }
-
 				}
-				b_alouston = { # Localized as Alouston # Yusseter: MPE_22834
-					province = 13363
+
+				b_alouston = { # Localized as Alouston
+					province = 9834
 
 					color = { 124 52 63 }
+
 					cultural_names = {
 						name_list_venetian = cn_lusta
 						name_list_venetian_early = cn_lusta
@@ -50679,13 +50714,29 @@ e_byzantium = { # Localized as Byzantine Empire
 					}
 
 				}
-				b_partenit = { # Yusseter: MPE_22835
-					province = 13364
+				b_solchat = { # Localized as Solchat # Staryi Krym, seat of the Horde's governors of the Crimea
+					province = 17120
 
 					color = { 124 52 63 }
 
+					cultural_names = {
+						name_list_tatar = cn_qirim
+						name_list_cuman = cn_qirim
+						name_list_crimean = cn_qirim
+						name_list_venetian = cn_solcati
+						name_list_venetian_early = cn_solcati
+						name_list_italian = cn_solcati
+						name_list_italian_early = cn_solcati
+						name_list_ligurian = cn_solcati
+						name_list_ligurian_early = cn_solcati
+						name_list_tuscan = cn_solcati
+						name_list_tuscan_early = cn_solcati
+					}
+
 				}
+
 			}
+
 		}
 
 		d_armeniac = { # Localized as Armeniac
@@ -55056,7 +55107,6 @@ e_transcaucasia = { # Localized as Transcaucasia
 	k_caucasus = { # Localized as Alania
 		color = { 140 142 135 }
 
-		capital = c_maghas # Maghas
 		cultural_names = {
 			name_list_georgian = cn_oseti
 			name_list_andalusian = cn_al_lan
@@ -55080,83 +55130,78 @@ e_transcaucasia = { # Localized as Transcaucasia
 			name_list_volhynian = cn_yasy
 		}
 
-		d_zichia = { # Localized as Circassia
+		capital = c_maghas # Maghas
+
+		d_zichia = { # Localized as Zichia
 			color = { 55 40 22 }
 
-			capital = c_zichia # c_zichia
 			cultural_names = {
 				name_list_roman = cn_zichia_la
 				name_list_greek = cn_zichia_gk
 				name_list_georgian = cn_jiketi
-				name_list_andalusian = cn_kashak
-				name_list_bedouin = cn_kashak
-				name_list_omani = cn_kashak
-				name_list_hejazi = cn_kashak
-				name_list_hilali = cn_kashak
-				name_list_egyptian = cn_kashak
-				name_list_egyptian_early = cn_kashak
-				name_list_levantine = cn_kashak
-				name_list_levantine_early = cn_kashak
-				name_list_maghrebi = cn_kashak
-				name_list_siculo_arabic = cn_kashak
-				name_list_yemeni = cn_kashak
-				name_list_yemeni_early = cn_kashak
-				name_list_old_east_slavic = cn_kasogi
-				name_list_russian = cn_kasogi
-				name_list_novgorodian = cn_kasogi
-				name_list_novgorodian_early = cn_kasogi
-				name_list_russian_early = cn_kasogi
-				name_list_volhynian = cn_kasogi
 			}
 
-			c_zichia = { # Localized as Zichia
-				color = { 100 44 16 }
+			capital = c_nikopsis # Nikopsis
 
-				cultural_names = {
-					name_list_greek = cn_gorgippia
-				}
+			c_nikopsis = { # Localized as Nikopsis
+				color = { 140 92 52 }
 
-				b_bata = { # Localized as Sambalut
-					province = 5296
+				b_nicopsia = { # Localized as Nikopsis
+					province = 12826 # Yusseter: 17293
 
-					color = { 100 44 16 }
-
-					cultural_names = {
-					name_list_greek = cn_gorgippia
-				}
+					color = { 140 92 52 }
 
 				}
-				b_shanjir = { # Yusseter: MPE_21428
-					province = 13300
+				b_tuapse = { # Localized as Tuapse
+					province = 12882 # Yusseter: 17294
 
-					color = { 100 44 16 }
+					color = { 140 92 52 }
+
 				}
-				b_susakho = { # Yusseter: MPE_21429
-					province = 13301
+				b_godlik = { # Localized as Godlik
+					province = 12883 # Yusseter: 17295
 
-					color = { 100 44 16 }
+					color = { 140 92 52 }
+
 				}
-				b_natukhai = { # Yusseter: MPE_21430
-					province = 13302
+				b_loo = { # Localized as Loo
+					province = 600
 
-					color = { 100 44 16 }
+					color = { 140 92 52 }
+
 				}
-				b_torikos = { # Yusseter: MPE_21431
-					province = 13303
+			}
+			c_maurolaco = { # Localized as Maurolaco
+				color = { 118 62 34 }
 
-					color = { 100 44 16 }
+				b_maurolaco = { # Localized as Maurolaco
+					province = 12803 # Yusseter: 17287
+
+					color = { 118 62 34 }
 
 					cultural_names = {
 						name_list_greek = cn_torikos
+						name_list_turkish = cn_gelincik
+						name_list_turkish_early = cn_gelincik
+						name_list_persian_turkish = cn_gelincik
+						name_list_persian_turkish_anatolian = cn_gelincik
 					}
 
 				}
-				b_zichia = { # Yusseter: MPE_21432
-					province = 13304
-				
-					color = { 100 44 16 }
+				b_myskhako = { # Localized as Myskhako
+					province = 12802 # Yusseter: 17286
+
+					color = { 118 62 34 }
+
+				}
+				b_dzhubga = { # Localized as Dzhubga
+					province = 12804 # Yusseter: 17288
+
+					color = { 118 62 34 }
+
 				}
 			}
+
 
 			c_jiqeti = { # Localized as Jiketi
 				color = { 70 50 50 }
@@ -55176,8 +55221,6 @@ e_transcaucasia = { # Localized as Transcaucasia
 					}
 
 				}
-
-			
 				b_costo = { # Localized as Costo
 					province = 21528 # Yusseter: 17297
 
@@ -55193,14 +55236,12 @@ e_transcaucasia = { # Localized as Transcaucasia
 					}
 
 				}
-
 				b_zikh = { # Localized as Akhshtyr
 					province = 9880
 
 					color = { 70 50 50 }
 
 				}
-
 				b_achipse = { # Localized as Achipse
 					province = 21529 # Yusseter: 17298
 
@@ -55208,90 +55249,138 @@ e_transcaucasia = { # Localized as Transcaucasia
 
 				}
 			}
+		}
 
-			c_abdzakh = { # Yusseter: MPE county source provinces 21439/21440
-				color = { 74 25 8 }
-				
-				b_abdzakh = { # Yusseter: MPE_21439
-					province = 13311
-				
-					color = { 100 44 16 }
-				}
-				b_mamkhegh = { # Yusseter: MPE_21440
-					province = 13312
-				
-					color = { 100 44 16 }
-				}
+		d_kasogia = { # Localized as Kasogia
+			color = { 92 58 28 }
+
+			cultural_names = {
+				name_list_greek = cn_kasachia
+				name_list_andalusian = cn_kashak
+				name_list_bedouin = cn_kashak
+				name_list_omani = cn_kashak
+				name_list_hejazi = cn_kashak
+				name_list_hilali = cn_kashak
+				name_list_egyptian = cn_kashak
+				name_list_egyptian_early = cn_kashak
+				name_list_levantine = cn_kashak
+				name_list_levantine_early = cn_kashak
+				name_list_maghrebi = cn_kashak
+				name_list_siculo_arabic = cn_kashak
+				name_list_yemeni = cn_kashak
+				name_list_yemeni_early = cn_kashak
+				name_list_old_east_slavic = cn_kasogi
+				name_list_russian = cn_kasogi
+				name_list_novgorodian = cn_kasogi
+				name_list_novgorodian_early = cn_kasogi
+				name_list_russian_early = cn_kasogi
+				name_list_volhynian = cn_kasogi
+				name_list_alan = cn_kaesaeg
+				name_list_georgian = cn_kashagi
 			}
-			c_kemirgho = { # Yusseter: MPE county source provinces 21433/21434/21435/21436
-				color = { 74 25 8 }
-				
-				b_kemgui = { # Yusseter: MPE_21433
-					province = 13305
-				
-					color = { 100 44 16 }
-				}
-				b_makhosh = { # Yusseter: MPE_21434
-					province = 13306
-				
-					color = { 100 44 16 }
-				}
-				b_siba = { # Yusseter: MPE_21435
-					province = 13307
-				
-					color = { 100 44 16 }
-				}
-				b_bzhedug = { # Yusseter: MPE_21436
-					province = 13308
-				
-					color = { 100 44 16 }
-				}
-				b_zapaxi = { # Localized as Zapaxi # Yusseter: MPE_5297
-					province = 5297
-				
-					color = { 100 44 16 }
-				}
-			}
-			c_shapsug = { # Yusseter: MPE county source provinces 21437/21438
+
+			capital = c_zichia # Psekups
+
+			c_zichia = { # Localized as Psekups
 				color = { 100 44 16 }
-				
-				b_shapsug = { # Yusseter: MPE_21437
-					province = 13309
-				
+
+				b_zapaxi = { # Localized as Psekups
+					province = 5297
+
 					color = { 100 44 16 }
+
 				}
-				b_tuapse = { # Yusseter: MPE_21438
-					province = 13310
-				
+				b_pshish = { # Localized as Pshish
+					province = 12805 # Yusseter: 17289
+
 					color = { 100 44 16 }
+
 				}
-				b_ulmi = { # Localized as Ulmi # Yusseter: MPE_5298
+				b_ulmi = { # Localized as Shebsh
 					province = 5298
-				
+
 					color = { 100 44 16 }
+
 				}
 			}
-			c_ubykh = { # Yusseter: MPE county source provinces 21441/21442
-				color = { 70 63 88 }
-				
-				b_ubykh = { # Yusseter: MPE_21441
-					province = 13313
-					
-					color = { 255 255 255 }
-				}
-				b_nicopsia = { # Localized as Nicopsia
-					province = 600
 
-					color = { 255 255 255 }
+			c_shkhaguashe = { # Localized as Shkhaguashe
+				color = { 78 70 30 }
+
+				cultural_names = {
+					name_list_old_east_slavic = cn_belaya
+					name_list_russian = cn_belaya
+					name_list_novgorodian = cn_belaya
+					name_list_novgorodian_early = cn_belaya
+					name_list_russian_early = cn_belaya
+					name_list_volhynian = cn_belaya
+				}
+
+				b_myekuape = { # Localized as Myekuape
+					province = 12807 # Yusseter: 17291
+
+					color = { 78 70 30 }
+
+					cultural_names = {
+						name_list_old_east_slavic = cn_maykop
+						name_list_russian = cn_maykop
+						name_list_novgorodian = cn_maykop
+						name_list_novgorodian_early = cn_maykop
+						name_list_russian_early = cn_maykop
+						name_list_volhynian = cn_maykop
+					}
+
+				}
+				b_pshekh = { # Localized as Pshekh
+					province = 12806 # Yusseter: 17290
+
+					color = { 78 70 30 }
+
+				}
+				b_khadzhokh = { # Localized as Khadzhokh
+					province = 12808 # Yusseter: 17292
+
+					color = { 78 70 30 }
+
+					cultural_names = {
+						name_list_old_east_slavic = cn_kamennomostsky
+						name_list_russian = cn_kamennomostsky
+						name_list_novgorodian = cn_kamennomostsky
+						name_list_novgorodian_early = cn_kamennomostsky
+						name_list_russian_early = cn_kamennomostsky
+						name_list_volhynian = cn_kamennomostsky
+					}
+
+				}
+			}
+
+			c_afips = { # Localized as Afips
+				color = { 128 82 24 }
+
+				b_bata = { # Localized as Afips
+					province = 5296
+
+					color = { 128 82 24 }
+
+				}
+				b_ubin = { # Localized as Ubin
+					province = 12800 # Yusseter: 17284
+
+					color = { 128 82 24 }
+
+				}
+				b_abin = { # Localized as Abin
+					province = 12801 # Yusseter: 17285
+
+					color = { 128 82 24 }
 
 				}
 			}
 		}
 
-		d_alania = { # Localized as Alania # Yusseter: MPE Add 1 consistency repaired
+		d_alania = { # Localized as Western Alania
 			color = { 85 50 22 }
 
-			capital = c_maghas # Maghas
 			cultural_names = {
 				name_list_georgian = cn_oseti
 				name_list_andalusian = cn_al_lan
@@ -55315,11 +55404,16 @@ e_transcaucasia = { # Localized as Transcaucasia
 				name_list_volhynian = cn_yasy
 			}
 
+			capital = c_maghas # Maghas
+
 			c_maghas = { # Localized as Maghas
 				color = { 85 50 22 }
 
-				b_maghas = { # Localized as Maghas
+				b_maghas = { # Localized as Maghas # Il'ichevsk on the Urup
 					province = 5299
+
+					color = { 85 50 22 }
+
 					cultural_names = {
 						name_list_andalusian = cn_maas
 						name_list_bedouin = cn_maas
@@ -55336,77 +55430,270 @@ e_transcaucasia = { # Localized as Transcaucasia
 						name_list_yemeni_early = cn_maas
 					}
 
-					color = { 85 50 22 }
-
 				}
-				b_arkhyz = { # Yusseter: MPE_21397
-					province = 13271
-
-					color = { 85 50 22 }
-
-				}
-				b_psebai = { # Yusseter: MPE_21398
-					province = 13272
+				b_urup = { # Localized as Urup
+					province = 12787 # Yusseter: 17272
 
 					color = { 85 50 22 }
 
 				}
-				b_tkhach = { # Yusseter: MPE_21399
-					province = 13273
+				b_betzini = { # Localized as Laba
+					province = 5301
 
 					color = { 85 50 22 }
 
 				}
 			}
 
-			c_alania = {
-				color = { 85 50 22 }
+			c_kyafar = { # Localized as Kyafar
+				color = { 104 64 30 }
 
-				b_baksan = { # Yusseter: MPE_606
-					province = 606
+				b_kyafar = { # Localized as Kyafar
+					province = 12788 # Yusseter: 17273
 
-					color = { 54 25 8 }
-
-				}
-				b_burgusan = { # Yusseter: MPE_21410
-					province = 13284
-
-					color = { 54 25 8 }
+					color = { 104 64 30 }
 
 				}
-				b_chegem = { # Yusseter: MPE_21411
-					province = 13285
+				b_pregradnaya = { # Localized as Pregradnaya
+					province = 12789 # Yusseter: 17274
 
-					color = { 54 25 8 }
+					color = { 104 64 30 }
 
 				}
-				b_malkar = { # Yusseter: MPE_21412
-					province = 13286
+				b_moshchevaya_balka = { # Localized as Moshchevaya Balka
+					province = 12790 # Yusseter: 17275
 
-					color = { 54 25 8 }
+					color = { 104 64 30 }
 
 				}
 			}
 
-			c_besinada = {
-				color = { 34 5 0 }
+			c_arkhyz = { # Localized as Arkhyz
+				color = { 66 40 18 }
 
-				b_besinada = { # Localized as Besinada # Yusseter: MPE_5303
-					province = 5303
+				b_etzeri = { # Localized as Nizhny Arkhyz
+					province = 5300
 
-					color = { 54 25 8 }
+					color = { 66 40 18 }
 
 				}
-				b_etzeri = { # Localized as Etzeri # Yusseter: MPE_21414
-					province = 13288
+				b_zelenchuk = { # Localized as Zelenchuk
+					province = 12791 # Yusseter: 17276
 
-					color = { 54 25 8 }
+					color = { 66 40 18 }
+
+				}
+				b_arkhyz = { # Localized as Arkhyz
+					province = 12792 # Yusseter: 17277
+
+					color = { 66 40 18 }
 
 				}
 			}
 
-			c_don_portage = { # Localized as Terek
+			c_khumara = { # Localized as Khumara
+				color = { 122 76 40 }
+
+				cultural_names = {
+					name_list_greek = cn_skhimar
+					name_list_georgian = cn_skhimar
+				}
+
+				b_khumara = { # Localized as Khumara
+					province = 12793 # Yusseter: 17278
+
+					color = { 122 76 40 }
+
+					cultural_names = {
+						name_list_greek = cn_skhimar
+						name_list_georgian = cn_skhimar
+					}
+
+				}
+				b_shoana = { # Localized as Shoana
+					province = 12795 # Yusseter: 17279
+
+					color = { 122 76 40 }
+
+				}
+				b_senty = { # Localized as Senty
+					province = 12796 # Yusseter: 17280
+
+					color = { 122 76 40 }
+
+				}
+				b_teberda = { # Localized as Teberda
+					province = 12797 # Yusseter: 17281
+
+					color = { 122 76 40 }
+
+				}
+				b_uchkulan = { # Localized as Uchkulan
+					province = 12798 # Yusseter: 17282
+
+					color = { 122 76 40 }
+
+				}
+			}
+		}
+		d_east_alania = { # Localized as Eastern Alania
+			color = { 110 62 30 }
+
+			cultural_names = {
+				name_list_georgian = cn_oseti
+				name_list_andalusian = cn_al_lan
+				name_list_bedouin = cn_al_lan
+				name_list_omani = cn_al_lan
+				name_list_hejazi = cn_al_lan
+				name_list_hilali = cn_al_lan
+				name_list_egyptian = cn_al_lan
+				name_list_egyptian_early = cn_al_lan
+				name_list_levantine = cn_al_lan
+				name_list_levantine_early = cn_al_lan
+				name_list_maghrebi = cn_al_lan
+				name_list_siculo_arabic = cn_al_lan
+				name_list_yemeni = cn_al_lan
+				name_list_yemeni_early = cn_al_lan
+				name_list_old_east_slavic = cn_yasy
+				name_list_russian = cn_yasy
+				name_list_novgorodian = cn_yasy
+				name_list_novgorodian_early = cn_yasy
+				name_list_russian_early = cn_yasy
+				name_list_volhynian = cn_yasy
+			}
+
+			capital = c_cabardinia # Dzhulat
+
+			c_cabardinia = { # Localized as Dzhulat
+				color = { 54 25 8 }
+
+				cultural_names = {
+					name_list_persian = cn_julat
+					name_list_persian_early = cn_julat
+					name_list_kipchak = cn_tatartup
+					name_list_cuman = cn_tatartup
+					name_list_tatar = cn_tatartup
+				}
+
+				b_cabarda = { # Localized as Dzhulat
+					province = 603
+
+					color = { 54 25 8 }
+
+					cultural_names = {
+						name_list_old_east_slavic = cn_dedyakov
+						name_list_russian = cn_dedyakov
+						name_list_novgorodian = cn_dedyakov
+						name_list_novgorodian_early = cn_dedyakov
+						name_list_russian_early = cn_dedyakov
+						name_list_volhynian = cn_dedyakov
+						name_list_kipchak = cn_tatartup
+						name_list_cuman = cn_tatartup
+						name_list_tatar = cn_tatartup
+					}
+
+				}
+				b_lower_dzhulat = { # Localized as Lower Dzhulat
+					province = 12884 # Yusseter: 17299
+
+					color = { 54 25 8 }
+
+				}
+				b_tatartopa = { # Localized as Chegem
+					province = 5302
+
+					color = { 54 25 8 }
+
+				}
+				b_baksan = { # Localized as Baksan
+					province = 12885 # Yusseter: 17300
+
+					color = { 54 25 8 }
+
+				}
+				b_digoria = { # Localized as Digoria
+					province = 12886 # Yusseter: 17301
+
+					color = { 54 25 8 }
+
+					cultural_names = {
+						name_list_alan = cn_digorae
+					}
+
+				}
+			}
+
+			c_alagir = { # Localized as Alagir
+				color = { 96 58 26 }
+
+				cultural_names = {
+					name_list_alan = cn_aelaegir
+				}
+
+				b_alagir = { # Localized as Alagir
+					province = 12887 # Yusseter: 17302
+
+					color = { 96 58 26 }
+
+					cultural_names = {
+						name_list_alan = cn_aelaegir
+					}
+
+				}
+				b_kurtat = { # Localized as Kurtat
+					province = 12889 # Yusseter: 17303
+
+					color = { 96 58 26 }
+
+				}
+				b_dargavs = { # Localized as Dargavs
+					province = 12890 # Yusseter: 17304
+
+					color = { 96 58 26 }
+
+					cultural_names = {
+						name_list_alan = cn_daergaevs
+					}
+
+				}
+				b_lars = { # Localized as Lars
+					province = 12891 # Yusseter: 17305
+
+					color = { 96 58 26 }
+
+					cultural_names = {
+						name_list_georgian = cn_darialani
+					}
+
+				}
+			}
+
+			c_sunzha = { # Localized as Sunzha
+				color = { 120 84 44 }
+
+				b_durdzukia = { # Localized as Alkhan-Kala
+					province = 5306
+
+					color = { 120 84 44 }
+
+				}
+				b_goity = { # Localized as Goity
+					province = 12898 # Yusseter: 17312
+
+					color = { 120 84 44 }
+
+				}
+				b_argun_town = { # Localized as Argun
+					province = 12899 # Yusseter: 17313
+
+					color = { 120 84 44 }
+
+				}
+			}
+
+			c_don_portage = { # Localized as Beshtau
 				color = { 100 56 8 }
+
 				cultural_names = {
 					name_list_persian = cn_bishdagh
 					name_list_persian_early = cn_bishdagh
@@ -55431,233 +55718,260 @@ e_transcaucasia = { # Localized as Transcaucasia
 					name_list_volhynian = cn_pyatigorye
 				}
 
-				b_petigoria = { # Localized as Petigoria # Yusseter: MPE_5344
+				b_petigoria = { # Localized as Fust
+					province = 606
+
+					color = { 54 25 8 }
+
+					cultural_names = {
+						name_list_old_east_slavic = cn_rim_gora
+						name_list_russian = cn_rim_gora
+						name_list_novgorodian = cn_rim_gora
+						name_list_novgorodian_early = cn_rim_gora
+						name_list_russian_early = cn_rim_gora
+						name_list_volhynian = cn_rim_gora
+					}
+
+				}
+				b_yessentuki = { # Localized as Yessentuki
+					province = 12896 # Yusseter: 17310
+
+					color = { 100 56 8 }
+
+				}
+				b_kurai = { # Localized as Kurai
+					province = 12897 # Yusseter: 17311
+
+					color = { 100 56 8 }
+
+				}
+				b_besinada = { # Localized as Kuma
+					province = 5303
+
+					color = { 54 25 8 }
+
+				}
+				b_cisterki = { # Localized as Zmeika
 					province = 5344
 
 					color = { 54 25 8 }
 
 				}
+				b_majar = { # Localized as Mājar
+					province = 5310
 
-				b_majar = { # Localized as Mājar # Yusseter: MPE_21413
-					province = 13287
+					color = { 141 51 30 }
 
-					color = { 54 25 8 }
-
-				}
-			}
-
-			c_aorsia = {
-				color = { 75 70 22 }
-				b_aorsi = { # Yusseter: MPE_21403
-					province = 13277
-					color = { 85 50 22 }
-				}
-				b_upper_aorsi = { # Yusseter: MPE_21404
-					province = 13278
-					color = { 85 50 22 }
-				}
-			}
-
-			c_maikop = {
-				color = { 85 55 27 }
-				b_maikop = { # Yusseter: MPE_21405
-					province = 13279
-					color = { 85 50 22 }
-				}
-				b_yegerukhaj = { # Yusseter: MPE_5301
-					province = 5301
-					color = { 85 50 22 }
-				}
-				b_betzini = { # Localized as Betzini # Yusseter: MPE_21406
-					province = 13280
-					color = { 85 50 22 }
-				}
-			}
-
-			c_skhimar = {
-				color = { 54 25 8 }
-				b_skhimar = { # Yusseter: MPE_21400
-					province = 13274
-					color = { 85 50 22 }
-				}
-				b_senti = { # Yusseter: MPE_21401
-					province = 13275
-					color = { 85 50 22 }
-				}
-				b_teberda = { # Yusseter: MPE_21402
-					province = 13276
-					color = { 85 50 22 }
-				}
-				b_shoana = { # Yusseter: MPE_5300
-					province = 5300
-					color = { 85 50 22 }
-				}
-			}
-
-			c_tapanta = {
-				color = { 85 55 22 }
-				b_tapanta = { # Yusseter: MPE_21407
-					province = 13281
-					color = { 85 50 22 }
-				}
-				b_abazin = { # Yusseter: MPE_21408
-					province = 13282
-					color = { 85 50 22 }
-				}
-				b_psyzh = { # Yusseter: MPE_21409
-					province = 13283
-					color = { 85 50 22 }
 				}
 			}
 		}
 
-		d_ossetia = { # Yusseter: MPE Add 1 consistency repaired
-			color = { 74 25 8 }
-			cultural_names = { name_list_alan = cn_iryston }
+		d_durdzuketi = { # Localized as Durdzuketi
+			color = { 68 58 40 }
 
-			c_ossetia = {
-				color = { 74 25 8 }
-				cultural_names = { name_list_alan = cn_iryston }
-				b_zaur = {
-					province = 603
-					color = { 54 25 8 }
+			capital = c_shatoy # Shatoy
+
+			c_shatoy = { # Localized as Shatoy
+				color = { 62 52 36 }
+
+				b_shatoy = { # Localized as Shatoy
+					province = 12923 # Yusseter: 17314
+
+					color = { 62 52 36 }
+
 				}
-				b_nazran = { # Yusseter: MPE_21415
-					province = 13289
-					color = { 54 25 8 }
+				b_itum_kali = { # Localized as Itum-Kali
+					province = 12924 # Yusseter: 17315
+
+					color = { 62 52 36 }
+
 				}
-				b_beslan = { # Yusseter: MPE_21416
-					province = 13290
-					color = { 54 25 8 }
-				}
-				b_angusht = { # Yusseter: MPE_21417
-					province = 13291
-					color = { 54 25 8 }
-				}
-				b_targim = { # Yusseter: moved from c_dvaletia/MPE_21422
-					province = 13295
-					color = { 54 25 8 }
+				b_sharoy = { # Localized as Sharoy
+					province = 12925 # Yusseter: 17316
+
+					color = { 62 52 36 }
+
 				}
 			}
+			c_ghlighvi = { # Localized as Ghlighvi
+				color = { 90 78 52 }
 
-			c_iron = {
-				color = { 85 50 22 }
-				b_gaeliat = { # Yusseter: MPE_21418
-					province = 13292
-					color = { 54 25 8 }
+				b_targim = { # Localized as Targim
+					province = 12892 # Yusseter: 17306
+
+					color = { 90 78 52 }
+
 				}
-				b_dargavs = { # Yusseter: MPE_21419
-					province = 13293
+				b_tkhaba_yerdy = { # Localized as Tkhaba-Yerdy
+					province = 12893 # Yusseter: 17307
+
+					color = { 90 78 52 }
+
+				}
+				b_erzi = { # Localized as Erzi
+					province = 12894 # Yusseter: 17308
+
+					color = { 90 78 52 }
+
+				}
+				b_dzheyrakh = { # Localized as Dzheyrakh
+					province = 12895 # Yusseter: 17309
+
+					color = { 90 78 52 }
+
 					cultural_names = {
-						name_list_alan = cn_daergaevs
+						name_list_georgian = cn_kisteti
 					}
 
-					color = { 54 25 8 }
-				}
-				b_alagir = { # Yusseter: MPE_21420
-					province = 13294
-					cultural_names = {
-						name_list_alan = cn_aelaegir
-					}
-
-					color = { 54 25 8 }
 				}
 			}
 
-			c_digoria = {
-				color = { 59 29 8 }
-				b_digora = {
-					province = 5302
-					color = { 54 25 8 }
-				}
-				b_tatartopa = { # Localized as Tataropa # Yusseter: MPE_21427
-					province = 13299
-					color = { 54 25 8 }
-				}
-			}
-
-			c_cabardinia = { # Localized as Cabardinia
-				color = { 54 25 8 }
-				cultural_names = {
-					name_list_persian = cn_julat
-					name_list_persian_early = cn_julat
-					name_list_kipchak = cn_tatartup
-					name_list_cuman = cn_tatartup
-					name_list_tatar = cn_tatartup
-				}
-
-				b_cabarda = { # Localized as Cabarda # Yusseter: MPE_21424
-					province = 13296
-					color = { 54 25 8 }
-				}
-				b_cherek = { # Yusseter: MPE_21425
-					province = 13297
-					color = { 54 25 8 }
-				}
-				b_nalchik = { # Yusseter: MPE_21426
-					province = 13298
-					color = { 54 25 8 }
-				}
-			}
 		}
+		d_ghumik = { # Localized as Ghumīq
+			color = { 170 140 100 }
 
-		d_simsir = { # Yusseter: MPE Add 1 consistency repaired
-			color = { 151 41 30 }
-			capital = c_simsir
+			capital = c_philan # Ghumūq
 
-			c_simsir = {
-				color = { 151 41 30 }
-				b_gumse = {
-					province = 5306
-					color = { 148 35 9 }
-				}
-				b_oyskhara = { # Yusseter: MPE_21458
-					province = 13329
-					color = { 148 35 9 }
-				}
-				b_endirey = { # Yusseter: MPE_21459
-					province = 13330
-					color = { 148 35 9 }
-				}
-				b_simsir = { # Yusseter: MPE_21460
-					province = 13331
-					color = { 148 35 9 }
-				}
-			}
-
-			c_durdzukia = {
-				color = { 148 35 9 }
-				b_durdzukia = { # Localized as Durdzukia # Yusseter: MPE_21461
-					province = 13332
-					color = { 148 35 9 }
-				}
-				b_sunzha = { # Yusseter: MPE_21462
-					province = 13333
-					color = { 148 35 9 }
-				}
-				b_marta = { # Yusseter: MPE_21463
-					province = 13334
-					color = { 148 35 9 }
-				}
-			}
-
-			c_malkhia = {
-				color = { 143 37 9 }
-				b_iskark = { # Yusseter: MPE_21464
-					province = 13335
-					color = { 148 35 9 }
-				}
-				b_argun = { # Yusseter: MPE_21465
-					province = 13336
-					color = { 148 35 9 }
-				}
-			}
-
-			c_philan = { # Localized as Filan
+			c_philan = { # Localized as Ghumūq
 				color = { 221 203 156 }
 
-				b_khunzakh = { # Yusseter: MPE_21450
-					province = 13322
+				b_kumukh = { # Localized as Ghumūq
+					province = 675
+
+					color = { 203 76 76 }
+
+				}
+				b_khosrekh = { # Localized as Khosrekh
+					province = 17464
+
+					color = { 221 203 156 }
+
+				}
+
+			}
+
+			c_qaytaq = { # Localized as Qaytāq
+				color = { 176 128 96 }
+
+				cultural_names = {
+					name_list_andalusian = cn_khaydaq
+					name_list_bedouin = cn_khaydaq
+					name_list_omani = cn_khaydaq
+					name_list_hejazi = cn_khaydaq
+					name_list_hilali = cn_khaydaq
+					name_list_egyptian = cn_khaydaq
+					name_list_egyptian_early = cn_khaydaq
+					name_list_levantine = cn_khaydaq
+					name_list_levantine_early = cn_khaydaq
+					name_list_maghrebi = cn_khaydaq
+					name_list_siculo_arabic = cn_khaydaq
+					name_list_yemeni = cn_khaydaq
+					name_list_yemeni_early = cn_khaydaq
+					name_list_persian = cn_khaydaq
+					name_list_persian_early = cn_khaydaq
+				}
+
+				b_qala_quraysh = { # Localized as Qalʿat Quraysh
+					province = 17468
+
+					color = { 176 128 96 }
+
+				}
+
+				b_majalis = { # Localized as Majālis
+					province = 17469
+
+					color = { 176 128 96 }
+
+				}
+
+				b_bashli = { # Localized as Bāshlī
+					province = 17470
+
+					color = { 176 128 96 }
+
+				}
+
+				b_urkarakh = { # Localized as Urkarakh
+					province = 17467
+
+					color = { 176 128 96 }
+
+				}
+			}
+
+			c_zirihgaran = { # Localized as Zirīhgarān
+				color = { 150 118 82 }
+
+				b_kubachi = { # Localized as Zirīhgarān
+					province = 17471
+
+					color = { 150 118 82 }
+
+				}
+
+				b_amuzgi = { # Localized as Amuzgi
+					province = 17472
+
+					color = { 150 118 82 }
+
+				}
+			}
+
+			c_akusha = { # Localized as Fīlān
+				color = { 196 160 110 }
+
+				b_akusha = { # Localized as Aqūsha
+					province = 17466
+
+					color = { 196 160 110 }
+
+				}
+
+				b_levashi = { # Localized as Levashi
+					province = 17465
+
+					color = { 196 160 110 }
+
+				}
+			}
+		}
+		d_sarir = { # Localized as Sarīr
+			color = { 112 96 80 }
+
+			cultural_names = {
+				name_list_georgian = cn_khundzeti
+			}
+
+			capital = c_khunzakh # Khunzakh
+
+			c_khunzakh = { # Localized as Khunzakh
+				color = { 120 96 72 }
+
+				cultural_names = {
+					name_list_andalusian = cn_humraj
+					name_list_bedouin = cn_humraj
+					name_list_omani = cn_humraj
+					name_list_hejazi = cn_humraj
+					name_list_hilali = cn_humraj
+					name_list_egyptian = cn_humraj
+					name_list_egyptian_early = cn_humraj
+					name_list_levantine = cn_humraj
+					name_list_levantine_early = cn_humraj
+					name_list_maghrebi = cn_humraj
+					name_list_siculo_arabic = cn_humraj
+					name_list_yemeni = cn_humraj
+					name_list_yemeni_early = cn_humraj
+					name_list_persian = cn_humraj
+					name_list_persian_early = cn_humraj
+					name_list_georgian = cn_khundzi
+				}
+
+				b_khunzakh = { # Localized as Khunzakh
+					province = 17473
+
+					color = { 120 96 72 }
+
 					cultural_names = {
 						name_list_andalusian = cn_humraj
 						name_list_bedouin = cn_humraj
@@ -55676,47 +55990,79 @@ e_transcaucasia = { # Localized as Transcaucasia
 						name_list_persian_early = cn_humraj
 						name_list_georgian = cn_khundzi
 					}
-				
-					color = { 128 40 20 }
+
 				}
-				b_sarir = { # Yusseter: MPE_21451
-					province = 13323
-				
-					color = { 128 40 20 }
+
+				b_tanusi = { # Localized as Tanusi
+					province = 17474
+
+					color = { 120 96 72 }
+
 				}
-				b_datuna = { # Yusseter: MPE_21452
-					province = 13324
-				
-					color = { 128 40 20 }
+
+				b_datuna = { # Localized as Datuna
+					province = 17475
+
+					color = { 120 96 72 }
+
 				}
-				b_akhvakh = { # Yusseter: MPE_21453
-					province = 13325
-				
-					color = { 128 40 20 }
+
+				b_gunib = { # Localized as Gunib
+					province = 17476
+
+					color = { 120 96 72 }
+
+				}
+
+				b_gotsatl = { # Localized as Gotsatl
+					province = 17477
+
+					color = { 120 96 72 }
+
 				}
 			}
 
-			c_gumik = {
-				color = { 148 35 9 }
-				b_gumik = {
-					province = 5342
-					color = { 148 35 9 }
-				}
-				b_kumukh = { # Localized as Kumukh
-					province = 675
-					color = { 128 40 20 }
-				}
-				b_shuraozen = { # Yusseter: MPE_21454
-					province = 13326
-					color = { 128 40 20 }
-				}
-			
-#				b_khosrekh = { # Localized as Khosrekh # Yusseter
-#					province = 17464
+			c_andi = { # Localized as Andi
+				color = { 104 112 80 }
 
-#					color = { 221 203 156 }
+				b_andi = { # Localized as Andi
+					province = 17478
 
-#				}
+					color = { 104 112 80 }
+
+				}
+
+				b_botlikh = { # Localized as Botlikh
+					province = 17479
+
+					color = { 104 112 80 }
+
+				}
+
+				b_untsukul = { # Localized as Untsukul
+					province = 17480
+
+					color = { 104 112 80 }
+
+				}
+			}
+
+			c_didoeti = { # Localized as Didoeti
+				color = { 92 86 104 }
+
+				b_kidero = { # Localized as Kidero
+					province = 17481
+
+					color = { 92 86 104 }
+
+				}
+
+				b_bezhta = { # Localized as Bezhta
+					province = 17482
+
+					color = { 92 86 104 }
+
+				}
 			}
 		}
 	}
@@ -55745,10 +56091,9 @@ e_transcaucasia = { # Localized as Transcaucasia
 			name_list_yemeni_early = cn_sharwan
 		}
 
-		d_derbent = { # Localized as Derbent # Yusseter: MPE Add 1 consistency repaired
+		d_derbent = { # Localized as Derbent
 			color = { 89 75 80 }
 
-			capital = c_derbent # c_derbent
 			cultural_names = {
 				name_list_armenian = cn_chor
 				name_list_armenian_early = cn_chor
@@ -55773,8 +56118,11 @@ e_transcaucasia = { # Localized as Transcaucasia
 				name_list_yemeni_early = cn_bab_al_abwab
 			}
 
+			capital = c_derbent # c_derbent
+
 			c_derbent = { # Localized as Derbent
 				color = { 203 76 76 }
+
 				cultural_names = {
 					name_list_levantine = cn_bab_al_abwab
 					name_list_levantine_early = cn_bab_al_abwab
@@ -55790,6 +56138,7 @@ e_transcaucasia = { # Localized as Transcaucasia
 					province = 674
 
 					color = { 203 76 76 }
+
 					cultural_names = {
 						name_list_levantine = cn_bab_al_abwab
 						name_list_levantine_early = cn_bab_al_abwab
@@ -55800,139 +56149,42 @@ e_transcaucasia = { # Localized as Transcaucasia
 						name_list_egyptian = cn_bab_al_abwab
 						name_list_egyptian_early = cn_bab_al_abwab
 					}
-				}
-				b_kaitag = { # Yusseter: MPE_21467
-					province = 13337
-
-					color = { 128 40 20 }
 
 				}
-				b_utamysh = { # Yusseter: MPE_21468
-					province = 13338
 
-					color = { 128 40 20 }
+				b_daghbari = { # Localized as Dāgh-bārī
+					province = 17453
 
-				}
-				b_gamri = { # Yusseter: MPE_21469
-					province = 13339
-
-					color = { 128 40 20 }
+					color = { 203 76 76 }
 
 				}
 			}
 
-			c_balanjar = {
-				color = { 148 60 25 }
-				b_varachan = { # Yusseter: MPE_21470
-					province = 13340
-					color = { 128 40 20 }
-				}
-				b_tarki = { # Yusseter: MPE_21471
-					province = 13341
-					color = { 128 40 20 }
-				}
-				b_balanjar = { # Localized as Balanjar
-					province = 5304
-					color = { 128 40 20 }
-				}
-			}
+			c_tabasaran = { # Localized as Ṭabarsarān
+				color = { 150 72 70 }
 
-			c_avaria = {
-				color = { 148 70 25 }
-				b_kubachi = { # Yusseter: MPE_21473
-					province = 13342
-					color = { 128 40 20 }
-				}
-				b_philan = { # Yusseter: moved from c_lazia/MPE_21456
-					province = 13327
-					color = { 128 40 20 }
-				}
-				b_kuli = { # Yusseter: moved from c_lazia/MPE_21457
-					province = 13328
-					color = { 128 40 20 }
-				}
-				b_khosrekh = { # Localized as Khosrekh # Yusseter: Moved from c_gumik
-					province = 17464
+				b_khuchni = { # Localized as Khuchni
+					province = 17454
 
-					color = { 221 203 156 }
+					color = { 150 72 70 }
+
+				}
+
+				b_tivak = { # Localized as Tivak
+					province = 17456
+
+					color = { 150 72 70 }
+
+				}
+
+				b_maraga = { # Localized as Marāgha
+					province = 17455
+
+					color = { 150 72 70 }
 
 				}
 			}
 
-			c_didoeti = { # Localized as Didoeti # Yusseter: Moved from d_simsir
-				color = { 92 86 104 }
-
-				b_kidero = { # Localized as Kidero
-					province = 17481
-
-					color = { 92 86 104 }
-
-				}
-
-				b_bezhta = { # Localized as Bezhta
-					province = 17482
-
-					color = { 92 86 104 }
-
-				}
-			}
-
-			c_darginia = {
-				color = { 138 48 20 }
-				b_zirichgeran = { # Yusseter: MPE_21475
-					province = 13343
-					color = { 128 40 20 }
-				}
-				b_tabarsaran = { # Yusseter: MPE_21476
-					province = 13345
-					color = { 128 40 20 }
-				}
-				b_urkarakh = { # Yusseter: MPE_21477
-					province = 13346
-					color = { 128 40 20 }
-				}
-			}
-
-			c_lezgin = {
-				color = { 128 40 20 }
-				b_lezgin = { # Yusseter: MPE_21478
-					province = 13347
-					color = { 128 40 20 }
-				}
-				b_richa = { # Yusseter: MPE_21479
-					province = 13348
-					color = { 128 40 20 }
-				}
-				b_chiraggala = { # Yusseter: MPE_21481
-					province = 13349
-					color = { 128 40 20 }
-				}
-			}
-
-			c_maskut = {
-				color = { 108 40 20 }
-				b_kuba = { # Localized as Kuba # Yusseter: MPE_21482
-					province = 13350
-					color = { 128 40 20 }
-				}
-				b_shabran = {
-					province = 5341
-					color = { 128 40 20 }
-				}
-				b_hayzan = { # Yusseter: MPE_21483
-					province = 13351
-					color = { 128 40 20 }
-				}
-				b_chol = { # Yusseter: MPE_21484
-					province = 13352
-					color = { 128 40 20 }
-				}
-				b_maskut = { # Yusseter: MPE_21485
-					province = 13353
-					color = { 128 40 20 }
-				}
-			}
-		
 			c_lakz_west = { # Localized as Western Lakz
 				color = { 118 62 88 }
 
@@ -55982,12 +56234,29 @@ e_transcaucasia = { # Localized as Transcaucasia
 
 				}
 			}
+
+			c_maskat = { # Localized as Masqaṭ
+				color = { 90 30 44 }
+
+				b_kuba = { # Localized as Masqaṭ
+					province = 5341
+
+					color = { 203 76 76 }
+
+				}
+
+				b_mihyariya = { # Localized as Mihyāriyya
+					province = 17445
+
+					color = { 90 30 44 }
+
+				}
+			}
 		}
 
 		d_shirvan = { # Localized as Shirwān
 			color = { 50 75 50 }
 
-			capital = c_shirvan # Shirvan
 			cultural_names = {
 				name_list_turkish = cn_sirvan
 				name_list_turkish_early = cn_sirvan
@@ -56008,8 +56277,11 @@ e_transcaucasia = { # Localized as Transcaucasia
 				name_list_yemeni_early = cn_sharwan
 			}
 
+			capital = c_shirvan # Shamākhī
+
 			c_shirvan = { # Localized as Shamākhī
 				color = { 50 75 50 }
+
 				cultural_names = {
 					name_list_andalusian = cn_shammakhiyya
 					name_list_bedouin = cn_shammakhiyya
@@ -56036,6 +56308,7 @@ e_transcaucasia = { # Localized as Transcaucasia
 					province = 669
 
 					color = { 62 95 44 }
+
 					cultural_names = {
 						name_list_andalusian = cn_shammakhiyya
 						name_list_bedouin = cn_shammakhiyya
@@ -56059,19 +56332,20 @@ e_transcaucasia = { # Localized as Transcaucasia
 					}
 
 				}
+
 				b_gulistan = { # Localized as Gulistān
 					province = 17443
 
 					color = { 50 75 50 }
 
 				}
+
 				b_shikhlar = { # Localized as Bughurd
 					province = 9904
 
 					color = { 62 95 44 }
 
 				}
-
 			}
 
 			c_shaki = { # Localized as Layzān
@@ -56090,16 +56364,16 @@ e_transcaucasia = { # Localized as Transcaucasia
 					color = { 62 95 44 }
 
 				}
-
 			}
 
 			c_albania = { # Localized as Qabala
 				color = { 85 75 50 }
 
-				b_kabala = { # Localized as Qabālah
+				b_kabala = { # Localized as Qabala
 					province = 5774
 
 					color = { 62 95 44 }
+
 					cultural_names = {
 						name_list_levantine = cn_qabala_ar
 						name_list_levantine_early = cn_qabala_ar
@@ -56121,7 +56395,7 @@ e_transcaucasia = { # Localized as Transcaucasia
 					color = { 85 75 50 }
 
 				}
-			
+
 				b_gurzul = { # Localized as Gurzul
 					province = 9902
 
@@ -56142,10 +56416,11 @@ e_transcaucasia = { # Localized as Transcaucasia
 					name_list_persian_turkish_anatolian = cn_baku_pe
 				}
 
-				b_baku = { # Localized as Bakū
+				b_baku = { # Localized as Bākūya
 					province = 5771
 
 					color = { 50 75 50 }
+
 					cultural_names = {
 						name_list_persian = cn_baku_pe
 						name_list_persian_early = cn_baku_pe
@@ -56172,7 +56447,24 @@ e_transcaucasia = { # Localized as Transcaucasia
 				}
 			}
 
-		
+			c_shabaran = { # Localized as Shābarān
+				color = { 96 70 52 }
+
+				b_shabaran = { # Localized as Shābarān
+					province = 17446
+
+					color = { 62 95 44 }
+
+				}
+
+				b_khursan = { # Localized as Khursān
+					province = 9903
+
+					color = { 96 70 52 }
+
+				}
+			}
+
 			c_gushtasfi = { # Localized as Gushtāsfī
 				color = { 58 82 94 }
 
@@ -56196,20 +56488,6 @@ e_transcaucasia = { # Localized as Transcaucasia
 					color = { 50 75 50 }
 
 				}
-			}
-
-			c_maskat = { # Localized as Maskat
-				color = { 90 30 44 }
-
-				b_shabaran = { # Localized as Šabaran
-					province = 9903
-
-					color = { 62 95 44 }
-
-				}
-
-
-
 			}
 		}
 
@@ -90536,11 +90814,11 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 			name_list_hungarian = cn_etelkoz
 		}
 
-		d_yedisan = { # Localized as Yedisan
+		d_yedisan = { # Localized as Etelköz
 			color = { 228 172 130 }
 
 			capital = c_cherkassy
-			
+
 			disable_regnal_numbers = yes
 
 			cultural_names = {
@@ -90560,16 +90838,18 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 				name_list_greek = cn_borysthenes
 			}
 
-			c_cherkassy = { # Localized as Cherkassy
+			c_cherkassy = { # Localized as Kanev
 				color = { 244 198 171 }
+
 				cultural_names = {
 					name_list_ukrainian = cn_kaniv
 				}
 
-				b_cherkassy = { # Localized as Cherkassy
+				b_cherkassy = { # Localized as Kanev
 					province = 5263
 
 					color = { 125 80 18 }
+
 					cultural_names = {
 						name_list_ukrainian = cn_kaniv
 					}
@@ -90652,21 +90932,6 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 					color = { 100 65 37 }
 
 				}
-				b_kraria = { # Yusseter: MPE_21332
-					province = 12789
-					
-					color = { 100 65 37 }
-				}
-				b_kodak = { # Yusseter: MPE_21333
-					province = 12790
-					
-					color = { 100 65 37 }
-				}
-				b_nikopol = { # Localized as Nikopol # Yusseter: MPE_5273
-					province = 5273
-					
-					color = { 100 65 37 }
-				}
 			}
 		}
 
@@ -90674,7 +90939,7 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 			color = { 170 136 129 }
 
 			capital = c_samar
-			
+
 			disable_regnal_numbers = yes
 
 			cultural_names = {
@@ -90724,6 +90989,12 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 					color = { 210 160 80 }
 
 				}
+				b_pokrovsk = { # Localized as Pokrovsk
+					province = 5321
+
+					color = { 210 160 80 }
+
+				}
 				b_tor = { # Localized as Tor
 					province = 5322
 
@@ -90737,22 +91008,13 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 
 				}
 			}
-			c_lozova = { # Yusseter: MPE relocation county source provinces 5321
-				color = { 130 70 0 }
-				
-				b_pokrovsk = { # Localized as Pokrovsk # Yusseter: MPE_5321
-					province = 5321
-				
-					color = { 210 160 80 }
-				}
-			}
 		}
 
 		d_don_valley = { # Localized as Don Valley
 			color = { 238 149 147 }
 
 			capital = c_sarysyn # Sarysyn
-			
+
 			disable_regnal_numbers = yes
 
 			c_sarysyn = { # Localized as Sarysyn
@@ -90810,11 +91072,6 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 					color = { 205 175 85 }
 
 				}
-				b_kayala = { # Yusseter: MPE_21365
-					province = 12826
-				
-					color = { 205 175 85 }
-				}
 			}
 			c_kazanskaya = { # Localized as Kazanskaya
 				color = { 241 157 162 }
@@ -90846,13 +91103,13 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 			}
 		}
 
-		d_kizilyedisan = {
+		d_kizilyedisan = { # Localized as Özü
 			color = { 175 154 129 }
 
 			capital = c_odessa # Odessa
-			
+
 			disable_regnal_numbers = yes
-			
+
 			cultural_names = {
 				name_list_franconian = cn_south_jedisan
 				name_list_franconian_early = cn_south_jedisan
@@ -90916,16 +91173,6 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 
 					color = { 125 90 65 }
 				}
-				b_hypanis = { # Yusseter: MPE
-					province = 12787
-				
-					color = { 125 90 65 }
-				}
-				b_kyzy_kermen = { # Yusseter: MPE_21342
-					province = 12788
-				
-					color = { 125 90 65 }
-				}
 			}
 			c_lower_dniepr = { # Localized as Lower Dniepr
 				color = { 168 149 134 }
@@ -90935,24 +91182,19 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 
 					color = { 183 125 94 }
 				}
-				b_saksagan = { # Yusseter: MPE_21343
-					province = 12791
-					
-					color = { 100 65 37 }
-				}
-				b_burgun_yedisan = { # Yusseter: MPE_21344
-					province = 12792
-					
-					color = { 100 65 37 }
+				b_nikopol = { # Localized as Nikopol
+					province = 5273
+
+					color = { 183 125 94 }
 				}
 			}
 		}
 
-		d_red_levedia = {
+		d_red_levedia = { # Localized as Yilki Su
 			color = { 191 154 123 }
 
 			capital = c_khortytsia # Khortytsia
-			
+
 			disable_regnal_numbers = yes
 
 			cultural_names = {
@@ -90971,17 +91213,17 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 
 					color = { 180 130 50 }
 				}
-				b_igren = { # Yusseter: MPE_21349
-					province = 12793
+				b_mariupol = { # Localized as Kalka
+					province = 5280
 
 					color = { 180 130 50 }
 				}
-				b_khortytsia2 = { # Yusseter: MPE_21350
-					province = 12795
+				b_kutur-ogly = { # Localized as Kutur-Ogly
+					province = 5281
 
 					color = { 180 130 50 }
 				}
-				b_kalmius = { # Yusseter: MPE_5324
+				b_donetsk = { # Localized as North Kalka
 					province = 5324
 
 					color = { 180 130 50 }
@@ -90999,122 +91241,24 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 
 					color = { 200 130 40 }
 				}
-				b_kalanchak = { # Yusseter: MPE_21355
-					province = 12801
-				
-					color = { 183 125 94 }
-				}
-				b_kilburun = { # Yusseter: MPE_21356
-					province = 12802
-				
-					color = { 183 125 94 }
-				}
-				b_eski_tavan = { # Yusseter: MPE_21357
-					province = 12803
-				
-					color = { 183 125 94 }
-				}
-				b_aslan_kermen = { # Yusseter: MPE_21358
-					province = 12804
-				
-					color = { 183 125 94 }
-				}
-			}
-			c_kalka = { # Yusseter: MPE county source provinces 5280
-				color = { 207 169 139 }
-				
-				b_hygreis = { # Yusseter: MPE_5280
-					province = 5280
-				
-					color = { 180 130 50 }
-
-					cultural_names = {
-						name_list_greek = cn_hygreis
-					}
-				}
-				b_mariupol = { # Localized as Kalka # Yusseter: MPE_21353
-					province = 12798
-				
-					color = { 180 130 50 }
-				}
-				b_donetsk = { # Localized as North Kalka # Yusseter: MPE_21354
-					province = 12800
-				
-					color = { 180 130 50 }
-				}
-			}
-			c_kamyan = { # Yusseter: MPE county source provinces 5278/21361
-				color = { 183 115 94 }
-				
-				b_kamyan = { # Yusseter: MPE_21361
-					province = 12807
-				
-					color = { 183 125 94 }
-				}
-				b_karachekrak = { # Yusseter: MPE_5278
+				b_kakovka = { # Localized as Kakovka
 					province = 5278
-				
-					color = { 183 125 94 }
-				}
-				b_kakovka = { # Localized as Kakovka # Yusseter: MPE_21362
-					province = 12808
-				
-					color = { 183 125 94 }
-				}
-			}
-			c_kyzyl_yar = { # Yusseter: MPE county source provinces 5279/21360
-				color = { 183 115 92 }
-				
-				b_taphros = { # Yusseter: MPE_5279
-					province = 5279
-				
-					color = { 183 125 94 }
-					
-					cultural_names = {
-						name_list_greek = cn_taphros
-					}
-				}
-				b_dzhenich = { # Yusseter: MPE_21360
-					province = 12806
-				
-					color = { 183 125 94 }
-				}
-				b_kyzyl_jar = { # Localized as Kyzyl Jar # Yusseter: MPE_21359
-					province = 12805
-				
-					color = { 183 125 94 }
-				}
-			}
-			c_tokmak = { # Yusseter: MPE county source provinces 5281/21352
-				color = { 185 135 50 }
-				
-				b_tokmak = { # Yusseter: MPE_5281
-					province = 5281
-				
-					color = { 180 130 50 }
-				}
-				b_kremnoi = { # Yusseter: MPE_21352
-					province = 12797
-				
-					color = { 180 130 50 }
 
-					cultural_names = {
-						name_list_greek = cn_kremnoi
-					}
+					color = { 200 130 40 }
 				}
-				b_kutur-ogly = { # Localized as Kutur-Ogly # Yusseter: MPE_21351
-					province = 12796
-				
-					color = { 180 130 50 }
+				b_kyzyl_jar = { # Localized as Kyzyl Jar
+					province = 5279
+
+					color = { 200 130 40 }
 				}
 			}
 		}
 
-		d_tana = {
+		d_tana = { # Localized as Tana
 			color = { 214 193 181 }
 
 			capital = c_tana
-			
+
 			disable_regnal_numbers = yes
 
 			cultural_names = {
@@ -91135,14 +91279,18 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 
 				}
 
-				b_tyn = { # Yusseter: MPE_21367
-					province = 12882
-				
+				b_taganrog = { # Localized as Porto Pisano
+					province = 563
+
+					cultural_names = {
+						name_list_greek = cn_tanais
+					}
+
 					color = { 205 200 95 }
 
 				}
 			}
-			c_kuzeytorg = {
+			c_kuzeytorg = { # Localized as Kuzeytorg
 				color = { 232 205 188 }
 
 				cultural_names = {
@@ -91160,31 +91308,13 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 					color = { 240 230 60 }
 				}
 			}
-			c_taganrog = { # Yusseter: MPE county source provinces 563
-				color = { 205 200 95 }
-				
-				b_karoia = { # Yusseter: MPE_563
-					province = 563
-				
-					color = { 205 200 95 }
-				}
-				b_taganrog = { # Localized as Taganrog # Yusseter: MPE_21368
-					province = 12883
-
-					cultural_names = {
-						name_list_greek = cn_tanais
-					}
-				
-					color = { 205 200 95 }
-				}
-			}
 		}
 
 		d_crimea = { # Localized as Crimea
 			color = { 247 196 189 }
 
 			capital = c_kalos_limen # c_kalos_limen
-			
+
 			disable_regnal_numbers = yes
 
 			c_kalos_limen = { # Localized as Güzliev
@@ -91213,15 +91343,17 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 					}
 
 				}
-				b_tarkhankut = { # Yusseter: MPE_21374
-					province = 12890
-				
-					color = { 110 32 44 }
+				b_kerkinitis = { # Localized as Güzliev
+					province = 5276
+
+					color = { 114 69 57 }
+
 				}
-				b_aqseyh_crimea = { # Yusseter: MPE_21375
-					province = 12891
-				
-					color = { 110 32 44 }
+				b_aqmescit = { # Localized as Aqmescit
+					province = 5330
+
+					color = { 114 69 57 }
+
 				}
 			}
 			c_perekop = { # Localized as Aqmescit
@@ -91241,98 +91373,11 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 					}
 
 				}
-				b_chongar = { # Yusseter: MPE_21380
-					province = 12896
-				
-					color = { 105 56 64 }
-				}
-				b_syvash = { # Yusseter: MPE_21381
-					province = 12897
-				
-					color = { 105 56 64 }
-				}
-				
-				b_seyitler = { # Yusseter: MPE_5331
+				b_dzhankoi = { # Localized as Canköy
 					province = 5331
-				
-					color = { 243 213 198 }
-				}
-				b_dzhankoi = { # Localized as Canköy # Yusseter: MPE_21379
-					province = 12895
-				
-					color = { 105 56 64 }
-				}
-			}
-			c_crimea = { # Yusseter: MPE county source provinces 21369/21370
-				color = { 105 56 64 }
-				
-				b_kirim = { # Yusseter: MPE_21369
-					province = 12884
-					
-					color = { 124 52 63 }
-				}
-				b_aq_kaya = { # Yusseter: MPE_21370
-					province = 12885
-					
-					color = { 124 52 63 }
-				}
-			}
-			c_guzliev = { # Yusseter: MPE county source provinces 5276/21377/21378
-				color = { 115 56 64 }
-	
-				cultural_names = {
-					name_list_russian = cn_kozlov
-					name_list_greek = cn_kerkinitis
-				}
-				
-				b_saq_crimea = { # Yusseter: MPE_5276
-					province = 5276
-				
-					color = { 223 172 164 }
-				}
-				b_qurman_crimea = { # Yusseter: MPE_21377
-					province = 12893
-				
-					color = { 110 32 44 }
-				}
-				b_karasubazar = { # Yusseter: MPE_21378
-					province = 12894
-				
-					color = { 110 32 44 }
-				}
-				b_kerkinitis = { # Localized as Güzliev # Yusseter: MPE_21376
-					province = 12892
-				
-					color = { 110 32 44 }
-		
-					cultural_names = {
-						name_list_russian = cn_kozlov
-						name_list_greek = cn_kerkinitis
-					}
-				}
-				b_aqmescit = { # Localized as Aqmescit # Yusseter: MPE_5330
-					province = 5330
-				
-					color = { 110 32 44 }
-				}
-			}
-			c_theodoro = { # Yusseter: MPE county source provinces 21371/21372/21373
-				color = { 105 56 64 }
-				
-				b_theodoro = { # Yusseter: MPE_21371
-					province = 12886
-					
-					color = { 124 52 63 }
-				}
-				b_phoullai = { # Yusseter: MPE_21372
-					province = 12887
-					
-					color = { 124 52 63 }
-				}
-				b_kalamita= { # Yusseter: MPE_21373
-					province = 12889
-					
-					color = { 124 52 63 }
+
+					color = { 121 82 63 }
+
 				}
 			}
 		}
@@ -91350,7 +91395,7 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 			color = { 246 248 212 }
 
 			capital = c_sarkel # Sarkel
-			
+
 			disable_regnal_numbers = yes
 
 			c_sarkel = { # Localized as Sarkel
@@ -91368,11 +91413,6 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 					color = { 125 80 18 }
 
 				}
-				b_semikarakary = { # Localized as Semikarakary # Yusseter: MPE_5332
-					province = 5332
-				
-					color = { 125 80 18 }
-				}
 			}
 
 			c_manych = { # Localized as Ugru
@@ -91385,6 +91425,13 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 
 				}
 
+				b_semikarakary = { # Localized as Semikarakary
+					province = 5332
+
+					color = { 125 80 18 }
+
+				}
+
 				b_yergolyk = { # Localized as Yergolyk
 					province = 5340
 
@@ -91392,23 +91439,20 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 
 				}
 
-				b_chamchev = { # Localized as Chamchev # Yusseter: MPE_5339
-					province = 5339
-				
-					color = { 100 72 15 }
-				}
 			}
 
-			c_astrakhan = { # Localized as Astrakhan
+			c_astrakhan = { # Localized as Hajji Tarkhan
 				color = { 250 254 228 }
+
 				cultural_names = {
 					name_list_great_russian = cn_astrakhan
 				}
 
-				b_astrakhan = { # Localized as Astrakhan
+				b_astrakhan = { # Localized as Hajji Tarkhan
 					province = 5311
 
 					color = { 151 118 30 }
+
 					cultural_names = {
 						name_list_great_russian = cn_astrakhan
 						name_list_italian = cn_gitarcan
@@ -91422,7 +91466,7 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 					}
 
 				}
-				b_sara = { # Localized as Sāra
+				b_sara = { # Localized as Sara
 					province = 5312
 
 					color = { 151 118 30 }
@@ -91457,27 +91501,13 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 
 				}
 			}
-			c_kuma = { # Yusseter: MPE county source provinces 21383/21384
-				color = { 145 100 38 }
-				
-				b_kale_kuma = { # Yusseter: MPE_21383
-					province = 12898
-				
-					color = { 145 100 38 }
-				}
-				b_kuma_kavkaz = { # Yusseter: MPE_21384
-					province = 12899
-				
-					color = { 145 100 38 }
-				}
-			}
 		}
 
 		d_ciscaucasia = { # Localized as Ciscaucasia
 			color = { 201 188 143 }
 
 			capital = c_samander # c_samander
-			
+
 			disable_regnal_numbers = yes
 
 			c_samander = { # Localized as Samandar
@@ -91489,27 +91519,24 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 					color = { 178 51 51 }
 
 				}
-				b_sulak = { # Yusseter: MPE_21443
-					province = 13315
-				
-					color = { 148 35 9 }
+				b_balanjar = { # Localized as Tarqū
+					province = 5304
+
+					color = { 203 76 76 }
+
 				}
-				b_kumyk = { # Yusseter: MPE_21444
-					province = 13316
-				
-					color = { 148 35 9 }
-				}
-				b_sambalut = { # Localized as Sambalut # Yusseter: MPE_21445
-					province = 13317
-				
-					color = { 148 35 9 }
+				b_sambalut = { # Localized as Balanjar
+					province = 5342
+
+					color = { 178 51 51 }
+
 				}
 			}
 
-			c_samiran = { # Localized as Samīrān
+			c_samiran = { # Localized as Qumā
 				color = { 217 206 151 }
 
-				b_samiran = { # Localized as Samīrān
+				b_samiran = { # Localized as Qumā
 					province = 5343
 
 					color = { 141 51 30 }
@@ -91527,51 +91554,23 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 					color = { 141 51 30 }
 
 				}
-				b_lotin = { # Yusseter: MPE_21448
-					province = 13320
-					
-					color = { 141 51 30 }
-				}
-				b_kayit = { # Yusseter: MPE_21449
-					province = 13321
-					
-					color = { 141 51 30 }
-				}
-				b_cisterki = { # Localized as Cisterki # Yusseter: MPE_21447
-					province = 13319
-					
-					color = { 141 51 30 }
-				}
-			}
-			c_anket = { # Yusseter: MPE county source provinces 5310/21446
-				color = { 148 35 9 }
-				
-				b_mozdok = { # Yusseter: MPE_21446
-					province = 13318
-					
-					color = { 141 51 30 }
-				}
-				b_terek2 = { # Yusseter: MPE_5310
-					province = 5310
-					
-					color = { 141 51 30 }
-				}
-				b_tserlona = { # Localized as Tserlona # Yusseter: MPE_5309
+				b_tserlona = { # Localized as Tserlona
 					province = 5309
-					
+
 					color = { 141 51 30 }
+
 				}
 			}
 		}
 
-		d_tmutarakan = { # Tamatarkha # Localized as Tmutarakan # Yusseter: MPE Add 1 consistency repaired
+		d_tmutarakan = { # Tamatarkha # Localized as Tmutarakan
 			color = { 209 185 121 }
 
 			capital = c_tmutarakan # Tamatarkha # Tmutarakan
-			
+
 			disable_regnal_numbers = yes
 
-			c_tmutarakan = { # # Localized as Tmutarakan
+			c_tmutarakan = { # Localized as Tmutarakan
 				color = { 216 201 124 }
 
 				cultural_names = {
@@ -91583,50 +91582,28 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 
 					color = { 66 55 10 }
 
-					cultural_names = {
+				}
+
+				cultural_names = {
 						name_list_greek = cn_tmutarakan
 					}
-
-				}
-				b_batacrim = { # Localized as Bata # Yusseter: MPE alias donor MPE_21385
+				b_batacrim = { # Localized as Bata
 					province = 9838
 
 					color = { 66 55 10 }
 
 				}
-				b_khegayk = { # Yusseter: MPE_21386
-					province = 12923
 
-					color = { 66 55 10 }
-
-				}
-				b_phanagoria = { # Yusseter: MPE_21387
-					province = 12924
-
-					color = { 66 55 10 }
-
-				}
-				b_utash = { # Yusseter: MPE_21388
-					province = 12925
-
-					color = { 66 55 10 }
-
-				}
-				b_samkarsh = { # Yusseter: MPE_21389
-					province = 12945
-
-					color = { 66 55 10 }
-
-				}
 			}
 
-			c_korchev = { # Localized as Bosporus # Yusseter: MPE source c_kerch moved here
+			c_korchev = { # Localized as Bosporus
 				color = { 208 189 155 }
 
-				b_kerch = { # Localized as Kerch
+				b_kerch = { # Localized as Bosporos
 					province = 562
 
 					color = { 124 52 63 }
+
 					cultural_names = {
 						name_list_old_east_slavic = cn_korchev
 						name_list_russian = cn_korchev
@@ -91644,60 +91621,15 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 					}
 
 				}
-				b_bosporos = { # Yusseter: MPE_22825
-					province = 13354
-
-					color = { 124 52 63 }
-
-				}
-				b_kimmerikon = { # Localized as Kimmerikon # Yusseter: MPE alias donor MPE_22826
+				b_kimmerikon = { # Localized as Kimmerikon
 					province = 9832
 
 					color = { 124 52 63 }
 
 				}
-				b_sauromateion = { # Yusseter: MPE_22827
-					province = 13356
 
-					color = { 124 52 63 }
-
-				}
-				b_arabat = { # Yusseter: MPE_22828
-					province = 13357
-
-					color = { 124 52 63 }
-
-				}
-				b_kazeka = { # Yusseter: MPE_22829
-					province = 13358
-
-					color = { 124 52 63 }
-
-				}
 			}
 
-			c_peshe = { # Yusseter: MPE_21390/21391/5335
-				color = { 83 61 5 }
-
-				b_peshe = { # Yusseter: MPE_21390
-					province = 12985
-
-					color = { 66 55 10 }
-
-				}
-				b_uspa = { # Yusseter: MPE_21391
-					province = 12987
-
-					color = { 66 55 10 }
-
-				}
-				b_kopa = { # Yusseter: MPE_5335
-					province = 5335
-
-					color = { 66 55 10 }
-
-				}
-			}
 		}
 
 		d_azov = { # Localized as Azov
@@ -91727,23 +91659,19 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 
 				}
 
-				b_koisug = { # Yusseter: MPE_21392
-					province = 13129
-				
+				b_chamchev = { # Localized as Chamchev
+					province = 5339
+
 					color = { 100 72 15 }
-				}
-				b_chubur = { # Yusseter: MPE_21393
-					province = 13134
-				
-					color = { 100 72 15 }
+
 				}
 			}
 
-			c_kuban = { # Localized as Kuban # Yusseter: MPE Add 1 consistency repaired
+			c_kuban = { # Localized as Kuban
 				color = { 231 185 93 }
 
-				b_kuban = { # Localized as Kuban # Yusseter: MPE_21394
-					province = 13158
+				b_kuban = { # Localized as Kuban
+					province = 5335
 
 					color = { 66 55 10 }
 
@@ -91752,12 +91680,7 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 					}
 
 				}
-				b_lukuka = { # Yusseter: MPE_21395
-					province = 13160
 
-					color = { 66 55 10 }
-
-				}
 				b_papagia = { # Localized as Papagia
 					province = 5289
 
@@ -91805,11 +91728,6 @@ e_caspian-pontic_steppe = { # Localized as Sarı Düz
 
 					color = { 83 61 5 }
 
-				}
-				b_balzimachi = { # Yusseter: MPE_21396
-					province = 13270
-				
-					color = { 83 61 5 }
 				}
 			}
 

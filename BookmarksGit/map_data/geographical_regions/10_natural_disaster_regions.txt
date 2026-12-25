@@ -148,7 +148,6 @@ dnieper_river_region = { # Dnieper River
 		c_korsun c_priluk c_drutsk c_rzheva # Yusseter
 	
 		c_khorol c_lubno c_vasilev c_korsun_ros c_kanev c_volodarev c_oster c_pesochen c_sakov c_lyubech c_unenezh c_vsevolozh c_rechitsa c_zarub c_krechjut c_jelnja c_mogilev c_dorogobuzh c_kasplja c_verzhavsk c_fominsk # Yusseter
-		c_kalka c_kamyan c_kyzyl_yar c_tokmak
 	}
 }
 daugava_river_region = { # Daugava River
@@ -183,7 +182,6 @@ volga_river_region = { # Volga River
 don_river_region = { # Don River
 	counties = {
 		c_voronezh c_karatayak c_oskol c_khopyor c_kazanskaya c_golden_hills c_sarkel c_tana c_azov
-		c_taganrog # Yusseter
 	}
 }
 guadiana_river_region = { # Guadiana River

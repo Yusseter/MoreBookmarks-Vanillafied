@@ -103,6 +103,10 @@ armenia_heresy_region = {
 		d_khazaria
 		d_azov
 		d_alania
+		d_east_alania
+		d_durdzuketi
+		d_ghumik
+		d_sarir
 		d_ciscaucasia
 		d_taron
 		d_tao-klarjeti
@@ -116,17 +120,16 @@ armenia_heresy_region = {
 		d_albania
 		d_derbent
 		d_zichia
+		d_kasogia
 	
 		d_ayrarat d_mingrelia d_meshketi # Yusseter
 	
 		d_xlat d_qazwin d_ruyan d_ardabil d_mugan # Yusseter
-		d_ossetia d_simsir # Yusseter
 	}
 	counties = { # Yusseter
 		c_theodosiopolis c_sper c_dzopk
 	
 		c_basean c_karin c_maragha c_mayanij c_anjarud # Yusseter
-		c_peshe
 	}
 }
 
@@ -877,6 +880,7 @@ constantinople_pentarch_region = {
 		d_imeretia
 		d_racha
 		d_zichia
+		d_kasogia
 		d_kartli
 		d_hereti
 		d_kakheti
@@ -940,6 +944,10 @@ constantinople_pentarch_region = {
 		d_khazaria
 		d_azov
 		d_alania
+		d_east_alania
+		d_durdzuketi
+		d_ghumik
+		d_sarir
 		d_ciscaucasia
 		d_kiev
 		d_turov
@@ -974,13 +982,11 @@ constantinople_pentarch_region = {
 		d_adrianoupolis d_galich d_yaroslavl d_uglich d_meshketi d_zavrsje d_donjikraji c_knin c_bribir d_pagania d_cetina d_peremyshl d_lutsk d_boleron d_archipelago d_neopatras d_aulon d_negroponte d_lakedaimonia d_polimlje d_nis d_sredets d_neokastra d_mylasa d_amaseia d_mingrelia d_orhei d_vod d_rusa d_beloozero d_bezichi d_vitebsk d_pronsk d_murom d_obonezhye # Yusseter
 	
 		d_terebovl d_zvenigorod d_hellespontos d_lycaonia d_pisidia d_dorogichin # Yusseter
-		d_ossetia d_simsir # Yusseter
 	}
 	counties = { # Yusseter
 		c_gardman
 	
 		c_tavush # Yusseter
-		c_avaria c_balanjar c_darginia c_didoeti
 	}
 }
 

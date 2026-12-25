@@ -12869,8 +12869,8 @@ shah_jalal = {
 }
 
 abaza = {
-	county = c_besinada
-	barony = b_etzeri
+	county = c_maghas
+	barony = b_maghas
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -14878,7 +14878,7 @@ volga = {
 }
 
 zichia = {
-	county = c_zichia
+	county = c_nikopsis
 
 	county_holder_character_modifier = {
 		raid_speed = 0.1
@@ -18669,7 +18669,7 @@ gaxian_cave = {
 
 # Rekom, the shrine of Uastyrdzhi in the Tsei gorge of the upper Ardon
 rekom = {
-	county = c_cabardinia
+	county = c_alagir
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -18697,7 +18697,7 @@ rekom = {
 
 # Tbau, the mountain above the Dargavs gorge, sacred to Uacilla of thunder and harvest
 tbau = {
-	county = c_besinada # Yusseter: c_maghas
+	county = c_alagir
 
 	county_holder_character_modifier = {
 		monthly_prestige_gain_mult = 0.05

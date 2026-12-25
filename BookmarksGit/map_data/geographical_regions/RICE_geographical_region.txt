@@ -277,9 +277,6 @@ RICE_northern_europe_region = {
 	
 		d_nantes d_lille # Yusseter
 	}
-	counties = { # Yusseter
-		c_peshe
-	}
 }
 
 
@@ -721,17 +718,13 @@ RICE_ivory_center_europe_region = {
 	duchies = {
 		#Pontic Steppe
 		d_yedisan d_levedia d_don_valley d_khazaria d_ciscaucasia d_itil d_crimea d_alania d_azov d_pecheneg
+		d_east_alania d_durdzuketi d_ghumik d_sarir
 		#Volga Bulgaria
 		d_volga_bulgaria d_kazan d_bashkiria d_voronezh d_mordvinia d_chuvashia d_khopyor d_ural d_udmurtia d_martyuba d_uraltau d_aqtobe d_jalmat d_vogulia d_perm		
 	
 		d_pechera d_jugra d_samoyad # Yusseter
 	
 		d_gajny d_sovkar d_kalmez d_vyatka d_inva d_osa d_cilma d_izva d_shchugor d_ylydz d_pechora_jyv d_kolva d_adzva # Yusseter
-		d_ossetia d_simsir # Yusseter
-	}
-	counties = { # Yusseter
-		c_peshe
-		c_avaria c_balanjar c_darginia c_didoeti
 	}
 }
 
@@ -1021,16 +1014,13 @@ RICE_volga_dnieper_trade_region = {
 		d_bukovina d_moldova d_bugeac
 		#Pontic Steppe
 		d_yedisan d_levedia d_don_valley d_khazaria d_ciscaucasia d_itil d_crimea d_alania d_azov d_pecheneg
+		d_east_alania d_durdzuketi d_ghumik d_sarir
 		#Volga Bulgaria
 		d_volga_bulgaria d_kazan d_bashkiria d_voronezh d_mordvinia d_chuvashia d_khopyor d_ural d_udmurtia d_martyuba d_uraltau d_aqtobe d_jalmat d_vogulia d_perm
 	
 		d_orhei d_pechera d_jugra d_samoyad d_vym d_sysola d_udora # Yusseter
 	
 		d_gajny d_sovkar d_kalmez d_vyatka d_inva d_osa d_cilma d_izva d_shchugor d_ylydz d_pechora_jyv d_kolva d_adzva d_luza d_kulom # Yusseter
-		d_ossetia d_simsir # Yusseter
-	}
-	counties = { # Yusseter
-		c_avaria c_balanjar c_darginia c_didoeti c_peshe
 	}
 }
 

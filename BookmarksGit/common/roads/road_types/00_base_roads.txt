@@ -13962,10 +13962,8 @@ khortytsia_to_tana_road = {
 	provinces = {
 		557 #KHORTYTSIA
 		5324 #DONETSK
-		12798 #MARIUPOL # Yusseter
 		5280 #MARIUPOL
 		563 #TAGANROG
-		12883 #TAGANROG # Yusseter
 		596 #TANA
 	}
 }
@@ -18786,11 +18784,8 @@ odessa_to_khortytsia_road = {
 	provinces = {
 		543 #OKACHIV
 		542 #OLBIA_ETEL
-		12787 #HYPANIS # Yusseter
 		5269 #KHERSON
-		12792 #BURGUN_YEDISAN # Yusseter
 		5272 #BERYSLAV
-		12791 #SAKSAGAN # Yusseter
 		5273 #NIKOPOL
 		5274 #DNIPRO
 		8563 #RIVER_DNIEPER
@@ -20741,7 +20736,6 @@ samar_to_khortytsia_road = {
 	tier = 0
 	provinces = {
 		556 #SAMAR
-		12793 #IGREN # Yusseter
 		557 #KHORTYTSIA
 	}
 }
@@ -21049,9 +21043,7 @@ sarysyn_to_tana_road = {
 	provinces = {
 		595 #SARYSYN
 		5291 #SIYAHTEPE
-		594 #KAZARKI # Yusseter
 		5290 #GOLDEN_HILLS
-		12882 #TYN # Yusseter
 		596 #TANA
 	}
 }
@@ -23612,10 +23604,7 @@ tmutarakan_to_sarkel_road = {
 	tier = 1
 	provinces = {
 		598 #TMUTARAKAN
-		12925 #UTASH # Yusseter
 		5335 #KUBAN
-		12987 #USPA # Yusseter
-		13158 #KUBAN # Yusseter
 		5289 #PAPAGIA
 		5338 #TIKHON
 		5340 #YERGOLYK
@@ -23628,13 +23617,10 @@ tmutarakan_to_tana_road = {
 	tier = 0
 	provinces = {
 		598 #TMUTARAKAN
-		12925 #UTASH # Yusseter
 		5335 #KUBAN
-		12987 #USPA # Yusseter
 		5336 #SOLENY
 		5337 #CHELBASKA
 		599 #YASENI
-		13134 #CHUBUR # Yusseter
 		597 #AZOV
 		596 #TANA
 	}

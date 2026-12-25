@@ -30711,6 +30711,92 @@ c_kerch = {
 
 }
 
+c_gothia = { # Gotthia
+	540.1.1 = {
+		liege = "e_byzantium"
+	}
+	560.1.1 = {
+		liege = "d_cherson"
+	}
+	752.1.1 = {
+		holder = 145851 # Sebastos Pyrrogenes
+		government = administrative_government
+	}
+	793.1.1 = {
+		government = feudal_government
+	}
+	839.1.1 = {
+		liege = e_byzantium
+		holder = 145932 # Petronas Kamateros
+		government = administrative_government
+	}
+	936.1.1 = {
+		holder = 1500525 # Placeholder Strategos of Cherson in 936
+	}
+	991.1.1 = {
+		liege = d_cherson
+		holder = 1232333 # Michael Chersonites, Strategos of Cherson 1005
+	}
+	1013.1.1 = {
+		holder = 1500410 # Nikephoros Iasites
+	}
+	1040.1.1 = {
+		holder = 1500328 # Leon Alyates. Strategos and Patrikios, noted on a seal dated to around 1050
+	}
+	1063.1.1 = {
+		holder = 1232163 # Michael Kataphloros
+	}
+	1075.1.1 = {
+		holder = 70417 # Konstantinos Dalassenos
+	}
+	1090.1.1 = {
+		holder = 70416 # Damianos Dalassenos
+	}
+	1101.1.1 = {
+		holder = 1232240 # Nikephoros Iasites
+	}
+	1118.1.1 = {
+		holder = 223023 # Ioannes Komnēnos
+	}
+	1143.4.8 = {
+		holder = 1232328 # Leon Glabas
+	}
+	1180.9.24 = {
+		holder = 215531 # Alexios Komnēnos
+	}
+	1183.9.24 = {
+		holder = 215529 # Andronikos Komnēnos
+	}
+	1185.9.12 = {
+		holder = 215500 # Isaakios Ángelos
+	}
+	1186.1.1 = {
+		holder = 215039 # Katakalon Ghabrás
+	}
+	1204.4.1 = {
+		government = feudal_government
+	}
+	1204.5.16 = {
+		government = administrative_government
+	}
+	1205.1.1 = {
+		holder = 1500367 # placeholder Ghabrás
+		government = administrative_government
+	}
+	1230.1.1 = {
+		holder = 1500366 # placeholder Ghabrás
+	}
+	1252.1.1 = {
+		holder = 1500365 # placeholder Ghabrás
+	}
+	1296.1.1 = {
+		holder = 1500364 # placeholder Ghabrás
+	}
+	1325.1.1 = {
+		holder = 1500363 # Demetrios-Khiutani Ghabrás
+	}
+}
+
 
 c_kalos_limen = {
 

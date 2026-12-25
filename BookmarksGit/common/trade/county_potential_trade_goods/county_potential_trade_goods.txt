@@ -236,6 +236,7 @@ trade_good_medicaments = {
 		c_kerak
 		c_bakuya
 		c_mokk
+		c_afips
 		c_apahunik
 		c_theodosiopolis
 		c_laodikeia
@@ -515,7 +516,6 @@ trade_good_horses = {
 
 
 		c_kaisereia
-		c_maghas # Yusseter
 		c_dhofar
 		c_aden
 		c_jawf-al-yamani
@@ -527,6 +527,7 @@ trade_good_horses = {
 		c_shirvan
 		#c_maskat # Yusseter
 		c_don_portage
+		c_maskat
 		c_artaani
 
 
@@ -1289,14 +1290,6 @@ trade_good_horses = {
 		c_zezhou
 		c_zhuozhou
 		# Yusseter 1
-		c_alania
-		c_anket
-		c_besinada
-		c_kamyan
-		c_kyzyl_yar
-		c_lezgin
-		c_lozova
-		c_maskut
 	}
 }
 
@@ -1853,6 +1846,12 @@ trade_good_honey = {
 
 
 		c_hereti
+		c_nikopsis
+		c_maurolaco
+		c_zichia
+		c_shkhaguashe
+		c_afips
+		c_khunzakh
 		c_wajh
 		c_biqa_aziz
 		c_balqa
@@ -3022,10 +3021,6 @@ trade_good_honey = {
 		c_zichuan
 		c_zizhou_2
 		# Yusseter 1
-		c_abdzakh
-		c_kemirgho
-		c_shapsug
-		c_ubykh
 	}
 }
 
@@ -4172,13 +4167,20 @@ trade_good_cattle = {
 		c_svaneti
 		c_bedia
 		c_odishi
-		c_maghas # Yusseter
-		c_derbent # Yusseter
 		c_gushtasfi
 		c_shaki
 		c_didoeti
 		c_philan
+		c_qaytaq
+		c_akusha
+		c_andi # stand-in for the mountain cattle of the Dagestani highland communities
 		c_jiqeti
+		c_zichia
+		c_shkhaguashe
+		c_afips
+		c_sunzha
+		c_shatoy # stand-in for the mountain cattle of the Vainakh communities
+		c_ghlighvi # stand-in for the mountain cattle of the Vainakh communities
 		c_kambechovani
 		c_pkhovi
 		c_tusheti
@@ -5649,15 +5651,6 @@ trade_good_cattle = {
 		c_zhongzhou
 		c_zhuozhou
 		# Yusseter 1
-		c_abdzakh
-		c_avaria
-		c_balanjar
-		c_darginia
-		c_durdzukia
-		c_gumik
-		c_kemirgho
-		c_malkhia
-		c_simsir
 	}
 }
 
@@ -5742,6 +5735,7 @@ trade_good_copper = {
 		c_nagato
 		c_shawbak
 		c_dzoraget
+		c_zirihgaran
 		c_turuberan
 		c_karin
 
@@ -6982,8 +6976,6 @@ trade_good_fish = {
 		c_veneto
 		c_grado
 		c_kerch
-		c_zichia # Yusseter
-		c_derbent # Yusseter
 		c_persarmenia
 		c_arberani
 		c_vaspurakan
@@ -7762,18 +7754,6 @@ trade_good_fish = {
 
 		c_zhangzhou
 		# Yusseter 1
-		c_anket
-		c_balanjar
-		c_crimea
-		c_gumik
-		c_guzliev
-		c_kalka
-		c_kamyan
-		c_kyzyl_yar
-		c_simsir
-		c_taganrog
-		c_theodoro
-		c_tokmak
 		c_bungo
 	}
 }
@@ -9230,8 +9210,6 @@ trade_good_fruit = {
 		c_zhengzhou
 		c_zichuan
 		# Yusseter 1
-		c_alania
-		c_besinada
 		c_aru
 	}
 }
@@ -11009,10 +10987,23 @@ trade_good_grain = {
 		c_kakheti
 		c_maskat
 		c_kambechovani
+		c_nikopsis
+		c_maurolaco
+		c_shkhaguashe
+		c_maghas
+		c_kyafar
+		c_arkhyz
+		c_khumara
+		c_cabardinia
+		c_alagir
+		c_sunzha
+		c_derbent
+		c_tabasaran
 		c_kukheti
 
 		c_shaki
 		c_bakuya
+		c_shabaran
 		c_albania
 		c_aran
 		c_utik
@@ -11966,20 +11957,6 @@ trade_good_grain = {
 		c_yizhou_1
 		c_zhengzhou
 		# Yusseter 1
-		c_abdzakh
-		c_crimea
-		c_digoria
-		c_guzliev
-		c_iron
-		c_lezgin
-		c_maikop
-		c_maskut
-		c_ossetia
-		c_shapsug
-		c_skhimar
-		c_tapanta
-		c_theodoro
-		c_ubykh
 	}
 }
 
@@ -12248,6 +12225,11 @@ trade_good_hemp = {
 		c_tongchuan
 		c_tongzhou_1
 		c_em_dutulun
+		c_nikopsis
+		c_maurolaco
+		c_zichia
+		c_shkhaguashe
+		c_afips
 		c_masyaf
 		c_karabalgasun
 		c_karakorum
@@ -12292,11 +12274,7 @@ trade_good_hemp = {
 		c_zhuozhou
 		c_zongzhou
 		# Yusseter 1
-		c_abdzakh
 		c_jianchang
-		c_kemirgho
-		c_shapsug
-		c_ubykh
 	}
 }
 
@@ -12584,6 +12562,7 @@ trade_good_iron = {
 
 
 		c_guria
+		c_zirihgaran
 		c_dorpat
 		c_osel
 		c_ajlun
@@ -13007,7 +12986,6 @@ trade_good_millet = {
 		c_opole
 		c_poznanska
 		c_adrianopolis
-		c_maghas # Yusseter
 
 
 
@@ -13908,16 +13886,6 @@ trade_good_millet = {
 		c_dezhou
 		c_cangzhou
 		# Yusseter 1
-		c_anket
-		c_crimea
-		c_guzliev
-		c_kalka
-		c_kamyan
-		c_kyzyl_yar
-		c_lozova
-		c_taganrog
-		c_theodoro
-		c_tokmak
 	}
 }
 
@@ -15685,6 +15653,7 @@ trade_good_spices = {
 
 
 		c_pursat
+		c_derbent
 		c_JAV_lumajang
 		c_JAV_kalingga
 		c_JAV_galuh
@@ -15837,10 +15806,6 @@ trade_good_stone = {
 		c_dalhem
 		c_namur
 		c_chiavenna
-		c_zichia # Yusseter
-		c_cabardinia # Yusseter
-		c_derbent # Yusseter
-		c_maskat # Yusseter: c_shabaran
 		# Other regions
 
 
@@ -16388,6 +16353,7 @@ trade_good_stone = {
 
 		c_awa
 		c_hizen
+		c_shabaran
 		c_yanbu
 		c_suriya
 
@@ -17039,6 +17005,7 @@ trade_good_wine = {
 		c_trebizond
 		c_theodosia
 		c_kerch
+		c_gothia
 		c_kyzistra
 		c_anamur
 		c_seleucia
@@ -17158,6 +17125,7 @@ trade_good_wine = {
 		c_tori
 		c_samshvilde
 		c_hereti
+		c_qaytaq
 		c_baalbek
 		c_damascus
 		c_tripoli
@@ -17366,10 +17334,6 @@ trade_good_wine = {
 		c_kasmira
 		c_gurjaratra
 		c_khetaka
-		c_balanjar
-		c_darginia
-		c_gumik
-		c_simsir
 	}
 }
 
@@ -18004,6 +17968,7 @@ trade_good_wood = {
 
 		c_kaisereia
 		c_euchaita
+		c_gothia
 
 
 
@@ -18053,8 +18018,6 @@ trade_good_wood = {
 		c_guria
 		c_kakheti
 		c_hereti
-		c_zichia # Yusseter
-		c_cabardinia # Yusseter
 		c_lakz_east
 		c_lakz_west
 
@@ -19975,14 +19938,7 @@ trade_good_wood = {
 		c_zongzhou
 		c_zuining
 		# Yusseter 1
-		c_crimea
-		c_guzliev
 		c_jianchang
-		c_kalka
-		c_lozova
-		c_taganrog
-		c_theodoro
-		c_tokmak
 		c_aru
 		c_baishan
 	}
@@ -20895,6 +20851,7 @@ trade_good_wool = {
 		c_policastro
 		c_eboli
 		c_kerch
+		c_gothia
 		c_theodosia
 		c_helenopontus
 
@@ -20970,18 +20927,32 @@ trade_good_wool = {
 		c_samshvilde
 		c_trialeti
 		c_hereti
+		c_nikopsis
+		c_maurolaco
 		c_jiqeti
 		c_zichia
 		c_maghas
+		c_kyafar
+		c_arkhyz
+		c_khumara
 		c_cabardinia
+		c_alagir
 		c_didoeti
 		c_philan
+		c_qaytaq # stand-in for the flocks of the Dagestani highland communities, unrecorded before 1337
+		c_zirihgaran # stand-in for the flocks of the Dagestani highland communities, unrecorded before 1337
+		c_akusha # stand-in for the flocks of the Dagestani highland communities, unrecorded before 1337
+		c_khunzakh # stand-in for the flocks of the Dagestani highland communities, unrecorded before 1337
+		c_andi # stand-in for the flocks of the Dagestani highland communities, unrecorded before 1337
 		c_don_portage
+		c_shatoy # stand-in for the flocks of the Vainakh mountain communities, unrecorded before 1337
+		c_ghlighvi # stand-in for the flocks of the Vainakh mountain communities, unrecorded before 1337
 		c_derbent
+		c_tabasaran
 		c_utik
 		c_albania
+		c_shabaran
 		c_shirvan
-		c_maskat # Yusseter: c_shabaran
 		c_lakz_east
 		c_lakz_west
 		c_genoa
@@ -22376,33 +22347,6 @@ trade_good_wool = {
 		c_zichuan
 		c_zuining
 		# Yusseter 1
-		c_alania
-		c_avaria
-		c_balanjar
-		c_besinada
-		c_crimea
-		c_darginia
-		c_digoria
-		c_durdzukia
-		c_gumik
-		c_guzliev
-		c_iron
-		c_kalka
-		c_kamyan
-		c_kemirgho
-		c_kyzyl_yar
-		c_lozova
-		c_maikop
-		c_malkhia
-		c_ossetia
-		c_shapsug
-		c_simsir
-		c_skhimar
-		c_taganrog
-		c_tapanta
-		c_theodoro
-		c_tokmak
-		c_ubykh
 		c_baishan
 	}
 }

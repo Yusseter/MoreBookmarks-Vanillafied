@@ -55094,6 +55094,8 @@ c_BAL_northyongwon = {
 	730.1.1 = {
 		holder = BalhaeGo3_1  # Wuzi
 		liege = k_balhae
+
+		government = meritocratic_government # Yusseter
 	}
 	
 	735.9.30 = {

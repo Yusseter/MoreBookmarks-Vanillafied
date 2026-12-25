@@ -85,7 +85,6 @@ tgp_gan_region = {
 }
 tgp_gui_region = {
 	duchies = {
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 		d_guiguan d_yongguan
 	}
 	counties = { # Yusseter

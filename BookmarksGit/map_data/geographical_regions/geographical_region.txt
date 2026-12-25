@@ -5416,7 +5416,7 @@ tgp_silk_road_transcaspia_region = {
 }
 
 tgp_silk_road_occident_region = {
-	kingdoms = { # Yusseter
+	kingdoms = {
 		k_nikaea
 		k_anatolia
 		k_pontus
@@ -5428,12 +5428,9 @@ tgp_silk_road_occident_region = {
 		k_antioch
 	}
 	duchies = {
-		d_thrace d_aegean_islands
-	
-		d_archipelago # Yusseter
-		d_albania
+		d_thrace d_aegean_islands d_archipelago
 	}
-	counties = { # Yusseter
+	counties = {
 		c_ainos c_apros c_kalliopolis
 	}
 }

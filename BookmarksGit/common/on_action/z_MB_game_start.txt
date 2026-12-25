@@ -11429,7 +11429,6 @@ MB_contracts = {
 				}
 			}
 			
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 			title:d_guiguan.holder ?= {
 				hidden_effect = {
 					if = {
@@ -12311,7 +12310,6 @@ MB_contracts = {
 				}
 			}
 			
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 			title:d_guiguan.holder ?= {
 				hidden_effect = {
 					if = {
@@ -14442,7 +14440,6 @@ MB_contracts = {
 					}
 				}
 			}
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: k_liao_zhongjing has second mapping to k_raole; manual review needed.
 			title:k_liao_zhongjing.holder ?= {
 				hidden_effect = {
 					if = {

@@ -650,8 +650,7 @@ e_huang_qi = {
 
 #Kingdoms#
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_jiangnanxi_china, k_jiangxi to k_jiangxi
-k_jiangxi = { 
+k_jiangxi = { # Yusseter: k_jiangnanxi_china
 
 	#976.1.1 = { holder = chengan_wang_001 liege = h_china } #Wang Ming - made prefect
 	#979.1.1 = { holder = song_zhang_0120 } #Zhang Weide - prefect in Taiping Xingguo era
@@ -766,7 +765,6 @@ k_jiangxi = {
 	1300.1.1 = { holder = SEAsiaMMB283 }
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_qin_china, k_jingzhaofu, k_shaanxi to k_guannei
 k_guannei = { # Yusseter: Merged k_yongxingjun_china history.
 		
 	766.1.1 = { change_development_level = 12 }
@@ -904,8 +902,7 @@ k_guannei = { # Yusseter: Merged k_yongxingjun_china history.
 	1144.1.1 = { holder = 0 }
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_zhou_china, k_jingxi, k_liang_china, k_bianjing, k_henan to k_henan
-k_henan = {
+k_henan = { # Yusseter: k_zhou_china, k_jingxi, k_liang_china, k_bianjing
 
 	766.1.1 = { change_development_level = 16 }
 	936.1.1 = { change_development_level = 18 }
@@ -1032,8 +1029,7 @@ k_henan = {
 	}
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_zhao_china, k_hebeidong, k_hebei_east to k_hebei
-k_hebei = {
+k_hebei = { # Yusseter: k_zhao_china, k_hebeidong, k_hebei_east
 
 	#Jin#	#Later Liang
 	700.1.11 = { de_jure_liege = e_great_liao }
@@ -1098,8 +1094,7 @@ k_hebei = {
 	}
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_jinghubei, k_jingnan, k_jingxinan, k_huguang to k_shannan
-k_shannan = {
+k_shannan = { # Yusseter: k_jinghubei, k_jingnan, k_jingxinan, k_huguang
 	850.1.1 = { change_development_level = 13 }
 	900.1.1 = { change_development_level = 16 }
 	999.1.1 = {
@@ -1200,8 +1195,7 @@ k_shannan = {
 	1310.1.1 = { holder = SEAsiaMMBMongol2	}
 }
 
-# EAST_TITLE_REWRITE_COLLISION: k_chu_china, k_jinghunan to k_hunan
-k_hunan = {
+k_hunan = { # Yusseter: k_chu_china, k_jinghunan
 	850.1.1 = { change_development_level = 13 }
 	900.1.1 = { change_development_level = 16 }
 	1000.1.1 = { change_development_level = 18 }
@@ -1270,8 +1264,7 @@ k_hunan = {
 	}
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_yue_china, k_liangzhe, k_jiangzhe to k_liangzhe
-k_liangzhe = {
+k_liangzhe = { # Yusseter: k_yue_china, k_jiangzhe
 	766.1.1 = { change_development_level = 14 }
 	936.1.1 = { change_development_level = 15 }
 	941.9.17 = {
@@ -1362,8 +1355,7 @@ k_liangzhe = {
 	1310.1.1 = { holder = SEAsiaMMB277	}
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_qi_china, k_jingdongdong, k_shandong_east to k_qingxu
-k_qingxu = {
+k_qingxu = { # Yusseter: k_qi_china, k_jingdongdong, k_shandong_east
 	800.1.1 = { change_development_level = 15 }
 	900.1.1 = { change_development_level = 20 }
     1050.1.1 = { change_development_level = 25 }
@@ -1450,8 +1442,7 @@ k_qingxu = {
 	
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_yan_china to k_youji
-k_youji = {
+k_youji = { # Yusseter: k_yan_china
 	766.1.1 = { change_development_level = 14 }
 	936.1.1 = { change_development_level = 18 }
 	952.8.28 = {
@@ -1516,8 +1507,7 @@ k_youji = {
 	
 }
 
-# EAST_TITLE_REWRITE_COLLISION: k_shu_china, k_chengdufu, k_sichuan to k_xichuan
-k_xichuan = {
+k_xichuan = { # Yusseter: k_shu_china, k_chengdufu, k_sichuan
 	766.1.1 = { change_development_level = 7 }
 	936.1.1 = { change_development_level = 9 }
 	1005.8.8 = {
@@ -1595,8 +1585,7 @@ k_xichuan = {
 	1310.1.1 = { holder = SEAsiaMMBMongol4 }
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_han_china, k_lizhou to k_xingyuan
-k_xingyuan = {
+k_xingyuan = { # Yusseter: k_han_china, k_lizhou
 	300.1.1 = { change_development_level = 7 }
     1066.1.1 = { change_development_level = 20 }
 	769.11.1 = { name = "SHANNANWEST"  }
@@ -1637,7 +1626,6 @@ k_xingyuan = {
 	#1133.7.1 = { holder = anyang_wang_002 } #Wang Si
 	1134.4.26 = { holder = song_general_021
 				effect = {
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_nanzheng_china has second mapping to c_jizhou_2; manual review needed.
 					set_capital_county = title:c_xingyuan
 				}
 	} #吴玠
@@ -1729,8 +1717,7 @@ k_kuizhou = {
 	1285.1.1 = {  }
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_jin_china, k_hedong_china, k_hedong_north to k_hedong
-k_hedong = {
+k_hedong = { # Yusseter: k_jin_china, k_hedong_china, k_hedong_north
 	700.1.11 = { de_jure_liege = e_great_liao }
 	766.1.1 = { change_development_level = 12 }
 	926.5.15 = {
@@ -1935,8 +1922,7 @@ k_xia_china = {
 
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_longxi_china, k_qinfeng, k_longxi_china to k_longxi_china
-k_longxi_china = {
+k_longxi_china = { # Yusseter: k_qinfeng
 
 	300.1.1 = { change_development_level = 7 }
 	1065.10.19 = {
@@ -2027,8 +2013,7 @@ k_longxi_china = {
 	1225.1.1 = { holder = 0 }
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_wu_china, k_huainandong to k_huainan
-k_huainan = {
+k_huainan = { # Yusseter: k_wu_china, k_huainandong
 	766.1.1 = { change_development_level = 14 }
 	936.1.1 = { change_development_level = 16 }
 	1001.1.1 = {
@@ -2170,8 +2155,7 @@ k_jiangdong = {
 
 }
 
-# EAST_TITLE_REWRITE_COLLISION_TARGET: Yusseter: k_min, k_fujian to k_fujian
-k_fujian = {
+k_fujian = { # Yusseter: k_min
 	766.1.1 = { change_development_level = 14 }
 	936.1.1 = { change_development_level = 15 }
 	945.2.14 = {
@@ -2296,8 +2280,7 @@ k_lingxi = {
 	}
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_nanyue_china, k_guangnandong to k_lingnan
-k_lingnan = {
+k_lingnan = { # Yusseter: k_nanyue_china, k_guangnandong
 	300.1.1 = { change_development_level = 3 }
 	998.8.25 = {
 		holder = 0
@@ -4020,7 +4003,6 @@ d_jingyuan = {
 	961.8.22 = { holder = 1400460 } #Zhang Duo
 	970.3.7 = { holder = 0 }
 
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yuanzou_xia_china has second mapping to c_xiaoguan; manual review needed.
 	1041.11.14 = { effect = { set_capital_county = title:c_yuanzhou_2 } }
 	1064.1.1 = { holder = 1402042 } #Wang Su
 	1073.4.20 = {
@@ -4652,8 +4634,7 @@ d_xichuan = {
 	1310.1.1 = { holder = SEAsiaMMBMongol4 }
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: d_dongchuan_china to d_dongchuan
-d_dongchuan = {
+d_dongchuan = { # Yusseter: d_dongchuan_china
 	#劍南東川/武德軍
 	#梓州路 (1001.4.5-) 【詔分川峽轉運使為益、梓、利、夔四路，梓州路總梓、遂、果、資、普、榮、昌、渠、合、戎、瀘、懷安、廣安、富順凡十四州、軍、監】
 	#
@@ -5102,7 +5083,6 @@ d_xingyuan = {
 	#1133.7.1 = { holder = anyang_wang_002 } #Wang Si
 	1134.4.26 = { holder = song_general_021
 				effect = {
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_nanzheng_china has second mapping to c_jizhou_2; manual review needed.
 					set_capital_county = title:c_xingyuan
 				}
 	} #吴玠
@@ -9565,8 +9545,7 @@ d_shuofang = {
 
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: d_hezhong1_china, d_shaanguo_china to d_shanguo
-d_shanguo = {
+d_shanguo = { # Yusseter: d_hezhong1_china, d_shaanguo_china
 
 	#Jin
 	#1125.1.1 = { # Yusseter
@@ -10391,8 +10370,7 @@ d_yuncao = {
 		holder = OnggiradDes4  # Boralki succeeds Molon
 	}
 }
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: d_jizhou_china, d_yiding_china to d_yideng
-d_yideng = {
+d_yideng = { # Yusseter: d_jizhou_china, d_yiding_china
 
 	766.1.1 = { change_development_level = 14 }
 	817.1.1 = {
@@ -10549,7 +10527,6 @@ d_yideng = {
 
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: d_xuandezhou_china to d_sanggan
 #d_sanggan = {
 #
 #	1124.1.1 = {
@@ -17210,7 +17187,6 @@ c_fengzhou = {
 	870.1.1 = { holder = wugong_su_090 } #Su Hongjing
 	879.1.1 = { holder = 1406389 } #Qiu Gongyu
 	882.1.1 = { holder = 1406390 } #Jing Duan
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_zhaowu has second mapping to d_xingfeng; manual review needed.
 	886.2.20 = { holder = 1403316 #liege = d_zhaowu # Yusseter: For non-Yusseter bug
 	} #Yang Cheng
 	887.1.30 = { holder = 1403315 } #Man Cun - prefect
@@ -17314,8 +17290,7 @@ c_fengzhou = {
 	}
 }
 
-# EAST_TITLE_REWRITE_COLLISION: direct c_xingzhou_hanzhong_china -> c_xingqing; target already exists in history_titles; manual merge needed.
-c_xingqing = {
+c_xingqing = { # Yusseter: c_xingzhou_hanzhong_china
 	#沮縣
 	#武興郡
 	#順政郡
@@ -17342,7 +17317,6 @@ c_xingqing = {
 	870.1.1 = { holder = wugong_su_090 } #Su Hongjing
 	879.1.1 = { holder = 1406389 } #Qiu Gongyu
 	882.1.1 = { holder = 1406390 } #Jing Duan
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_zhaowu has second mapping to d_xingfeng; manual review needed.
 	886.10.2 = { holder = 1403315 #liege = d_zhaowu # Yusseter: For non-Yusseter bug
 	} #Man Cun - prefect
 	892.7.30 = { holder = 1400635 } #Li Maozhen
@@ -17501,12 +17475,10 @@ c_lizhou_2 = {
 	886.4.10 = { holder = 1400969 } #Lu Wo
 	886.5.13 = { holder = 1400667 } #Wang Jian - prefect
 	887.4.20 = { holder = 1401255 } #Yang Shouliang
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_zhaowu has second mapping to d_xingfeng; manual review needed.
 	888.8.11 = { holder = 1403315 #liege = d_zhaowu # Yusseter: For non-Yusseter bug
 	} #Man Cun
 	891.1.1 = { holder = 1403338 } #Yang Shouzhen liege = d_longjian
 	894.1.3 = { liege = h_china }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_zhaowu has second mapping to d_xingfeng; manual review needed.
 	894.12.19 = {
 	} #Li Jiyong
 	895.12.14 = { holder = 1403303 liege = d_xichuan } #Wang Zongkan conquers the provinces
@@ -17519,13 +17491,11 @@ c_lizhou_2 = {
 	917.1.1 = { liege = e_liangyi }
 	920.12.13 = { liege = d_xingyuan }
 	#Former Shu
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_zhaowu has second mapping to d_xingfeng; manual review needed.
 	924.9.10 = {
 	} #Lin Si'e
 	#Later Tang
 	925.11.17 = { holder = 1401430 liege = h_china } #Zhang Jingxun
 	925.11.27 = { liege = d_xingyuan }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_zhaowu has second mapping to d_xingfeng; manual review needed.
 	926.12.29 = { holder = 1400322 #liege = d_zhaowu # Yusseter: For non-Yusseter bug
 	} #Zhang Wen
 	928.12.11 = { holder = 1401659 } #Chen Shenjiue - jiedushi at some point
@@ -17753,7 +17723,6 @@ c_bazhou = {
 	#Later Tang
 	925.11.18 = { holder = 1401914 } #Zhang Yun
 	927.11.20 = { holder = 1412344 } #No Jiedushi
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_zhaowu has second mapping to d_xingfeng; manual review needed.
 	929.7.19 = { holder = 1400932 #liege = d_zhaowu # Yusseter: For non-Yusseter bug
 	} #Kang Sili
 	930.1.1 = { holder = 1403312} #Li Yanqi
@@ -17890,7 +17859,6 @@ c_langzhou_1 = {
 	917.1.1 = { liege = e_liangyi }
 	920.12.13 = { liege = d_xingyuan }
 	920.1.1 = {   } #Lin Si'e - prefect in 921.1.14. Later jiedushi in 924.9.10
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_zhaowu has second mapping to d_xingfeng; manual review needed.
 	#924.9.10 = { liege = d_zhaowu } # Yusseter: For non-Yusseter bug
 	#Later Tang
 	925.11.27 = { holder = 1401430 } #Zhang Jingxun
@@ -18009,7 +17977,6 @@ c_guozhou_1 = {
 	}
 	#Former Shu
 	910.4.16 = { holder = 1404653 } #Zheng Xu - prefect in 910.4.16.
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_zhaowu has second mapping to d_xingfeng; manual review needed.
 	921.1.1 = {
 		liege = d_zhaowu
 		holder = 1403373
@@ -24591,8 +24558,7 @@ c_fuzhou_2 = {
 	}
 
 }
-# EAST_TITLE_REWRITE_COLLISION: second_clone c_fuzhou_jiangxi_china -> c_jianchang; target already exists in history_titles; manual merge needed.
-c_jianchang = {
+c_jianchang = { # Yusseter: c_fuzhou_jiangxi_china
 	750.1.28 = {
 		government = celestial_government
 	}
@@ -26153,8 +26119,7 @@ c_suzhou_2 = {
 	1285.1.1 = {   } #Family were technically held back at the Yuan capital
 	1322.7.15 = { holder = zhuojun_zhao_541	}
 }
-# EAST_TITLE_REWRITE_COLLISION: direct c_hangzhou_china -> c_hangzhou; same-run duplicate target in history_titles; manual merge needed.
-c_hangzhou = {
+c_hangzhou = { # Yusseter: c_hangzhou_china
 	750.1.28 = {
 		government = celestial_government
 	}
@@ -28779,7 +28744,6 @@ c_yazhou = {
 	955.1.1 = {  holder = SEAsiaMMB206	}
 	971.3.4 = { liege = d_lingnan }
 	980.1.1 = {  holder = SEAsiaMMB207	}
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.1.1 = { liege = d_guiguan }
 	1005.1.1 = { holder = SEAsiaMMB208	}
 	1040.1.1 = { holder = SEAsiaMMB209	}
@@ -28837,7 +28801,6 @@ c_wanan = {
 	955.1.1 = {  holder = SEAsiaMMB206	}
 	971.3.4 = { liege = d_lingnan }
 	980.1.1 = {  holder = SEAsiaMMB207	}
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.11.29 = { liege = d_guiguan }
 	1005.1.1 = { holder = SEAsiaMMB208	}
 	1040.1.1 = { holder = SEAsiaMMB209	}
@@ -28865,7 +28828,6 @@ c_yazhou_1 = {
 	955.1.1 = {  holder = SEAsiaMMB206	}
 	971.3.4 = { liege = d_lingnan }
 	980.1.1 = {  holder = SEAsiaMMB207	}
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.11.29 = { liege = d_guiguan }
 	1005.1.1 = { holder = SEAsiaMMB208	}
 	1040.1.1 = { holder = SEAsiaMMB209	}
@@ -28941,7 +28903,6 @@ c_gaozhou = {
 	971.3.4 = { holder = 217721 liege = h_china }
 	971.3.4 = { liege = d_rongguan }
 	976.11.14 = { holder = 217722 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.5.8 = { holder = zhuojun_zhao_613 liege = d_guiguan }
 	1022.3.23 = { holder = 217724 }
 	#1032.11.1 - prefect unknown
@@ -29013,7 +28974,6 @@ c_luozhou = {
 	971.3.4 = { holder = 217721 liege = h_china }
 	971.3.4 = { liege = d_rongguan }
 	976.11.14 = { holder = 217722 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.5.8 = { holder = zhuojun_zhao_613 liege = d_guiguan }
 	1022.3.23 = { holder = 217724 }
 	#1032.11.1 - prefect unknown
@@ -29085,7 +29045,6 @@ c_leizhou = {
 	971.3.4 = { holder = 217721 liege = h_china }
 	971.3.4 = { liege = d_rongguan }
 	976.11.14 = { holder = 217722 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.5.8 = { holder = zhuojun_zhao_613 liege = d_guiguan }
 	1022.3.23 = { holder = 217724 }
 	#1032.11.1 - prefect unknown
@@ -29978,8 +29937,7 @@ c_huizhou_1 = {
 	}
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_qianzhong_china, k_luodian, k_ziqi to k_qianzhong
-k_qianzhong = {
+k_qianzhong = { # Yusseter: k_qianzhong_china, k_luodian, k_ziqi
 	766.1.1 = { change_development_level = 4 }
 	1032.1.1 = { change_development_level = 8 }
 
@@ -35853,7 +35811,6 @@ c_guizhou_1 = {
 	# #
 	# #Li Liang
 	# #Zhao Mou
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	769.1.1 = { holder = 1406202 liege = d_guiguan }
 	# #Li Gan
 	# #Zhang
@@ -36038,7 +35995,6 @@ c_zhaozhou_1 = {
 	# #
 	# #Li Liang
 	# #Zhao Mou
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	769.1.1 = { holder = 1406202 liege = d_guiguan }
 	# #Li Gan
 	# #Zhang
@@ -36185,9 +36141,7 @@ c_wuzhou_1 = {
 	}
 
 	#Tang
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	769.1.1 = { holder = 1406202 liege = d_guiguan }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	866.1.1 = { holder = longxi_li_1904 liege = d_guiguan } #Li Cong
 	868.6.24 = { holder = 1408650 } #Yu Mengwei
 	870.10.5 = { holder = 1404142 } #Zheng Tian - made prefect
@@ -36223,7 +36177,6 @@ c_wuzhou_1 = {
 	971.3.4 = { holder = 217721 liege = d_lingnan }
 	976.11.14 = { holder = 217722 }
 	997.5.8 = { holder = 1406556 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.1.1 = { liege = d_guiguan }
 	1004.1.1 = { holder = 1802691 }
 	1022.3.23 = { holder = 217724 }
@@ -36235,7 +36188,6 @@ c_wuzhou_1 = {
 		government = tribal_government
 	} #Nong Zhigao
 	#Song
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	1053.1.18 = { holder = 217724 liege = d_guiguan
 		government = celestial_government
 	}
@@ -36297,9 +36249,7 @@ c_gongzhou = {
 	}
 
 	#Tang
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	769.1.1 = { holder = 1406202 liege = d_guiguan }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	866.1.1 = { holder = longxi_li_1904 liege = d_guiguan } #Li Cong
 	868.6.24 = { holder = 1408650 } #Yu Mengwei
 	870.10.5 = { holder = 1404142 } #Zheng Tian - made prefect
@@ -36335,7 +36285,6 @@ c_gongzhou = {
 	971.3.4 = { holder = 217721 liege = d_lingnan }
 	976.11.14 = { holder = 217722 }
 	997.5.8 = { holder = 1406556 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.1.1 = { liege = d_guiguan }
 	1004.1.1 = { holder = 1802691 }
 	1022.3.23 = { holder = 217724 }
@@ -36347,7 +36296,6 @@ c_gongzhou = {
 		government = tribal_government
 	} #Nong Zhigao
 	#Song
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	1053.1.18 = { holder = 217724 liege = d_guiguan
 		government = celestial_government
 	}
@@ -36405,11 +36353,9 @@ c_xiangshan = {
 	}
 
 	#Tang
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	769.1.1 = { holder = 1406202 liege = d_guiguan
 		government = celestial_government
 	}
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	866.1.1 = { holder = longxi_li_1904 liege = d_guiguan } #Li Cong
 	868.6.24 = { holder = 1408650 } #Yu Mengwei
 	871.1.1 = { holder = 1408651 } #Zhang Cong
@@ -36445,7 +36391,6 @@ c_xiangshan = {
 	971.3.4 = { holder = 217721 liege = d_lingnan }
 	976.11.14 = { holder = 217722 }
 	997.5.8 = { holder = 1406556 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.11.29 = { liege = d_guiguan }
 	1004.1.1 = { holder = wannian_li_012 }
 	1022.1.1 = {
@@ -36507,11 +36452,9 @@ c_liuzhou = {
 	}
 
 	#Tang
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	769.1.1 = { holder = 1406202 liege = d_guiguan
 		government = celestial_government
 	}
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	866.1.1 = { holder = longxi_li_1904 liege = d_guiguan } #Li Cong
 	868.6.24 = { holder = 1408650 } #Yu Mengwei
 	871.1.1 = { holder = 1408651 } #Zhang Cong
@@ -36547,7 +36490,6 @@ c_liuzhou = {
 	971.3.4 = { holder = 217721 liege = d_lingnan }
 	976.11.14 = { holder = 217722 }
 	997.5.8 = { holder = 1406556 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.11.29 = { liege = d_guiguan }
 	1004.1.1 = { holder = wannian_li_012 }
 	1022.1.1 = {
@@ -36591,11 +36533,9 @@ c_liuzhou = {
 
 c_rongshui = {
 	#Tang
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	769.1.1 = { holder = 1406202 liege = d_guiguan
 		government = celestial_government
 	}
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	866.1.1 = { holder = longxi_li_1904 liege = d_guiguan } #Li Cong
 	868.6.24 = { holder = 1408650 } #Yu Mengwei
 	871.1.1 = { holder = 1408651 } #Zhang Cong
@@ -36626,7 +36566,6 @@ c_rongshui = {
 	971.3.4 = { holder = 217721 liege = d_lingnan }
 	976.11.14 = { holder = 217722 }
 	997.5.8 = { holder = 1406556 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.11.29 = { liege = d_guiguan }
 	1004.1.1 = { holder = langzhong_chen_066 }
 	1022.3.23 = { holder = 217724 }
@@ -36844,7 +36783,6 @@ c_yongzhou_1 = {
 	973.11.28 = { holder = pingyao_hou_004 } #Hou Renbao - made prefect
 	981.5.1 = { holder = 217722 }
 	997.5.8 = { holder = yanxian_zhu_009 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.1.1 = { liege = d_guiguan }
 	1006.1.1 = { holder = baizhang_cao_007 } #Cao Keming - prefect in jingde era
 	1009.1.1 = { holder = jinling_hu_004 }
@@ -36857,7 +36795,6 @@ c_yongzhou_1 = {
 		government = tribal_government
 	} #Nong Zhigao
 	#Song
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	1052.7.13 = { holder = 217724 liege = d_guiguan
 		government = celestial_government
 	}
@@ -36866,7 +36803,6 @@ c_yongzhou_1 = {
 		government = tribal_government
 	} #Nong Zhigao
 	#Song
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	1053.1.18 = { holder = 217724 liege = d_guiguan
 		government = celestial_government
 	}
@@ -36954,7 +36890,6 @@ c_binzhou_1 = {
 	971.3.4 = { holder = 217721 liege = d_lingnan }
 	976.11.14 = { holder = 217722 }
 	997.5.8 = { holder = 1406552 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.1.1 = { liege = d_guiguan }
 	1022.3.23 = {  } #Tao Yue - made prefect
 	1023.1.1 = { holder = 217724 }
@@ -36963,7 +36898,6 @@ c_binzhou_1 = {
 		government = tribal_government
 	} #Nong Zhigao
 	#Song
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	1053.1.18 = { holder = 217724 liege = d_guiguan
 		government = celestial_government
 	}
@@ -37046,7 +36980,6 @@ c_hengzhou_1 = {
 	971.3.4 = { holder = 217721 liege = d_lingnan }
 	976.11.14 = { holder = 217722 }
 	997.5.8 = { holder = 1406552 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.1.1 = { liege = d_guiguan }
 	1022.3.23 = {  } #Tao Yue - made prefect
 	1023.1.1 = { holder = 217724 }
@@ -37055,7 +36988,6 @@ c_hengzhou_1 = {
 		government = tribal_government
 	} #Nong Zhigao
 	#Song
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	1053.1.18 = { holder = 217724 liege = d_guiguan
 		government = celestial_government
 	}
@@ -37135,7 +37067,6 @@ c_qinzhou_2 = {
 	971.3.4 = { holder = 217721 liege = d_lingnan }
 	976.11.14 = { holder = 217722 }
 	997.5.8 = { holder = 1406552 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.11.29 = { liege = d_guiguan }
 	1020.1.1 = { holder = jingzhao_zhu_010 } #Zhu Zhengyong - prefect at some point
 	1033.1.1 = { holder = fuchuan_mao_005 } #prefect at some point
@@ -37224,12 +37155,10 @@ c_rangzhou = {
 	}
 	1041.1.1 = {  } #Nong Zhigao
 	#Song
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	1051.3.18 = { liege = d_guiguan }
 	#Nong Zhi Gao
 	1052.5.2 = { liege = 0 }
 	#Song
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	1055.4.30 = { holder = 217724 liege = d_guiguan
 		government = celestial_government
 	}
@@ -37245,7 +37174,6 @@ c_rangzhou = {
 	}
 	1076.4.6 = { liege = d_thang_long } # conquered by 李常傑
 	#Song
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	1077.3.22 = { holder = 217726 liege = d_guiguan
 		government = celestial_government
 	} #Conquered by 郭逵
@@ -37301,7 +37229,6 @@ c_rongzhou_2 = {
 	#Song
 	971.3.4 = { holder = 217721 liege = h_china }
 	976.11.14 = { holder = 217722 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.5.8 = { holder = guangling_zhang_143 liege = d_guiguan }
 	1019.1.1 = { holder = 217723 }
 	1022.3.23 = { holder = 217724 }
@@ -37368,7 +37295,6 @@ c_tengzhou = {
 	#Song
 	971.3.4 = { holder = 217721 liege = h_china }
 	976.11.14 = { holder = 217722 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.5.8 = { holder = guangling_zhang_143 liege = d_guiguan }
 	1019.1.1 = { holder = 217723 }
 	1022.3.23 = { holder = 217724 }
@@ -37435,7 +37361,6 @@ c_xunzhou_2 = {
 	#Song
 	971.3.4 = { holder = 217721 liege = h_china }
 	976.11.14 = { holder = 217722 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.5.8 = { holder = guangling_zhang_143 liege = d_guiguan }
 	1019.1.1 = { holder = 217723 }
 	1022.3.23 = { holder = 217724 }
@@ -37503,7 +37428,6 @@ c_lianzhou_1 = {
 	971.3.4 = { holder = 217721 liege = d_lingnan }
 	976.11.14 = { holder = 217722 }
 	997.5.8 = { holder = qizhou_fan_003 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.1.1 = { liege = d_guiguan }
 	1012.1.1 = { holder = heyang_feng_013 } #Feng Shenji - prefect at some point
 	1030.1.1 = { holder = song_tian_001 } #Tian Bing
@@ -37571,7 +37495,6 @@ c_yulin = {
 	#Song
 	971.3.4 = { holder = 217721 liege = h_china }
 	976.11.14 = { holder = 217722 }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_guiguan_china has second mapping to d_jingjiang; manual review needed.
 	997.5.8 = { holder = fengxian_li_001 liege = d_guiguan }
 	1022.3.23 = { holder = 217724 }
 	#1032.11.1 - prefect unknown
@@ -44544,8 +44467,7 @@ c_haozhou = {
 		holder = YongjiaLiuHanMB28  # Chujun (son of Dunli)
 	}
 }
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: c_suzhou_xu_china to c_suzhou
-c_suzhou = {
+c_suzhou = { # Yusseter: c_suzhou_xu_china
 	766.1.1 = { change_development_level = 14 }
 	774.1.1 = {
 		holder = 1910012 # Hui Liucheng Li
@@ -46575,7 +46497,6 @@ c_bizhou = {
 	#Later Tang
 	925.11.18 = { holder = 1401914 } #Zhang Yun
 	927.11.20 = { holder = 1412344 } #No Jiedushi
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: d_zhaowu has second mapping to d_xingfeng; manual review needed.
 	929.7.19 = { holder = 1400932 #liege = d_zhaowu # Yusseter: For non-Yusseter bug
 	} #Kang Sili
 	930.1.1 = { holder = 1403312} #Li Yanqi
@@ -48331,8 +48252,7 @@ c_songzhou = {
 	}
 }
 
-# EAST_TITLE_REWRITE_COLLISION: direct c_danzhou_song_china -> c_shanzhou; target already exists in history_titles; manual merge needed.
-c_shanzhou = {
+c_shanzhou = { # Yusseter: c_danzhou_song_china
 	#梁郡 (?-596)
 	#宋州 (596-607.5.26)
 	#梁郡 (607.5.26-618.3.5)
@@ -59573,8 +59493,7 @@ c_sie = {
 		holder = YiTribesYeju22  # Nyi_Ddur (alive past 1337)
 	}
 }
-# EAST_TITLE_REWRITE_COLLISION: direct c_xizhou_dongchuan_china -> c_shunzhou; target already exists in history_titles; manual merge needed.
-c_shunzhou = {
+c_shunzhou = { # Yusseter: c_xizhou_dongchuan_china
 
 	730.1.1 = {
 		holder = YiTribesWusa1  # Nyi_Ha
@@ -59693,8 +59612,7 @@ c_luodian = {
 	1300.1.1 = { holder = SEAsiaMB569	}
 	1310.1.1 = { holder = SEAsiaMB570	}
 }
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: d_mangbu, d_luoshi to d_luoshi
-d_luoshi = {
+d_luoshi = { # Yusseter: d_mangbu
 	730.1.1 = {
 		holder = YiTribesMangbu1  # Mu_Zim
 		government = clan_government
@@ -60720,7 +60638,6 @@ c_nanping = {
 		holder = YiTribesLuijiu22  # Na_Zhe (alive past 1337, covers endpoint)
 	}
 }
-# EAST_TITLE_REWRITE_COLLISION: direct c_wuhou_china -> c_yanchuan; same-run duplicate target in history_titles; manual merge needed.
 
 c_shaoqing = {
 	730.1.1 = {
@@ -60987,8 +60904,7 @@ c_wulong = {
 	}
 }
 
-# EAST_TITLE_REWRITE_COLLISION: direct c_wuhou_china -> c_yanchuan; same-run duplicate target in history_titles; manual merge needed.
-c_yanchuan = {
+c_yanchuan = { # Yusseter: c_wuhou_china
 
 	730.1.1 = {
 		holder = YiTribesBuxiong1
@@ -62810,7 +62726,6 @@ c_lanzhou_1 = { #兰州/蘭州
 	1310.1.1 = { holder = wannian_li_005M0 liege = d_yongxing }
 }
 
-# EAST_TITLE_REWRITE_COLLISION_TARGET: c_shanzhou receives c_danzhou_song_china; target already exists in history_titles; manual merge needed.
 c_shanzhou_mbp = { #兰州/蘭州
 	766.1.1 = { change_development_level = 6 }
 	1032.1.1 = { change_development_level = 10 }

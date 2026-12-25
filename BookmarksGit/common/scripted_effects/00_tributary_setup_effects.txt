@@ -1646,7 +1646,6 @@ mpo_769_tributary_setup_effect = {
 		title:d_sanggan.holder ?= { # Yusseter: title:d_zhenwu_china.holder
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
@@ -3865,7 +3864,6 @@ mpo_867_tributary_setup_effect = {
 		title:d_sanggan.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
@@ -7742,7 +7740,6 @@ mpo_997_tributary_setup_effect = {
         title:d_xiyuan.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
@@ -11937,7 +11934,6 @@ mpo_1066_tributary_setup_effect = {
 		title:d_xiyuan.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
@@ -14251,7 +14247,6 @@ mpo_1081_tributary_setup_effect = {
 		title:c_tianzhou.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
@@ -16566,7 +16561,6 @@ mpo_1099_tributary_setup_effect = {
 		title:c_tianzhou.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
@@ -18851,7 +18845,6 @@ mpo_1144_tributary_setup_effect = {
         title:k_qianzhong.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
@@ -21135,7 +21128,6 @@ mpo_1178_tributary_setup_effect = {
         title:k_qianzhong.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
@@ -23494,7 +23486,6 @@ mpo_1187_tributary_setup_effect = {
         title:k_qianzhong.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
@@ -25767,7 +25758,6 @@ mpo_1194_tributary_setup_effect = {
         title:k_qianzhong.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
@@ -28136,7 +28126,6 @@ mpo_1204_tributary_setup_effect = {
         title:k_qianzhong.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
@@ -30510,7 +30499,6 @@ mpo_1211_tributary_setup_effect = {
         title:k_qianzhong.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
@@ -35584,7 +35572,6 @@ mpo_1246_tributary_setup_effect = {
         title:k_qianzhong.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
@@ -38205,7 +38192,6 @@ mpo_1258_tributary_setup_effect = {
 		title:c_tianzhou.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		title:c_yazhou.holder ?= {
             break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
         }
@@ -38749,7 +38735,6 @@ mpo_1286_tributary_setup_effect = {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yazhou has second mapping to c_lidong; manual review needed.
 		# K_NANYUE_CHINA
 		title:c_yazhou.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }

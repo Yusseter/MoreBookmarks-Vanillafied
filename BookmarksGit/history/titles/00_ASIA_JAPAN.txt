@@ -8022,8 +8022,7 @@ c_buzen = {
 	}
 
 }
-# EAST_TITLE_REWRITE_COLLISION: direct c_bungo_jp -> c_bungo; target already exists in history_titles; manual merge needed.
-c_bungo = {
+c_bungo = { # Yusseter: c_bungo_jp
 	#867.1.1 = { change_development_level = 9 }
 	#1066.1.1 = { change_development_level = 12 }
 
@@ -11014,8 +11013,7 @@ c_kusunkotan = {
 
 }
 
-# EAST_TITLE_REWRITE_COLLISION: direct d_mutsu -> d_hitakami; same-run duplicate target in history_titles; manual merge needed.
-d_hitakami = {
+d_hitakami = { # Yusseter: d_mutsu
 	#867.1.1 = { change_development_level = 3 }
 	#1066.1.1 = { change_development_level = 7 }
 
@@ -11058,8 +11056,7 @@ d_hitakami = {
 
 }
 
-# EAST_TITLE_REWRITE_COLLISION: direct d_chubu -> d_tosando; same-run duplicate target in history_titles; manual merge needed.
-d_tosando = {
+d_tosando = { # Yusseter: d_chubu
 
 	1333.7.4={
 		holder=10007312 # Hatakeyama Takakuni

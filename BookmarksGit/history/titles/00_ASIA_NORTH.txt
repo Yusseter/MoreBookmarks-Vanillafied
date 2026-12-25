@@ -43912,8 +43912,7 @@ k_goguryeo = {
 
 }
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_khitan_china to k_khitan
-k_khitan = {
+k_khitan = { # Yusseter: k_khitan_china
 
 	# Great Khitan
 	760.1.1 = {
@@ -51390,7 +51389,6 @@ d_LIAO_zhongjing = { #库莫奚/qumaqqay/土护真/饶乐/老哈
 
 	#Liao
 
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: k_liao_zhongjing has second mapping to k_raole; manual review needed.
 	915.1.1 = { holder = 1410651 liege = k_khitan de_jure_liege = k_liao_zhongjing  } #Balisi Husun
 	924.1.1 = { holder = 1410619 } #Boluen - King of Xi in 923.3.23
 	936.1.1 = { holder = 1410633 } #Laoguning - King of Xi in 940.3.24
@@ -53024,8 +53022,7 @@ c_LIAO_heicaoan = {
 #	}
 #}
 
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: d_zhenwu_china to d_sanggan
-d_sanggan = {
+d_sanggan = { # Yusseter: d_zhenwu_china
 
 	766.1.1 = { change_development_level = 8 }
 	802.7.11 = {
@@ -61031,7 +61028,6 @@ d_liaoxi = { #辽西/平卢/平盧軍
 	867.1.1 = {  }
 	#Liao
 
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: k_liao_zhongjing has second mapping to k_raole; manual review needed.
 	917.9.13 = { holder = anci_han_002 liege = k_liao_zhongjing government = celestial_government de_jure_liege = k_liao_zhongjing  }
 	936.8.7 = {
 		government = steppe_admin_government
@@ -86276,7 +86272,6 @@ c_huaiyuan = {
 }
 
 
-# EAST_TITLE_REWRITE_COLLISION_TARGET: c_shunzhou receives c_xizhou_dongchuan_china; target already exists in history_titles; manual merge needed.
 c_lingzhou = {
 	#Tang vassals of Xing - Fictional placeholders
 	760.1.1={
@@ -87411,7 +87406,7 @@ c_alxa = {
 }
 
 
-d_liangzhou = { # EAST_TITLE_REWRITE_COLLISION: Yusseter: d_liangzhou, k_southern_liang to d_liangzhou
+d_liangzhou = { # Yusseter: k_southern_liang
 	#867.1.1 = { change_development_level = 7 }
 	#1066.1.1 = { change_development_level = 10 }
 
@@ -88883,7 +88878,7 @@ c_yalong = {
 }
 
 
-d_ganzhou = { # EAST_TITLE_REWRITE_COLLISION: Yusseter: k_northern_liang, d_ganzhou to d_ganzhou
+d_ganzhou = { # Yusseter: k_northern_liang
 	#867.1.1 = { change_development_level = 7 }
 	#1066.1.1 = { change_development_level = 10 }
 
@@ -89513,7 +89508,6 @@ c_jinta = {
 }
 
 
-# EAST_TITLE_REWRITE_COLLISION_TARGET: c_suzhou receives c_suzhou_xu_china; target already exists in history_titles; manual merge needed.
 c_suzhou_mbp = {
 	769.1.1 = {
 		holder = longxi_li_0961
@@ -91620,8 +91614,7 @@ c_haltang = {
 #	}
 #}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_yinshan_china -> k_daibei; same-run duplicate target in history_titles; manual merge needed.
-k_daibei = {
+k_daibei = { # Yusseter: k_yinshan_china
 	
 	700.1.11 = { de_jure_liege = e_great_liao }
 

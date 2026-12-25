@@ -117142,7 +117142,6 @@ c_dhalai = { # Dhalai
 #	}
 #
 #}
-# EAST_TITLE_REWRITE_COLLISION: direct c_myinmu -> c_sagaing; same-run duplicate target in history_titles; manual merge needed.
 ### Yusseter: COMMENTED FOR TESTING
 #c_hanlin = {
 #	867.1.1 = { change_development_level = 10 }
@@ -117827,8 +117826,6 @@ c_dhalai = { # Dhalai
 #	}
 #
 #}
-
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: d_thaton to d_ramannadesa
 
 ### Yusseter: COMMENTED FOR TESTING
 #d_krapan = {
@@ -118924,8 +118921,6 @@ c_dhalai = { # Dhalai
 #}
 
 #Lavapura
-
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_lavapura to k_dvaravati
 
 ### Yusseter: COMMENTED FOR TESTING
 #c_si_thep = {
@@ -120740,7 +120735,6 @@ c_dhalai = { # Dhalai
 #	1325.1.1 = { holder = SEAsiaMB304	}
 #}
 
-# EAST_TITLE_REWRITE_COLLISION: direct c_mang_shuea -> c_nandian; same-run duplicate target in history_titles; manual merge needed.
 ### Yusseter: COMMENTED FOR TESTING
 #c_zhen_xi = {
 #	867.1.1 = { change_development_level = 4 }
@@ -121782,9 +121776,6 @@ c_dhalai = { # Dhalai
 
 #CHANLA/KHMER
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_chenla -> k_funan; same-run duplicate target in history_titles; manual merge needed.
-# EAST_TITLE_REWRITE_COLLISION_TARGET: k_chenla receives k_isana; target already exists in history_titles; manual merge needed.
-
 ### Yusseter: COMMENTED FOR TESTING
 #d_isanapura = {
 #	300.1.1 = { change_development_level = 8 }
@@ -122325,8 +122316,6 @@ c_dhalai = { # Dhalai
 #		holder = kuyMB54
 #	}
 #}
-# EAST_TITLE_REWRITE_COLLISION: direct d_aninditapura -> d_angkor; same-run duplicate target in history_titles; manual merge needed.
-# EAST_TITLE_REWRITE_COLLISION: direct c_aninditapura -> c_angkor; same-run duplicate target in history_titles; manual merge needed.
 ### Yusseter: COMMENTED FOR TESTING
 #c_samraong = {
 #	860.1.1 = {
@@ -122624,7 +122613,6 @@ c_dhalai = { # Dhalai
 #		holder=1000202348 #Hammiravarman
 #	}
 #}
-# EAST_TITLE_REWRITE_COLLISION: direct d_dviradapura -> d_angkor_borey; same-run duplicate target in history_titles; manual merge needed.
 
 ### Yusseter: COMMENTED FOR TESTING
 #c_aoral = {
@@ -123000,7 +122988,6 @@ c_dhalai = { # Dhalai
 #	}
 #}
 
-# EAST_TITLE_REWRITE_COLLISION: direct d_sambhupura -> d_ratanakiri; same-run duplicate target in history_titles; manual merge needed.
 ### Yusseter: COMMENTED FOR TESTING
 #c_thala_borivat = {
 #	730.1.1 = {
@@ -123149,8 +123136,6 @@ c_dhalai = { # Dhalai
 
 #ISANA
 
-
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_isana to k_chenla
 
 # k_isana
 ### Yusseter: COMMENTED FOR TESTING
@@ -125985,7 +125970,6 @@ c_dhalai = { # Dhalai
 #		holder=1000080085 #Tran Due Tong
 #	}
 #}
-# EAST_TITLE_REWRITE_COLLISION: direct c_thanh_long -> c_thang_long; same-run duplicate target in history_titles; manual merge needed.
 ### Yusseter: COMMENTED FOR TESTING
 #c_lang_giang = {
 #	760.1.1 = {  holder = SEAsiaMB438	}
@@ -126597,8 +126581,6 @@ c_dhalai = { # Dhalai
 
 #LANGKASUKA
 
-
-# EAST_TITLE_REWRITE_COLLISION: direct k_langkasuka -> k_hujung_medini; same-run duplicate target in history_titles; manual merge needed.
 
 ### Yusseter: COMMENTED FOR TESTING
 #c_mardelong = {
@@ -127658,10 +127640,6 @@ c_dhalai = { # Dhalai
 #
 #}
 
-# EAST_TITLE_REWRITE_COLLISION: direct c_temerloh -> c_MAL_gelanggi; same-run duplicate target in history_titles; manual merge needed.
-
-# EAST_TITLE_REWRITE_COLLISION: direct c_raub -> c_MAL_semantan; same-run duplicate target in history_titles; manual merge needed.
-
 #NANZHAO
 
 k_dali = {
@@ -128437,8 +128415,7 @@ d_mang_shuea = { # Mang Shuea
 	}
 }
 
-# EAST_TITLE_REWRITE_COLLISION: direct d_yon_zon_mi -> d_dali; same-run duplicate target in history_titles; manual merge needed.
-d_dali = {
+d_dali = { # Yusseter: d_yon_zon_mi
 	800.1.1 = { change_development_level = 14 }
 	1066.1.1 = { change_development_level = 20 }
 }
@@ -128820,8 +128797,7 @@ c_dali = {
 #	1381.1.1 = { holder = 1417114 } #Duan Ming
 #	1381.9.1 = { holder = 1417115 } #Duan Shi
 #}
-# EAST_TITLE_REWRITE_COLLISION: direct c_tuodong -> c_shanchan; same-run duplicate target in history_titles; manual merge needed.
-c_shanchan = {
+c_shanchan = { # Yusseter: c_tuodong
 	760.1.1 = {
 		government = meritocratic_government
 	}
@@ -129427,7 +129403,6 @@ c_zhen_xi = { # Zhen Xi
 #	1315.1.1 = { holder = Mongmao14	 }
 #	1330.1.1 = { holder = Mongmao15	 }
 #}
-# EAST_TITLE_REWRITE_COLLISION: direct c_mang_shuea -> c_nandian; same-run duplicate target in history_titles; manual merge needed.
 ### Yusseter: COMMENTED FOR TESTING
 #c_zhen_xi = {
 #	760.1.1 = {  holder = monMB305 }
@@ -129578,7 +129553,6 @@ c_weiyuan = {
 	1325.1.1 = { holder = SEAsiaMB722	}
 }
 
-# EAST_TITLE_REWRITE_COLLISION_TARGET: d_dongchuan receives d_dongchuan_china; target already exists in history_titles; manual merge needed.
 #d_dongchuan = {
 #
 #	900.1.1 = {
@@ -154314,7 +154288,6 @@ d_shimen = {
 		holder = YiTribesWumeng21  # Ssu_Qi
 	}
 }
-# EAST_TITLE_REWRITE_COLLISION_TARGET: c_jianchang receives c_fuzhou_jiangxi_china; target already exists in history_titles; manual merge needed.
 c_jianchang_1 = {
 
 	730.1.1 = {
@@ -155026,8 +154999,6 @@ c_jingzhou_2 = {
 #	}
 #
 #}
-
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: c_galuh, d_galuh, k_galuh to c_JAV_galuh
 
 ### Yusseter: COMMENTED FOR TESTING
 #c_patapan = {
@@ -156779,7 +156750,6 @@ c_jingzhou_2 = {
 #}
 
 ### d_BOR_kutai
-# EAST_TITLE_REWRITE_COLLISION: direct c_samarenda -> c_BOR_martapura; same-run duplicate target in history_titles; manual merge needed.
 ## kayan
 
 ### Yusseter: COMMENTED FOR TESTING
@@ -157041,8 +157011,6 @@ c_jingzhou_2 = {
 #
 #}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_palembang -> k_malayadvipa; same-run duplicate target in history_titles; manual merge needed.
-
 c_andamans = {
 
 	#Akar-Bale Dynasty (placeholders)
@@ -157208,7 +157176,6 @@ c_nakkavaram = {
 }
 
 # PALEMBANG #
-# EAST_TITLE_REWRITE_COLLISION: direct c_palembang -> c_SUM_palembang; same-run duplicate target in history_titles; manual merge needed.
 ### Yusseter: COMMENTED FOR TESTING
 #c_indralaya = {
 #
@@ -169349,9 +169316,6 @@ c_toraja = { # Toraja
 ## d_sumba
 ## d_nipa
 ## d_tetun
-# EAST_TITLE_REWRITE_COLLISION: second_clone c_wetar -> c_aru; target already exists in history_titles; manual merge needed.
-
-# EAST_TITLE_REWRITE_COLLISION: direct c_bajan -> c_SuMa_bacan; same-run duplicate target in history_titles; manual merge needed.
 
 ### Yusseter: COMMENTED FOR TESTING
 #c_wasile = {
@@ -169509,8 +169473,6 @@ c_toraja = { # Toraja
 #	1370.1.1 = { holder = AsiaIsles_162	}
 #}
 
-# EAST_TITLE_REWRITE_COLLISION: direct c_muna -> c_SuMa_butun; same-run duplicate target in history_titles; manual merge needed.
-
 ### Yusseter: COMMENTED FOR TESTING
 #d_butungmuna = { # Sultanate of Buton
 #	1335.1.1 = { holder = AsiaIsles_161	}
@@ -169582,8 +169544,6 @@ c_toraja = { # Toraja
 #	1330.1.1 = { holder = AsiaIsles_215	}
 #	1365.1.1 = { holder = AsiaIsles_216	}
 #}
-
-# EAST_TITLE_REWRITE_COLLISION: direct c_makassar -> c_SuMa_siang; same-run duplicate target in history_titles; manual merge needed.
 
 ### Yusseter: COMMENTED FOR TESTING
 #d_makassar = { # Eventual Sultanate of Gowa
@@ -169675,8 +169635,6 @@ c_toraja = { # Toraja
 #	1295.1.1 = { holder = AsiaIsles_300 }
 #	1330.1.1 = { holder = AsiaIsles_301 }
 #}
-
-# EAST_TITLE_REWRITE_COLLISION: direct c_banggai -> c_SuMa_banggai; same-run duplicate target in history_titles; manual merge needed.
 
 ### Yusseter: COMMENTED FOR TESTING
 #c_sula = {
@@ -169824,10 +169782,6 @@ c_toraja = { # Toraja
 #	1295.1.1 = { holder = AsiaIsles_436 }
 #	1330.1.1 = { holder = AsiaIsles_437 }
 #}
-
-# EAST_TITLE_REWRITE_COLLISION: direct c_hulondalo -> c_SuMa_gorontalo; same-run duplicate target in history_titles; manual merge needed.
-
-# EAST_TITLE_REWRITE_COLLISION: direct c_manado -> c_SuMa_wenang; same-run duplicate target in history_titles; manual merge needed.
 
 ### Yusseter: COMMENTED FOR TESTING
 #c_tondano = {

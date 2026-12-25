@@ -2553,8 +2553,7 @@
 	1310.1.1 = { change_development_level = 12 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_yinshan_china -> k_daibei; same-run duplicate target in history_titles; manual merge needed.
-	k_daibei = {
+	k_daibei = { # Yusseter: k_yinshan_china
 	769.1.1 = { change_development_level = 0 }
 	1000.1.1 = { change_development_level = 0 }
 	1124.1.1 = { change_development_level = 1 }
@@ -2818,8 +2817,7 @@
 
 
 	#Little higher than other steppe
-# EAST_TITLE_REWRITE_COLLISION: direct k_khitan_china -> k_khitan; same-run duplicate target in history_titles; manual merge needed.
-	k_khitan = {
+	k_khitan = { # Yusseter: k_khitan_china
 	769.1.1 = { change_development_level = 0 }
 	1000.1.1 = { change_development_level = 4 }
 	1124.1.1 = { change_development_level = 6 }
@@ -2861,8 +2859,6 @@
 #	1241.1.1 = { change_development_level = 20 }
 #	1310.1.1 = { change_development_level = 26 }
 #	}
-
-# EAST_TITLE_REWRITE_COLLISION: Yusseter: k_isana to k_chenla
 
 ### Yusseter: COMMENTED FOR TESTING
 #	k_loeu = {
@@ -2908,11 +2904,6 @@
 #	1310.1.1 = { change_development_level = 20 }
 #	}
 	
-# EAST_TITLE_REWRITE_COLLISION_TARGET: k_chenla receives k_isana; target already exists in history_titles; manual merge needed.
-# EAST_TITLE_REWRITE_COLLISION: direct k_chenla -> k_funan; same-run duplicate target in history_titles; manual merge needed.
-
-# EAST_TITLE_REWRITE_COLLISION: direct k_langkasuka -> k_hujung_medini; same-run duplicate target in history_titles; manual merge needed.
-
 ### Yusseter: COMMENTED FOR TESTING
 #	k_pahang = {
 #	769.1.1 = { change_development_level = 5 }
@@ -3227,8 +3218,6 @@
 #	1310.1.1 = { change_development_level = 16 }
 #	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_palembang -> k_malayadvipa; same-run duplicate target in history_titles; manual merge needed.
-
 ### Yusseter: COMMENTED FOR TESTING
 #	k_minangkabau = {
 #	769.1.1 = { change_development_level = 0 }
@@ -3459,8 +3448,7 @@
 	}
 # Yusseter 1
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_nanyue_china -> k_lingnan; same-run duplicate target in history_titles; manual merge needed.
-	k_lingnan = {
+	k_lingnan = { # Yusseter: k_nanyue_china
 	769.1.1 = { change_development_level = 5 }
 	1000.1.1 = { change_development_level = 7 }
 	1124.1.1 = { change_development_level = 10 }
@@ -3470,8 +3458,7 @@
 	1310.1.1 = { change_development_level = 20 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_shu_china -> k_xichuan; same-run duplicate target in history_titles; manual merge needed.
-	k_xichuan = {
+	k_xichuan = { # Yusseter: k_shu_china
 	769.1.1 = { change_development_level = 5 }
 	1000.1.1 = { change_development_level = 7 }
 	1124.1.1 = { change_development_level = 10 }
@@ -3492,8 +3479,7 @@
 #	1310.1.1 = { change_development_level = 12 }
 #	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_qianzhong_china -> k_qianzhong; same-run duplicate target in history_titles; manual merge needed.
-	k_qianzhong = {
+	k_qianzhong = { # Yusseter: k_qianzhong_china
 	769.1.1 = { change_development_level = 0 }
 	1000.1.1 = { change_development_level = 0 }
 	1124.1.1 = { change_development_level = 1 }
@@ -3503,8 +3489,7 @@
 	1310.1.1 = { change_development_level = 12 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_yue_china -> k_liangzhe; target already exists in history_titles; manual merge needed.
-	k_liangzhe = {
+	k_liangzhe = { # Yusseter: k_yue_china
 	769.1.1 = {	change_development_level = 8 }
 	1000.1.1 = { change_development_level = 12 }
 	1124.1.1 = { change_development_level = 14 }
@@ -3514,8 +3499,7 @@
 	1310.1.1 = { change_development_level = 33 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_wu_china -> k_huainan; same-run duplicate target in history_titles; manual merge needed.
-	k_huainan = {
+	k_huainan = { # Yusseter: k_wu_china
 	769.1.1 = {	change_development_level = 8 }
 	1000.1.1 = { change_development_level = 12 }
 	1124.1.1 = { change_development_level = 14 }
@@ -3525,8 +3509,7 @@
 	1310.1.1 = { change_development_level = 33 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_chu_china -> k_hunan; same-run duplicate target in history_titles; manual merge needed.
-	k_hunan = {
+	k_hunan = { # Yusseter: k_chu_china
 	769.1.1 = {	change_development_level = 8 }
 	1000.1.1 = { change_development_level = 12 }
 	1124.1.1 = { change_development_level = 14 }
@@ -3536,8 +3519,7 @@
 	1310.1.1 = { change_development_level = 33 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_han_china -> k_xingyuan; same-run duplicate target in history_titles; manual merge needed.
-	k_xingyuan = {
+	k_xingyuan = { # Yusseter: k_han_china
 	769.1.1 = { change_development_level = 13 }
 	1000.1.1 = { change_development_level = 20 }
 	1124.1.1 = { change_development_level = 23 }
@@ -3547,8 +3529,7 @@
 	1310.1.1 = { change_development_level = 42 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_zhou_china -> k_henan; target already exists in history_titles; manual merge needed.
-	k_henan = {
+	k_henan = { # Yusseter: k_zhou_china
 	769.1.1 = { change_development_level = 13 }
 	1000.1.1 = { change_development_level = 20 }
 	1124.1.1 = { change_development_level = 23 }
@@ -3569,8 +3550,7 @@
 #	1310.1.1 = { change_development_level = 42 }
 #	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_qi_china -> k_qingxu; same-run duplicate target in history_titles; manual merge needed.
-	k_qingxu = {
+	k_qingxu = { # Yusseter: k_qi_china
 	769.1.1 = { change_development_level = 13 }
 	1000.1.1 = { change_development_level = 20 }
 	1124.1.1 = { change_development_level = 23 }
@@ -3580,8 +3560,7 @@
 	1310.1.1 = { change_development_level = 42 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_jin_china -> k_hedong; same-run duplicate target in history_titles; manual merge needed.
-	k_hedong = {
+	k_hedong = { # Yusseter: k_jin_china
 	769.1.1 = { change_development_level = 13 }
 	1000.1.1 = { change_development_level = 20 }
 	1124.1.1 = { change_development_level = 23 }
@@ -3601,8 +3580,7 @@
 	1310.1.1 = { change_development_level = 42 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_yan_china -> k_youji; same-run duplicate target in history_titles; manual merge needed.
-	k_youji = {
+	k_youji = { # Yusseter: k_yan_china
 	769.1.1 = { change_development_level = 13 }
 	1000.1.1 = { change_development_level = 20 }
 	1124.1.1 = { change_development_level = 23 }
@@ -3612,8 +3590,7 @@
 	1310.1.1 = { change_development_level = 42 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct k_qin_china -> k_guannei; same-run duplicate target in history_titles; manual merge needed.
-	k_guannei = {
+	k_guannei = { # Yusseter: k_qin_china
 	769.1.1 = { change_development_level = 10 }
 	1000.1.1 = { change_development_level = 14 }
 	1124.1.1 = { change_development_level = 17 }
@@ -17354,8 +17331,6 @@
 
 # Yusseter 1
 
-# EAST_TITLE_REWRITE_COLLISION: direct d_aninditapura -> d_angkor; same-run duplicate target in history_titles; manual merge needed.
-
 ### Yusseter: COMMENTED FOR TESTING
 #	d_janggala = {
 #	769.1.1 = { change_development_level = 10 }
@@ -17400,8 +17375,7 @@
 #	1310.1.1 = { change_development_level = 23 }
 #	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct d_qiongya_china -> d_qiongguan; same-run duplicate target in history_titles; manual merge needed.
-	d_qiongguan = {
+	d_qiongguan = { # Yusseter: d_qiongya_china
 	769.1.1 = { change_development_level = 0 }
 	1000.1.1 = { change_development_level = 2 }
 	1124.1.1 = { change_development_level = 4 }
@@ -17411,8 +17385,7 @@
 	1310.1.1 = { change_development_level = 23 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct d_yon_zon_mi -> d_dali; same-run duplicate target in history_titles; manual merge needed.
-	d_dali = {
+	d_dali = { # Yusseter: d_yon_zon_mi
 	769.1.1 = { change_development_level = 13 }
 	1000.1.1 = { change_development_level = 20 }
 	1124.1.1 = { change_development_level = 23 }
@@ -17443,12 +17416,6 @@
 #	1241.1.1 = { change_development_level = 33 }
 #	1310.1.1 = { change_development_level = 39 }
 #	}
-
-# EAST_TITLE_REWRITE_COLLISION: direct d_dviradapura -> d_angkor_borey; same-run duplicate target in history_titles; manual merge needed.
-
-# EAST_TITLE_REWRITE_COLLISION: direct d_sambhupura -> d_ratanakiri; same-run duplicate target in history_titles; manual merge needed.
-
-# EAST_TITLE_REWRITE_COLLISION: direct d_aninditapura -> d_angkor; same-run duplicate target in history_titles; manual merge needed.
 
 ### Yusseter: COMMENTED FOR TESTING
 #	d_aru = {
@@ -17904,10 +17871,6 @@
 	1066.1.1 = { change_development_level = 20 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct c_aninditapura -> c_angkor; same-run duplicate target in history_titles; manual merge needed.
-
-# EAST_TITLE_REWRITE_COLLISION: direct c_thanh_long -> c_thang_long; same-run duplicate target in history_titles; manual merge needed.
-
 	c_LIAO_linhuang = {
 	769.1.1 = { change_development_level = 14 }
 	1000.1.1 = { change_development_level = 22 }
@@ -17988,16 +17951,7 @@
 	1310.1.1 = { change_development_level = 39 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct c_raub -> c_MAL_semantan; same-run duplicate target in history_titles; manual merge needed.
-
-# EAST_TITLE_REWRITE_COLLISION: direct c_temerloh -> c_MAL_gelanggi; same-run duplicate target in history_titles; manual merge needed.
-
-# EAST_TITLE_REWRITE_COLLISION: direct c_palembang -> c_SUM_palembang; same-run duplicate target in history_titles; manual merge needed.
-
-# EAST_TITLE_REWRITE_COLLISION: direct c_galuh -> c_JAV_galuh; same-run duplicate target in history_titles; manual merge needed.
-
-# EAST_TITLE_REWRITE_COLLISION: direct c_tuodong -> c_shanchan; same-run duplicate target in history_titles; manual merge needed.
-	c_shanchan = {
+	c_shanchan = { # Yusseter: c_tuodong
 	769.1.1 = { change_development_level = 13 }
 	1000.1.1 = { change_development_level = 20 }
 	1124.1.1 = { change_development_level = 23 }
@@ -18006,8 +17960,6 @@
 	1241.1.1 = { change_development_level = 36 }
 	1310.1.1 = { change_development_level = 42 }
 	}
-
-# EAST_TITLE_REWRITE_COLLISION: direct c_myinmu -> c_sagaing; same-run duplicate target in history_titles; manual merge needed.
 
 
 
@@ -18104,8 +18056,7 @@
 	1241.1.1 = { change_development_level = 33 }
 	1310.1.1 = { change_development_level = 39 }
 	}
-# EAST_TITLE_REWRITE_COLLISION: direct d_chubu -> d_tosando; same-run duplicate target in history_titles; manual merge needed.
-	d_tosando = {
+	d_tosando = { # Yusseter: d_chubu
 	769.1.1 = { change_development_level = 8 }
 	1000.1.1 = { change_development_level = 9 }
 	1124.1.1 = { change_development_level = 11 }
@@ -18278,8 +18229,7 @@
 	1241.1.1 = {change_development_level = 21 }
 	1310.1.1 = {change_development_level = 27 }
 	}
-# EAST_TITLE_REWRITE_COLLISION: direct d_mutsu -> d_hitakami; same-run duplicate target in history_titles; manual merge needed.
-	d_hitakami = {
+	d_hitakami = { # Yusseter: d_mutsu
 	20.1.1 = { change_development_level = 4}
 	1000.1.1 = { change_development_level = 7 }
 	1124.1.1 = { change_development_level = 9 }
@@ -18310,12 +18260,6 @@
 #	1310.1.1 = { change_development_level = 28 }
 #	}
 	
-# EAST_TITLE_REWRITE_COLLISION: direct c_bajan -> c_SuMa_bacan; same-run duplicate target in history_titles; manual merge needed.
-
-# EAST_TITLE_REWRITE_COLLISION: direct c_hulondalo -> c_SuMa_gorontalo; same-run duplicate target in history_titles; manual merge needed.
-	
-# EAST_TITLE_REWRITE_COLLISION: direct c_manado -> c_SuMa_wenang; same-run duplicate target in history_titles; manual merge needed.
-	
 ### Yusseter: COMMENTED FOR TESTING
 #	c_sopeng = {
 #	769.1.1 = { change_development_level = 4 }
@@ -18327,16 +18271,7 @@
 #	1310.1.1 = { change_development_level = 28 }
 #	}
 	
-# EAST_TITLE_REWRITE_COLLISION: direct c_makassar -> c_SuMa_siang; same-run duplicate target in history_titles; manual merge needed.
-	
-# EAST_TITLE_REWRITE_COLLISION: direct c_muna -> c_SuMa_butun; same-run duplicate target in history_titles; manual merge needed.
-	
-# EAST_TITLE_REWRITE_COLLISION: direct c_banggai -> c_SuMa_banggai; same-run duplicate target in history_titles; manual merge needed.
-	
-# EAST_TITLE_REWRITE_COLLISION: direct c_samarenda -> c_BOR_martapura; same-run duplicate target in history_titles; manual merge needed.
-	
-# EAST_TITLE_REWRITE_COLLISION: direct c_hangzhou_china -> c_hangzhou; same-run duplicate target in history_titles; manual merge needed.
-	c_hangzhou = {
+	c_hangzhou = { # Yusseter: c_hangzhou_china
 	769.1.1 = {	change_development_level = 10 }
 	1000.1.1 = { change_development_level = 15 }
 	1124.1.1 = { change_development_level = 18 }

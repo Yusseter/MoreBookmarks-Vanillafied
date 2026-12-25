@@ -488,7 +488,7 @@ BattlePoiNameHistorical = {
 
 	text = { #Battle of Angkor
 		trigger = {
-			this = province:10816
+			this = province:13589 # Yusseter: province:13444
 		}
 		localization_key = BattlePoIHistoricalNameAngkor
 	}
@@ -661,7 +661,7 @@ BattlePoIDescriptionHistorical = {
 
 	text = { #Battle of Angkor
 		trigger = {
-			this = province:10816
+			this = province:13589 # Yusseter: province:13444
 		}
 		localization_key = BattlePoIHistoricalDescAngkor
 	}

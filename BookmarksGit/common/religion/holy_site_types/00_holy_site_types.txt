@@ -2519,7 +2519,7 @@ pagan = { # Shwedagon Pagoda - A sacred stupa built around year 500
 }
 
 ava = { # Mahamuni Buddhist Temple near present-day Mandalay
-	county = c_ava
+	county = c_pinya
 	barony = b_ava
 
 	county_holder_character_modifier = {
@@ -2964,7 +2964,7 @@ konarak = {
 
 #Southeast Asia
 angkor = { #Shaivism
-	county = c_angkor
+	county = c_aninditapura
 	barony = b_angkor
 
 	county_holder_character_modifier = {
@@ -2995,7 +2995,7 @@ angkor = { #Shaivism
 }
 
 bantey_srei = { #Vaishnavism
-	county = c_angkor
+	county = c_aninditapura
 	barony = b_angkor
 
 	county_holder_character_modifier = {
@@ -3026,8 +3026,8 @@ bantey_srei = { #Vaishnavism
 }
 
 borobudur = { #Mahayana
-	county = c_JAV_mataram
-	barony = b_JAV_Borobodur
+	county = c_mataram
+	barony = b_borobudur
 
 	county_holder_character_modifier = {
 		knight_effectiveness_mult = 0.05
@@ -3057,7 +3057,7 @@ borobudur = { #Mahayana
 }
 
 muara_takus = { #Vajrayana
-	county = c_SUM_palembang
+	county = c_palembang
 
 	county_holder_character_modifier = {
 		tributary_opinion = 3
@@ -3087,8 +3087,8 @@ muara_takus = { #Vajrayana
 }
 
 prambanan = { #Shaivism & Krishnaism
-	county = c_JAV_mataram
-	barony = b_JAV_Mataram
+	county = c_mataram
+	barony = b_prambanan
 
 	county_holder_character_modifier = {
 		different_culture_opinion = 5
@@ -3116,7 +3116,7 @@ prambanan = { #Shaivism & Krishnaism
 }
 
 kalasan = { #Vajrayana & Mahayana
-	county = c_JAV_mataram
+	county = c_mataram
 
 	county_holder_character_modifier = {
 		powerful_vassal_opinion = 3
@@ -3145,8 +3145,8 @@ kalasan = { #Vajrayana & Mahayana
 }
 
 preah_vihear = { #Shaivism
-	county = c_prea_vihear
-	barony = b_prea_vihear
+	county = c_preah_vihear
+	barony = b_preah_vihear
 
 	county_holder_character_modifier = {
 		popular_opinion_add = 3
@@ -3176,7 +3176,7 @@ preah_vihear = { #Shaivism
 
 my_son = { #Shaivism
 	county = c_indrapura
-	barony = b_my_son
+	barony = b_yan_kaksmindra
 
 	county_holder_character_modifier = {
 		prestige_standalone_gain_mult = 0.05
@@ -3206,7 +3206,7 @@ my_son = { #Shaivism
 }
 
 bayon = { #Mahayana
-	county = c_angkor
+	county = c_aninditapura
 	barony = b_angkor
 
 	county_holder_character_modifier = {
@@ -3237,8 +3237,8 @@ bayon = { #Mahayana
 }
 
 bumiayu = { #Shaivism
-	county = c_SUM_palembang
-	barony = b_SUM_Musi
+	county = c_prabumulih
+	barony = b_pagarkaja
 
 	county_holder_character_modifier = {
 		clergy_opinion = 3
@@ -3266,8 +3266,8 @@ bumiayu = { #Shaivism
 }
 
 khao_khlang_nai = { #Vaishnavism
-	county = c_lop_buri
-	barony = b_sri_thep
+	county = c_si_thep
+	barony = b_si_thep
 
 	county_holder_character_modifier = {
 		tributary_opinion = 3
@@ -9376,7 +9376,8 @@ putuo = {
 # Buru-Sula already covered elsewhere
 
 wenang = {
-	county = c_SuMa_wenang
+	county = c_manado
+	barony = b_manado
 
 	county_holder_character_modifier = {
 		stewardship = 1
@@ -9404,7 +9405,7 @@ wenang = {
 }
 
 siang = {
-	county = c_SuMa_siang
+	county = c_makassar
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -9433,7 +9434,7 @@ siang = {
 }
 
 tengchong = {
-	county = c_yongchang_yongchang
+	county = c_yongchang
 
 	county_holder_character_modifier = {
 		clergy_opinion = 3
@@ -9520,7 +9521,8 @@ shicheng = {
 }
 
 jinglong = {
-	county = c_chiang_rung
+	county = c_chiang_hung
+	barony = b_chiang_hung
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -9735,7 +9737,7 @@ donggang = {
 #####################
 
 cotabato = {
-	county = c_PHI_maguindanao
+	county = c_kotabatu
 
 	county_holder_character_modifier = {
 		tributary_opinion = 3
@@ -9764,7 +9766,8 @@ cotabato = {
 }
 
 biri_larosa = {
-	county = c_PHI_samar
+	county = c_ibabao
+	barony = b_palapag
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -9793,8 +9796,8 @@ biri_larosa = {
 }
 
 pinatubo = {
-	county = c_PHI_pangasinan # Yusseter: c_masinloc
-	#barony = b_botolan # Yusseter
+	county = c_masinloc
+	barony = b_masinlok # Yusseter: b_botolan
 
 	county_holder_character_modifier = {
 		woodland_tax_mult = 0.05
@@ -9823,7 +9826,8 @@ pinatubo = {
 }
 
 ivatan = {
-	county = c_PHI_ivatan
+	county = c_bolo_ph
+	barony = b_babuyan
 
 	county_holder_character_modifier = {
 		same_faith_opinion = 5
@@ -9852,7 +9856,8 @@ ivatan = {
 }
 
 mantalingajan = {
-	county = c_PHI_south_palawan
+	county = c_ipolot
+	barony = b_aborlan
 
 	county_holder_character_modifier = {
 		monthly_prestige_gain_mult = 0.05
@@ -9890,7 +9895,8 @@ mantalingajan = {
 # Pagan already covered elsewhere
 
 danai = {
-	county = c_myitkyina
+	county = c_utiri_pale
+	barony = b_bumhpabum
 
 	county_holder_character_modifier = {
 		intrigue = 1
@@ -9951,7 +9957,8 @@ magadha = {
 # Qufu already covered elsewhere
 
 vien_chan = {
-	county = c_vien_chan
+	county = c_chantabuli
+	barony = b_chantabuli
 
 	county_holder_character_modifier = {
 		diplomacy = 1
@@ -10035,7 +10042,7 @@ sukhothai = {
 }
 
 cao_bang = {
-	county = c_binh_nguyen
+	county = c_cao_bang
 
 	county_holder_character_modifier = {
 		intrigue = 1
@@ -10222,7 +10229,7 @@ amandee = {
 }
 
 sefa_utaki = {
-	county = c_ucinaa
+	county = c_chuuzan
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -10311,7 +10318,7 @@ awa = {
 #####################
 
 iban = {
-	county = c_BOR_kutai_jauh
+	county = c_belaga
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -10340,7 +10347,8 @@ iban = {
 }
 
 kudat = {
-	county = c_BOR_kudat
+	county = c_kinabalu
+	barony = b_kinabalu
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -10369,7 +10377,8 @@ kudat = {
 }
 
 taiao = {
-	county = c_BOR_taiao
+	county = c_sanggau
+	barony = b_sanggau # Yusseter: b_tayan_hulu
 
 	county_holder_character_modifier = {
 		prowess = 1
@@ -10397,7 +10406,8 @@ taiao = {
 }
 
 sukadana = {
-	county = c_BOR_sukadana
+	county = c_sukadana
+	barony = b_sukadana
 
 	county_holder_character_modifier = {
 		councillor_opinion = 3
@@ -10426,7 +10436,7 @@ sukadana = {
 }
 
 kutai = {
-	county = c_BOR_martapura
+	county = c_samarenda
 
 	county_holder_character_modifier = {
 		prowess = 2
@@ -10697,7 +10707,7 @@ dongting = {
 }
 
 wehale = {
-	county = c_IDO_wehale
+	county = c_belu
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -10759,7 +10769,7 @@ qiongzhou = {
 # Sonba_i already covered elsewhere
 
 amparita = {
-	county = c_SuMa_ajatappareng
+	county = c_sopeng
 
 	county_holder_character_modifier = {
 		woodland_tax_mult = 0.05
@@ -10788,7 +10798,7 @@ amparita = {
 }
 
 buru-sula = {
-	county = c_SuMa_buru-sula
+	county = c_buru
 
 	county_holder_character_modifier = {
 		stewardship = 1
@@ -10817,7 +10827,7 @@ buru-sula = {
 }
 
 papua_selatan = {
-	county = c_papua_selatan
+	county = c_salawati
 
 	county_holder_character_modifier = {
 		dread_gain_mult = 0.05
@@ -10846,7 +10856,7 @@ papua_selatan = {
 }
 
 kepala_burung = {
-	county = c_SuMa_raja_ampat
+	county = c_waigeo
 
 	county_holder_character_modifier = {
 		vassal_opinion = 5
@@ -10882,7 +10892,7 @@ kepala_burung = {
 # Qiongzhou already covered elsewhere
 
 hoanya = {
-	county = c_hoanya
+	county = c_middag
 
 	county_holder_character_modifier = {
 		prosperity_growth_factor = 0.05
@@ -10912,7 +10922,7 @@ hoanya = {
 }
 
 sonba_i = {
-	county = c_IDO_wehale
+	county = c_belu
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -10940,7 +10950,8 @@ sonba_i = {
 }
 
 riak_nan_berbedur = {
-	county = c_SUM_muara_takus
+	county = c_darek
+	barony = b_tanah_datar
 
 	county_holder_character_modifier = {
 		monthly_prestige_gain_mult = 0.05
@@ -10969,7 +10980,7 @@ riak_nan_berbedur = {
 }
 
 gangganegara = {
-	county = c_MAL_gangganegara
+	county = c_klang
 
 	county_holder_character_modifier = {
 		same_faith_opinion = 5
@@ -11186,7 +11197,7 @@ nanning = {
 }
 
 muze = {
-	county = c_muze
+	county = c_bhamo
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -11336,7 +11347,7 @@ haripunjaya = {
 }
 
 nguu_hong = {
-	county = c_quoc_oai
+	county = c_son_la
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -13451,7 +13462,7 @@ choklema = {
 
 cising = {
 	 # Qixing
-	county = c_hoanya # Yusseter: c_nankan
+	county = c_nankan
 
 	county_holder_character_modifier = {
 		stewardship_per_piety_level = 1
@@ -14135,6 +14146,7 @@ fazughli = {
 
 kyaikhtiyo = {
 	    county = c_thaton
+	barony = b_donwun
 
 	county_holder_character_modifier = {
 		prosperity_growth_factor = 0.1
@@ -14163,8 +14175,8 @@ kyaikhtiyo = {
 }
 
 myitsone = {
-	    county = c_myitkyina # Yusseter: c_takon
-	barony = b_myitkyina # Yusseter: b_takon
+	    county = c_sumprabum
+	barony = b_myitsone
 
 	county_holder_character_modifier = {
 		learning_per_piety_level = 1
@@ -14192,7 +14204,7 @@ myitsone = {
 }
 
 patungkuonu = {
-	county = c_siraya # Yusseter: c_bunun
+	county = c_bunun
 
 	county_holder_character_modifier = {
 		mountains_advantage = 5
@@ -14219,7 +14231,7 @@ patungkuonu = {
 }
 
 popa = {
-	county = c_pagan
+	county = c_sale
 	barony = b_popa
 
 	county_holder_character_modifier = {
@@ -14739,7 +14751,7 @@ tara = {
 
 taungbyone = {
 	    county = c_madaya
-	barony = b_madaya
+	barony = b_taungbyone
 
 	county_holder_character_modifier = {
 		supply_duration = 0.2
@@ -14905,8 +14917,8 @@ zichia = {
 }
 
 zwegabin = {
-	county = c_thaton
-	barony = b_mawlamyine
+	county = c_hpa_an
+	barony = b_hpa_an
 
 	county_holder_character_modifier = {
 		fertility = 0.1
@@ -15107,7 +15119,7 @@ changan = {
 }
 
 chiang_mai = {
-	county = c_haripunjaya
+	county = c_chiang_mai
 
 	county_holder_character_modifier = {
 		prosperity_growth_factor = 0.1
@@ -15361,7 +15373,8 @@ girjatmaj = {
 }
 
 ha_long = {
-	county = c_long_hung
+	county = c_kinh_mon
+	barony = b_van_don
 
 	county_holder_character_modifier = {
 		prosperity_growth_factor = 0.05
@@ -15622,7 +15635,8 @@ milan = {
 }
 
 mount_agung = {
-	county = c_IDO_bali
+	county = c_bali_sea
+	barony = b_karangasem
 
 	county_holder_character_modifier = {
 		defender_advantage = 5
@@ -15972,7 +15986,8 @@ suyab = {
 }
 
 tambora = {
-	county = c_IDO_lombok_and_sumbawa
+	county = c_dompo
+	barony = b_tambora
 
 	county_holder_character_modifier = {
 		martial_per_piety_level = 1
@@ -16001,7 +16016,7 @@ tambora = {
 }
 
 tatamailau = {
-	county = c_IDO_wehale
+	county = c_belu
 
 	county_holder_character_modifier = {
 		defender_advantage = 5
@@ -16119,7 +16134,7 @@ uliastai = {
 }
 
 wanggameti = {
-	county = c_IDO_humba
+	county = c_kambera
 
 	county_holder_character_modifier = {
 		health = 0.1
@@ -16210,8 +16225,8 @@ zizipuwu = {
 
 # Samosir in Lake Toba, below Pusuk Buhit, where Si Raja Batak, first of the Batak, was born
 toba = {
-	county = c_SUM_barus # Yusseter: c_toba
-	#barony = b_samosir # Yusseter
+	county = c_toba
+	barony = b_samosir
 
 	county_holder_character_modifier = {
 		prosperity_growth_factor = 0.05
@@ -16242,8 +16257,8 @@ toba = {
 
 # Lau Biang in the Karo highlands, under Sinabung and Sibayak
 karo = {
-	county = c_SUM_barus # Yusseter: c_karo
-	#barony = b_karo # Yusseter
+	county = c_karo
+	barony = b_karo
 
 	county_holder_character_modifier = {
 		health = 0.1
@@ -16272,8 +16287,8 @@ karo = {
 
 # The Simalungun Batak heartland, seat of the Nagur kingdom
 simalungun = {
-	county = c_SUM_panai # Yusseter: c_nagur
-	#barony = b_simalungun # Yusseter
+	county = c_nagur
+	barony = b_simalungun
 
 	county_holder_character_modifier = {
 		defender_advantage = 5
@@ -16303,8 +16318,8 @@ simalungun = {
 
 # The Silindung valley (Tarutung), between Lake Toba and the Sibolga coast
 tarutung = {
-	county = c_SUM_barus # Yusseter: c_barus
-	#barony = b_sibolga # Yusseter
+	county = c_barus
+	barony = b_sibolga
 
 	county_holder_character_modifier = {
 		fertility = 0.1
@@ -16365,8 +16380,8 @@ lolomatua = {
 
 # The Pagai islands of the Mentawai
 pagai = {
-	county = c_mentawai # Yusseter: c_pagai
-	barony = b_sipura # Yusseter: b_bahat_monga # Southern Mentawai regional representation.
+	county = c_pagai
+	barony = b_bahat_monga
 
 	county_holder_character_modifier = {
 		learning_per_piety_level = 1
@@ -16394,8 +16409,8 @@ pagai = {
 
 # Enggano, the outermost of the Barrier Islands
 koho_buwabuwa = {
-	county = c_SUM_bengkulu # Yusseter: c_selebar
-	#barony = b_enggano # Yusseter
+	county = c_selebar
+	barony = b_enggano
 
 	county_holder_character_modifier = {
 		stewardship_per_piety_level = 1
@@ -16423,8 +16438,8 @@ koho_buwabuwa = {
 
 # Gunung Kerinci, the highest mountain of Sumatra
 kerinci = {
-	county = c_SUM_karang_brahi # Yusseter: c_kerinci
-	#barony = b_kerinci # Yusseter
+	county = c_kerinci
+	barony = b_kerinci
 
 	county_holder_character_modifier = {
 		fertility = 0.1
@@ -16455,8 +16470,8 @@ kerinci = {
 
 # Gunung Dempo, the sacred mountain of the Basemah, ringed by the Pasemah megaliths
 dempo = {
-	county = c_SUM_karang_brahi # Yusseter: c_empat_lawang
-	barony = b_SUM_Lahat # Yusseter: b_lahat
+	county = c_empat_lawang
+	barony = b_lahat
 
 	county_holder_character_modifier = {
 		knight_effectiveness_mult = 0.2
@@ -16487,7 +16502,7 @@ dempo = {
 
 # Gunung Daik on Lingga, the landmark of the Orang Laut straits
 daik = {
-	county = c_SUM_lingga # Yusseter: c_lingga
+	county = c_lingga
 
 	county_holder_character_modifier = {
 		defender_advantage = 5
@@ -16517,8 +16532,8 @@ daik = {
 
 # The Dieng plateau, "Di Hyang", the abode of the hyang
 semar_cave = {
-	county = c_JAV_kalingga # Yusseter: c_panaraban
-	#barony = b_garung # Yusseter
+	county = c_panaraban
+	barony = b_garung
 
 	county_holder_character_modifier = {
 		learning_per_piety_level = 1
@@ -16548,8 +16563,8 @@ semar_cave = {
 
 # Bromo and Semeru (Mahameru), the axis of the world in Javanese cosmology; the Tengger offerings at the crater
 mount_bromo = {
-	county = c_JAV_lumajang # Yusseter: c_lumajang
-	#barony = b_lumajang # Yusseter
+	county = c_lumajang
+	barony = b_lumajang
 
 	county_holder_character_modifier = {
 		fertility = 0.1
@@ -16578,8 +16593,8 @@ mount_bromo = {
 
 # Gunung Lawu, between Central and East Java
 lawu = {
-	county = c_JAV_mataram # Yusseter: c_jagaraga
-	barony = b_JAV_Wwatan # Yusseter: b_lawu
+	county = c_jagaraga
+	barony = b_lawu
 
 	county_holder_character_modifier = {
 		fertility = 0.1
@@ -16608,8 +16623,8 @@ lawu = {
 
 # Gunung Merapi, above the Mataram plain
 merapi = {
-	county = c_JAV_mataram # Yusseter: c_mataram
-	barony = b_JAV_Mamrati # Yusseter: b_mamrati
+	county = c_mataram
+	barony = b_mamrati
 
 	county_holder_character_modifier = {
 		knight_effectiveness_mult = 0.2
@@ -16640,8 +16655,8 @@ merapi = {
 
 # Parahyangan, "the abode of the hyang": the Sundanese highlands
 parahyangan = {
-	county = c_JAV_galuh # Yusseter: c_parahyangan
-	#barony = b_parahyangan # Yusseter
+	county = c_parahyangan
+	barony = b_parahyangan
 
 	county_holder_character_modifier = {
 		monthly_lifestyle_xp_gain_mult = 0.1
@@ -16669,8 +16684,8 @@ parahyangan = {
 
 # Nunusaku in west Seram, origin mountain of the central Moluccans. Moved from c_manggarai (Flores), where the old file had it
 mount_nunusaku = {
-	county = c_SuMa_seram # Yusseter: c_piru
-	#barony = b_piru # Yusseter
+	county = c_piru
+	barony = b_ambon # Yusseter: b_piru
 
 	county_holder_character_modifier = {
 		martial = 1
@@ -16700,8 +16715,8 @@ mount_nunusaku = {
 
 # Sacred cave with rock paintings on Misool, Raja Ampat
 goa_keramat = {
-	county = c_SuMa_raja_ampat # Yusseter: c_waigama
-	#barony = b_matbat # Yusseter
+	county = c_waigama
+	barony = b_matbat
 
 	county_holder_character_modifier = {
 		prosperity_growth_factor = 0.05
@@ -16732,7 +16747,7 @@ goa_keramat = {
 
 # Gamalama volcano on Ternate
 ternate = {
-	county = c_SuMa_ternate # Yusseter: c_ternate
+	county = c_ternate
 
 	county_holder_character_modifier = {
 		prosperity_growth_factor = 0.1
@@ -16763,7 +16778,7 @@ ternate = {
 
 # Kie Matubu on Tidore
 tidore = {
-	county = c_SuMa_tidore # Yusseter: c_tidore
+	county = c_tidore
 
 	county_holder_character_modifier = {
 		prosperity_growth_factor = 0.1
@@ -16823,8 +16838,8 @@ gegalasan = {
 
 # Gunung Tahan, the sacred mountain of the Batek and Semang
 tahan = {
-	county = c_MAL_semantan # Yusseter: c_raub
-	#barony = b_jerantut # Yusseter
+	county = c_raub
+	barony = b_jerantut
 
 	county_holder_character_modifier = {
 		same_culture_opinion = 5
@@ -16858,8 +16873,8 @@ tahan = {
 
 # New: Kanlaon, the volcano of Negros, seat of Laon, the ancient god of the Visayans, and of Lalahon, goddess of fire and harvests
 kanlaon = {
-	county = c_PHI_buglas # Yusseter: c_binalbagan
-	barony = b_PHI_Binalbagan # Yusseter: b_binalbagan
+	county = c_binalbagan
+	barony = b_binalbagan
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -16888,8 +16903,8 @@ kanlaon = {
 
 # Ported from the OLD file: Mount Pulag, where the Ibaloi and Kankanaey send the souls of the dead
 pulag = {
-	county = c_PHI_igorot # Yusseter: c_bugyas
-	#barony = b_kafagway # Yusseter
+	county = c_bugyas
+	barony = b_kafagway
 
 	county_holder_character_modifier = {
 		mountains_prosperity_growth_factor = 0.2
@@ -16920,7 +16935,7 @@ pulag = {
 
 # Ported from the OLD file: Mount Apo (Sandawa), home of Mandarangan and Darago
 sandawa = {
-	county = c_PHI_cotabato # Yusseter: c_ilianen
+	county = c_ilianen
 
 	county_holder_character_modifier = {
 		learning_per_piety_level = 1
@@ -16953,8 +16968,8 @@ sandawa = {
 
 # Dawu, Kavulungan, the ancestral mountain of the Paiwan and Rukai: where the Paiwan nobles came down and the souls of the dead go
 kavulungan = {
-	county = c_siraya # Yusseter: c_kabeyawan
-	barony = b_taiwan_pingtung # Yusseter: b_kabeyawan
+	county = c_kabeyawan
+	barony = b_kabeyawan
 
 	county_holder_character_modifier = {
 		monthly_prestige_gain_mult = 0.05
@@ -16982,8 +16997,8 @@ kavulungan = {
 
 # Pinsbkan, the split rock in the upper Beigang valley from which the first Atayal ancestors came
 pinsbkan = {
-	county = c_hoanya # Yusseter: c_atayal
-	#barony = b_nahuy # Yusseter
+	county = c_atayal
+	barony = b_nahuy
 
 	county_holder_character_modifier = {
 		monthly_dynasty_prestige_mult = 0.05
@@ -17016,8 +17031,8 @@ pinsbkan = {
 
 # Kandora (Mengkendek), where Tamboro Langi', ancestor of the Toraja puang, came down from heaven
 kandora = {
-	county = c_SuMa_ajatappareng # Yusseter: c_toraja
-	#barony = b_toraja # Yusseter
+	county = c_toraja
+	barony = b_toraja
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -17046,8 +17061,8 @@ kandora = {
 
 # Ussu in Luwu, where Batara Guru came down to earth (Sureq Galigo); Luwu, the oldest Bugis kingdom
 ussu = {
-	county = c_SuMa_luwu # Yusseter: c_burau
-	#barony = b_palopo # Yusseter
+	county = c_burau
+	barony = b_palopo
 
 	county_holder_character_modifier = {
 		monthly_prestige_gain_mult = 0.05
@@ -17076,8 +17091,8 @@ ussu = {
 
 # Bada, Besoa and Napu: the stone figures (Palindo) and kalamba vats of the Lore valleys
 bada = {
-	county = c_SuMa_mori # Yusseter: c_palu
-	#barony = b_lore # Yusseter
+	county = c_palu
+	barony = b_lore
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -17105,8 +17120,8 @@ bada = {
 
 # Kelimutu on Flores: the three crater lakes where the souls of the young, the old and the wicked go
 kelimutu = {
-	county = c_IDO_nusa_nipa # Yusseter: c_manggarai
-	#barony = b_sika # Yusseter
+	county = c_manggarai
+	barony = b_sika
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -17140,8 +17155,8 @@ kelimutu = {
 
 # Bukit Raya in the Schwaner mountains, where Raja Bunu and the first ancestors of the Ngaju and Ot Danum came down from the Upper World
 bukit_raya = {
-	county = c_BOR_sintang # Yusseter: c_sintang
-	#barony = b_sintang # Yusseter
+	county = c_sintang
+	barony = b_sintang
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -17169,8 +17184,8 @@ bukit_raya = {
 
 # Nunuk Ragang, the great red banyan on the Liwagu where the Kadazan-Dusun first lived before they scattered
 nunuk_ragang = {
-	county = c_BOR_nabawan # Yusseter: c_koningau
-	#barony = b_koningau # Yusseter
+	county = c_koningau
+	barony = b_koningau
 
 	county_holder_character_modifier = {
 		diplomacy = 1
@@ -17261,8 +17276,8 @@ kamakhya = {
 
 # Nawng Hkeo, the mountain lake from which the first Wa came, after the tadpoles they had been
 nawng_hkeo = {
-	county = c_moeng_laem # Yusseter: c_manglon
-	#barony = b_manglon # Yusseter
+	county = c_hopang
+	barony = b_pangwaun
 
 	county_holder_character_modifier = {
 		prowess = 1
@@ -17291,8 +17306,8 @@ nawng_hkeo = {
 
 # Doi Suthep, the mountain of Pu Sae and Ya Sae, the Lawa ancestors who still receive a buffalo every year at its foot
 doi_suthep = {
-	county = c_haripunjaya # Yusseter: c_chiang_mai
-	#barony = b_samoeng # Yusseter
+	county = c_chiang_mai
+	barony = b_samoeng
 
 	county_holder_character_modifier = {
 		monthly_prestige_gain_mult = 0.05
@@ -17320,8 +17335,7 @@ doi_suthep = {
 
 # Kengtung, the Wa and Lawa town before the Tai Khun came
 kengtung = {
-	county = c_moeng_laem # Yusseter: c_kengtung
-	barony = b_keng_tung # Yusseter
+	county = c_kengtung
 
 	county_holder_character_modifier = {
 		knight_effectiveness_mult = 0.2
@@ -17382,8 +17396,8 @@ luang_prabang = {
 
 # The Plain of Jars
 xiangkhouang = {
-	county = c_vien_chan # Yusseter: c_xiangkhouang
-	#barony = b_kham # Yusseter
+	county = c_xiangkhouang
+	barony = b_kham
 
 	county_holder_character_modifier = {
 		stewardship_per_piety_level = 1
@@ -17411,8 +17425,8 @@ xiangkhouang = {
 
 # The village of the Potao Apui, the Fire King of the Jarai, keeper of the sacred sabre, to whom the kings of Champa and Cambodia sent gifts
 potao_apui = {
-	county = c_pleiku # Yusseter: c_ayun_pa
-	#barony = b_drang_lai # Yusseter
+	county = c_ayun_pa
+	barony = b_drang_lai
 
 	county_holder_character_modifier = {
 		monthly_prestige_gain_mult = 0.05
@@ -17441,8 +17455,8 @@ potao_apui = {
 
 # Chu Yang Sin, the highest mountain of the Rhade and Mnong country
 chu_yang_sin = {
-	county = c_ratanakiri # Yusseter: c_dak_lak
-	#barony = b_krong_buk # Yusseter
+	county = c_dak_lak
+	barony = b_krong_buk
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -17470,8 +17484,8 @@ chu_yang_sin = {
 
 # Ngok Linh, the sacred mountain of the Sedang
 ngok_linh = {
-	county = c_indrapura # Yusseter: c_kon_tum
-	#barony = b_kon_tum # Yusseter
+	county = c_kon_tum
+	barony = b_kon_tum
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -17499,8 +17513,8 @@ ngok_linh = {
 
 # Sepon, in the country of the Bru and Katu
 seponh = {
-	county = c_salo_tai # Yusseter: c_seponh
-	#barony = b_nong # Yusseter
+	county = c_seponh
+	barony = b_nong
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.1
@@ -17528,8 +17542,8 @@ seponh = {
 
 # Phu Kao, the lingam-shaped mountain above Champasak
 champasak = {
-	county = c_ubon_ratchathani # Yusseter: c_shrestapura
-	#barony = b_phontong # Yusseter
+	county = c_shrestapura
+	barony = b_phontong
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -17588,8 +17602,8 @@ majoi_shingra_bum = {
 
 # Nattaung, 'mountain of the spirits', the highest peak of the Karen hills
 nattaung = {
-	county = c_thaton # Yusseter: c_hpapun
-	#barony = b_hpapun # Yusseter
+	county = c_hpapun
+	barony = b_hpapun
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -17617,8 +17631,8 @@ nattaung = {
 
 # Thawthi Kho, the Karen holy mountain
 thawthi_kho = {
-	county = c_thanbyuzayat # Yusseter: c_kawkareik
-	#barony = b_kawkareik # Yusseter
+	county = c_kawkareik
+	barony = b_kawkareik
 
 	county_holder_character_modifier = {
 		diplomacy = 1
@@ -17705,8 +17719,8 @@ makhel = {
 
 # Homalin on the Chindwin
 homalin = {
-	county = c_kale # Yusseter: c_homalin
-	barony = b_hsawnghsup # Yusseter: b_homalin
+	county = c_homalin
+	barony = b_homalin
 
 	county_holder_character_modifier = {
 		same_faith_opinion = 5
@@ -17734,8 +17748,8 @@ homalin = {
 
 # Khonumthung (Natma Taung), the mountain where the Chin dead go
 khonumthung = {
-	county = c_kale # Yusseter: c_mindat
-	barony = b_chin # Yusseter: b_mindat
+	county = c_mindat
+	barony = b_mindat
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -17856,8 +17870,8 @@ tamreswari = {
 
 # Gua Cha, the rock shelter in Ulu Kelantan where the forest peoples buried their dead for thousands of years
 gua_cha = {
-	county = c_MAL_semantan # Yusseter: c_raub
-	#barony = b_gua_musang # Yusseter
+	county = c_raub
+	barony = b_gua_musang
 
 	county_holder_character_modifier = {
 		monthly_dynasty_prestige_mult = 0.05
@@ -17885,8 +17899,8 @@ gua_cha = {
 
 # Tasik Bera, the swamp lake of the Semelai
 tasik_bera = {
-	county = c_MAL_gelanggi # Yusseter: c_temerloh
-	#barony = b_maran_bera # Yusseter
+	county = c_temerloh
+	barony = b_maran_bera
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -17948,8 +17962,8 @@ baratang = {
 
 # Muang Thaeng (Dien Bien), where Khun Borom came down from the sky and the Tai came out of the gourd
 muang_thaeng = {
-	county = c_quoc_oai # Yusseter: c_muang_thaeng
-	#barony = b_muang_thaeng # Yusseter
+	county = c_muang_thaeng
+	barony = b_muang_thaeng
 
 	county_holder_character_modifier = {
 		monthly_dynasty_prestige_mult = 0.05
@@ -18219,8 +18233,8 @@ fenghuang_shan = {
 
 # The Ailao mountains above the Honghe, terraced by the Hani
 ailao_shan = {
-	county = c_tonghai # Yusseter: c_hohoxe
-	#barony = b_hohoxe # Yusseter
+	county = c_hohoxe
+	barony = b_hohoxe
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -18311,8 +18325,8 @@ xizhou_pillar = {
 
 # Asumui in Kunigami, the northern mountain of Okinawa, among the first utaki Amamichu made
 asumui = {
-	county = c_ucinaa # Yusseter: c_hokuzan
-	barony = b_kunjan_ucinaa # Yusseter: b_hokuzan
+	county = c_hokuzan
+	barony = b_hokuzan
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -18908,7 +18922,7 @@ tagaung = {
 # Thandaung, the hills of the Bwe Karen above Toungoo
 thandaung = {
 	county = c_toungoo
-	#barony = b_bwihikho # Yusseter
+	barony = b_bwihikho
 
 	county_holder_character_modifier = {
 		same_faith_opinion = 3
@@ -19054,8 +19068,8 @@ dayao_shan = {
 
 # Dairi, the highland country of the Pakpak Batak
 dairi = {
-	county = c_SUM_barus # Yusseter: c_pakpak
-	#barony = b_dairi # Yusseter
+	county = c_pakpak
+	barony = b_dairi
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -19084,8 +19098,8 @@ dairi = {
 
 # Lenggong in Hulu Perak, where the forest peoples buried their dead in the caves for ten thousand years
 lenggong = {
-	county = c_MAL_gangganegara # Yusseter: c_beruas
-	#barony = b_kuala_kangsar # Yusseter
+	county = c_beruas
+	barony = b_kuala_kangsar
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -19114,8 +19128,8 @@ lenggong = {
 
 # Siberut, the largest of the Mentawai islands, land of the uma longhouses
 siberut = {
-	county = c_mentawai # Yusseter: c_mentawai_islands
-	#barony = b_muara_siberut # Yusseter
+	county = c_mentawai_islands
+	barony = b_muara_siberut
 
 	county_holder_character_modifier = {
 		same_faith_opinion = 3
@@ -19144,8 +19158,8 @@ siberut = {
 
 # Sipora, between Siberut and the Pagai islands
 sipora = {
-	county = c_mentawai # Yusseter: c_pagai
-	barony = b_sipura
+	county = c_pagai
+	barony = b_bahat_monga # Yusseter: b_sipura
 
 	county_holder_character_modifier = {
 		monthly_piety_gain_mult = 0.05
@@ -19175,7 +19189,7 @@ sipora = {
 # Gomo, in the hills of central Nias, where the first ancestors came down from Teteholi Ana'a to found the clans
 gomo = {
 	county = c_nias
-	#barony = b_luaha # Yusseter
+	barony = b_luaha
 
 	county_holder_character_modifier = {
 		monthly_dynasty_prestige_mult = 0.05
@@ -19351,8 +19365,8 @@ leshan = {
 
 # Mount Yen Tu, where the retired emperor Tran Nhan Tong founded the Truc Lam school of Chan in 1299
 yen_tu = {
-	county = c_long_hung # Yusseter: c_kinh_mon
-	#barony = b_dong_trieu # Yusseter
+	county = c_kinh_mon
+	barony = b_an_lao # Yusseter: b_dong_trieu
 
 	county_holder_character_modifier = {
 		learning = 1
@@ -19469,8 +19483,8 @@ srirangam = {
 
 # The Ciaruteun stone, carved with the footprints of King Purnavarman of Tarumanagara, likened to those of Vishnu
 tarumanagara = {
-	county = c_JAV_sunda # Yusseter: c_pakuanpajajaran
-	#barony = b_pakuanpajajaran # Yusseter
+	county = c_pakuanpajajaran
+	barony = b_pakuanpajajaran
 
 	county_holder_character_modifier = {
 		monthly_prestige_gain_mult = 0.05

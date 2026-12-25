@@ -29,47 +29,12 @@ cedars_of_lebanon_region = {
 # Pearl banks worked by local divers
 pearl_fishing_banks_region = {
 	counties = { # Yusseter
-		c_dahlak
-		c_massawa
-		c_bur
-		# No pearl fishery is recorded off al-Ẓafra or Tuʾām before 1337
-		#c_dhafra
-		c_uqayr
-		c_julfar
-		#c_tuam
-		c_qatif
-		#c_kotte
-		c_madurai
-		c_kanapper
-		c_tiruchuli
-		c_sethu
-		c_tiruppattur
-		c_alanadu
-		c_dindigul
-		c_lianzhou_1
-		c_qinzhou_2
-		c_ise
-		c_PHI_sulu
-		#c_aru
-		c_THAI_tenasserim c_thanbyuzayat
-		c_PHI_bool_and_cebu c_PHI_south_palawan
-		c_yazhou_1 c_danzhou_1
-		# The pearl banks of Mannar, Bahrain, Qays, Siraf and the Pandya coast
-		c_jaffna
-		c_kurundi
-		c_matottam c_puttalam
-		c_uwal
-		c_sif-i-umara c_kish
-		c_rishahr c_irahistan c_siraf
-		c_tirunelveli
-		c_sankarankoyil
-		c_sattur
-		c_kayal
-		# The coral fisheries of the western Mediterranean
-		c_tabarqa c_annaba
-		c_ceuta
-		c_logudoro
-		c_empuries
+		c_dahlak c_massawa c_bur c_uqayr c_julfar c_qatif c_madurai c_kanapper
+		c_tiruchuli c_sethu c_tiruppattur c_alanadu c_dindigul c_lianzhou_1 c_qinzhou_2 c_ise
+		c_yazhou_1 c_danzhou_1 c_jaffna c_kurundi c_matottam c_puttalam c_uwal c_sif-i-umara
+		c_kish c_rishahr c_irahistan c_siraf c_tirunelveli c_sankarankoyil c_sattur c_kayal
+		c_tabarqa c_annaba c_ceuta c_logudoro c_empuries c_PHI_sulu c_dawei c_myeik
+		c_yebyu c_sugbu
 	}
 
 	county_modifier = pearl_fishing_banks_modifier
@@ -360,9 +325,12 @@ malabar_coast_bounty_region = {
 }
 
 # The clove islands of Ternate and Tidore, and Seram
-spice_islands_bounty_region = { # Yusseter # Ternate, Tidore and Seram (Banda Islands)
+spice_islands_bounty_region = {
 	counties = {
-		c_SuMa_ternate c_SuMa_tidore c_SuMa_seram
+		c_ternate c_tidore
+	}
+	duchies = {
+		d_seram
 	}
 
 	county_modifier = bounty_of_the_spice_islands_modifier

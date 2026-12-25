@@ -19719,22 +19719,26 @@ set_up_historical_monastic_orders_effect = {
 ############################################################################################### Sangha of Pagan
 	##Sangha of Pagan
 	#The royal Sangha of Pagan in the line of Shin Arahan, who brought the Theravada of Thaton to Anawrahta, led by the primates Panthagu, Uttarajiva, Siha Maha Upali and Ditha Pamauk until the fall of Pagan to the Mongols, called the Purima or earlier fraternity once Chapata's monks came from Lanka
-	clear_saved_scope = monastic_barony # Yusseter
-	clear_saved_scope = game_start_founder # Yusseter
-	clear_saved_scope = monastic_leader # Yusseter
-	clear_saved_scope = new_holy_order # Yusseter
 	if = {
 		limit = {
 			game_start_date >= 1066.9.15
 			game_start_date < 1300.9.10
 		}
-		title:b_popa = { # Yusseter: title:b_myinkaba # Pagan, the royal city of Arimaddanapura
+		title:b_myinkaba = { # Pagan, the royal city of Arimaddanapura
 			save_scope_as = monastic_barony
 		}
 		title:k_pagan.holder = {
 			save_scope_as = game_start_founder
 		}
 		scope:game_start_founder = {
+			set_variable = {
+				name = monastic_game_start_founder
+				days = 10
+			}
+			set_variable = {
+				name = pagan_sangha_founder
+				days = 10
+			}
 		}
 		if = {
 			limit = { game_start_date >= 1286.3.15 }
@@ -19779,66 +19783,10 @@ set_up_historical_monastic_orders_effect = {
 		else = {
 			character:mon050 = { save_scope_as = monastic_leader } # Shin Arahan, primate since 1056
 		}
+		scope:monastic_barony = {
+			scope:game_start_founder = { get_title = prev }
+		}
 		scope:game_start_founder = {
-			if = { # Yusseter: Only reviewed unused secondary plots may be prepared.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						OR = {
-							this = title:b_JAV_Situbondo
-							this = title:b_jinshan_2
-							this = title:b_izumi
-							this = title:b_myitche
-							this = title:b_iruma
-							this = title:b_azai
-							this = title:b_nose
-						}
-						NOT = { is_leased_out = yes }
-						title_province = {
-							is_county_capital = no
-							has_holding = no
-							has_ongoing_construction = no
-							barony_cannot_construct_holding = no
-						}
-					}
-				}
-				scope:monastic_barony.title_province = { set_holding_type = church_holding }
-			}
-			if = { # Yusseter: Validate the projected estate before the source ownership transfer.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-					}
-				}
-				scope:monastic_barony = {
-					scope:game_start_founder = { get_title = prev }
-				}
-			}
-			if = { # Yusseter: A physical monastic lease must be valid before flags or creation.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-						barony_is_valid_for_monastic_order_lease_trigger = { CHARACTER = scope:game_start_founder }
-					}
-				}
-				set_variable = {
-					name = monastic_game_start_founder
-					days = 10
-				}
-				set_variable = {
-					name = pagan_sangha_founder
-					days = 10
-				}
 			create_holy_order_neutral_effect = {
 				LEADER = scope:monastic_leader
 				CAPITAL = scope:monastic_barony
@@ -19846,10 +19794,7 @@ set_up_historical_monastic_orders_effect = {
 				FOUNDER = scope:game_start_founder
 				ORDER_TYPE = monastic
 			}
-			}
 		}
-		if = { # Yusseter: Fail closed; no stale creation or follow-up scope.
-			limit = { exists = scope:new_holy_order }
 		scope:monastic_leader = {
 			#Add the brothers of the order as courtiers
 			if = {
@@ -19890,15 +19835,10 @@ set_up_historical_monastic_orders_effect = {
 				}
 			}
 		}
-		}
 	}
 ############################################################################################### Sihala Sangha
 	##Sihala Sangha
 	#The Sihala or later fraternity of Pagan, founded when Chapata came home from the Mahavihara of Lanka with Sivali, Tamalinda, Ananda and Rahula and gave the higher ordination anew at Nyaung U; after Chapata's death it parted into the groups of Sivali, Tamalinda and Ananda, as the Kalyani inscriptions of Pegu record
-	clear_saved_scope = monastic_barony # Yusseter
-	clear_saved_scope = game_start_founder # Yusseter
-	clear_saved_scope = monastic_leader # Yusseter
-	clear_saved_scope = new_holy_order # Yusseter
 	if = {
 		limit = {
 			game_start_date >= 1194.9.30
@@ -19906,38 +19846,27 @@ set_up_historical_monastic_orders_effect = {
 		}
 		if = {
 			limit = { game_start_date >= 1211.6.16 }
-			title:b_myitche = { save_scope_as = monastic_barony } # Nyaung U, where Chapata's monks kept their own sima # Yusseter: title:b_myaing
+			title:b_myaing = { save_scope_as = monastic_barony } # Nyaung U, where Chapata's monks kept their own sima
 		}
 		else = {
-			title:b_taungdwingyi = { save_scope_as = monastic_barony } # Nyaung U, where Chapata's monks kept their own sima # Yusseter: title:b_hpo_u
+			title:b_nattalin = { save_scope_as = monastic_barony } # Nyaung U, where Chapata's monks kept their own sima # Yusseter: title:b_hpo_u
 		}
 		if = {
 			limit = { game_start_date >= 1211.6.16 }
-			if = { # Yusseter
-				limit = { game_start_date >= 1256.5.6 }
-				character:80000033 = { save_scope_as = game_start_founder }
-			}
-			else_if = {
-				limit = { game_start_date >= 1251.1.1 }
-				character:80000032 = { save_scope_as = game_start_founder }
-			}
-			else_if = {
-				limit = { game_start_date >= 1250.1.1 }
-				character:80000031 = { save_scope_as = game_start_founder }
-			}
-			else_if = {
-				limit = { game_start_date >= 1219.1.1 }
-				character:MB_sihala_sangha_lord_thinkhaya = { save_scope_as = game_start_founder }
-			}
-			else = {
-				character:MB_sihala_sangha_lord_nga_swe = { save_scope_as = game_start_founder }
-			}
-			#title:c_pakokku.holder = { save_scope_as = game_start_founder }
+			title:c_pakokku.holder = { save_scope_as = game_start_founder }
 		}
 		else = {
 			title:d_sriksetra.holder = { save_scope_as = game_start_founder }
 		}
 		scope:game_start_founder = {
+			set_variable = {
+				name = monastic_game_start_founder
+				days = 10
+			}
+			set_variable = {
+				name = sihala_sangha_founder
+				days = 10
+			}
 		}
 		if = {
 			limit = { game_start_date >= 1246.6.13 }
@@ -19954,66 +19883,10 @@ set_up_historical_monastic_orders_effect = {
 		else = {
 			character:MB_sihala_sangha_chapata = { save_scope_as = monastic_leader } # Chapata, founder of the Sihala Sangha
 		}
+		scope:monastic_barony = {
+			scope:game_start_founder = { get_title = prev }
+		}
 		scope:game_start_founder = {
-			if = { # Yusseter: Only reviewed unused secondary plots may be prepared.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						OR = {
-							this = title:b_JAV_Situbondo
-							this = title:b_jinshan_2
-							this = title:b_izumi
-							this = title:b_myitche
-							this = title:b_iruma
-							this = title:b_azai
-							this = title:b_nose
-						}
-						NOT = { is_leased_out = yes }
-						title_province = {
-							is_county_capital = no
-							has_holding = no
-							has_ongoing_construction = no
-							barony_cannot_construct_holding = no
-						}
-					}
-				}
-				scope:monastic_barony.title_province = { set_holding_type = church_holding }
-			}
-			if = { # Yusseter: Validate the projected estate before the source ownership transfer.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-					}
-				}
-				scope:monastic_barony = {
-					scope:game_start_founder = { get_title = prev }
-				}
-			}
-			if = { # Yusseter: A physical monastic lease must be valid before flags or creation.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-						barony_is_valid_for_monastic_order_lease_trigger = { CHARACTER = scope:game_start_founder }
-					}
-				}
-				set_variable = {
-					name = monastic_game_start_founder
-					days = 10
-				}
-				set_variable = {
-					name = sihala_sangha_founder
-					days = 10
-				}
 			create_holy_order_neutral_effect = {
 				LEADER = scope:monastic_leader
 				CAPITAL = scope:monastic_barony
@@ -20021,10 +19894,7 @@ set_up_historical_monastic_orders_effect = {
 				FOUNDER = scope:game_start_founder
 				ORDER_TYPE = monastic
 			}
-			}
 		}
-		if = { # Yusseter: Fail closed; no stale creation or follow-up scope.
-			limit = { exists = scope:new_holy_order }
 		scope:monastic_leader = {
 			#Add the brothers of the order as courtiers
 			if = {
@@ -20067,27 +19937,29 @@ set_up_historical_monastic_orders_effect = {
 				}
 			}
 		}
-		}
 	}
 ############################################################################################### Lankavamsa Sangha
 	##Lankavamsa Sangha
 	#The monks of the Lanka line at Nakhon Si Thammarat, twelve thousand strong under the elder Dhammakitti in the Pujavaliya of 1266, whose Sangharaja Ram Khamhaeng brought to the forest monastery of Sukhothai, as his inscription of 1292 records, and who took the Sihala ordination again from Udumbara Mahasami at Martaban after 1331
-	clear_saved_scope = monastic_barony # Yusseter
-	clear_saved_scope = game_start_founder # Yusseter
-	clear_saved_scope = monastic_leader # Yusseter
-	clear_saved_scope = new_holy_order # Yusseter
 	if = {
 		limit = {
 			game_start_date >= 1246.6.13
 		}
-		title:b_THAI_Mardelang = { # Yusseter: title:b_thung_yai # the great relic stupa of Nakhon Si Thammarat
+		title:b_thung_yai = { # the great relic stupa of Nakhon Si Thammarat
 			save_scope_as = monastic_barony
 		}
-		title:c_THAI_tambralinga.holder = { # Yusseter
-		#title:c_tambralinga.holder = {
+		title:c_tambralinga.holder = {
 			save_scope_as = game_start_founder
 		}
 		scope:game_start_founder = {
+			set_variable = {
+				name = monastic_game_start_founder
+				days = 10
+			}
+			set_variable = {
+				name = lankavamsa_founder
+				days = 10
+			}
 		}
 		if = {
 			limit = { game_start_date >= 1337.5.24 }
@@ -20108,66 +19980,10 @@ set_up_historical_monastic_orders_effect = {
 		else = {
 			character:MB_lanka_sangha_dhammakitti_t = { save_scope_as = monastic_leader } # Dhammakitti of Tambarattha, before he went to Lanka; his headship is estimated
 		}
+		scope:monastic_barony = {
+			scope:game_start_founder = { get_title = prev }
+		}
 		scope:game_start_founder = {
-			if = { # Yusseter: Only reviewed unused secondary plots may be prepared.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						OR = {
-							this = title:b_JAV_Situbondo
-							this = title:b_jinshan_2
-							this = title:b_izumi
-							this = title:b_myitche
-							this = title:b_iruma
-							this = title:b_azai
-							this = title:b_nose
-						}
-						NOT = { is_leased_out = yes }
-						title_province = {
-							is_county_capital = no
-							has_holding = no
-							has_ongoing_construction = no
-							barony_cannot_construct_holding = no
-						}
-					}
-				}
-				scope:monastic_barony.title_province = { set_holding_type = church_holding }
-			}
-			if = { # Yusseter: Validate the projected estate before the source ownership transfer.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-					}
-				}
-				scope:monastic_barony = {
-					scope:game_start_founder = { get_title = prev }
-				}
-			}
-			if = { # Yusseter: A physical monastic lease must be valid before flags or creation.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-						barony_is_valid_for_monastic_order_lease_trigger = { CHARACTER = scope:game_start_founder }
-					}
-				}
-				set_variable = {
-					name = monastic_game_start_founder
-					days = 10
-				}
-				set_variable = {
-					name = lankavamsa_founder
-					days = 10
-				}
 			create_holy_order_neutral_effect = {
 				LEADER = scope:monastic_leader
 				CAPITAL = scope:monastic_barony
@@ -20175,10 +19991,7 @@ set_up_historical_monastic_orders_effect = {
 				FOUNDER = scope:game_start_founder
 				ORDER_TYPE = monastic
 			}
-			}
 		}
-		if = { # Yusseter: Fail closed; no stale creation or follow-up scope.
-			limit = { exists = scope:new_holy_order }
 		scope:monastic_leader = {
 			#Add the brothers of the order as courtiers
 			if = {
@@ -20211,27 +20024,30 @@ set_up_historical_monastic_orders_effect = {
 				}
 			}
 		}
-		}
 	}
 ############################################################################################### Rajavihara
 	##Rajavihara
 	#The monks of the royal monasteries of Jayavarman VII at Angkor, the Rajavihara of Ta Prohm, founded in 1186 for his mother as Prajnaparamita, with its eighteen high priests, and the Nagarajayasri of Preah Khan, founded in 1191 for his father as Lokesvara; no abbot of either is named in their inscriptions
-	clear_saved_scope = monastic_barony # Yusseter
-	clear_saved_scope = game_start_founder # Yusseter
-	clear_saved_scope = monastic_leader # Yusseter
-	clear_saved_scope = new_holy_order # Yusseter
 	if = {
 		limit = {
 			game_start_date >= 1187.7.3
 			game_start_date < 1246.6.13
 		}
-		title:b_lingapura = { # Yusseter: title:b_phnom_krom # Ta Prohm and Preah Khan at Yasodharapura
+		title:b_phnom_krom = { # Ta Prohm and Preah Khan at Yasodharapura
 			save_scope_as = monastic_barony
 		}
 		title:e_kambuja.holder = {
 			save_scope_as = game_start_founder
 		}
 		scope:game_start_founder = {
+			set_variable = {
+				name = monastic_game_start_founder
+				days = 10
+			}
+			set_variable = {
+				name = rajavihara_founder
+				days = 10
+			}
 		}
 		if = {
 			limit = { game_start_date >= 1211.6.16 }
@@ -20248,66 +20064,10 @@ set_up_historical_monastic_orders_effect = {
 		else = {
 			character:MB_rajavihara_dharmapandita = { save_scope_as = monastic_leader } # Dharmapandita; no head of this year is recorded
 		}
+		scope:monastic_barony = {
+			scope:game_start_founder = { get_title = prev }
+		}
 		scope:game_start_founder = {
-			if = { # Yusseter: Only reviewed unused secondary plots may be prepared.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						OR = {
-							this = title:b_JAV_Situbondo
-							this = title:b_jinshan_2
-							this = title:b_izumi
-							this = title:b_myitche
-							this = title:b_iruma
-							this = title:b_azai
-							this = title:b_nose
-						}
-						NOT = { is_leased_out = yes }
-						title_province = {
-							is_county_capital = no
-							has_holding = no
-							has_ongoing_construction = no
-							barony_cannot_construct_holding = no
-						}
-					}
-				}
-				scope:monastic_barony.title_province = { set_holding_type = church_holding }
-			}
-			if = { # Yusseter: Validate the projected estate before the source ownership transfer.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-					}
-				}
-				scope:monastic_barony = {
-					scope:game_start_founder = { get_title = prev }
-				}
-			}
-			if = { # Yusseter: A physical monastic lease must be valid before flags or creation.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-						barony_is_valid_for_monastic_order_lease_trigger = { CHARACTER = scope:game_start_founder }
-					}
-				}
-				set_variable = {
-					name = monastic_game_start_founder
-					days = 10
-				}
-				set_variable = {
-					name = rajavihara_founder
-					days = 10
-				}
 			create_holy_order_neutral_effect = {
 				LEADER = scope:monastic_leader
 				CAPITAL = scope:monastic_barony
@@ -20315,10 +20075,7 @@ set_up_historical_monastic_orders_effect = {
 				FOUNDER = scope:game_start_founder
 				ORDER_TYPE = monastic
 			}
-			}
 		}
-		if = { # Yusseter: Fail closed; no stale creation or follow-up scope.
-			limit = { exists = scope:new_holy_order }
 		scope:monastic_leader = {
 			every_courtier = {
 				add_trait = devoted
@@ -20336,26 +20093,29 @@ set_up_historical_monastic_orders_effect = {
 				}
 			}
 		}
-		}
 	}
 ############################################################################################### Truc Lam School
 	##Truc Lam School
 	#The Thien masters of Mount Yen Tu, from Hien Quang, Vien Chung, Dai Dang, Tieu Dao and Hue Tue to the Bamboo Grove school of the retired emperor Tran Nhan Tong, who took the robe at Yen Tu in 1299, and his heirs Phap Loa, Huyen Quang and An Tam
-	clear_saved_scope = monastic_barony # Yusseter
-	clear_saved_scope = game_start_founder # Yusseter
-	clear_saved_scope = monastic_leader # Yusseter
-	clear_saved_scope = new_holy_order # Yusseter
 	if = {
 		limit = {
 			game_start_date >= 1204.5.16
 		}
-		title:b_kien_xuong = { # Yusseter: title:b_dong_trieu # the Hoa Yen temple on Mount Yen Tu
+		title:b_luy_lau = { # the Hoa Yen temple on Mount Yen Tu # Yusseter: title:b_dong_trieu
 			save_scope_as = monastic_barony
 		}
 		title:k_viet.holder = {
 			save_scope_as = game_start_founder
 		}
 		scope:game_start_founder = {
+			set_variable = {
+				name = monastic_game_start_founder
+				days = 10
+			}
+			set_variable = {
+				name = truc_lam_founder
+				days = 10
+			}
 		}
 		if = {
 			limit = { game_start_date >= 1337.5.24 }
@@ -20384,66 +20144,10 @@ set_up_historical_monastic_orders_effect = {
 		else = {
 			character:MB_truc_lam_hien_quang = { save_scope_as = monastic_leader } # Hien Quang; his settling on Yen Tu by 1204 is estimated
 		}
+		scope:monastic_barony = {
+			scope:game_start_founder = { get_title = prev }
+		}
 		scope:game_start_founder = {
-			if = { # Yusseter: Only reviewed unused secondary plots may be prepared.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						OR = {
-							this = title:b_JAV_Situbondo
-							this = title:b_jinshan_2
-							this = title:b_izumi
-							this = title:b_myitche
-							this = title:b_iruma
-							this = title:b_azai
-							this = title:b_nose
-						}
-						NOT = { is_leased_out = yes }
-						title_province = {
-							is_county_capital = no
-							has_holding = no
-							has_ongoing_construction = no
-							barony_cannot_construct_holding = no
-						}
-					}
-				}
-				scope:monastic_barony.title_province = { set_holding_type = church_holding }
-			}
-			if = { # Yusseter: Validate the projected estate before the source ownership transfer.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-					}
-				}
-				scope:monastic_barony = {
-					scope:game_start_founder = { get_title = prev }
-				}
-			}
-			if = { # Yusseter: A physical monastic lease must be valid before flags or creation.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-						barony_is_valid_for_monastic_order_lease_trigger = { CHARACTER = scope:game_start_founder }
-					}
-				}
-				set_variable = {
-					name = monastic_game_start_founder
-					days = 10
-				}
-				set_variable = {
-					name = truc_lam_founder
-					days = 10
-				}
 			create_holy_order_neutral_effect = {
 				LEADER = scope:monastic_leader
 				CAPITAL = scope:monastic_barony
@@ -20451,10 +20155,7 @@ set_up_historical_monastic_orders_effect = {
 				FOUNDER = scope:game_start_founder
 				ORDER_TYPE = monastic
 			}
-			}
 		}
-		if = { # Yusseter: Fail closed; no stale creation or follow-up scope.
-			limit = { exists = scope:new_holy_order }
 		scope:monastic_leader = {
 			#Add the brothers of the order as courtiers
 			if = {
@@ -20516,49 +20217,34 @@ set_up_historical_monastic_orders_effect = {
 				}
 			}
 		}
-		}
 	}
 ############################################################################################### Vo Ngon Thong School
 	##Vo Ngon Thong School
 	#The Thien line of the Kien So temple at Phu Dong, which the Thien uyen tap anh traces to Vo Ngon Thong, a pupil of Baizhang who came south in 820, through Khuong Viet, Vien Chieu, Thong Bien and Dao Hue to Thuong Chieu and Than Nghi; the lineage before about 950 may be a later construction
-	clear_saved_scope = monastic_barony # Yusseter
-	clear_saved_scope = game_start_founder # Yusseter
-	clear_saved_scope = monastic_leader # Yusseter
-	clear_saved_scope = new_holy_order # Yusseter
 	if = {
 		limit = {
 			game_start_date >= 867.1.1
 			game_start_date < 1246.6.13
 		}
-		if = { # Yusseter: Date-disjoint regional church leases within mapped Thang Long.
-			limit = { game_start_date < 1178.10.1 }
-			title:b_kien_xuong = { save_scope_as = monastic_barony }
+		title:b_thanh_lam_2 = { # the Kien So temple at Phu Dong # Yusseter: title:b_phuong_nhan
+			save_scope_as = monastic_barony
 		}
-		else = {
-			title:b_ha_bac = { save_scope_as = monastic_barony }
-		}
-		#title:b_phuong_nhan = { # the Kien So temple at Phu Dong
-			#save_scope_as = monastic_barony
-		#}
 		if = {
 			limit = { game_start_date >= 936.8.7 }
 			title:k_viet.holder = { save_scope_as = game_start_founder }
 		}
 		else = {
-			if = { # Yusseter
-				limit = { game_start_date >= 908.6.14 }
-				character:nha_ly_000 = { save_scope_as = game_start_founder }
-			}
-			else_if = {
-				limit = { game_start_date >= 878.12.9 }
-				character:LyMB7 = { save_scope_as = game_start_founder }
-			}
-			else = {
-				character:LyMB6 = { save_scope_as = game_start_founder }
-			}
-			#title:c_bac_ha.holder = { save_scope_as = game_start_founder }
+			title:c_nam_sac.holder = { save_scope_as = game_start_founder } # Yusseter: title:c_bac_ha.holder
 		}
 		scope:game_start_founder = {
+			set_variable = {
+				name = monastic_game_start_founder
+				days = 10
+			}
+			set_variable = {
+				name = vo_ngon_thong_founder
+				days = 10
+			}
 		}
 		if = {
 			limit = { game_start_date >= 1211.6.16 }
@@ -20603,66 +20289,10 @@ set_up_historical_monastic_orders_effect = {
 		else = {
 			character:MB_vo_ngon_thong_thien_hoi = { save_scope_as = monastic_leader } # Thien Hoi
 		}
+		scope:monastic_barony = {
+			scope:game_start_founder = { get_title = prev }
+		}
 		scope:game_start_founder = {
-			if = { # Yusseter: Only reviewed unused secondary plots may be prepared.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						OR = {
-							this = title:b_JAV_Situbondo
-							this = title:b_jinshan_2
-							this = title:b_izumi
-							this = title:b_myitche
-							this = title:b_iruma
-							this = title:b_azai
-							this = title:b_nose
-						}
-						NOT = { is_leased_out = yes }
-						title_province = {
-							is_county_capital = no
-							has_holding = no
-							has_ongoing_construction = no
-							barony_cannot_construct_holding = no
-						}
-					}
-				}
-				scope:monastic_barony.title_province = { set_holding_type = church_holding }
-			}
-			if = { # Yusseter: Validate the projected estate before the source ownership transfer.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-					}
-				}
-				scope:monastic_barony = {
-					scope:game_start_founder = { get_title = prev }
-				}
-			}
-			if = { # Yusseter: A physical monastic lease must be valid before flags or creation.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-						barony_is_valid_for_monastic_order_lease_trigger = { CHARACTER = scope:game_start_founder }
-					}
-				}
-				set_variable = {
-					name = monastic_game_start_founder
-					days = 10
-				}
-				set_variable = {
-					name = vo_ngon_thong_founder
-					days = 10
-				}
 			create_holy_order_neutral_effect = {
 				LEADER = scope:monastic_leader
 				CAPITAL = scope:monastic_barony
@@ -20670,10 +20300,7 @@ set_up_historical_monastic_orders_effect = {
 				FOUNDER = scope:game_start_founder
 				ORDER_TYPE = monastic
 			}
-			}
 		}
-		if = { # Yusseter: Fail closed; no stale creation or follow-up scope.
-			limit = { exists = scope:new_holy_order }
 		scope:monastic_leader = {
 			#Add the brothers of the order as courtiers
 			if = {
@@ -20759,15 +20386,10 @@ set_up_historical_monastic_orders_effect = {
 				}
 			}
 		}
-		}
 	}
 ############################################################################################### Vinitaruci School
 	##Vinitaruci School
 	#The Thien line of the Phap Van temple at Luy Lau, which the Thien uyen tap anh traces to the Indian monk Vinitaruci, come in 580, through Dinh Khong, La Quy An, Van Hanh, the maker of the Ly, and Sung Pham to the national preceptor Vien Thong; the lineage before about 950 may be a later construction
-	clear_saved_scope = monastic_barony # Yusseter
-	clear_saved_scope = game_start_founder # Yusseter
-	clear_saved_scope = monastic_leader # Yusseter
-	clear_saved_scope = new_holy_order # Yusseter
 	if = {
 		limit = {
 			game_start_date >= 769.1.1
@@ -20775,42 +20397,27 @@ set_up_historical_monastic_orders_effect = {
 		}
 		if = {
 			limit = { game_start_date >= 936.8.7 }
-			title:b_ha_bac = { save_scope_as = monastic_barony } # the Phap Van temple at Luy Lau # Yusseter: title:b_luy_lau
+			title:b_luy_lau = { save_scope_as = monastic_barony } # the Phap Van temple at Luy Lau
 		}
 		else = {
-			title:b_ha_bac = { save_scope_as = monastic_barony } # the Phap Van temple at Luy Lau # Yusseter: title:b_thai_nguyen
+			title:b_tuc_mac = { save_scope_as = monastic_barony } # the Phap Van temple at Luy Lau # Yusseter: title:b_thai_nguyen
 		}
 		if = {
 			limit = { game_start_date >= 936.8.7 }
 			title:k_viet.holder = { save_scope_as = game_start_founder }
 		}
 		else = {
-			if = { # Yusseter
-				limit = { game_start_date >= 908.6.14 }
-				character:nha_ly_000 = { save_scope_as = game_start_founder }
-			}
-			else_if = {
-				limit = { game_start_date >= 878.12.9 }
-				character:LyMB7 = { save_scope_as = game_start_founder }
-			}
-			else_if = {
-				limit = { game_start_date >= 849.8.30 }
-				character:LyMB6 = { save_scope_as = game_start_founder }
-			}
-			else_if = {
-				limit = { game_start_date >= 821.4.15 }
-				character:LyMB5 = { save_scope_as = game_start_founder }
-			}
-			else_if = {
-				limit = { game_start_date >= 793.10.19 }
-				character:LyMB4 = { save_scope_as = game_start_founder }
-			}
-			else = {
-				character:LyMB3 = { save_scope_as = game_start_founder }
-			}
-			#title:c_bac_ha.holder = { save_scope_as = game_start_founder }
+			title:c_thai_binh.holder = { save_scope_as = game_start_founder } # Yusseter: title:c_bac_ha.holder
 		}
 		scope:game_start_founder = {
+			set_variable = {
+				name = monastic_game_start_founder
+				days = 10
+			}
+			set_variable = {
+				name = vinitaruci_founder
+				days = 10
+			}
 		}
 		if = {
 			limit = { game_start_date >= 1144.10.1 }
@@ -20839,66 +20446,10 @@ set_up_historical_monastic_orders_effect = {
 		else = {
 			character:MB_vinitaruci_dinh_khong = { save_scope_as = monastic_leader } # Dinh Khong
 		}
+		scope:monastic_barony = {
+			scope:game_start_founder = { get_title = prev }
+		}
 		scope:game_start_founder = {
-			if = { # Yusseter: Only reviewed unused secondary plots may be prepared.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						OR = {
-							this = title:b_JAV_Situbondo
-							this = title:b_jinshan_2
-							this = title:b_izumi
-							this = title:b_myitche
-							this = title:b_iruma
-							this = title:b_azai
-							this = title:b_nose
-						}
-						NOT = { is_leased_out = yes }
-						title_province = {
-							is_county_capital = no
-							has_holding = no
-							has_ongoing_construction = no
-							barony_cannot_construct_holding = no
-						}
-					}
-				}
-				scope:monastic_barony.title_province = { set_holding_type = church_holding }
-			}
-			if = { # Yusseter: Validate the projected estate before the source ownership transfer.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-					}
-				}
-				scope:monastic_barony = {
-					scope:game_start_founder = { get_title = prev }
-				}
-			}
-			if = { # Yusseter: A physical monastic lease must be valid before flags or creation.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-						barony_is_valid_for_monastic_order_lease_trigger = { CHARACTER = scope:game_start_founder }
-					}
-				}
-				set_variable = {
-					name = monastic_game_start_founder
-					days = 10
-				}
-				set_variable = {
-					name = vinitaruci_founder
-					days = 10
-				}
 			create_holy_order_neutral_effect = {
 				LEADER = scope:monastic_leader
 				CAPITAL = scope:monastic_barony
@@ -20906,10 +20457,7 @@ set_up_historical_monastic_orders_effect = {
 				FOUNDER = scope:game_start_founder
 				ORDER_TYPE = monastic
 			}
-			}
 		}
-		if = { # Yusseter: Fail closed; no stale creation or follow-up scope.
-			limit = { exists = scope:new_holy_order }
 		scope:monastic_leader = {
 			#Add the brothers of the order as courtiers
 			if = {
@@ -20958,15 +20506,10 @@ set_up_historical_monastic_orders_effect = {
 				}
 			}
 		}
-		}
 	}
 ############################################################################################### Devaraja Purohitas
 	##Devaraja Purohitas
 	#The Shaiva house of Shivakaivalya, which held through the female line the sole right to serve the devaraja of the Khmer kings from its consecration on Mahendraparvata in 802, keeping the four tantras taught by Hiranyadama, from Sukshmavindu and Vamashiva of the Shivashrama to Ishanamurti at Koh Ker and Sadashiva, who raised its last seat at Bhadraniketana in 1052, as the Sdok Kak Thom inscription records; the royal guru Divakarapandita held the office after them
-	clear_saved_scope = monastic_barony # Yusseter
-	clear_saved_scope = game_start_founder # Yusseter
-	clear_saved_scope = monastic_leader # Yusseter
-	clear_saved_scope = new_holy_order # Yusseter
 	if = {
 		limit = {
 			game_start_date >= 867.1.1
@@ -20974,20 +20517,27 @@ set_up_historical_monastic_orders_effect = {
 		}
 		if = {
 			limit = { game_start_date >= 936.8.7 }
-			title:b_lingapura = { save_scope_as = monastic_barony } # Mahendraparvata, where the devaraja was consecrated in 802 # Yusseter: title:b_kbal_spean
+			title:b_kbal_spean = { save_scope_as = monastic_barony } # Mahendraparvata, where the devaraja was consecrated in 802
 		}
 		else = {
-			title:b_lingapura = { save_scope_as = monastic_barony } # Mahendraparvata, where the devaraja was consecrated in 802 # Yusseter: title:b_beng_mealea
+			title:b_beng_mealea = { save_scope_as = monastic_barony } # Mahendraparvata, where the devaraja was consecrated in 802
 		}
 		if = {
 			limit = { game_start_date >= 936.8.7 }
 			title:e_kambuja.holder = { save_scope_as = game_start_founder }
 		}
 		else = {
-			title:c_prea_vihear.holder = { save_scope_as = game_start_founder } # Yusseter
-			#title:c_samraong.holder = { save_scope_as = game_start_founder }
+			title:c_samraong.holder = { save_scope_as = game_start_founder }
 		}
 		scope:game_start_founder = {
+			set_variable = {
+				name = monastic_game_start_founder
+				days = 10
+			}
+			set_variable = {
+				name = devaraja_purohitas_founder
+				days = 10
+			}
 		}
 		if = {
 			limit = { game_start_date >= 1144.10.1 }
@@ -21012,66 +20562,10 @@ set_up_historical_monastic_orders_effect = {
 		else = {
 			character:4200117 = { save_scope_as = monastic_leader } # Sukshmavindu, purohita of the devaraja under Jayavarman III
 		}
+		scope:monastic_barony = {
+			scope:game_start_founder = { get_title = prev }
+		}
 		scope:game_start_founder = {
-			if = { # Yusseter: Only reviewed unused secondary plots may be prepared.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						OR = {
-							this = title:b_JAV_Situbondo
-							this = title:b_jinshan_2
-							this = title:b_izumi
-							this = title:b_myitche
-							this = title:b_iruma
-							this = title:b_azai
-							this = title:b_nose
-						}
-						NOT = { is_leased_out = yes }
-						title_province = {
-							is_county_capital = no
-							has_holding = no
-							has_ongoing_construction = no
-							barony_cannot_construct_holding = no
-						}
-					}
-				}
-				scope:monastic_barony.title_province = { set_holding_type = church_holding }
-			}
-			if = { # Yusseter: Validate the projected estate before the source ownership transfer.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-					}
-				}
-				scope:monastic_barony = {
-					scope:game_start_founder = { get_title = prev }
-				}
-			}
-			if = { # Yusseter: A physical monastic lease must be valid before flags or creation.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-						barony_is_valid_for_monastic_order_lease_trigger = { CHARACTER = scope:game_start_founder }
-					}
-				}
-				set_variable = {
-					name = monastic_game_start_founder
-					days = 10
-				}
-				set_variable = {
-					name = devaraja_purohitas_founder
-					days = 10
-				}
 			create_holy_order_neutral_effect = {
 				LEADER = scope:monastic_leader
 				CAPITAL = scope:monastic_barony
@@ -21079,10 +20573,7 @@ set_up_historical_monastic_orders_effect = {
 				FOUNDER = scope:game_start_founder
 				ORDER_TYPE = monastic
 			}
-			}
 		}
-		if = { # Yusseter: Fail closed; no stale creation or follow-up scope.
-			limit = { exists = scope:new_holy_order }
 		scope:monastic_leader = {
 			#Add the brothers of the order as courtiers
 			if = {
@@ -21123,27 +20614,29 @@ set_up_historical_monastic_orders_effect = {
 				}
 			}
 		}
-		}
 	}
 ############################################################################################### Shaiva Clergy of Java
 	##Shaiva Clergy of Java
 	#The Shaiva masters (dang acaryya) of the courts of Singhasari and Majapahit, who held the office of superintendent of the Shaiva foundations (dharmadhyaksa ring kasaiwan) and the senior judge-priest seat of Tirwan, from Jayanga in 1255 and Shivanatha in 1269 to Astraraja, Smaranatha and Dharmmaraja, as the royal charters record
-	clear_saved_scope = monastic_barony # Yusseter
-	clear_saved_scope = game_start_founder # Yusseter
-	clear_saved_scope = monastic_leader # Yusseter
-	clear_saved_scope = new_holy_order # Yusseter
 	if = {
 		limit = {
 			game_start_date >= 1258.2.15
 		}
-		title:b_JAV_Situbondo = { # Yusseter: title:b_kabalan # Tumapel, the court of Singhasari
+		title:b_kabalan = { # Tumapel, the court of Singhasari
 			save_scope_as = monastic_barony
 		}
-		title:k_yavakadvipa.holder = { # Yusseter
-		#title:e_java.holder = {
+		title:e_java.holder = {
 			save_scope_as = game_start_founder
 		}
 		scope:game_start_founder = {
+			set_variable = {
+				name = monastic_game_start_founder
+				days = 10
+			}
+			set_variable = {
+				name = kasaiwan_clergy_founder
+				days = 10
+			}
 		}
 		if = {
 			limit = { game_start_date >= 1337.5.24 }
@@ -21160,66 +20653,10 @@ set_up_historical_monastic_orders_effect = {
 		else = {
 			character:MB_kasaiwan_clergy_jayanga = { save_scope_as = monastic_leader } # Jayanga of Tirwan; his headship is estimated
 		}
+		scope:monastic_barony = {
+			scope:game_start_founder = { get_title = prev }
+		}
 		scope:game_start_founder = {
-			if = { # Yusseter: Only reviewed unused secondary plots may be prepared.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						OR = {
-							this = title:b_JAV_Situbondo
-							this = title:b_jinshan_2
-							this = title:b_izumi
-							this = title:b_myitche
-							this = title:b_iruma
-							this = title:b_azai
-							this = title:b_nose
-						}
-						NOT = { is_leased_out = yes }
-						title_province = {
-							is_county_capital = no
-							has_holding = no
-							has_ongoing_construction = no
-							barony_cannot_construct_holding = no
-						}
-					}
-				}
-				scope:monastic_barony.title_province = { set_holding_type = church_holding }
-			}
-			if = { # Yusseter: Validate the projected estate before the source ownership transfer.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-					}
-				}
-				scope:monastic_barony = {
-					scope:game_start_founder = { get_title = prev }
-				}
-			}
-			if = { # Yusseter: A physical monastic lease must be valid before flags or creation.
-				limit = {
-					exists = scope:monastic_barony
-					exists = scope:game_start_founder
-					exists = scope:monastic_leader
-					scope:monastic_barony = {
-						title_province = { is_county_capital = no has_holding_type = church_holding }
-						NOT = { is_leased_out = yes }
-						barony_is_valid_for_monastic_order_lease_trigger = { CHARACTER = scope:game_start_founder }
-					}
-				}
-				set_variable = {
-					name = monastic_game_start_founder
-					days = 10
-				}
-				set_variable = {
-					name = kasaiwan_clergy_founder
-					days = 10
-				}
 			create_holy_order_neutral_effect = {
 				LEADER = scope:monastic_leader
 				CAPITAL = scope:monastic_barony
@@ -21227,10 +20664,7 @@ set_up_historical_monastic_orders_effect = {
 				FOUNDER = scope:game_start_founder
 				ORDER_TYPE = monastic
 			}
-			}
 		}
-		if = { # Yusseter: Fail closed; no stale creation or follow-up scope.
-			limit = { exists = scope:new_holy_order }
 		scope:monastic_leader = {
 			#Add the brothers of the order as courtiers
 			if = {
@@ -21279,7 +20713,6 @@ set_up_historical_monastic_orders_effect = {
 				}
 			}
 		}
-		}
 	}
 ############################################################################################### Buddhist Clergy of Java
 	##Buddhist Clergy of Java
@@ -21288,12 +20721,10 @@ set_up_historical_monastic_orders_effect = {
 		limit = {
 			game_start_date >= 1286.3.15
 		}
-		title:b_JAV_Borobodur = { # Budur, a domain of the Buddhists in the Nagarakretagama # Yusseter
-		#title:b_borobudur = { # Budur, a domain of the Buddhists in the Nagarakretagama
+		title:b_borobudur = { # Budur, a domain of the Buddhists in the Nagarakretagama
 			save_scope_as = monastic_barony
 		}
-		title:c_JAV_mataram.holder = { # Yusseter
-		#title:c_mataram.holder = {
+		title:c_mataram.holder = {
 			save_scope_as = game_start_founder
 		}
 		scope:game_start_founder = {
@@ -23558,10 +22989,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -23811,10 +23240,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -23999,10 +23426,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -24232,10 +23657,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -24453,10 +23876,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -24649,10 +24070,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -24930,10 +24349,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -25180,10 +24597,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -25359,10 +24774,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -25595,10 +25008,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -25933,10 +25344,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -26249,10 +25658,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -26521,10 +25928,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -26767,10 +26172,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -26970,10 +26373,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -27146,10 +26547,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -28808,10 +28207,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -29210,10 +28607,8 @@ set_up_historical_monastic_orders_effect = {
 						exists = scope:monastic_leader
 						scope:monastic_barony = {
 							OR = {
-								this = title:b_JAV_Situbondo
 								this = title:b_jinshan_2
 								this = title:b_izumi
-								this = title:b_myitche
 								this = title:b_iruma
 								this = title:b_azai
 								this = title:b_nose
@@ -29477,10 +28872,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -29726,10 +29119,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -29935,10 +29326,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -30134,10 +29523,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -30570,10 +29957,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -30771,10 +30156,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -30914,10 +30297,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose
@@ -31071,10 +30452,8 @@ set_up_historical_monastic_orders_effect = {
 					exists = scope:monastic_leader
 					scope:monastic_barony = {
 						OR = {
-							this = title:b_JAV_Situbondo
 							this = title:b_jinshan_2
 							this = title:b_izumi
-							this = title:b_myitche
 							this = title:b_iruma
 							this = title:b_azai
 							this = title:b_nose

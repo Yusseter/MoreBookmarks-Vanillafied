@@ -1723,6 +1723,26 @@
 	1310.1.1 = { change_development_level = 30 }
 	}
 
+	d_minbu = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	d_taungdwin = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
 	k_punjab = {
 	769.1.1 = { change_development_level = 7 }
 	1000.1.1 = { change_development_level = 10 }
@@ -2606,6 +2626,196 @@
 	1310.1.1 = { change_development_level = 4 }
 	}
 
+	k_tagaung = {
+	769.1.1 = {	change_development_level = 1 }
+	1000.1.1 = { change_development_level = 3 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 6 }
+	1204.1.1 = { change_development_level = 10 }
+	1241.1.1 = { change_development_level = 14 }
+	1310.1.1 = { change_development_level = 20 }
+	}
+
+	d_hanlin = {
+	769.1.1 = {	change_development_level = 1 }
+	1000.1.1 = { change_development_level = 3 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 6 }
+	1204.1.1 = { change_development_level = 10 }
+	1241.1.1 = { change_development_level = 14 }
+	1310.1.1 = { change_development_level = 20 }
+	}
+
+	k_shan = {
+	769.1.1 = {	change_development_level = 1 }
+	1000.1.1 = { change_development_level = 3 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 6 }
+	1204.1.1 = { change_development_level = 10 }
+	1241.1.1 = { change_development_level = 14 }
+	1310.1.1 = { change_development_level = 20 }
+	}
+
+	k_mongnai = {
+	769.1.1 = {	change_development_level = 1 }
+	1000.1.1 = { change_development_level = 3 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 6 }
+	1204.1.1 = { change_development_level = 10 }
+	1241.1.1 = { change_development_level = 14 }
+	1310.1.1 = { change_development_level = 20 }
+	}
+
+	k_pong = {
+	769.1.1 = {	change_development_level = 1 }
+	1000.1.1 = { change_development_level = 3 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 6 }
+	1204.1.1 = { change_development_level = 10 }
+	1241.1.1 = { change_development_level = 14 }
+	1310.1.1 = { change_development_level = 20 }
+	}
+
+	k_haripunjaya = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 7 }
+	1166.1.1 = { change_development_level = 11 }
+	1204.1.1 = { change_development_level = 16 }
+	1241.1.1 = { change_development_level = 20 }
+	1310.1.1 = { change_development_level = 26 }
+	}
+
+	k_isana = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 7 }
+	1166.1.1 = { change_development_level = 11 }
+	1204.1.1 = { change_development_level = 16 }
+	1241.1.1 = { change_development_level = 20 }
+	1310.1.1 = { change_development_level = 26 }
+	}
+
+	k_loeu = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 2 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 5 }
+	1204.1.1 = { change_development_level = 8 }
+	1241.1.1 = { change_development_level = 10 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_laos = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 7 }
+	1166.1.1 = { change_development_level = 10 }
+	1204.1.1 = { change_development_level = 14 }
+	1241.1.1 = { change_development_level = 16 }
+	1310.1.1 = { change_development_level = 20 }
+	}
+
+	k_tay_bac = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 7 }
+	1166.1.1 = { change_development_level = 10 }
+	1204.1.1 = { change_development_level = 14 }
+	1241.1.1 = { change_development_level = 16 }
+	1310.1.1 = { change_development_level = 20 }
+	}
+
+	k_chiang_hung = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 5 }
+	1124.1.1 = { change_development_level = 7 }
+	1166.1.1 = { change_development_level = 10 }
+	1204.1.1 = { change_development_level = 14 }
+	1241.1.1 = { change_development_level = 16 }
+	1310.1.1 = { change_development_level = 20 }
+	}
+
+	k_pegu = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	k_thaton = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	k_lavapura = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	k_chenla = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 1 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 8 }
+	1204.1.1 = { change_development_level = 12 }
+	1241.1.1 = { change_development_level = 14 }
+	1310.1.1 = { change_development_level = 16 }
+	}
+
+	k_viet = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 20 }
+	1166.1.1 = { change_development_level = 24 }
+	1204.1.1 = { change_development_level = 29 }
+	1241.1.1 = { change_development_level = 33 }
+	1310.1.1 = { change_development_level = 39 }
+	}
+
+	k_champa = {
+	769.1.1 = { change_development_level = 7 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
+	k_langkasuka = {
+	769.1.1 = { change_development_level = 5 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 10 }
+	1166.1.1 = { change_development_level = 14 }
+	1204.1.1 = { change_development_level = 19 }
+	1241.1.1 = { change_development_level = 23 }
+	1310.1.1 = { change_development_level = 29 }
+	}
+
+	k_pahang = {
+	769.1.1 = { change_development_level = 5 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 10 }
+	1166.1.1 = { change_development_level = 14 }
+	1204.1.1 = { change_development_level = 19 }
+	1241.1.1 = { change_development_level = 23 }
+	1310.1.1 = { change_development_level = 29 }
+	}
+
 
 	#Little higher than other steppe
 # EAST_TITLE_REWRITE_COLLISION: direct k_khitan_china -> k_khitan; same-run duplicate target in history_titles; manual merge needed.
@@ -2641,16 +2851,6 @@
 #	1310.1.1 = { change_development_level = 20 }
 #	}
 	
-	k_mongnai = {
-	769.1.1 = {	change_development_level = 1 }
-	1000.1.1 = { change_development_level = 3 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 6 }
-	1204.1.1 = { change_development_level = 10 }
-	1241.1.1 = { change_development_level = 14 }
-	1310.1.1 = { change_development_level = 20 }
-	}
-	
 ### Yusseter: COMMENTED FOR TESTING
 #	k_haripunjaya = {
 #	769.1.1 = { change_development_level = 2 }
@@ -2663,25 +2863,6 @@
 #	}
 
 # EAST_TITLE_REWRITE_COLLISION: Yusseter: k_isana to k_chenla
-	k_chenla = {
-	769.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 5 }
-	1124.1.1 = { change_development_level = 7 }
-	1166.1.1 = { change_development_level = 11 }
-	1204.1.1 = { change_development_level = 16 }
-	1241.1.1 = { change_development_level = 20 }
-	1310.1.1 = { change_development_level = 26 }
-	}
-
-	k_isana = {
-	769.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 5 }
-	1124.1.1 = { change_development_level = 7 }
-	1166.1.1 = { change_development_level = 11 }
-	1204.1.1 = { change_development_level = 16 }
-	1241.1.1 = { change_development_level = 20 }
-	1310.1.1 = { change_development_level = 26 }
-	}
 
 ### Yusseter: COMMENTED FOR TESTING
 #	k_loeu = {
@@ -2727,88 +2908,10 @@
 #	1310.1.1 = { change_development_level = 20 }
 #	}
 	
-	k_chiang_hung = {
-	769.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 5 }
-	1124.1.1 = { change_development_level = 7 }
-	1166.1.1 = { change_development_level = 10 }
-	1204.1.1 = { change_development_level = 14 }
-	1241.1.1 = { change_development_level = 16 }
-	1310.1.1 = { change_development_level = 20 }
-	}
-
-	k_pegu = {
-	769.1.1 = { change_development_level = 6 }
-	1000.1.1 = { change_development_level = 9 }
-	1124.1.1 = { change_development_level = 11 }
-	1166.1.1 = { change_development_level = 15 }
-	1204.1.1 = { change_development_level = 20 }
-	1241.1.1 = { change_development_level = 24 }
-	1310.1.1 = { change_development_level = 30 }
-	}
-
-	d_ramannadesa = {
-	769.1.1 = { change_development_level = 6 }
-	1000.1.1 = { change_development_level = 9 }
-	1124.1.1 = { change_development_level = 11 }
-	1166.1.1 = { change_development_level = 15 }
-	1204.1.1 = { change_development_level = 20 }
-	1241.1.1 = { change_development_level = 24 }
-	1310.1.1 = { change_development_level = 30 }
-	}
-
-	k_dvaravati = {
-	769.1.1 = { change_development_level = 6 }
-	1000.1.1 = { change_development_level = 9 }
-	1124.1.1 = { change_development_level = 11 }
-	1166.1.1 = { change_development_level = 15 }
-	1204.1.1 = { change_development_level = 20 }
-	1241.1.1 = { change_development_level = 24 }
-	1310.1.1 = { change_development_level = 30 }
-	}
-
 # EAST_TITLE_REWRITE_COLLISION_TARGET: k_chenla receives k_isana; target already exists in history_titles; manual merge needed.
 # EAST_TITLE_REWRITE_COLLISION: direct k_chenla -> k_funan; same-run duplicate target in history_titles; manual merge needed.
-	k_funan = {
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 1 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 8 }
-	1204.1.1 = { change_development_level = 12 }
-	1241.1.1 = { change_development_level = 14 }
-	1310.1.1 = { change_development_level = 16 }
-	}
-
-	k_viet = {
-	769.1.1 = { change_development_level = 12 }
-	1000.1.1 = { change_development_level = 18 }
-	1124.1.1 = { change_development_level = 20 }
-	1166.1.1 = { change_development_level = 24 }
-	1204.1.1 = { change_development_level = 29 }
-	1241.1.1 = { change_development_level = 33 }
-	1310.1.1 = { change_development_level = 39 }
-	}
-
-	k_champa = {
-	769.1.1 = { change_development_level = 7 }
-	1000.1.1 = { change_development_level = 10 }
-	1124.1.1 = { change_development_level = 12 }
-	1166.1.1 = { change_development_level = 16 }
-	1204.1.1 = { change_development_level = 21 }
-	1241.1.1 = { change_development_level = 25 }
-	1310.1.1 = { change_development_level = 31 }
-	}
 
 # EAST_TITLE_REWRITE_COLLISION: direct k_langkasuka -> k_hujung_medini; same-run duplicate target in history_titles; manual merge needed.
-	k_hujung_medini = {
-	769.1.1 = { change_development_level = 5 }
-	1000.1.1 = { change_development_level = 8 }
-	1124.1.1 = { change_development_level = 10 }
-	1166.1.1 = { change_development_level = 14 }
-	1204.1.1 = { change_development_level = 19 }
-	1241.1.1 = { change_development_level = 23 }
-	1310.1.1 = { change_development_level = 29 }
-	}
 
 ### Yusseter: COMMENTED FOR TESTING
 #	k_pahang = {
@@ -2830,6 +2933,266 @@
 	1241.1.1 = { change_development_level = 15 }
 	1310.1.1 = { change_development_level = 20 }
 	}
+
+	k_samudera = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 1 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 8 }
+	1204.1.1 = { change_development_level = 12 }
+	1241.1.1 = { change_development_level = 14 }
+	1310.1.1 = { change_development_level = 16 }
+	}
+
+	k_aru = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 1 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 8 }
+	1204.1.1 = { change_development_level = 12 }
+	1241.1.1 = { change_development_level = 14 }
+	1310.1.1 = { change_development_level = 16 }
+	}
+
+	k_melayu = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 1 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 8 }
+	1204.1.1 = { change_development_level = 12 }
+	1241.1.1 = { change_development_level = 14 }
+	1310.1.1 = { change_development_level = 16 }
+	}
+
+	k_palembang = {
+	769.1.1 = { change_development_level = 6 }
+	1000.1.1 = { change_development_level = 9 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
+
+	k_minangkabau = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 3 }
+	1166.1.1 = { change_development_level = 6 }
+	1204.1.1 = { change_development_level = 9 }
+	1241.1.1 = { change_development_level = 12 }
+	1310.1.1 = { change_development_level = 15 }
+	}
+
+	k_bali_sea = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 3 }
+	1166.1.1 = { change_development_level = 6 }
+	1204.1.1 = { change_development_level = 9 }
+	1241.1.1 = { change_development_level = 12 }
+	1310.1.1 = { change_development_level = 15 }
+	}
+
+	k_timor = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 3 }
+	1166.1.1 = { change_development_level = 6 }
+	1204.1.1 = { change_development_level = 9 }
+	1241.1.1 = { change_development_level = 12 }
+	1310.1.1 = { change_development_level = 15 }
+	}
+
+	k_janggala = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 1 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 8 }
+	1204.1.1 = { change_development_level = 12 }
+	1241.1.1 = { change_development_level = 14 }
+	1310.1.1 = { change_development_level = 16 }
+	}
+
+	k_panjalu = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 1 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 8 }
+	1204.1.1 = { change_development_level = 12 }
+	1241.1.1 = { change_development_level = 14 }
+	1310.1.1 = { change_development_level = 16 }
+	}
+
+	k_sunda = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 1 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 8 }
+	1204.1.1 = { change_development_level = 12 }
+	1241.1.1 = { change_development_level = 14 }
+	1310.1.1 = { change_development_level = 16 }
+	}
+
+	k_galuh = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 1 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 8 }
+	1204.1.1 = { change_development_level = 12 }
+	1241.1.1 = { change_development_level = 14 }
+	1310.1.1 = { change_development_level = 16 }
+	}
+
+	k_burune = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_tarakan = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_sulu = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_maguinadao = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_butuan = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_bisaya = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_luzon = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_amianan = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_sulu = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_sulawesi = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_south_sulawesi = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_bungku = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_banda = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_maluku = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	k_banjar = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
 	
 ### Yusseter: COMMENTED FOR TESTING
 #	k_dian = {
@@ -2841,16 +3204,6 @@
 #	1241.1.1 = { change_development_level = 15 }
 #	1310.1.1 = { change_development_level = 20 }
 #	}
-
-	d_SUM_aceh = {
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 1 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 8 }
-	1204.1.1 = { change_development_level = 12 }
-	1241.1.1 = { change_development_level = 14 }
-	1310.1.1 = { change_development_level = 16 }
-	}
 
 ### Yusseter: COMMENTED FOR TESTING
 #	k_aru = {
@@ -2875,15 +3228,6 @@
 #	}
 
 # EAST_TITLE_REWRITE_COLLISION: direct k_palembang -> k_malayadvipa; same-run duplicate target in history_titles; manual merge needed.
-	k_malayadvipa = {
-	769.1.1 = { change_development_level = 6 }
-	1000.1.1 = { change_development_level = 9 }
-	1124.1.1 = { change_development_level = 11 }
-	1166.1.1 = { change_development_level = 15 }
-	1204.1.1 = { change_development_level = 20 }
-	1241.1.1 = { change_development_level = 24 }
-	1310.1.1 = { change_development_level = 30 }
-	}
 
 ### Yusseter: COMMENTED FOR TESTING
 #	k_minangkabau = {
@@ -2895,16 +3239,6 @@
 #	1241.1.1 = { change_development_level = 12 }
 #	1310.1.1 = { change_development_level = 15 }
 #	}
-
-	d_IDO_bali = {
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 3 }
-	1166.1.1 = { change_development_level = 6 }
-	1204.1.1 = { change_development_level = 9 }
-	1241.1.1 = { change_development_level = 12 }
-	1310.1.1 = { change_development_level = 15 }
-	}
 
 ### Yusseter: COMMENTED FOR TESTING
 #	k_timor = {
@@ -2938,26 +3272,6 @@
 #	1241.1.1 = { change_development_level = 14 }
 #	1310.1.1 = { change_development_level = 16 }
 #	}
-
-	k_sunda = {
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 1 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 8 }
-	1204.1.1 = { change_development_level = 12 }
-	1241.1.1 = { change_development_level = 14 }
-	1310.1.1 = { change_development_level = 16 }
-	}
-
-	c_JAV_galuh = {
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 1 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 8 }
-	1204.1.1 = { change_development_level = 12 }
-	1241.1.1 = { change_development_level = 14 }
-	1310.1.1 = { change_development_level = 16 }
-	}
 
 ### Yusseter: COMMENTED FOR TESTING
 #	k_burune = {
@@ -3014,26 +3328,6 @@
 #	1310.1.1 = { change_development_level = 12 }
 #	}
 	
-	k_kabisay-an = {
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 1 }
-	1166.1.1 = { change_development_level = 2 }
-	1204.1.1 = { change_development_level = 6 }
-	1241.1.1 = { change_development_level = 8 }
-	1310.1.1 = { change_development_level = 12 }
-	}
-	
-	k_lusung = {
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 1 }
-	1166.1.1 = { change_development_level = 2 }
-	1204.1.1 = { change_development_level = 6 }
-	1241.1.1 = { change_development_level = 8 }
-	1310.1.1 = { change_development_level = 12 }
-	}
-	
 ### Yusseter: COMMENTED FOR TESTING
 #	k_amianan = {
 #	769.1.1 = { change_development_level = 0 }
@@ -3055,16 +3349,6 @@
 #	1241.1.1 = { change_development_level = 8 }
 #	1310.1.1 = { change_development_level = 12 }
 #	}
-	
-	k_sulawesi = {
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 1 }
-	1166.1.1 = { change_development_level = 2 }
-	1204.1.1 = { change_development_level = 6 }
-	1241.1.1 = { change_development_level = 8 }
-	1310.1.1 = { change_development_level = 12 }
-	}
 	
 ### Yusseter: COMMENTED FOR TESTING
 #	k_south_sulawesi = {
@@ -3099,16 +3383,6 @@
 #	1310.1.1 = { change_development_level = 12 }
 #	}
 	
-	k_maluku = {
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 1 }
-	1166.1.1 = { change_development_level = 2 }
-	1204.1.1 = { change_development_level = 6 }
-	1241.1.1 = { change_development_level = 8 }
-	1310.1.1 = { change_development_level = 12 }
-	}
-
 ### Yusseter: COMMENTED FOR TESTING
 #	k_banjar = {
 #	769.1.1 = { change_development_level = 0 }
@@ -3429,7 +3703,6 @@
 	1241.1.1 = { change_development_level = 8 }
 	1310.1.1 = { change_development_level = 12 }
 	}
-
 
 	##-End
 
@@ -11474,6 +11747,16 @@
 	1310.1.1 = { change_development_level = 35 }
 	}
 
+	c_sale = {
+	769.1.1 = { change_development_level = 9 }
+	1000.1.1 = { change_development_level = 13 }
+	1124.1.1 = { change_development_level = 16 }
+	1166.1.1 = { change_development_level = 20 }
+	1204.1.1 = { change_development_level = 25 }
+	1241.1.1 = { change_development_level = 29 }
+	1310.1.1 = { change_development_level = 35 }
+	}
+
 	d_arakan = {
 	769.1.1 = { change_development_level = 5 }
 	1000.1.1 = { change_development_level = 8 }
@@ -11483,17 +11766,16 @@
 	1241.1.1 = { change_development_level = 24 }
 	1310.1.1 = { change_development_level = 30 }
 	}
-	
-### Yusseter: COMMENTED FOR TESTING
-#	d_ramu = {
-#	769.1.1 = { change_development_level = 5 }
-#	1000.1.1 = { change_development_level = 8 }
-#	1124.1.1 = { change_development_level = 11 }
-#	1166.1.1 = { change_development_level = 15 }
-#	1204.1.1 = { change_development_level = 20 }
-#	1241.1.1 = { change_development_level = 24 }
-#	1310.1.1 = { change_development_level = 30 }
-#	}
+
+	d_ramu = {
+	769.1.1 = { change_development_level = 5 }
+	1000.1.1 = { change_development_level = 8 }
+	1124.1.1 = { change_development_level = 11 }
+	1166.1.1 = { change_development_level = 15 }
+	1204.1.1 = { change_development_level = 20 }
+	1241.1.1 = { change_development_level = 24 }
+	1310.1.1 = { change_development_level = 30 }
+	}
 
 	c_thaton = {
 	769.1.1 = { change_development_level = 10 }
@@ -11514,6 +11796,17 @@
 	1241.1.1 = { change_development_level = 31 }
 	1310.1.1 = { change_development_level = 37 }
 	}
+
+### Yusseter: COMMENTED FOR TESTING
+#	d_ramu = {
+#	769.1.1 = { change_development_level = 5 }
+#	1000.1.1 = { change_development_level = 8 }
+#	1124.1.1 = { change_development_level = 11 }
+#	1166.1.1 = { change_development_level = 15 }
+#	1204.1.1 = { change_development_level = 20 }
+#	1241.1.1 = { change_development_level = 24 }
+#	1310.1.1 = { change_development_level = 30 }
+#	}
 
 	##-End
 
@@ -16601,6 +16894,285 @@
 	1310.1.1 = { change_development_level = 20 }
 	}
 
+		d_thang_long = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 20 }
+	1166.1.1 = { change_development_level = 24 }
+	1204.1.1 = { change_development_level = 29 }
+	1241.1.1 = { change_development_level = 33 }
+	1310.1.1 = { change_development_level = 39 }
+	}
+
+	d_aninditapura = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 20 }
+	1166.1.1 = { change_development_level = 24 }
+	1204.1.1 = { change_development_level = 29 }
+	1241.1.1 = { change_development_level = 33 }
+	1310.1.1 = { change_development_level = 39 }
+	}
+
+	d_JAV_taruma = {
+	769.1.1 = { change_development_level = 10 }
+	1000.1.1 = { change_development_level = 15 }
+	1124.1.1 = { change_development_level = 17 }
+	1166.1.1 = { change_development_level = 21 }
+	1204.1.1 = { change_development_level = 26 }
+	1241.1.1 = { change_development_level = 30 }
+	1310.1.1 = { change_development_level = 36 }
+	}
+
+	d_janggala = {
+	769.1.1 = { change_development_level = 10 }
+	1000.1.1 = { change_development_level = 15 }
+	1124.1.1 = { change_development_level = 17 }
+	1166.1.1 = { change_development_level = 21 }
+	1204.1.1 = { change_development_level = 26 }
+	1241.1.1 = { change_development_level = 30 }
+	1310.1.1 = { change_development_level = 36 }
+	}
+
+	d_panjalu = {
+	769.1.1 = { change_development_level = 10 }
+	1000.1.1 = { change_development_level = 15 }
+	1124.1.1 = { change_development_level = 17 }
+	1166.1.1 = { change_development_level = 21 }
+	1204.1.1 = { change_development_level = 26 }
+	1241.1.1 = { change_development_level = 30 }
+	1310.1.1 = { change_development_level = 36 }
+	}
+
+	d_ban_lung = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 2 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 8 }
+	1204.1.1 = { change_development_level = 13 }
+	1241.1.1 = { change_development_level = 17 }
+	1310.1.1 = { change_development_level = 23 }
+	}
+
+	d_dagar = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 2 }
+	1124.1.1 = { change_development_level = 4 }
+	1166.1.1 = { change_development_level = 8 }
+	1204.1.1 = { change_development_level = 13 }
+	1241.1.1 = { change_development_level = 17 }
+	1310.1.1 = { change_development_level = 23 }
+	}
+
+	d_yon_zon_mi = {
+	769.1.1 = { change_development_level = 13 }
+	1000.1.1 = { change_development_level = 20 }
+	1124.1.1 = { change_development_level = 23 }
+	1166.1.1 = { change_development_level = 27 }
+	1204.1.1 = { change_development_level = 32 }
+	1241.1.1 = { change_development_level = 36 }
+	1310.1.1 = { change_development_level = 42 }
+	}
+
+	d_isanapura = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 20 }
+	1166.1.1 = { change_development_level = 24 }
+	1204.1.1 = { change_development_level = 29 }
+	1241.1.1 = { change_development_level = 33 }
+	1310.1.1 = { change_development_level = 39 }
+	}
+
+	d_battambang = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 20 }
+	1166.1.1 = { change_development_level = 24 }
+	1204.1.1 = { change_development_level = 29 }
+	1241.1.1 = { change_development_level = 33 }
+	1310.1.1 = { change_development_level = 39 }
+	}
+
+	d_dviradapura = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 20 }
+	1166.1.1 = { change_development_level = 24 }
+	1204.1.1 = { change_development_level = 29 }
+	1241.1.1 = { change_development_level = 33 }
+	1310.1.1 = { change_development_level = 39 }
+	}
+
+	d_baigaur = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 20 }
+	1166.1.1 = { change_development_level = 24 }
+	1204.1.1 = { change_development_level = 29 }
+	1241.1.1 = { change_development_level = 33 }
+	1310.1.1 = { change_development_level = 39 }
+	}
+
+	d_sambhupura = {
+	769.1.1 = { change_development_level = 2 }
+	1000.1.1 = { change_development_level = 6 }
+	1124.1.1 = { change_development_level = 8 }
+	1166.1.1 = { change_development_level = 12 }
+	1204.1.1 = { change_development_level = 17 }
+	1241.1.1 = { change_development_level = 21 }
+	1310.1.1 = { change_development_level = 27 }
+	}
+
+	d_vyadhapura = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 20 }
+	1166.1.1 = { change_development_level = 24 }
+	1204.1.1 = { change_development_level = 29 }
+	1241.1.1 = { change_development_level = 33 }
+	1310.1.1 = { change_development_level = 39 }
+	}
+
+	d_aninditapura = {
+	769.1.1 = { change_development_level = 20 }
+	1000.1.1 = { change_development_level = 25 }
+	1124.1.1 = { change_development_level = 28 }
+	1166.1.1 = { change_development_level = 32 }
+	1204.1.1 = { change_development_level = 37 }
+	1241.1.1 = { change_development_level = 41 }
+	1310.1.1 = { change_development_level = 47 }
+	}
+
+	d_SUM_jambi = {
+	769.1.1 = {	change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
+	d_SUM_riau = {
+	769.1.1 = {	change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
+	d_aru = {
+	769.1.1 = {	change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
+	d_perlak = {
+	769.1.1 = {	change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
+	d_SUM_aceh = {
+	769.1.1 = {	change_development_level = 8 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 14 }
+	1166.1.1 = { change_development_level = 18 }
+	1204.1.1 = { change_development_level = 23 }
+	1241.1.1 = { change_development_level = 27 }
+	1310.1.1 = { change_development_level = 33 }
+	}
+
+	d_lop_buri = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 20 }
+	1166.1.1 = { change_development_level = 24 }
+	1204.1.1 = { change_development_level = 29 }
+	1241.1.1 = { change_development_level = 33 }
+	1310.1.1 = { change_development_level = 39 }
+	}
+
+	d_haripunjaya = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 20 }
+	1166.1.1 = { change_development_level = 24 }
+	1204.1.1 = { change_development_level = 29 }
+	1241.1.1 = { change_development_level = 33 }
+	1310.1.1 = { change_development_level = 39 }
+	}
+
+	d_ujong_tanah = {
+	769.1.1 = {	change_development_level = 8 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+
+	d_kedah = {
+	769.1.1 = {	change_development_level = 8 }
+	1000.1.1 = { change_development_level = 10 }
+	1124.1.1 = { change_development_level = 12 }
+	1166.1.1 = { change_development_level = 16 }
+	1204.1.1 = { change_development_level = 21 }
+	1241.1.1 = { change_development_level = 25 }
+	1310.1.1 = { change_development_level = 31 }
+	}
+	c_ternate = {
+	769.1.1 = { change_development_level = 10 }
+	1000.1.1 = { change_development_level = 15 }
+	1124.1.1 = { change_development_level = 17 }
+	1166.1.1 = { change_development_level = 21 }
+	1204.1.1 = { change_development_level = 26 }
+	1241.1.1 = { change_development_level = 30 }
+	1310.1.1 = { change_development_level = 36 }
+	}
+
+	c_tidore = {
+	769.1.1 = { change_development_level = 10 }
+	1000.1.1 = { change_development_level = 15 }
+	1124.1.1 = { change_development_level = 17 }
+	1166.1.1 = { change_development_level = 21 }
+	1204.1.1 = { change_development_level = 26 }
+	1241.1.1 = { change_development_level = 30 }
+	1310.1.1 = { change_development_level = 36 }
+	}
+
+	c_aninditapura = {
+	769.1.1 = { change_development_level = 25 }
+	1000.1.1 = { change_development_level = 30 }
+	1124.1.1 = { change_development_level = 40 }
+	1166.1.1 = { change_development_level = 44 }
+	1204.1.1 = { change_development_level = 49 }
+	1241.1.1 = { change_development_level = 53 }
+	1310.1.1 = { change_development_level = 59 }
+	}
+
+	c_thanh_long = {
+	769.1.1 = { change_development_level = 25 }
+	1000.1.1 = { change_development_level = 30 }
+	1124.1.1 = { change_development_level = 40 }
+	1166.1.1 = { change_development_level = 44 }
+	1204.1.1 = { change_development_level = 49 }
+	1241.1.1 = { change_development_level = 53 }
+	1310.1.1 = { change_development_level = 59 }
+	}
+
 	##-End
 
 ##East Asia
@@ -16770,66 +17342,6 @@
 	1310.1.1 = { change_development_level = 28 }
 	}
 
-	d_lam_tay = { # Yusseter: From k_tay_bac
-	769.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 5 }
-	1124.1.1 = { change_development_level = 7 }
-	1166.1.1 = { change_development_level = 10 }
-	1204.1.1 = { change_development_level = 14 }
-	1241.1.1 = { change_development_level = 16 }
-	1310.1.1 = { change_development_level = 20 }
-	}
-
-	d_muang_sua = { # Yusseter: From k_haripunjaya
-	769.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 5 }
-	1124.1.1 = { change_development_level = 7 }
-	1166.1.1 = { change_development_level = 11 }
-	1204.1.1 = { change_development_level = 16 }
-	1241.1.1 = { change_development_level = 20 }
-	1310.1.1 = { change_development_level = 26 }
-	}
-
-	d_sukhothai = { # Yusseter: From k_haripunjaya
-	769.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 5 }
-	1124.1.1 = { change_development_level = 7 }
-	1166.1.1 = { change_development_level = 11 }
-	1204.1.1 = { change_development_level = 16 }
-	1241.1.1 = { change_development_level = 20 }
-	1310.1.1 = { change_development_level = 26 }
-	}
-
-	d_tagaung = { # Yusseter: From k_tagaung
-	769.1.1 = { change_development_level = 1 }
-	1000.1.1 = { change_development_level = 3 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 6 }
-	1204.1.1 = { change_development_level = 10 }
-	1241.1.1 = { change_development_level = 14 }
-	1310.1.1 = { change_development_level = 20 }
-	}
-
-	d_SUM_minangkabau = { # Yusseter: From k_minangkabau
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 3 }
-	1166.1.1 = { change_development_level = 6 }
-	1204.1.1 = { change_development_level = 9 }
-	1241.1.1 = { change_development_level = 12 }
-	1310.1.1 = { change_development_level = 15 }
-	}
-
-	d_nias = { # Yusseter: From k_minangkabau
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 3 }
-	1166.1.1 = { change_development_level = 6 }
-	1204.1.1 = { change_development_level = 9 }
-	1241.1.1 = { change_development_level = 12 }
-	1310.1.1 = { change_development_level = 15 }
-	}
-
 	d_handumans = { # Yusseter: From k_tamilakam
 	769.1.1 = { change_development_level = 7 }
 	1000.1.1 = { change_development_level = 10 }
@@ -16840,97 +17352,9 @@
 	1310.1.1 = { change_development_level = 31 }
 	}
 
-	d_BOR_nan_sarunai = { # Yusseter: From k_banjar
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 1 }
-	1166.1.1 = { change_development_level = 2 }
-	1204.1.1 = { change_development_level = 6 }
-	1241.1.1 = { change_development_level = 8 }
-	1310.1.1 = { change_development_level = 12 }
-	}
-
-	d_BOR_barune = { # Yusseter: From k_burune
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 1 }
-	1166.1.1 = { change_development_level = 2 }
-	1204.1.1 = { change_development_level = 6 }
-	1241.1.1 = { change_development_level = 8 }
-	1310.1.1 = { change_development_level = 12 }
-	}
-
-	d_BOR_santubong = { # Yusseter: From k_burune
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 1 }
-	1166.1.1 = { change_development_level = 2 }
-	1204.1.1 = { change_development_level = 6 }
-	1241.1.1 = { change_development_level = 8 }
-	1310.1.1 = { change_development_level = 12 }
-	}
-
-	d_BOR_kutai = { # Yusseter: From k_tarakan
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 1 }
-	1166.1.1 = { change_development_level = 2 }
-	1204.1.1 = { change_development_level = 6 }
-	1241.1.1 = { change_development_level = 8 }
-	1310.1.1 = { change_development_level = 12 }
-	}
-
-	d_IDO_timor = { # Yusseter: From k_timor
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 3 }
-	1166.1.1 = { change_development_level = 6 }
-	1204.1.1 = { change_development_level = 9 }
-	1241.1.1 = { change_development_level = 12 }
-	1310.1.1 = { change_development_level = 15 }
-	}
-
-	d_IDO_lesser_sunda = { # Yusseter: From k_timor
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 3 }
-	1166.1.1 = { change_development_level = 6 }
-	1204.1.1 = { change_development_level = 9 }
-	1241.1.1 = { change_development_level = 12 }
-	1310.1.1 = { change_development_level = 15 }
-	}
 # Yusseter 1
 
-		d_thang_long = {
-	769.1.1 = { change_development_level = 12 }
-	1000.1.1 = { change_development_level = 18 }
-	1124.1.1 = { change_development_level = 20 }
-	1166.1.1 = { change_development_level = 24 }
-	1204.1.1 = { change_development_level = 29 }
-	1241.1.1 = { change_development_level = 33 }
-	1310.1.1 = { change_development_level = 39 }
-	}
-
 # EAST_TITLE_REWRITE_COLLISION: direct d_aninditapura -> d_angkor; same-run duplicate target in history_titles; manual merge needed.
-	d_angkor = {
-	769.1.1 = { change_development_level = 12 }
-	1000.1.1 = { change_development_level = 18 }
-	1124.1.1 = { change_development_level = 20 }
-	1166.1.1 = { change_development_level = 24 }
-	1204.1.1 = { change_development_level = 29 }
-	1241.1.1 = { change_development_level = 33 }
-	1310.1.1 = { change_development_level = 39 }
-	}
-
-	d_JAV_taruma = {
-	769.1.1 = { change_development_level = 10 }
-	1000.1.1 = { change_development_level = 15 }
-	1124.1.1 = { change_development_level = 17 }
-	1166.1.1 = { change_development_level = 21 }
-	1204.1.1 = { change_development_level = 26 }
-	1241.1.1 = { change_development_level = 30 }
-	1310.1.1 = { change_development_level = 36 }
-	}
 
 ### Yusseter: COMMENTED FOR TESTING
 #	d_janggala = {
@@ -17021,77 +17445,10 @@
 #	}
 
 # EAST_TITLE_REWRITE_COLLISION: direct d_dviradapura -> d_angkor_borey; same-run duplicate target in history_titles; manual merge needed.
-	d_angkor_borey = {
-	769.1.1 = { change_development_level = 12 }
-	1000.1.1 = { change_development_level = 18 }
-	1124.1.1 = { change_development_level = 20 }
-	1166.1.1 = { change_development_level = 24 }
-	1204.1.1 = { change_development_level = 29 }
-	1241.1.1 = { change_development_level = 33 }
-	1310.1.1 = { change_development_level = 39 }
-	}
-
-	d_baigaur = {
-	769.1.1 = { change_development_level = 12 }
-	1000.1.1 = { change_development_level = 18 }
-	1124.1.1 = { change_development_level = 20 }
-	1166.1.1 = { change_development_level = 24 }
-	1204.1.1 = { change_development_level = 29 }
-	1241.1.1 = { change_development_level = 33 }
-	1310.1.1 = { change_development_level = 39 }
-	}
 
 # EAST_TITLE_REWRITE_COLLISION: direct d_sambhupura -> d_ratanakiri; same-run duplicate target in history_titles; manual merge needed.
-	d_ratanakiri = {
-	769.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 6 }
-	1124.1.1 = { change_development_level = 8 }
-	1166.1.1 = { change_development_level = 12 }
-	1204.1.1 = { change_development_level = 17 }
-	1241.1.1 = { change_development_level = 21 }
-	1310.1.1 = { change_development_level = 27 }
-	}
-
-	d_vyadhapura = {
-	769.1.1 = { change_development_level = 12 }
-	1000.1.1 = { change_development_level = 18 }
-	1124.1.1 = { change_development_level = 20 }
-	1166.1.1 = { change_development_level = 24 }
-	1204.1.1 = { change_development_level = 29 }
-	1241.1.1 = { change_development_level = 33 }
-	1310.1.1 = { change_development_level = 39 }
-	}
 
 # EAST_TITLE_REWRITE_COLLISION: direct d_aninditapura -> d_angkor; same-run duplicate target in history_titles; manual merge needed.
-	d_angkor = {
-	769.1.1 = { change_development_level = 20 }
-	1000.1.1 = { change_development_level = 25 }
-	1124.1.1 = { change_development_level = 28 }
-	1166.1.1 = { change_development_level = 32 }
-	1204.1.1 = { change_development_level = 37 }
-	1241.1.1 = { change_development_level = 41 }
-	1310.1.1 = { change_development_level = 47 }
-	}
-
-	d_SUM_jambi = {
-	769.1.1 = {	change_development_level = 8 }
-	1000.1.1 = { change_development_level = 12 }
-	1124.1.1 = { change_development_level = 14 }
-	1166.1.1 = { change_development_level = 18 }
-	1204.1.1 = { change_development_level = 23 }
-	1241.1.1 = { change_development_level = 27 }
-	1310.1.1 = { change_development_level = 33 }
-	}
-
-	d_SUM_riau = {
-	769.1.1 = {	change_development_level = 8 }
-	1000.1.1 = { change_development_level = 12 }
-	1124.1.1 = { change_development_level = 14 }
-	1166.1.1 = { change_development_level = 18 }
-	1204.1.1 = { change_development_level = 23 }
-	1241.1.1 = { change_development_level = 27 }
-	1310.1.1 = { change_development_level = 33 }
-	}
 
 ### Yusseter: COMMENTED FOR TESTING
 #	d_aru = {
@@ -17114,36 +17471,6 @@
 #	1241.1.1 = { change_development_level = 27 }
 #	1310.1.1 = { change_development_level = 33 }
 #	}
-
-	d_SUM_aceh = {
-	769.1.1 = {	change_development_level = 8 }
-	1000.1.1 = { change_development_level = 12 }
-	1124.1.1 = { change_development_level = 14 }
-	1166.1.1 = { change_development_level = 18 }
-	1204.1.1 = { change_development_level = 23 }
-	1241.1.1 = { change_development_level = 27 }
-	1310.1.1 = { change_development_level = 33 }
-	}
-
-	d_lop_buri = {
-	769.1.1 = { change_development_level = 12 }
-	1000.1.1 = { change_development_level = 18 }
-	1124.1.1 = { change_development_level = 20 }
-	1166.1.1 = { change_development_level = 24 }
-	1204.1.1 = { change_development_level = 29 }
-	1241.1.1 = { change_development_level = 33 }
-	1310.1.1 = { change_development_level = 39 }
-	}
-
-	d_haripunjaya = {
-	769.1.1 = { change_development_level = 12 }
-	1000.1.1 = { change_development_level = 18 }
-	1124.1.1 = { change_development_level = 20 }
-	1166.1.1 = { change_development_level = 24 }
-	1204.1.1 = { change_development_level = 29 }
-	1241.1.1 = { change_development_level = 33 }
-	1310.1.1 = { change_development_level = 39 }
-	}
 
 ### Yusseter: COMMENTED FOR TESTING
 #	d_ujong_tanah = {
@@ -17186,30 +17513,6 @@
 	1204.1.1 = { change_development_level = 28 }
 	1241.1.1 = { change_development_level = 32 }
 	1310.1.1 = { change_development_level = 38 }
-	}
-
-	c_sanasomboon = { # Yusseter: From k_loeu
-	769.1.1 = { change_development_level = 2 }
-	867.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 2 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 5 }
-	1204.1.1 = { change_development_level = 8 }
-	1241.1.1 = { change_development_level = 10 }
-	1310.1.1 = { change_development_level = 12 }
-	}
-
-	c_salo_tai = { # Yusseter: From k_loeu
-	769.1.1 = { change_development_level = 2 }
-	867.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 2 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 5 }
-	1204.1.1 = { change_development_level = 8 }
-	1241.1.1 = { change_development_level = 10 }
-	1310.1.1 = { change_development_level = 12 }
 	}
 
 	c_yongxing = { # Yusseter: From k_yan_china
@@ -17294,90 +17597,6 @@
 	1310.1.1 = { change_development_level = 12 }
 	}
 
-	c_hlaingbwe = { # Yusseter: From k_haripunjaya
-	769.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 5 }
-	1124.1.1 = { change_development_level = 7 }
-	1166.1.1 = { change_development_level = 11 }
-	1204.1.1 = { change_development_level = 16 }
-	1241.1.1 = { change_development_level = 20 }
-	1310.1.1 = { change_development_level = 26 }
-	}
-
-	c_mae_hong_son = { # Yusseter: From k_haripunjaya
-	769.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 5 }
-	1124.1.1 = { change_development_level = 7 }
-	1166.1.1 = { change_development_level = 11 }
-	1204.1.1 = { change_development_level = 16 }
-	1241.1.1 = { change_development_level = 20 }
-	1310.1.1 = { change_development_level = 26 }
-	}
-
-	c_nakhon_pathom = { # Yusseter: From k_lavapura
-	769.1.1 = { change_development_level = 6 }
-	1000.1.1 = { change_development_level = 9 }
-	1124.1.1 = { change_development_level = 11 }
-	1166.1.1 = { change_development_level = 15 }
-	1204.1.1 = { change_development_level = 20 }
-	1241.1.1 = { change_development_level = 24 }
-	1310.1.1 = { change_development_level = 30 }
-	}
-
-	c_khu_bua = { # Yusseter: From k_lavapura
-	769.1.1 = { change_development_level = 6 }
-	1000.1.1 = { change_development_level = 9 }
-	1124.1.1 = { change_development_level = 11 }
-	1166.1.1 = { change_development_level = 15 }
-	1204.1.1 = { change_development_level = 20 }
-	1241.1.1 = { change_development_level = 24 }
-	1310.1.1 = { change_development_level = 30 }
-	}
-
-	c_lampang = { # Yusseter: From d_haripunjaya
-	769.1.1 = { change_development_level = 12 }
-	1000.1.1 = { change_development_level = 18 }
-	1124.1.1 = { change_development_level = 20 }
-	1166.1.1 = { change_development_level = 24 }
-	1204.1.1 = { change_development_level = 29 }
-	1241.1.1 = { change_development_level = 33 }
-	1310.1.1 = { change_development_level = 39 }
-	}
-
-	c_sambhupura = { # Yusseter: From d_sambhupura
-	769.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 6 }
-	1124.1.1 = { change_development_level = 8 }
-	1166.1.1 = { change_development_level = 12 }
-	1204.1.1 = { change_development_level = 17 }
-	1241.1.1 = { change_development_level = 21 }
-	1310.1.1 = { change_development_level = 27 }
-	}
-
-	c_botum_sakor = { # Yusseter: From c_koh_kong
-	769.1.1 = { change_development_level = 0 }
-	867.1.1 = { change_development_level = 5 }
-	1000.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 7 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 8 }
-	1204.1.1 = { change_development_level = 12 }
-	1241.1.1 = { change_development_level = 14 }
-	1310.1.1 = { change_development_level = 16 }
-	}
-
-	c_mueang_phra_rot = { # Yusseter: From k_lavapura
-	769.1.1 = { change_development_level = 6 }
-	867.1.1 = { change_development_level = 5 }
-	1000.1.1 = { change_development_level = 9 }
-	1066.1.1 = { change_development_level = 7 }
-	1124.1.1 = { change_development_level = 11 }
-	1166.1.1 = { change_development_level = 15 }
-	1204.1.1 = { change_development_level = 20 }
-	1241.1.1 = { change_development_level = 24 }
-	1310.1.1 = { change_development_level = 30 }
-	}
-
 	c_haozhou = { # Yusseter: From k_liang_china
 	769.1.1 = { change_development_level = 13 }
 	1000.1.1 = { change_development_level = 20 }
@@ -17386,16 +17605,6 @@
 	1204.1.1 = { change_development_level = 32 }
 	1241.1.1 = { change_development_level = 36 }
 	1310.1.1 = { change_development_level = 42 }
-	}
-
-	c_riau = { # Yusseter: From k_melayu
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 1 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 8 }
-	1204.1.1 = { change_development_level = 12 }
-	1241.1.1 = { change_development_level = 14 }
-	1310.1.1 = { change_development_level = 16 }
 	}
 
 	c_nanan = { # Yusseter: From k_nanyue_china
@@ -17453,56 +17662,6 @@
 	1310.1.1 = { change_development_level = 12 }
 	}
 
-	c_SUM_barus = { # Yusseter: From k_aru
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 1 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 8 }
-	1204.1.1 = { change_development_level = 12 }
-	1241.1.1 = { change_development_level = 14 }
-	1310.1.1 = { change_development_level = 16 }
-	}
-
-	c_SUM_dharmasraya = { # Yusseter: From k_minangkabau
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 3 }
-	1166.1.1 = { change_development_level = 6 }
-	1204.1.1 = { change_development_level = 9 }
-	1241.1.1 = { change_development_level = 12 }
-	1310.1.1 = { change_development_level = 15 }
-	}
-
-	c_SUM_lingga = { # Yusseter: From k_melayu
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 1 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 8 }
-	1204.1.1 = { change_development_level = 12 }
-	1241.1.1 = { change_development_level = 14 }
-	1310.1.1 = { change_development_level = 16 }
-	}
-
-	c_SUM_bengkulu = { # Yusseter: From k_palembang
-	769.1.1 = { change_development_level = 6 }
-	1000.1.1 = { change_development_level = 9 }
-	1124.1.1 = { change_development_level = 11 }
-	1166.1.1 = { change_development_level = 15 }
-	1204.1.1 = { change_development_level = 20 }
-	1241.1.1 = { change_development_level = 24 }
-	1310.1.1 = { change_development_level = 30 }
-	}
-
-	c_SUM_muara_takus = { # Yusseter: From k_minangkabau
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 3 }
-	1166.1.1 = { change_development_level = 6 }
-	1204.1.1 = { change_development_level = 9 }
-	1241.1.1 = { change_development_level = 12 }
-	1310.1.1 = { change_development_level = 15 }
-	}
-
 	c_shaoqing = { # Yusseter: From k_luodian
 	769.1.1 = { change_development_level = 0 }
 	1000.1.1 = { change_development_level = 0 }
@@ -17554,27 +17713,6 @@
 	1310.1.1 = { change_development_level = 12 }
 	}
 
-	c_JAV_cimanuk = { # Yusseter: From c_pamanukan
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 1 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 8 }
-	1204.1.1 = { change_development_level = 12 }
-	1241.1.1 = { change_development_level = 14 }
-	1310.1.1 = { change_development_level = 16 }
-	}
-
-	c_binh_nguyen = { # Yusseter: From k_tay_bac
-	769.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 5 }
-	1124.1.1 = { change_development_level = 7 }
-	1166.1.1 = { change_development_level = 10 }
-	1204.1.1 = { change_development_level = 14 }
-	1241.1.1 = { change_development_level = 16 }
-	1310.1.1 = { change_development_level = 20 }
-	}
-
 	c_wenzhou = { # Yusseter: From k_longxi_china
 	769.1.1 = { change_development_level = 9 }
 	936.1.1 = { change_development_level = 10 }
@@ -17587,27 +17725,7 @@
 	1310.1.1 = { change_development_level = 34 }
 	}
 
-	c_JAV_janggala = { # Yusseter: From d_janggala
-	769.1.1 = { change_development_level = 10 }
-	1000.1.1 = { change_development_level = 15 }
-	1124.1.1 = { change_development_level = 17 }
-	1166.1.1 = { change_development_level = 21 }
-	1204.1.1 = { change_development_level = 26 }
-	1241.1.1 = { change_development_level = 30 }
-	1310.1.1 = { change_development_level = 36 }
-	}
 # Yusseter 1
-
-	c_luang_prabang = { # Yusseter: From k_laos
-	769.1.1 = { change_development_level = 2 }
-	1000.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1124.1.1 = { change_development_level = 7 }
-	1166.1.1 = { change_development_level = 10 }
-	1204.1.1 = { change_development_level = 14 }
-	1241.1.1 = { change_development_level = 16 }
-	1310.1.1 = { change_development_level = 20 }
-	}
 
 	c_anzhou = { # Yusseter: From d_jingnan_china
 	769.1.1 = { change_development_level = 14 }
@@ -17621,55 +17739,9 @@
 	1310.1.1 = { change_development_level = 20 }
 	}
 
-	c_BOR_tanah_taman = { # Yusseter: The source sets no development for c_seberaung
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 0 }
-	1166.1.1 = { change_development_level = 0 }
-	1204.1.1 = { change_development_level = 0 }
-	1241.1.1 = { change_development_level = 0 }
-	1310.1.1 = { change_development_level = 0 }
-	}
-
 	c_BAL_sokju = { # Yusseter: From c_sumozhou_china
 	936.1.1 = { change_development_level = 5 }
 	1032.1.1 = { change_development_level = 8 }
-	}
-
-	c_prea_vihear = { # Yusseter: From c_lingapura
-	769.1.1 = { change_development_level = 20 }
-	867.1.1 = { change_development_level = 20 }
-	1000.1.1 = { change_development_level = 25 }
-	1066.1.1 = { change_development_level = 15 }
-	1124.1.1 = { change_development_level = 28 }
-	1166.1.1 = { change_development_level = 32 }
-	1204.1.1 = { change_development_level = 37 }
-	1241.1.1 = { change_development_level = 41 }
-	1310.1.1 = { change_development_level = 47 }
-	}
-
-	c_pleiku = { # Yusseter: From c_dagar
-	769.1.1 = { change_development_level = 0 }
-	867.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 3 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 8 }
-	1204.1.1 = { change_development_level = 13 }
-	1241.1.1 = { change_development_level = 17 }
-	1310.1.1 = { change_development_level = 23 }
-	}
-
-	c_ratanakiri = { # Yusseter: From c_mondul_kiri
-	769.1.1 = { change_development_level = 0 }
-	867.1.1 = { change_development_level = 1 }
-	1000.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 3 }
-	1124.1.1 = { change_development_level = 4 }
-	1166.1.1 = { change_development_level = 8 }
-	1204.1.1 = { change_development_level = 13 }
-	1241.1.1 = { change_development_level = 17 }
-	1310.1.1 = { change_development_level = 23 }
 	}
 
 	c_suining = { # Yusseter: From c_suizhou_dongchuan_china
@@ -17706,38 +17778,6 @@
 	c_shenzhou = { # Yusseter: From c_shenzhou_china
 	800.1.1 = { change_development_level = 13 }
 	1066.1.1 = { change_development_level = 20 }
-	}
-
-	c_MAL_gangganegara = { # Yusseter: From c_klang
-	769.1.1 = { change_development_level = 8 }
-	867.1.1 = { change_development_level = 7 }
-	1000.1.1 = { change_development_level = 10 }
-	1066.1.1 = { change_development_level = 10 }
-	1124.1.1 = { change_development_level = 12 }
-	1166.1.1 = { change_development_level = 16 }
-	1204.1.1 = { change_development_level = 21 }
-	1241.1.1 = { change_development_level = 25 }
-	1310.1.1 = { change_development_level = 31 }
-	}
-
-	c_MAL_johor = { # Yusseter: From c_ujong_tanah
-	769.1.1 = { change_development_level = 8 }
-	867.1.1 = { change_development_level = 7 }
-	1000.1.1 = { change_development_level = 10 }
-	1066.1.1 = { change_development_level = 10 }
-	1124.1.1 = { change_development_level = 12 }
-	1166.1.1 = { change_development_level = 16 }
-	1204.1.1 = { change_development_level = 21 }
-	1241.1.1 = { change_development_level = 25 }
-	1310.1.1 = { change_development_level = 31 }
-	}
-
-	c_vien_chan = { # Yusseter: From c_xiangkhouang
-	1066.1.1 = { change_development_level = 8 }
-	1166.1.1 = { change_development_level = 10 }
-	1204.1.1 = { change_development_level = 14 }
-	1241.1.1 = { change_development_level = 16 }
-	1310.1.1 = { change_development_level = 20 }
 	}
 
 	c_guizhou_1 = { # Yusseter: From c_guilin_china
@@ -17788,39 +17828,6 @@
 	1066.1.1 = { change_development_level = 12 }
 	}
 
-	c_SUM_karang_brahi = { # Yusseter: From c_merangin
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 3 }
-	1166.1.1 = { change_development_level = 6 }
-	1204.1.1 = { change_development_level = 9 }
-	1241.1.1 = { change_development_level = 12 }
-	1310.1.1 = { change_development_level = 15 }
-	}
-
-	c_nandian = { # Yusseter: From c_mang_shuea
-	769.1.1 = { change_development_level = 5 }
-	1000.1.1 = { change_development_level = 7 }
-	1124.1.1 = { change_development_level = 10 }
-	1166.1.1 = { change_development_level = 11 }
-	1204.1.1 = { change_development_level = 13 }
-	1241.1.1 = { change_development_level = 15 }
-	}
-
-	c_yongchang_yongchang = { # Yusseter: From c_yongchang
-	769.1.1 = { change_development_level = 5 }
-	1000.1.1 = { change_development_level = 7 }
-	1124.1.1 = { change_development_level = 10 }
-	1166.1.1 = { change_development_level = 11 }
-	1204.1.1 = { change_development_level = 13 }
-	1241.1.1 = { change_development_level = 15 }
-	}
-
-	c_sittaung = { # Yusseter: From c_sittaung
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 15 }
-	}
-
 	c_ezhou = { # Yusseter: From c_ezhou_china
 	850.1.1 = { change_development_level = 8 }
 	900.1.1 = { change_development_level = 8 }
@@ -17843,10 +17850,6 @@
 	c_yuezhou_1 = { # Yusseter: From c_yuezhou_chu_china
 	850.1.1 = { change_development_level = 8 }
 	900.1.1 = { change_development_level = 8 }
-	}
-
-	c_sam_nuea = { # Yusseter: From c_ma_nam
-	1066.1.1 = { change_development_level = 7 }
 	}
 
 	c_lingzhou = { # Yusseter: From c_shunzhou
@@ -17901,47 +17904,9 @@
 	1066.1.1 = { change_development_level = 20 }
 	}
 
-	c_SuMa_ternate = { # Yusseter: c_ternate
-	769.1.1 = { change_development_level = 10 }
-	1000.1.1 = { change_development_level = 15 }
-	1124.1.1 = { change_development_level = 17 }
-	1166.1.1 = { change_development_level = 21 }
-	1204.1.1 = { change_development_level = 26 }
-	1241.1.1 = { change_development_level = 30 }
-	1310.1.1 = { change_development_level = 36 }
-	}
-	
-	c_SuMa_tidore = { # Yusseter: c_tidore
-	769.1.1 = { change_development_level = 10 }
-	1000.1.1 = { change_development_level = 15 }
-	1124.1.1 = { change_development_level = 17 }
-	1166.1.1 = { change_development_level = 21 }
-	1204.1.1 = { change_development_level = 26 }
-	1241.1.1 = { change_development_level = 30 }
-	1310.1.1 = { change_development_level = 36 }
-	}
-	
 # EAST_TITLE_REWRITE_COLLISION: direct c_aninditapura -> c_angkor; same-run duplicate target in history_titles; manual merge needed.
-	c_angkor = {
-	769.1.1 = { change_development_level = 25 }
-	1000.1.1 = { change_development_level = 30 }
-	1124.1.1 = { change_development_level = 40 }
-	1166.1.1 = { change_development_level = 44 }
-	1204.1.1 = { change_development_level = 49 }
-	1241.1.1 = { change_development_level = 53 }
-	1310.1.1 = { change_development_level = 59 }
-	}
 
 # EAST_TITLE_REWRITE_COLLISION: direct c_thanh_long -> c_thang_long; same-run duplicate target in history_titles; manual merge needed.
-	c_thang_long = {
-	769.1.1 = { change_development_level = 25 }
-	1000.1.1 = { change_development_level = 30 }
-	1124.1.1 = { change_development_level = 40 }
-	1166.1.1 = { change_development_level = 44 }
-	1204.1.1 = { change_development_level = 49 }
-	1241.1.1 = { change_development_level = 53 }
-	1310.1.1 = { change_development_level = 59 }
-	}
 
 	c_LIAO_linhuang = {
 	769.1.1 = { change_development_level = 14 }
@@ -17964,8 +17929,7 @@
 	1310.1.1 = { change_development_level = 27 }
 	}
 
-# EAST_TITLE_REWRITE_COLLISION: direct c_raub -> c_MAL_semantan; same-run duplicate target in history_titles; manual merge needed.
-	c_MAL_semantan = {
+	c_raub = {
 	769.1.1 = { change_development_level = 0 }
 	1000.1.1 = { change_development_level = 0 }
 	1124.1.1 = { change_development_level = 1 }
@@ -17974,39 +17938,63 @@
 	1241.1.1 = { change_development_level = 8 }
 	1310.1.1 = { change_development_level = 12 }
 	}
+
+	c_temerloh = {
+	769.1.1 = { change_development_level = 0 }
+	1000.1.1 = { change_development_level = 0 }
+	1124.1.1 = { change_development_level = 1 }
+	1166.1.1 = { change_development_level = 2 }
+	1204.1.1 = { change_development_level = 6 }
+	1241.1.1 = { change_development_level = 8 }
+	1310.1.1 = { change_development_level = 12 }
+	}
+
+	c_palembang = {
+	769.1.1 = { change_development_level = 10 }
+	1000.1.1 = { change_development_level = 15 }
+	1124.1.1 = { change_development_level = 17 }
+	1166.1.1 = { change_development_level = 21 }
+	1204.1.1 = { change_development_level = 26 }
+	1241.1.1 = { change_development_level = 30 }
+	1310.1.1 = { change_development_level = 36 }
+	}
+
+	c_galuh = {
+	769.1.1 = { change_development_level = 10 }
+	1000.1.1 = { change_development_level = 15 }
+	1124.1.1 = { change_development_level = 17 }
+	1166.1.1 = { change_development_level = 21 }
+	1204.1.1 = { change_development_level = 26 }
+	1241.1.1 = { change_development_level = 30 }
+	1310.1.1 = { change_development_level = 36 }
+	}
+
+	c_myinmu = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 20 }
+	1166.1.1 = { change_development_level = 24 }
+	1204.1.1 = { change_development_level = 29 }
+	1241.1.1 = { change_development_level = 33 }
+	1310.1.1 = { change_development_level = 39 }
+	}
+	c_monywa = {
+	769.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 18 }
+	1124.1.1 = { change_development_level = 20 }
+	1166.1.1 = { change_development_level = 24 }
+	1204.1.1 = { change_development_level = 29 }
+	1241.1.1 = { change_development_level = 33 }
+	1310.1.1 = { change_development_level = 39 }
+	}
+
+# EAST_TITLE_REWRITE_COLLISION: direct c_raub -> c_MAL_semantan; same-run duplicate target in history_titles; manual merge needed.
 
 # EAST_TITLE_REWRITE_COLLISION: direct c_temerloh -> c_MAL_gelanggi; same-run duplicate target in history_titles; manual merge needed.
-	c_MAL_gelanggi = {
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 1 }
-	1166.1.1 = { change_development_level = 2 }
-	1204.1.1 = { change_development_level = 6 }
-	1241.1.1 = { change_development_level = 8 }
-	1310.1.1 = { change_development_level = 12 }
-	}
 
 # EAST_TITLE_REWRITE_COLLISION: direct c_palembang -> c_SUM_palembang; same-run duplicate target in history_titles; manual merge needed.
-	c_SUM_palembang = {
-	769.1.1 = { change_development_level = 10 }
-	1000.1.1 = { change_development_level = 15 }
-	1124.1.1 = { change_development_level = 17 }
-	1166.1.1 = { change_development_level = 21 }
-	1204.1.1 = { change_development_level = 26 }
-	1241.1.1 = { change_development_level = 30 }
-	1310.1.1 = { change_development_level = 36 }
-	}
 
 # EAST_TITLE_REWRITE_COLLISION: direct c_galuh -> c_JAV_galuh; same-run duplicate target in history_titles; manual merge needed.
-	c_JAV_galuh = {
-	769.1.1 = { change_development_level = 10 }
-	1000.1.1 = { change_development_level = 15 }
-	1124.1.1 = { change_development_level = 17 }
-	1166.1.1 = { change_development_level = 21 }
-	1204.1.1 = { change_development_level = 26 }
-	1241.1.1 = { change_development_level = 30 }
-	1310.1.1 = { change_development_level = 36 }
-	}
 
 # EAST_TITLE_REWRITE_COLLISION: direct c_tuodong -> c_shanchan; same-run duplicate target in history_titles; manual merge needed.
 	c_shanchan = {
@@ -18020,15 +18008,6 @@
 	}
 
 # EAST_TITLE_REWRITE_COLLISION: direct c_myinmu -> c_sagaing; same-run duplicate target in history_titles; manual merge needed.
-	c_sagaing = {
-	769.1.1 = { change_development_level = 12 }
-	1000.1.1 = { change_development_level = 18 }
-	1124.1.1 = { change_development_level = 20 }
-	1166.1.1 = { change_development_level = 24 }
-	1204.1.1 = { change_development_level = 29 }
-	1241.1.1 = { change_development_level = 33 }
-	1310.1.1 = { change_development_level = 39 }
-	}
 
 
 
@@ -18181,6 +18160,115 @@
 	1241.1.1 = { change_development_level = 27 }
 	1310.1.1 = { change_development_level = 33 }
 	}
+	d_ruucuu = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_maynila = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_bajan = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_hulondalo = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_manado = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_sopeng = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_makassar = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_muna = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_banggai = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_samarenda = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
+
+	c_BOR_brunei = {
+	769.1.1 = { change_development_level = 4 }
+	1000.1.1 = { change_development_level = 7 }
+	1124.1.1 = { change_development_level = 9 }
+	1166.1.1 = { change_development_level = 13 }
+	1204.1.1 = { change_development_level = 18 }
+	1241.1.1 = { change_development_level = 22 }
+	1310.1.1 = { change_development_level = 28 }
+	}
 	d_nushiro = {
 	20.1.1 = {change_development_level = 2}
 	1000.1.1 = {change_development_level = 6}
@@ -18199,15 +18287,6 @@
 	1204.1.1 = {change_development_level = 18 }
 	1241.1.1 = {change_development_level = 22 }
 	1310.1.1 = {change_development_level = 28 }
-	}
-	d_ruucuu = {
-	769.1.1 = { change_development_level = 4 }
-	1000.1.1 = { change_development_level = 7 }
-	1124.1.1 = { change_development_level = 9 }
-	1166.1.1 = { change_development_level = 13 }
-	1204.1.1 = { change_development_level = 18 }
-	1241.1.1 = { change_development_level = 22 }
-	1310.1.1 = { change_development_level = 28 }
 	}
 ### Yusseter: COMMENTED FOR TESTING
 #	d_saki = {
@@ -18232,37 +18311,10 @@
 #	}
 	
 # EAST_TITLE_REWRITE_COLLISION: direct c_bajan -> c_SuMa_bacan; same-run duplicate target in history_titles; manual merge needed.
-	c_SuMa_bacan = {
-	769.1.1 = { change_development_level = 4 }
-	1000.1.1 = { change_development_level = 7 }
-	1124.1.1 = { change_development_level = 9 }
-	1166.1.1 = { change_development_level = 13 }
-	1204.1.1 = { change_development_level = 18 }
-	1241.1.1 = { change_development_level = 22 }
-	1310.1.1 = { change_development_level = 28 }
-	}
 
 # EAST_TITLE_REWRITE_COLLISION: direct c_hulondalo -> c_SuMa_gorontalo; same-run duplicate target in history_titles; manual merge needed.
-	c_SuMa_gorontalo = {
-	769.1.1 = { change_development_level = 4 }
-	1000.1.1 = { change_development_level = 7 }
-	1124.1.1 = { change_development_level = 9 }
-	1166.1.1 = { change_development_level = 13 }
-	1204.1.1 = { change_development_level = 18 }
-	1241.1.1 = { change_development_level = 22 }
-	1310.1.1 = { change_development_level = 28 }
-	}
 	
 # EAST_TITLE_REWRITE_COLLISION: direct c_manado -> c_SuMa_wenang; same-run duplicate target in history_titles; manual merge needed.
-	c_SuMa_wenang = {
-	769.1.1 = { change_development_level = 4 }
-	1000.1.1 = { change_development_level = 7 }
-	1124.1.1 = { change_development_level = 9 }
-	1166.1.1 = { change_development_level = 13 }
-	1204.1.1 = { change_development_level = 18 }
-	1241.1.1 = { change_development_level = 22 }
-	1310.1.1 = { change_development_level = 28 }
-	}
 	
 ### Yusseter: COMMENTED FOR TESTING
 #	c_sopeng = {
@@ -18276,58 +18328,12 @@
 #	}
 	
 # EAST_TITLE_REWRITE_COLLISION: direct c_makassar -> c_SuMa_siang; same-run duplicate target in history_titles; manual merge needed.
-	c_SuMa_siang = {
-	769.1.1 = { change_development_level = 4 }
-	1000.1.1 = { change_development_level = 7 }
-	1124.1.1 = { change_development_level = 9 }
-	1166.1.1 = { change_development_level = 13 }
-	1204.1.1 = { change_development_level = 18 }
-	1241.1.1 = { change_development_level = 22 }
-	1310.1.1 = { change_development_level = 28 }
-	}
 	
 # EAST_TITLE_REWRITE_COLLISION: direct c_muna -> c_SuMa_butun; same-run duplicate target in history_titles; manual merge needed.
-	c_SuMa_butun = {
-	769.1.1 = { change_development_level = 4 }
-	1000.1.1 = { change_development_level = 7 }
-	1124.1.1 = { change_development_level = 9 }
-	1166.1.1 = { change_development_level = 13 }
-	1204.1.1 = { change_development_level = 18 }
-	1241.1.1 = { change_development_level = 22 }
-	1310.1.1 = { change_development_level = 28 }
-	}
 	
 # EAST_TITLE_REWRITE_COLLISION: direct c_banggai -> c_SuMa_banggai; same-run duplicate target in history_titles; manual merge needed.
-	c_SuMa_banggai = {
-	769.1.1 = { change_development_level = 4 }
-	1000.1.1 = { change_development_level = 7 }
-	1124.1.1 = { change_development_level = 9 }
-	1166.1.1 = { change_development_level = 13 }
-	1204.1.1 = { change_development_level = 18 }
-	1241.1.1 = { change_development_level = 22 }
-	1310.1.1 = { change_development_level = 28 }
-	}
 	
 # EAST_TITLE_REWRITE_COLLISION: direct c_samarenda -> c_BOR_martapura; same-run duplicate target in history_titles; manual merge needed.
-	c_BOR_martapura = {
-	769.1.1 = { change_development_level = 4 }
-	1000.1.1 = { change_development_level = 7 }
-	1124.1.1 = { change_development_level = 9 }
-	1166.1.1 = { change_development_level = 13 }
-	1204.1.1 = { change_development_level = 18 }
-	1241.1.1 = { change_development_level = 22 }
-	1310.1.1 = { change_development_level = 28 }
-	}
-	
-	c_BOR_brunei = {
-	769.1.1 = { change_development_level = 4 }
-	1000.1.1 = { change_development_level = 7 }
-	1124.1.1 = { change_development_level = 9 }
-	1166.1.1 = { change_development_level = 13 }
-	1204.1.1 = { change_development_level = 18 }
-	1241.1.1 = { change_development_level = 22 }
-	1310.1.1 = { change_development_level = 28 }
-	}
 	
 # EAST_TITLE_REWRITE_COLLISION: direct c_hangzhou_china -> c_hangzhou; same-run duplicate target in history_titles; manual merge needed.
 	c_hangzhou = {

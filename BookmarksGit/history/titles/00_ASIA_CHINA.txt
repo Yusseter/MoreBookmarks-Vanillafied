@@ -2831,6 +2831,433 @@ d_gainlho = {
 	}
 }
 
+c_nankan = { # Nankan
+	760.1.1 = {
+		holder = SEAsiaMMB20 # Atui
+		government = wanua_government
+	}
+	820.1.1 = {
+		holder = SEAsiaMMB21 # Tiun
+	}
+	840.1.1 = {
+		holder = SEAsiaMMB22 # Bakis
+	}
+	860.1.1 = {
+		holder = SEAsiaMMB23 # Kasau
+	}
+	900.1.1 = {
+		holder = SEAsiaMMB24 # Liki
+	}
+	930.1.1 = {
+		holder = SEAsiaMMB25 # Kalo
+	}
+	955.1.1 = {
+		holder = SEAsiaMMB26 # Aki
+	}
+	980.1.1 = {
+		holder = SEAsiaMMB27 # Kelubin
+	}
+	1005.1.1 = {
+		holder = SEAsiaMMB28 # Asing
+	}
+	1040.1.1 = {
+		holder = SEAsiaMMB29 # Kūmi
+	}
+	1070.1.1 = {
+		holder = SEAsiaMMB30 # Būya
+	}
+	1100.1.1 = {
+		holder = SEAsiaMMB31 # Udi
+	}
+	1115.1.1 = {
+		holder = SEAsiaMMB32 # Kinciyan
+	}
+	1140.1.1 = {
+		holder = SEAsiaMMB33 # Kimsiwn
+	}
+	1180.1.1 = {
+		holder = SEAsiaMMB34 # Mayaw
+	}
+	1210.1.1 = {
+		holder = SEAsiaMMB35 # Angaw
+	}
+	1250.1.1 = {
+		holder = SEAsiaMMB36 # Pulue
+	}
+	1300.1.1 = {
+		holder = SEAsiaMMB37 # Angw
+	}
+	1310.1.1 = {
+		holder = SEAsiaMMB38 # Adis
+	}
+}
+
+c_middag = { # Middag
+	760.1.1 = {
+		holder = SEAsiaMMB100 # Abus
+		government = wanua_government
+	}
+	820.1.1 = {
+		holder = SEAsiaMMB102 # Atung
+	}
+	840.1.1 = {
+		holder = SEAsiaMMB103 # Qoyaw
+	}
+	860.1.1 = {
+		holder = SEAsiaMMB104 # Ikaw
+	}
+	900.1.1 = {
+		holder = SEAsiaMMB105 # Hetay
+	}
+	930.1.1 = {
+		holder = SEAsiaMMB106 # Kaman
+	}
+	955.1.1 = {
+		holder = SEAsiaMMB107 # Pasng
+	}
+	980.1.1 = {
+		holder = SEAsiaMMB108 # Iban
+	}
+	1005.1.1 = {
+		holder = SEAsiaMMB109 # Būya
+	}
+	1040.1.1 = {
+		holder = SEAsiaMMB110 # Angw
+	}
+	1070.1.1 = {
+		holder = SEAsiaMMB111 # Asing
+	}
+	1100.1.1 = {
+		holder = SEAsiaMMB112 # Bonay
+	}
+	1115.1.1 = {
+		holder = SEAsiaMMB113 # Sring
+	}
+	1140.1.1 = {
+		holder = SEAsiaMMB114 # Ibang
+	}
+	1180.1.1 = {
+		holder = SEAsiaMMB115 # Kamit
+	}
+	1210.1.1 = {
+		holder = SEAsiaMMB116 # Pulue
+	}
+	1250.1.1 = {
+		holder = SEAsiaMMB117 # Ba'uy
+	}
+	1300.1.1 = {
+		holder = SEAsiaMMB118 # Batu
+	}
+	1310.1.1 = {
+		holder = SEAsiaMMB119 # Balung
+	}
+}
+
+c_takao = { # Takao
+	760.1.1 = {
+		holder = SEAsiaMMB58 # Angaw
+		government = wanua_government
+	}
+	820.1.1 = {
+		holder = SEAsiaMMB59 # Būya
+	}
+	840.1.1 = {
+		holder = SEAsiaMMB60 # Kimsiwn
+	}
+	860.1.1 = {
+		holder = SEAsiaMMB61 # Atui
+	}
+	900.1.1 = {
+		holder = SEAsiaMMB62 # Kūmi
+	}
+	930.1.1 = {
+		holder = SEAsiaMMB63 # Kalo
+	}
+	955.1.1 = {
+		holder = SEAsiaMMB64 # Kasau
+	}
+	980.1.1 = {
+		holder = SEAsiaMMB65 # Angw
+	}
+	1005.1.1 = {
+		holder = SEAsiaMMB66 # Kelubin
+	}
+	1040.1.1 = {
+		holder = SEAsiaMMB67 # Tiun
+	}
+	1070.1.1 = {
+		holder = SEAsiaMMB68 # Liki
+	}
+	1100.1.1 = {
+		holder = SEAsiaMMB69 # Pulue
+	}
+	1115.1.1 = {
+		holder = SEAsiaMMB70 # Adis
+	}
+	1140.1.1 = {
+		holder = SEAsiaMMB71 # Kinciyan
+	}
+	1180.1.1 = {
+		holder = SEAsiaMMB72 # Bakis
+	}
+	1210.1.1 = {
+		holder = SEAsiaMMB73 # Udi
+	}
+	1250.1.1 = {
+		holder = SEAsiaMMB74 # Aki
+	}
+	1300.1.1 = {
+		holder = SEAsiaMMB75 # Asing
+	}
+	1310.1.1 = {
+		holder = SEAsiaMMB76 # Mayaw
+	}
+}
+
+c_atayal = { # Atayal
+	760.1.1 = {
+		holder = SEAsiaMMB77 # Qoyaw
+		government = wanua_government
+	}
+	820.1.1 = {
+		holder = SEAsiaMMB78 # Kamit
+	}
+	840.1.1 = {
+		holder = SEAsiaMMB79 # Atung
+	}
+	860.1.1 = {
+		holder = SEAsiaMMB80 # Batu
+	}
+	900.1.1 = {
+		holder = SEAsiaMMB81 # Pasng
+	}
+	930.1.1 = {
+		holder = SEAsiaMMB82 # Hetay
+	}
+	955.1.1 = {
+		holder = SEAsiaMMB83 # Pulue
+	}
+	980.1.1 = {
+		holder = SEAsiaMMB84 # Ba'uy
+	}
+	1005.1.1 = {
+		holder = SEAsiaMMB85 # Būya
+	}
+	1040.1.1 = {
+		holder = SEAsiaMMB86 # Bonay
+	}
+	1070.1.1 = {
+		holder = SEAsiaMMB87 # Iban
+	}
+	1100.1.1 = {
+		holder = SEAsiaMMB88 # Ikaw
+	}
+	1115.1.1 = {
+		holder = SEAsiaMMB89 # Ibang
+	}
+	1140.1.1 = {
+		holder = SEAsiaMMB90 # Angw
+	}
+	1180.1.1 = {
+		holder = SEAsiaMMB91 # Sring
+	}
+	1210.1.1 = {
+		holder = SEAsiaMMB92 # Asing
+	}
+	1250.1.1 = {
+		holder = SEAsiaMMB93 # Abus
+	}
+	1300.1.1 = {
+		holder = SEAsiaMMB94 # Balung
+	}
+	1310.1.1 = {
+		holder = SEAsiaMMB95 # Kaman
+	}
+}
+
+c_kabeyawan = { # Kabeyawan
+	760.1.1 = {
+		holder = SEAsiaMMB139 # Angw
+		government = wanua_government
+	}
+	820.1.1 = {
+		holder = SEAsiaMMB140 # Kaman
+	}
+	840.1.1 = {
+		holder = SEAsiaMMB141 # Ibang
+	}
+	860.1.1 = {
+		holder = SEAsiaMMB142 # Ikaw
+	}
+	900.1.1 = {
+		holder = SEAsiaMMB143 # Ba'uy
+	}
+	930.1.1 = {
+		holder = SEAsiaMMB144 # Abus
+	}
+	955.1.1 = {
+		holder = SEAsiaMMB145 # Balung
+	}
+	980.1.1 = {
+		holder = SEAsiaMMB146 # Bonay
+	}
+	1005.1.1 = {
+		holder = SEAsiaMMB147 # Pulue
+	}
+	1040.1.1 = {
+		holder = SEAsiaMMB148 # Pasng
+	}
+	1070.1.1 = {
+		holder = SEAsiaMMB149 # Atung
+	}
+	1100.1.1 = {
+		holder = SEAsiaMMB150 # Sring
+	}
+	1115.1.1 = {
+		holder = SEAsiaMMB151 # Iban
+	}
+	1140.1.1 = {
+		holder = SEAsiaMMB152 # Qoyaw
+	}
+	1180.1.1 = {
+		holder = SEAsiaMMB153 # Asing
+	}
+	1210.1.1 = {
+		holder = SEAsiaMMB154 # Hetay
+	}
+	1250.1.1 = {
+		holder = SEAsiaMMB155 # Kamit
+	}
+	1300.1.1 = {
+		holder = SEAsiaMMB156 # Būya
+	}
+	1310.1.1 = {
+		holder = SEAsiaMMB157 # Batu
+	}
+}
+
+c_bunun = { # Bunun
+	760.1.1 = {
+		holder = SEAsiaMMB120 # Qoyaw
+		government = wanua_government
+	}
+	820.1.1 = {
+		holder = SEAsiaMMB121 # Balung
+	}
+	840.1.1 = {
+		holder = SEAsiaMMB122 # Pasng
+	}
+	860.1.1 = {
+		holder = SEAsiaMMB123 # Bonay
+	}
+	900.1.1 = {
+		holder = SEAsiaMMB124 # Kamit
+	}
+	930.1.1 = {
+		holder = SEAsiaMMB125 # Būya
+	}
+	955.1.1 = {
+		holder = SEAsiaMMB126 # Batu
+	}
+	980.1.1 = {
+		holder = SEAsiaMMB127 # Sring
+	}
+	1005.1.1 = {
+		holder = SEAsiaMMB128 # Angw
+	}
+	1040.1.1 = {
+		holder = SEAsiaMMB129 # Ibang
+	}
+	1070.1.1 = {
+		holder = SEAsiaMMB130 # Pulue
+	}
+	1100.1.1 = {
+		holder = SEAsiaMMB131 # Ikaw
+	}
+	1115.1.1 = {
+		holder = SEAsiaMMB132 # Atung
+	}
+	1140.1.1 = {
+		holder = SEAsiaMMB133 # Kaman
+	}
+	1180.1.1 = {
+		holder = SEAsiaMMB134 # Asing
+	}
+	1210.1.1 = {
+		holder = SEAsiaMMB135 # Ba'uy
+	}
+	1250.1.1 = {
+		holder = SEAsiaMMB136 # Hetay
+	}
+	1300.1.1 = {
+		holder = SEAsiaMMB137 # Abus
+	}
+	1310.1.1 = {
+		holder = SEAsiaMMB138 # Iban
+	}
+}
+
+c_amis = { # Amis
+	760.1.1 = {
+		holder = SEAsiaMMB39 # Adis
+		government = wanua_government
+	}
+	820.1.1 = {
+		holder = SEAsiaMMB40 # Kalo
+	}
+	840.1.1 = {
+		holder = SEAsiaMMB41 # Būya
+	}
+	860.1.1 = {
+		holder = SEAsiaMMB42 # Pulue
+	}
+	900.1.1 = {
+		holder = SEAsiaMMB43 # Liki
+	}
+	930.1.1 = {
+		holder = SEAsiaMMB44 # Angw
+	}
+	955.1.1 = {
+		holder = SEAsiaMMB45 # Atui
+	}
+	980.1.1 = {
+		holder = SEAsiaMMB46 # Bakis
+	}
+	1005.1.1 = {
+		holder = SEAsiaMMB47 # Kasau
+	}
+	1040.1.1 = {
+		holder = SEAsiaMMB48 # Asing
+	}
+	1070.1.1 = {
+		holder = SEAsiaMMB49 # Udi
+	}
+	1100.1.1 = {
+		holder = SEAsiaMMB50 # Kūmi
+	}
+	1115.1.1 = {
+		holder = SEAsiaMMB51 # Kelubin
+	}
+	1140.1.1 = {
+		holder = SEAsiaMMB52 # Aki
+	}
+	1180.1.1 = {
+		holder = SEAsiaMMB53 # Angaw
+	}
+	1210.1.1 = {
+		holder = SEAsiaMMB54 # Kimsiwn
+	}
+	1250.1.1 = {
+		holder = SEAsiaMMB55 # Mayaw
+	}
+	1300.1.1 = {
+		holder = SEAsiaMMB56 # Kinciyan
+	}
+	1310.1.1 = {
+		holder = SEAsiaMMB57 # Tiun
+	}
+}
+
 d_dongji = {
 	#河洛/唐东都/都畿/周宋西京留守/河南府
 	#京西路 (997.11.29-1072.10.7) 續資治通鑑長編/卷042 and 續資治通鑑長編/卷237
@@ -62603,75 +63030,3 @@ c_kuozhou = { #河州
 }
 
 #Taiwan
-
-c_hoanya = {
-	760.1.1 = {  holder = SEAsiaMMB100
-		government = wanua_government
-	}
-	820.1.1 = {  holder = SEAsiaMMB102		 }
-	840.1.1 = {  holder = SEAsiaMMB103		 }
-	860.1.1 = {  holder = SEAsiaMMB104		 }
-	900.1.1 = {  holder = SEAsiaMMB105		 }
-	930.1.1 = {  holder = SEAsiaMMB106		 }
-	955.1.1 = {  holder = SEAsiaMMB107		 }
-	980.1.1 = {  holder = SEAsiaMMB108		 }
-	1005.1.1 = { holder = SEAsiaMMB109		 }
-	1040.1.1 = { holder = SEAsiaMMB110		 }
-	1070.1.1 = { holder = SEAsiaMMB111		 }
-	1100.1.1 = { holder = SEAsiaMMB112		 }
-	1115.1.1 = { holder = SEAsiaMMB113		 }
-	1140.1.1 = { holder = SEAsiaMMB114		 }
-	1180.1.1 = { holder = SEAsiaMMB115		 }
-	1210.1.1 = { holder = SEAsiaMMB116		 }
-	1250.1.1 = { holder = SEAsiaMMB117		 }
-	1300.1.1 = { holder = SEAsiaMMB118		 }
-	1310.1.1 = { holder = SEAsiaMMB119		 }
-}
-
-c_siraya = {
-	760.1.1 = {  holder = SEAsiaMMB58
-		government = wanua_government
-	}
-	820.1.1 = {  holder = SEAsiaMMB59		 }
-	840.1.1 = {  holder = SEAsiaMMB60		 }
-	860.1.1 = {  holder = SEAsiaMMB61		 }
-	900.1.1 = {  holder = SEAsiaMMB62		 }
-	930.1.1 = {  holder = SEAsiaMMB63		 }
-	955.1.1 = {  holder = SEAsiaMMB64		 }
-	980.1.1 = {  holder = SEAsiaMMB65		 }
-	1005.1.1 = { holder = SEAsiaMMB66		 }
-	1040.1.1 = { holder = SEAsiaMMB67		 }
-	1070.1.1 = { holder = SEAsiaMMB68		 }
-	1100.1.1 = { holder = SEAsiaMMB69		 }
-	1115.1.1 = { holder = SEAsiaMMB70		 }
-	1140.1.1 = { holder = SEAsiaMMB71		 }
-	1180.1.1 = { holder = SEAsiaMMB72		 }
-	1210.1.1 = { holder = SEAsiaMMB73		 }
-	1250.1.1 = { holder = SEAsiaMMB74		 }
-	1300.1.1 = { holder = SEAsiaMMB75		 }
-	1310.1.1 = { holder = SEAsiaMMB76		 }
-}
-
-c_amis = {
-	760.1.1 = {  holder = SEAsiaMMB39
-		government = wanua_government
-	}
-	820.1.1 = {  holder = SEAsiaMMB40		 }
-	840.1.1 = {  holder = SEAsiaMMB41		 }
-	860.1.1 = {  holder = SEAsiaMMB42		 }
-	900.1.1 = {  holder = SEAsiaMMB43		 }
-	930.1.1 = {  holder = SEAsiaMMB44		 }
-	955.1.1 = {  holder = SEAsiaMMB45		 }
-	980.1.1 = {  holder = SEAsiaMMB46		 }
-	1005.1.1 = { holder = SEAsiaMMB47		 }
-	1040.1.1 = { holder = SEAsiaMMB48		 }
-	1070.1.1 = { holder = SEAsiaMMB49		 }
-	1100.1.1 = { holder = SEAsiaMMB50		 }
-	1115.1.1 = { holder = SEAsiaMMB51		 }
-	1140.1.1 = { holder = SEAsiaMMB52		 }
-	1180.1.1 = { holder = SEAsiaMMB53		 }
-	1210.1.1 = { holder = SEAsiaMMB54		 }
-	1250.1.1 = { holder = SEAsiaMMB55		 }
-	1300.1.1 = { holder = SEAsiaMMB56		 }
-	1310.1.1 = { holder = SEAsiaMMB57		 }
-}

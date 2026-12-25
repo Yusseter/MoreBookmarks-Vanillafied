@@ -9256,6 +9256,112 @@ d_nepal = {
 		instance = { position = { 0.5 0.55 } scale = { 1.0 1.0 }  }
 	}
 }
+d_thang_long={
+	pattern="pattern_solid.dds"
+	color1=blue
+	color2=white
+	color3=yellow
+	colored_emblem={
+		color1=white
+		texture="ce_seal_pictorial_frame_oval.dds"
+		instance={
+			scale={ 0.830000 0.830000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		texture="ce_seal_name_jiao_4ea4.dds"
+		instance={
+			scale={ 0.650000 0.650000 }
+			depth=1.010000
+		}
+
+	}
+
+}
+d_hai_dong={
+	pattern="pattern_waves_01.dds"
+	color1=white
+	color2=red
+	colored_emblem={
+		color1=red
+		color2=white
+		texture="ce_waves_04.dds"
+		instance={
+			position={ 0.500000 0.600000 }
+			depth=1.010000
+		}
+
+	}
+
+	colored_emblem={
+		color1=red
+		color2=white
+		texture="ce_chuhan_hai.dds"
+		instance={
+			position={ 0.500000 0.250000 }
+			scale={ 0.870000 0.870000 }
+		}
+
+	}
+
+}
+
+d_lam_tay={
+	pattern="pattern_solid.dds"
+	color1=red
+	color2=blue
+	color3=white
+	colored_emblem={
+		color1=white
+		texture="ce_seal_pictorial_frame_oval.dds"
+		instance={
+			scale={ 0.860000 0.860000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		texture="ce_seal_name_feng_5cf0.dds"
+		instance={
+			position={ 0.490000 0.490000 }
+			scale={ 0.730000 0.730000 }
+			depth=1.010000
+		}
+
+	}
+
+}
+
+d_nghe_an={
+	pattern="pattern_solid.dds"
+	color1=green_light
+	color2=blue
+	color3=white
+	colored_emblem={
+		color1=green_light
+		texture="ce_seal_name_huan_9a69.dds"
+		instance={
+			position={ 0.500000 0.510000 }
+			scale={ 0.650000 0.650000 }
+		}
+
+	}
+
+	colored_emblem={
+		color1=white
+		texture="ce_seal_pictorial_frame_circle_full.dds"
+		instance={
+			scale={ 0.770000 0.770000 }
+			depth=1.010000
+		}
+
+	}
+
+}
 
 d_bumthang = {
 	pattern = "pattern_solid.dds"
@@ -53998,8 +54104,7 @@ e_angkor = {
 		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 }  }
 	}
 }
-e_suvarnabhumi = e_angkor # Yusseter
-k_funan = { # Yasodhara
+k_chenla = { # Yasodhara
 	pattern = "pattern_solid.dds"
 	color1 = rgb { 0 20 50 }
 	color2 = "red"
@@ -54010,7 +54115,7 @@ k_funan = { # Yasodhara
 		instance = { position = { 0.5 0.48 } scale = { 0.9 0.9 }  }
 	}
 }
-d_ratanakiri = { # Yasodhara
+d_sambhupura = { # Yasodhara
 	pattern = "pattern_solid.dds"
 	color1 = rgb { 0 20 50 }
 	color2 = "red"
@@ -54056,7 +54161,7 @@ k_haripunjaya = {
 		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 }  }
 	}
 }
-e_burma = { # Yusseter: e_suvarnabhumi
+e_burma = {
 	pattern = "pattern_solid.dds"
 	color1 = "blue"
 	color2 = "blue"
@@ -54157,7 +54262,7 @@ d_maingmaw = {
 		instance = { position = { 0.5 0.45 } scale = { 0.8 0.8 }  }
 	}
 }
-c_ava = {
+c_maingmaw = {
 	pattern = "pattern_solid.dds"
 	color1 = "white"
 	color2 = "white"
@@ -54191,18 +54296,17 @@ k_thaton = {
 		instance = { position = { 0.5 0.45 } scale = { 0.95 0.95 }  }
 	}
 }
-# Yusseter: Conflicting defaults use vanilla arms; dated variants keep separate templates.
-#d_ramannadesa = { # Yusseter
-#	pattern = "pattern_solid.dds"
-#	color1 = "white"
-#	color2 = "white"
-#	colored_emblem = {
-#		texture = "ce_hintha_02.dds"
-#		color1 = "blue"
-#		color2 = "blue"
-#		instance = { position = { 0.5 0.45 } scale = { 0.95 0.95 }  }
-#	}
-#}
+d_thaton = {
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_hintha_02.dds"
+		color1 = "blue"
+		color2 = "blue"
+		instance = { position = { 0.5 0.45 } scale = { 0.95 0.95 }  }
+	}
+}
 c_thaton = {
 	pattern = "pattern_waves_01.dds"
 	color1 = "white"
@@ -54214,17 +54318,17 @@ c_thaton = {
 		instance = { position = { 0.5 0.45 } scale = { 0.95 0.95 }  }
 	}
 }
-#d_ramannadesa = { # Yusseter
-#	pattern = "pattern_vertical_split_01.dds"
-#	color1 = "yellow"
-#	color2 = "white"
-#	colored_emblem = {
-#		texture = "ce_hamsa_01.dds"
-#		color1 = "red"
-#		color2 = "red"
-#		instance = { position = { 0.45 0.52 } scale = { 0.8 0.85 }  }
-#	}
-#}
+d_ramannadesa = {
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "yellow"
+	color2 = "white"
+	colored_emblem = {
+		texture = "ce_hamsa_01.dds"
+		color1 = "red"
+		color2 = "red"
+		instance = { position = { 0.45 0.52 } scale = { 0.8 0.85 }  }
+	}
+}
 c_pegu = {
 	pattern = "pattern_solid.dds"
 	color1 = "white"
@@ -54365,7 +54469,7 @@ k_laos = {
 		instance = { position = { 0.5 0.65 } scale = { 0.65 0.65 }  }
 	}
 }
-k_chenla = {
+k_isana = {
 	pattern = "pattern_bend_01.dds"
 	color1 = orange
 	color2 = "blue_light"
@@ -54466,131 +54570,10 @@ k_jinghai = {
 	}
 }
 # Yusseter 0
-d_thang_long={
-	pattern="pattern_solid.dds"
-	color1=blue
-	color2=white
-	color3=yellow
-	colored_emblem={
-		color1=white
-		texture="ce_seal_pictorial_frame_oval.dds"
-		instance={
-			scale={ 0.830000 0.830000 }
-		}
 
-	}
 
-	colored_emblem={
-		color1=white
-		texture="ce_seal_name_jiao_4ea4.dds"
-		instance={
-			scale={ 0.650000 0.650000 }
-			depth=1.010000
-		}
 
-	}
 
-}
-
-d_hai_dong={
-	pattern="pattern_waves_01.dds"
-	color1=white
-	color2=red
-	colored_emblem={
-		color1=red
-		color2=white
-		texture="ce_waves_04.dds"
-		instance={
-			position={ 0.500000 0.600000 }
-			depth=1.010000
-		}
-
-	}
-
-	colored_emblem={
-		color1=red
-		color2=white
-		texture="ce_chuhan_hai.dds"
-		instance={
-			position={ 0.500000 0.250000 }
-			scale={ 0.870000 0.870000 }
-		}
-
-	}
-
-}
-
-d_lam_tay={
-	pattern="pattern_solid.dds"
-	color1=red
-	color2=blue
-	color3=white
-	colored_emblem={
-		color1=white
-		texture="ce_seal_pictorial_frame_oval.dds"
-		instance={
-			scale={ 0.860000 0.860000 }
-		}
-
-	}
-
-	colored_emblem={
-		color1=white
-		texture="ce_seal_name_feng_5cf0.dds"
-		instance={
-			position={ 0.490000 0.490000 }
-			scale={ 0.730000 0.730000 }
-			depth=1.010000
-		}
-
-	}
-
-}
-
-d_nghe_an={
-	pattern="pattern_solid.dds"
-	color1=green_light
-	color2=blue
-	color3=white
-	colored_emblem={
-		color1=green_light
-		texture="ce_seal_name_huan_9a69.dds"
-		instance={
-			position={ 0.500000 0.510000 }
-			scale={ 0.650000 0.650000 }
-		}
-
-	}
-
-	colored_emblem={
-		color1=white
-		texture="ce_seal_pictorial_frame_circle_full.dds"
-		instance={
-			scale={ 0.770000 0.770000 }
-			depth=1.010000
-		}
-
-	}
-
-}
-
-#d_hai_dong = {
-#	pattern = "pattern_waves_01.dds"
-#	color1 = white
-#	color2 = "red"
-#	colored_emblem = {
-#		texture = "ce_waves_04.dds"
-#		color1 = "red"
-#		color2 = "white"
-#		instance = { position = { 0.5 0.6 } scale = { 1 1 } }
-#	}
-#	colored_emblem = {
-#		texture = "ce_rising_sun.dds"
-#		color1 = "red"
-#		color2 = "white"
-#		instance = { position = { 0.5 0.25 } scale = { 1 1 } }
-#	}
-#}
 # Yusseter 1
 d_chiang_mai = {
 	pattern = "pattern_solid.dds"

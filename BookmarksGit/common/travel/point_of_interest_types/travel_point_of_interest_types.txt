@@ -1121,7 +1121,7 @@ poi_battles_historical = {
 		#Khmer
 		if = { #Battle of Angkor
 			limit = { game_start_date > 1177.1.5 }
-			province:10816 = { add_to_list = provinces }
+			province:13589 = { add_to_list = provinces } # Yusseter: province:13444
 		}
 		#Vietnam
 		if = { #Siege of Songping
@@ -1230,7 +1230,7 @@ poi_battles_historical = {
 							#Battle of Palembang
 							province:11296 = { root = { add_trait = flexible_leader } }
 							#Battle of Angkor
-							province:10816 = { root = { add_trait = reaver } }
+							province:13589 = { root = { add_trait = reaver } } # Yusseter: province:10816
 							#Battle of Songping
 							province:10861 = { root = { add_trait = reaver } }
 							#Battle of Muye
@@ -1326,7 +1326,7 @@ poi_battles_historical = {
 								#Battle of Palembang
 								province:11296 = { battle_poi_trait_effect = { TRAIT = flexible_leader } }
 								#Battle of Angkor
-								province:10816 = { battle_poi_trait_effect = { TRAIT = reaver } }
+								province:13589 = { battle_poi_trait_effect = { TRAIT = reaver } } # Yusseter: province:13444
 								#Battle of Songping
 								province:10861 = { battle_poi_trait_effect = { TRAIT = reaver } }
 								#Battle of Muye

@@ -1657,18 +1657,15 @@ ho_pagan_sangha = {
 				scope:founder = { has_variable = monastic_game_start_founder }
 			}
 			scope:founder = { has_variable = pagan_sangha_founder }
-			scope:province.barony ?= title:b_popa # Yusseter
-			#scope:province.barony ?= title:b_myinkaba
+			scope:province.barony ?= title:b_myinkaba
 		}
 		trigger_else = {
 			scope:founder.rite = rite:ramanna
 			scope:province = {
 				OR = {
 					county = title:c_pagan
-					county = title:c_pagan # Yusseter
-					#county = title:c_pakokku
-					county = title:c_minbu # Yusseter
-					#county = title:c_salin
+					county = title:c_pakokku
+					county = title:c_salin
 					county = title:c_kyaukse
 					county = title:c_sriksetra
 					county = title:c_thaton
@@ -1696,8 +1693,7 @@ ho_pagan_sangha = {
 					has_variable = monastic_game_start_founder
 					has_variable = pagan_sangha_founder
 				}
-				scope:province.barony ?= title:b_popa # Yusseter
-				#scope:province.barony ?= title:b_myinkaba
+				scope:province.barony ?= title:b_myinkaba
 			}
 			add = 10000
 		}
@@ -1730,10 +1726,8 @@ ho_sihala_sangha = {
 			}
 			scope:founder = { has_variable = sihala_sangha_founder }
 			OR = {
-				scope:province.barony ?= title:b_taungdwingyi # Yusseter
-				#scope:province.barony ?= title:b_hpo_u
-				scope:province.barony ?= title:b_myitche # Yusseter
-				#scope:province.barony ?= title:b_myaing
+				scope:province.barony ?= title:b_nattalin # Yusseter: title:b_hpo_u
+				scope:province.barony ?= title:b_myaing
 			}
 		}
 		trigger_else = {
@@ -1741,15 +1735,11 @@ ho_sihala_sangha = {
 			scope:province = {
 				OR = {
 					county = title:c_pagan
-					county = title:c_pagan # Yusseter
-					#county = title:c_pakokku
-					county = title:c_minbu # Yusseter
-					#county = title:c_salin
-					county = title:c_kusumi # Yusseter
-					#county = title:c_kusima
+					county = title:c_pakokku
+					county = title:c_salin
+					county = title:c_kusima
 					county = title:c_pegu
-					county = title:c_sriksetra # Yusseter
-					#county = title:c_myede
+					county = title:c_myede
 				}
 			}
 		}
@@ -1763,8 +1753,7 @@ ho_sihala_sangha = {
 			limit = {
 				OR = {
 					scope:province.county ?= title:c_pagan
-					scope:province.county ?= title:c_pagan # Yusseter
-					#scope:province.county ?= title:c_pakokku
+					scope:province.county ?= title:c_pakokku
 				}
 			}
 			multiply = 10
@@ -1777,10 +1766,8 @@ ho_sihala_sangha = {
 					has_variable = sihala_sangha_founder
 				}
 				OR = {
-					scope:province.barony ?= title:b_taungdwingyi # Yusseter
-					#scope:province.barony ?= title:b_hpo_u
-					scope:province.barony ?= title:b_myitche # Yusseter
-					#scope:province.barony ?= title:b_myaing
+					scope:province.barony ?= title:b_nattalin # Yusseter: title:b_hpo_u
+					scope:province.barony ?= title:b_myaing
 				}
 			}
 			add = 10000
@@ -1813,17 +1800,14 @@ ho_lankavamsa = {
 				scope:founder = { has_variable = monastic_game_start_founder }
 			}
 			scope:founder = { has_variable = lankavamsa_founder }
-			scope:province.barony ?= title:b_THAI_Mardelang # Yusseter
-			#scope:province.barony ?= title:b_thung_yai
+			scope:province.barony ?= title:b_thung_yai
 		}
 		trigger_else = {
 			scope:founder.rite = rite:mahavihara
 			scope:province = {
 				OR = {
-					county = title:c_THAI_tambralinga # Yusseter
-					#county = title:c_tambralinga
-					county = title:c_THAI_tambralinga # Yusseter
-					#county = title:c_chaiya
+					county = title:c_tambralinga
+					county = title:c_chaiya
 					county = title:c_sukhothai
 				}
 			}
@@ -1837,8 +1821,7 @@ ho_lankavamsa = {
 		if = {
 			limit = {
 				OR = {
-					scope:province.county ?= title:c_THAI_tambralinga # Yusseter
-					#scope:province.county ?= title:c_tambralinga
+					scope:province.county ?= title:c_tambralinga
 					scope:province.county ?= title:c_sukhothai
 				}
 			}
@@ -1851,8 +1834,7 @@ ho_lankavamsa = {
 					has_variable = monastic_game_start_founder
 					has_variable = lankavamsa_founder
 				}
-				scope:province.barony ?= title:b_THAI_Mardelang # Yusseter
-				#scope:province.barony ?= title:b_thung_yai
+				scope:province.barony ?= title:b_thung_yai
 			}
 			add = 10000
 		}
@@ -1884,21 +1866,16 @@ ho_rajavihara = {
 				scope:founder = { has_variable = monastic_game_start_founder }
 			}
 			scope:founder = { has_variable = rajavihara_founder }
-			scope:province.barony ?= title:b_lingapura # Yusseter
-			#scope:province.barony ?= title:b_phnom_krom
+			scope:province.barony ?= title:b_phnom_krom
 		}
 		trigger_else = {
 			scope:founder.rite = rite:lokesvara
 			scope:province = {
 				OR = {
-					county = title:c_angkor # Yusseter
-					#county = title:c_aninditapura
-					county = title:c_koh_ker # Yusseter
-					#county = title:c_sambor_prei_kuk
-					county = title:c_prea_vihear # Yusseter
-					#county = title:c_lingapura
-					county = title:c_prea_vihear # Yusseter
-					#county = title:c_preah_vihear
+					county = title:c_aninditapura
+					county = title:c_sambor_prei_kuk
+					county = title:c_lingapura
+					county = title:c_preah_vihear
 				}
 			}
 		}
@@ -1911,8 +1888,7 @@ ho_rajavihara = {
 		if = {
 			limit = {
 				OR = {
-					scope:province.county ?= title:c_angkor # Yusseter
-					#scope:province.county ?= title:c_aninditapura
+					scope:province.county ?= title:c_aninditapura
 				}
 			}
 			multiply = 10
@@ -1924,8 +1900,7 @@ ho_rajavihara = {
 					has_variable = monastic_game_start_founder
 					has_variable = rajavihara_founder
 				}
-				scope:province.barony ?= title:b_lingapura # Yusseter
-				#scope:province.barony ?= title:b_phnom_krom
+				scope:province.barony ?= title:b_phnom_krom
 			}
 			add = 10000
 		}
@@ -1957,21 +1932,16 @@ ho_truc_lam = {
 				scope:founder = { has_variable = monastic_game_start_founder }
 			}
 			scope:founder = { has_variable = truc_lam_founder }
-			scope:province.barony ?= title:b_kien_xuong # Yusseter
-			#scope:province.barony ?= title:b_dong_trieu
+			scope:province.barony ?= title:b_luy_lau # Yusseter: title:b_dong_trieu
 		}
 		trigger_else = {
 			scope:founder.rite = rite:phat_giao
 			scope:province = {
 				OR = {
-					county = title:c_long_hung # Yusseter
-					#county = title:c_kinh_mon
-					county = title:c_long_hung # Yusseter
-					#county = title:c_nam_sac
-					county = title:c_thang_long # Yusseter
-					#county = title:c_thanh_long
-					county = title:c_thang_long # Yusseter
-					#county = title:c_bac_ha
+					county = title:c_kinh_mon
+					county = title:c_nam_sac
+					county = title:c_thanh_long
+					county = title:c_bac_ha
 				}
 			}
 		}
@@ -1984,8 +1954,7 @@ ho_truc_lam = {
 		if = {
 			limit = {
 				OR = {
-					scope:province.county ?= title:c_long_hung # Yusseter
-					#scope:province.county ?= title:c_kinh_mon
+					scope:province.county ?= title:c_kinh_mon
 				}
 			}
 			multiply = 10
@@ -1997,8 +1966,7 @@ ho_truc_lam = {
 					has_variable = monastic_game_start_founder
 					has_variable = truc_lam_founder
 				}
-				scope:province.barony ?= title:b_kien_xuong # Yusseter
-				#scope:province.barony ?= title:b_dong_trieu
+				scope:province.barony ?= title:b_luy_lau # Yusseter: title:b_dong_trieu
 			}
 			add = 10000
 		}
@@ -2030,21 +1998,16 @@ ho_vo_ngon_thong = {
 				scope:founder = { has_variable = monastic_game_start_founder }
 			}
 			scope:founder = { has_variable = vo_ngon_thong_founder }
-			OR = { scope:province.barony ?= title:b_kien_xuong scope:province.barony ?= title:b_ha_bac } # Yusseter
-			#scope:province.barony ?= title:b_phuong_nhan
+			scope:province.barony ?= title:b_thanh_lam_2 # Yusseter: title:b_phuong_nhan
 		}
 		trigger_else = {
 			scope:founder.rite = rite:phat_giao
 			scope:province = {
 				OR = {
-					county = title:c_thang_long # Yusseter
-					#county = title:c_thanh_long
-					county = title:c_thang_long # Yusseter
-					#county = title:c_bac_ha
-					county = title:c_long_hung # Yusseter
-					#county = title:c_nam_sac
-					county = title:c_long_hung # Yusseter
-					#county = title:c_kinh_mon
+					county = title:c_thanh_long
+					county = title:c_bac_ha
+					county = title:c_nam_sac
+					county = title:c_kinh_mon
 				}
 			}
 		}
@@ -2057,10 +2020,8 @@ ho_vo_ngon_thong = {
 		if = {
 			limit = {
 				OR = {
-					scope:province.county ?= title:c_thang_long # Yusseter
-					#scope:province.county ?= title:c_thanh_long
-					scope:province.county ?= title:c_thang_long # Yusseter
-					#scope:province.county ?= title:c_bac_ha
+					scope:province.county ?= title:c_thanh_long
+					scope:province.county ?= title:c_bac_ha
 				}
 			}
 			multiply = 10
@@ -2072,8 +2033,7 @@ ho_vo_ngon_thong = {
 					has_variable = monastic_game_start_founder
 					has_variable = vo_ngon_thong_founder
 				}
-				OR = { scope:province.barony ?= title:b_kien_xuong scope:province.barony ?= title:b_ha_bac } # Yusseter
-				#scope:province.barony ?= title:b_phuong_nhan
+				scope:province.barony ?= title:b_thanh_lam_2 # Yusseter: title:b_phuong_nhan
 			}
 			add = 10000
 		}
@@ -2106,22 +2066,17 @@ ho_vinitaruci = {
 			}
 			scope:founder = { has_variable = vinitaruci_founder }
 			OR = {
-				scope:province.barony ?= title:b_ha_bac # Yusseter
-				#scope:province.barony ?= title:b_thai_nguyen
-				scope:province.barony ?= title:b_ha_bac # Yusseter
-				#scope:province.barony ?= title:b_luy_lau
+				scope:province.barony ?= title:b_tuc_mac # Yusseter: title:b_thai_nguyen
+				scope:province.barony ?= title:b_luy_lau
 			}
 		}
 		trigger_else = {
 			scope:founder.rite = rite:phat_giao
 			scope:province = {
 				OR = {
-					county = title:c_thang_long # Yusseter
-					#county = title:c_thanh_long
-					county = title:c_long_hung # Yusseter
-					#county = title:c_nam_sac
-					county = title:c_thang_long # Yusseter
-					#county = title:c_bac_ha
+					county = title:c_thanh_long
+					county = title:c_nam_sac
+					county = title:c_bac_ha
 				}
 			}
 		}
@@ -2134,10 +2089,8 @@ ho_vinitaruci = {
 		if = {
 			limit = {
 				OR = {
-					scope:province.county ?= title:c_thang_long # Yusseter
-					#scope:province.county ?= title:c_thanh_long
-					scope:province.county ?= title:c_long_hung # Yusseter
-					#scope:province.county ?= title:c_nam_sac
+					scope:province.county ?= title:c_thanh_long
+					scope:province.county ?= title:c_nam_sac
 				}
 			}
 			multiply = 10
@@ -2150,10 +2103,8 @@ ho_vinitaruci = {
 					has_variable = vinitaruci_founder
 				}
 				OR = {
-					scope:province.barony ?= title:b_ha_bac # Yusseter
-					#scope:province.barony ?= title:b_thai_nguyen
-					scope:province.barony ?= title:b_ha_bac # Yusseter
-					#scope:province.barony ?= title:b_luy_lau
+					scope:province.barony ?= title:b_tuc_mac # Yusseter: title:b_thai_nguyen
+					scope:province.barony ?= title:b_luy_lau
 				}
 			}
 			add = 10000
@@ -2187,25 +2138,19 @@ ho_devaraja_purohitas = {
 			}
 			scope:founder = { has_variable = devaraja_purohitas_founder }
 			OR = {
-				scope:province.barony ?= title:b_lingapura # Yusseter
-				#scope:province.barony ?= title:b_beng_mealea
-				scope:province.barony ?= title:b_lingapura # Yusseter
-				#scope:province.barony ?= title:b_kbal_spean
+				scope:province.barony ?= title:b_beng_mealea
+				scope:province.barony ?= title:b_kbal_spean
 			}
 		}
 		trigger_else = {
 			scope:founder.rite = rite:devaraja
 			scope:province = {
 				OR = {
-					county = title:c_angkor # Yusseter
-					#county = title:c_aninditapura
-					county = title:c_prea_vihear # Yusseter
-					#county = title:c_lingapura
+					county = title:c_aninditapura
+					county = title:c_lingapura
 					county = title:c_sambhupura
-					county = title:c_prea_vihear # Yusseter
-					#county = title:c_preah_vihear
-					county = title:c_koh_ker # Yusseter
-					#county = title:c_sambor_prei_kuk
+					county = title:c_preah_vihear
+					county = title:c_sambor_prei_kuk
 				}
 			}
 		}
@@ -2218,10 +2163,8 @@ ho_devaraja_purohitas = {
 		if = {
 			limit = {
 				OR = {
-					scope:province.county ?= title:c_angkor # Yusseter
-					#scope:province.county ?= title:c_aninditapura
-					scope:province.county ?= title:c_prea_vihear # Yusseter
-					#scope:province.county ?= title:c_lingapura
+					scope:province.county ?= title:c_aninditapura
+					scope:province.county ?= title:c_lingapura
 				}
 			}
 			multiply = 10
@@ -2234,10 +2177,8 @@ ho_devaraja_purohitas = {
 					has_variable = devaraja_purohitas_founder
 				}
 				OR = {
-					scope:province.barony ?= title:b_lingapura # Yusseter
-					#scope:province.barony ?= title:b_beng_mealea
-					scope:province.barony ?= title:b_lingapura # Yusseter
-					#scope:province.barony ?= title:b_kbal_spean
+					scope:province.barony ?= title:b_beng_mealea
+					scope:province.barony ?= title:b_kbal_spean
 				}
 			}
 			add = 10000
@@ -2270,19 +2211,15 @@ ho_kasaiwan_clergy = {
 				scope:founder = { has_variable = monastic_game_start_founder }
 			}
 			scope:founder = { has_variable = kasaiwan_clergy_founder }
-			scope:province.barony ?= title:b_JAV_Situbondo # Yusseter
-			#scope:province.barony ?= title:b_kabalan
+			scope:province.barony ?= title:b_kabalan
 		}
 		trigger_else = {
 			scope:founder.rite = rite:kasaiwan
 			scope:province = {
 				OR = {
-					county = title:c_JAV_lumajang # Yusseter
-					#county = title:c_tumapel
-					county = title:c_JAV_janggala # Yusseter
-					#county = title:c_medang
-					county = title:c_JAV_janggala # Yusseter
-					#county = title:c_kadiri
+					county = title:c_tumapel
+					county = title:c_medang
+					county = title:c_kadiri
 				}
 			}
 		}
@@ -2295,10 +2232,8 @@ ho_kasaiwan_clergy = {
 		if = {
 			limit = {
 				OR = {
-					scope:province.county ?= title:c_JAV_lumajang # Yusseter
-					#scope:province.county ?= title:c_tumapel
-					scope:province.county ?= title:c_JAV_janggala # Yusseter
-					#scope:province.county ?= title:c_medang
+					scope:province.county ?= title:c_tumapel
+					scope:province.county ?= title:c_medang
 				}
 			}
 			multiply = 10
@@ -2310,8 +2245,7 @@ ho_kasaiwan_clergy = {
 					has_variable = monastic_game_start_founder
 					has_variable = kasaiwan_clergy_founder
 				}
-				scope:province.barony ?= title:b_JAV_Situbondo # Yusseter
-				#scope:province.barony ?= title:b_kabalan
+				scope:province.barony ?= title:b_kabalan
 			}
 			add = 10000
 		}
@@ -2343,21 +2277,16 @@ ho_kasogatan_clergy = {
 				scope:founder = { has_variable = monastic_game_start_founder }
 			}
 			scope:founder = { has_variable = kasogatan_clergy_founder }
-			scope:province.barony ?= title:b_JAV_Borobodur # Yusseter
-			#scope:province.barony ?= title:b_borobudur
+			scope:province.barony ?= title:b_borobudur
 		}
 		trigger_else = {
 			scope:founder.rite = rite:kasogatan
 			scope:province = {
 				OR = {
-					county = title:c_JAV_mataram # Yusseter
-					#county = title:c_mataram
-					county = title:c_JAV_lumajang # Yusseter
-					#county = title:c_tumapel
-					county = title:c_JAV_janggala # Yusseter
-					#county = title:c_medang
-					county = title:c_JAV_janggala # Yusseter
-					#county = title:c_kadiri
+					county = title:c_mataram
+					county = title:c_tumapel
+					county = title:c_medang
+					county = title:c_kadiri
 				}
 			}
 		}
@@ -2370,8 +2299,7 @@ ho_kasogatan_clergy = {
 		if = {
 			limit = {
 				OR = {
-					scope:province.county ?= title:c_JAV_mataram # Yusseter
-					#scope:province.county ?= title:c_mataram
+					scope:province.county ?= title:c_mataram
 				}
 			}
 			multiply = 10
@@ -2383,8 +2311,7 @@ ho_kasogatan_clergy = {
 					has_variable = monastic_game_start_founder
 					has_variable = kasogatan_clergy_founder
 				}
-				scope:province.barony ?= title:b_JAV_Borobodur # Yusseter
-				#scope:province.barony ?= title:b_borobudur
+				scope:province.barony ?= title:b_borobudur
 			}
 			add = 10000
 		}

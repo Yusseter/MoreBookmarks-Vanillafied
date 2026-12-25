@@ -26,9 +26,9 @@ yangtze_river_region = { # Yangtze River
 	}
 }
 pearl_river_region = { # Pearl River
-	counties = {
-# EAST_TITLE_REWRITE_SECOND_REFERENCE: c_yulinzhou_china has second mapping to c_baizhou; manual review needed.
-		c_dongguan c_guangzhou_1 c_kangzhou c_wuzhou_1 c_gongzhou c_hengzhou_1 c_yongzhou_1 c_rangzhou c_binh_nguyen c_tianzhou c_qinzhou_2 c_yulin c_xunzhou_2 c_tengzhou c_shuangzhou c_xinzhou_1
+	counties = { # Yusseter
+		c_dongguan c_guangzhou_1 c_kangzhou c_wuzhou_1 c_gongzhou c_hengzhou_1 c_yongzhou_1 c_rangzhou
+		c_tianzhou c_qinzhou_2 c_yulin c_xunzhou_2 c_tengzhou c_shuangzhou c_xinzhou_1
 	}
 }
 tigris_river_region = { # Tigris River
@@ -40,12 +40,12 @@ tigris_river_region = { # Tigris River
 }
 irrawaddy_river_region = { # Irrawaddy River
 	counties = {
-		c_takon c_hanlan c_sagaing c_yamethin c_minbu c_sriksetra c_magwe c_pagan c_ava c_madaya c_hinthada c_dagon c_kusumi c_pegu
+		c_takon c_wuntho c_myedu c_hanlin c_myinmu c_monywa c_pakokku c_salingyi c_salin c_yaw c_minbu c_mindon c_myede c_kanaung c_pantanaw c_myaungmya c_bogale c_dala c_tharrawaddy c_sriksetra c_okpho c_beikthano c_magwe c_pagan c_sale c_maingmaw c_pinya c_madaya c_singu c_henzada c_myataung c_kusima
 	}
 }
 mekong_river_region = { # Mekong River
 	counties = {
-		c_ca_mau c_angkor_borey c_pursat c_sambhupura c_koh_ker c_prea_vihear c_stung_treng c_kracheh_nokor c_vyadhapura c_baigaur c_binh_dai c_ubon_ratchathani c_sanasomboon
+		c_prey_rusey c_can_tho c_angkor_borei c_dviradapura c_prey_nokor c_sambhupura c_thala_borivat c_phnom_preah_theat c_tbong_khmum c_kiri_vong c_sadek c_sap c_shrestapura c_pakse c_khemarat c_kampong_kdei
 	}
 }
 amur_river_region = { # Amur River
@@ -279,8 +279,8 @@ himalaya_earthquake_region = {
 # Eastern Himalaya, Sichuan-Yunnan-Myanmar, crossing China Myanmar India
 # 13 in e_bengal, 34 in k_pagan, 2 in k_dvaravati, 12 in e_tibet, 23 in e_liangyi, 82 in total. give it same level as himalaya.
 sichuan_myanmar_earthquake_region = {
-	kingdoms = {
-		k_pagan k_mongnai k_dali
+	kingdoms = { # Yusseter
+		k_dali k_pagan k_shan k_mongnai k_tagaung k_laos
 	}
 	duchies = {
 		# k_kamarupa
@@ -290,14 +290,9 @@ sichuan_myanmar_earthquake_region = {
 	
 		d_haruppeswara d_ahom d_kamata d_kalanga d_dimasa # Yusseter
 	}
-	counties = {
-		# k_bengal
-		c_suvarnagram
-		c_samatata c_karmanta c_harikela
-		# Former k_laos footprint in the current projection
-		c_luang_prabang c_moeng_long c_sam_nuea c_vien_chan
-	
-		c_ghiyaspur c_dasakahaniya c_barak c_dhalai c_tlawng # Yusseter
+	counties = { # Yusseter
+		c_suvarnagram c_samatata c_karmanta c_harikela c_ghiyaspur c_dasakahaniya c_barak c_dhalai
+		c_tlawng
 	}
 }
 # about 100 counties
@@ -344,10 +339,7 @@ north_pacific_earthquake_region = {
 
 world_asia_southeast_islands_weak_earthquake_region = {
 	kingdoms = {
-		k_tanjungnagara
-	}
-	counties = { # Yusseter
-		c_PHI_south_palawan c_PHI_taytay
+		k_tanjungnagara k_burune k_sulu k_tarakan k_banjar
 	}
 }
 world_asia_north_east_and_korea_weak_earthquake_region = {

@@ -412,19 +412,19 @@ c_merchant_starting_jeong_912d_gyeongju = {
 }
 c_merchant_starting_penh_angkor = {
 	color = { 100 100 100 }
-	capital = c_angkor # Yusseter: c_aninditapura
+	capital = c_aninditapura
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_bendahara_sum_palembang = {
 	color = { 100 100 100 }
-	capital = c_SUM_palembang # Yusseter: c_palembang
+	capital = c_palembang
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_bendahara_jav_mataram = {
 	color = { 100 100 100 }
-	capital = c_JAV_mataram # Yusseter: c_mataram
+	capital = c_mataram
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -676,7 +676,7 @@ c_merchant_starting_tamatsukuri_nushiro = {
 }
 c_merchant_starting_warmadewa_mal_langkasuka = {
 	color = { 100 100 100 }
-	capital = c_THAI_takua_pa # Yusseter: c_chaiya
+	capital = c_chaiya
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -946,7 +946,7 @@ c_merchant_starting_sonni_takrur = {
 }
 c_merchant_starting_mauli_bor_tanjungpura = {
 	color = { 100 100 100 }
-	capital = c_BOR_waringin # Yusseter: c_tayapura
+	capital = c_tayapura
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -1404,13 +1404,13 @@ c_merchant_starting_sarkis_antiocheia = {
 }
 c_merchant_starting_chettiar_kedah = {
 	color = { 100 100 100 }
-	capital = c_MAL_kedah # Yusseter: c_kedah
+	capital = c_kedah
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_gounder_palembang = {
 	color = { 100 100 100 }
-	capital = c_SUM_palembang # Yusseter: c_palembang
+	capital = c_palembang
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -1566,31 +1566,31 @@ c_merchant_starting_liang_6881_nanhai_2 = {
 }
 c_merchant_starting_lovek_vyadhapura = {
 	color = { 100 100 100 }
-	capital = c_angkor_borey # Yusseter: c_angkor_borei
+	capital = c_angkor_borei
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_dyanam_angkor = {
 	color = { 100 100 100 }
-	capital = c_angkor # Yusseter: c_aninditapura
+	capital = c_aninditapura
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_barito_kutai = {
 	color = { 100 100 100 }
-	capital = c_BOR_martapura # Yusseter: c_samarenda
+	capital = c_samarenda
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_mauli_tidore = {
 	color = { 100 100 100 }
-	capital = c_SuMa_tidore # Yusseter: c_tidore
+	capital = c_tidore
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_warmadewa_pahang = {
 	color = { 100 100 100 }
-	capital = c_MAL_pahang # Yusseter: c_pekan
+	capital = c_pekan
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -1722,37 +1722,37 @@ c_merchant_starting_song_yazhou = {
 }
 c_merchant_starting_mahakam_kutai = {
 	color = { 100 100 100 }
-	capital = c_BOR_kutai_utara # Yusseter: c_sangata
+	capital = c_sangata
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_gilingwesi_sunda = {
 	color = { 100 100 100 }
-	capital = c_JAV_sunda # Yusseter: c_pakuanpajajaran
+	capital = c_pakuanpajajaran
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_ussu_luwu = {
 	color = { 100 100 100 }
-	capital = c_SuMa_luwu # Yusseter: c_burau
+	capital = c_burau
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_soma_palembang = {
 	color = { 100 100 100 }
-	capital = c_SUM_palembang # Yusseter: c_palembang
+	capital = c_palembang
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_rajasa_lampung = {
 	color = { 100 100 100 }
-	capital = c_SUM_lampung # Yusseter: c_tulang_bawang
+	capital = c_tulang_bawang
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_temiar_johor = {
 	color = { 100 100 100 }
-	capital = c_MAL_johor # Yusseter: c_ujong_tanah
+	capital = c_ujong_tanah
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -1969,7 +1969,7 @@ c_merchant_starting_sayyid_bost = {
 }
 c_merchant_starting_agusan_butuan = {
 	color = { 100 100 100 }
-	capital = c_PHI_butuan # Yusseter: c_butuan
+	capital = c_butuan
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -2065,7 +2065,7 @@ c_merchant_starting_vardanisdze_odishi = {
 }
 c_merchant_starting_ogtong_panay = {
 	color = { 100 100 100 }
-	capital = c_PHI_panay # Yusseter: c_akean
+	capital = c_akean
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -2125,7 +2125,7 @@ c_merchant_starting_fakhkharid_tabriz = {
 }
 c_merchant_starting_namwaran_tondo = {
 	color = { 100 100 100 }
-	capital = c_PHI_tondo # Yusseter: c_tondo
+	capital = c_tondo
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -2269,7 +2269,7 @@ c_merchant_starting_ghanemid_cairo = {
 }
 c_merchant_starting_barus_lambri = {
 	color = { 100 100 100 }
-	capital = c_SUM_lambri # Yusseter: c_lamuri
+	capital = c_lamuri
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -3122,13 +3122,13 @@ c_merchant_starting_han_97d3_ko_gyeongju = {
 }
 c_merchant_starting_varman_angkor = {
 	color = { 100 100 100 }
-	capital = c_angkor # Yusseter: c_aninditapura
+	capital = c_aninditapura
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_thadon_lop_buri = {
 	color = { 100 100 100 }
-	capital = c_lop_buri # Yusseter: c_lavapura
+	capital = c_lavapura
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -3140,19 +3140,19 @@ c_merchant_starting_harivarman_vijaya = {
 }
 c_merchant_starting_shailendra_sum_palembang = {
 	color = { 100 100 100 }
-	capital = c_SUM_palembang # Yusseter: c_palembang
+	capital = c_palembang
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_shailendra_jav_mataram = {
 	color = { 100 100 100 }
-	capital = c_JAV_janggala # Yusseter: c_kahuripan
+	capital = c_kahuripan
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_gilingwesi_jav_mataram = {
 	color = { 100 100 100 }
-	capital = c_JAV_janggala # Yusseter: c_kahuripan
+	capital = c_kahuripan
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -3392,7 +3392,7 @@ c_merchant_starting_momunofu_nushiro = {
 }
 c_merchant_starting_rajasa_mal_langkasuka = {
 	color = { 100 100 100 }
-	capital = c_THAI_tambralinga # Yusseter: c_tambralinga
+	capital = c_tambralinga
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -3620,7 +3620,7 @@ c_merchant_starting_askiya_takrur = {
 }
 c_merchant_starting_sanjaya_bor_tanjungpura = {
 	color = { 100 100 100 }
-	capital = c_BOR_waringin # Yusseter: c_tayapura
+	capital = c_tayapura
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -4036,13 +4036,13 @@ c_merchant_starting_mehta_mombasa = {
 }
 c_merchant_starting_chettiar_lambri = {
 	color = { 100 100 100 }
-	capital = c_SUM_lambri # Yusseter: c_lamuri
+	capital = c_lamuri
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_mudaliar_kedah = {
 	color = { 100 100 100 }
-	capital = c_MAL_kedah # Yusseter: c_kedah
+	capital = c_kedah
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -4252,31 +4252,31 @@ c_merchant_starting_ruan_962e_nanhai_2 = {
 }
 c_merchant_starting_sivakaivalya_vyadhapura = {
 	color = { 100 100 100 }
-	capital = c_angkor_borey # Yusseter: c_angkor_borei
+	capital = c_angkor_borei
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_penh_angkor_2 = {
 	color = { 100 100 100 }
-	capital = c_angkor # Yusseter: c_aninditapura
+	capital = c_aninditapura
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_barito_kutai_2 = {
 	color = { 100 100 100 }
-	capital = c_BOR_martapura # Yusseter: c_samarenda
+	capital = c_samarenda
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_shailendra_tidore = {
 	color = { 100 100 100 }
-	capital = c_SuMa_tidore # Yusseter: c_tidore
+	capital = c_tidore
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_rajasa_pahang = {
 	color = { 100 100 100 }
-	capital = c_MAL_pahang # Yusseter: c_pekan
+	capital = c_pekan
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -4402,37 +4402,37 @@ c_merchant_starting_ding_yazhou = {
 }
 c_merchant_starting_mahakam_kutai_2 = {
 	color = { 100 100 100 }
-	capital = c_BOR_kutai_utara # Yusseter: c_sangata
+	capital = c_sangata
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_brantas_sunda = {
 	color = { 100 100 100 }
-	capital = c_JAV_sunda # Yusseter: c_pakuanpajajaran
+	capital = c_pakuanpajajaran
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_ussu_luwu_2 = {
 	color = { 100 100 100 }
-	capital = c_SuMa_luwu # Yusseter: c_burau
+	capital = c_burau
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_musi_palembang = {
 	color = { 100 100 100 }
-	capital = c_SUM_palembang # Yusseter: c_palembang
+	capital = c_palembang
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_soma_lampung = {
 	color = { 100 100 100 }
-	capital = c_SUM_lampung # Yusseter: c_tulang_bawang
+	capital = c_tulang_bawang
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_semai_johor = {
 	color = { 100 100 100 }
-	capital = c_MAL_johor # Yusseter: c_ujong_tanah
+	capital = c_ujong_tanah
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -4637,7 +4637,7 @@ c_merchant_starting_zunbil_bost = {
 }
 c_merchant_starting_agusan_butuan_2 = {
 	color = { 100 100 100 }
-	capital = c_PHI_butuan # Yusseter: c_butuan
+	capital = c_butuan
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -4727,7 +4727,7 @@ c_merchant_starting_sologashvili_odishi = {
 }
 c_merchant_starting_ogtong_panay_2 = {
 	color = { 100 100 100 }
-	capital = c_PHI_panay # Yusseter: c_akean
+	capital = c_akean
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -4787,7 +4787,7 @@ c_merchant_starting_shalbib_tabriz = {
 }
 c_merchant_starting_namwaran_tondo_2 = {
 	color = { 100 100 100 }
-	capital = c_PHI_tondo # Yusseter: c_tondo
+	capital = c_tondo
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -5718,7 +5718,7 @@ c_merchant_starting_pyeong_5e73_gyeongju = {
 }
 c_merchant_starting_penh_angkor_3 = {
 	color = { 100 100 100 }
-	capital = c_angkor # Yusseter: c_aninditapura
+	capital = c_aninditapura
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -5730,19 +5730,19 @@ c_merchant_starting_cau_vijaya = {
 }
 c_merchant_starting_shailendra_sum_palembang_2 = {
 	color = { 100 100 100 }
-	capital = c_SUM_palembang # Yusseter: c_palembang
+	capital = c_palembang
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_gilingwesi_jav_mataram_2 = {
 	color = { 100 100 100 }
-	capital = c_JAV_janggala # Yusseter: c_kahuripan
+	capital = c_kahuripan
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_rajasa_jav_mataram = {
 	color = { 100 100 100 }
-	capital = c_JAV_janggala # Yusseter: c_kahuripan
+	capital = c_kahuripan
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -5874,7 +5874,7 @@ c_merchant_starting_reventlow_sjaelland = {
 }
 c_merchant_starting_athinlung_lop_buri = {
 	color = { 100 100 100 }
-	capital = c_lop_buri # Yusseter: c_lavapura
+	capital = c_lavapura
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -5952,7 +5952,7 @@ c_merchant_starting_parmar_nepal = {
 }
 c_merchant_starting_rajasa_mal_langkasuka_2 = {
 	color = { 100 100 100 }
-	capital = c_THAI_tambralinga # Yusseter: c_tambralinga
+	capital = c_tambralinga
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -6168,7 +6168,7 @@ c_merchant_starting_ke_djou_takrur = {
 }
 c_merchant_starting_warmadewa_bor_tanjungpura = {
 	color = { 100 100 100 }
-	capital = c_BOR_waringin # Yusseter: c_tayapura
+	capital = c_tayapura
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -6307,7 +6307,7 @@ c_merchant_starting_bei_8c9d_hunan = {
 }
 c_merchant_starting_phan_6f58_thang_long = {
 	color = { 100 100 100 }
-	capital = c_thang_long # Yusseter: c_thanh_long
+	capital = c_thanh_long
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -6524,7 +6524,7 @@ c_merchant_starting_zhao_8d75_hunan = {
 }
 c_merchant_starting_quan_95dc_thang_long = {
 	color = { 100 100 100 }
-	capital = c_thang_long # Yusseter: c_thanh_long
+	capital = c_thanh_long
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -6765,7 +6765,7 @@ c_merchant_starting_hua_534e_hunan = {
 }
 c_merchant_starting_cao_9ad8_thang_long = {
 	color = { 100 100 100 }
-	capital = c_thang_long # Yusseter: c_thanh_long
+	capital = c_thanh_long
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -6868,7 +6868,7 @@ c_merchant_starting_undiha_n_bal_yeojintang = {
 }
 c_merchant_starting_gayanam_mukdahan = {
 	color = { 100 100 100 }
-	capital = c_canasha # Yusseter: c_canasapura
+	capital = c_canasapura
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -7043,7 +7043,7 @@ c_merchant_starting_namba_nushiro = {
 }
 c_merchant_starting_bhamakangara_phonsavan = {
 	color = { 100 100 100 }
-	capital = c_vien_chan # Yusseter: c_phainam
+	capital = c_phainam
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -7146,7 +7146,7 @@ c_merchant_starting_hei_hitakami = {
 }
 c_merchant_starting_bhamakangara_phonsavan_2 = {
 	color = { 100 100 100 }
-	capital = c_vien_chan # Yusseter: c_phainam
+	capital = c_phainam
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -7525,13 +7525,13 @@ c_merchant_starting_samanid_hangzhou = {
 }
 c_merchant_starting_chettiar_kedah_2 = {
 	color = { 100 100 100 }
-	capital = c_MAL_kedah # Yusseter: c_kedah
+	capital = c_kedah
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_reddiar_palembang_2 = {
 	color = { 100 100 100 }
-	capital = c_SUM_palembang # Yusseter: c_palembang
+	capital = c_palembang
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -7729,31 +7729,31 @@ c_merchant_starting_cai_8521_nanhai_2 = {
 }
 c_merchant_starting_lovek_vyadhapura_2 = {
 	color = { 100 100 100 }
-	capital = c_angkor_borey # Yusseter: c_angkor_borei
+	capital = c_angkor_borei
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_sivakaivalya_angkor = {
 	color = { 100 100 100 }
-	capital = c_angkor # Yusseter: c_aninditapura
+	capital = c_aninditapura
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_barito_kutai_3 = {
 	color = { 100 100 100 }
-	capital = c_BOR_martapura # Yusseter: c_samarenda
+	capital = c_samarenda
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_sanjaya_tidore = {
 	color = { 100 100 100 }
-	capital = c_SuMa_tidore # Yusseter: c_tidore
+	capital = c_tidore
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_bendahara_pahang = {
 	color = { 100 100 100 }
-	capital = c_MAL_pahang # Yusseter: c_pekan
+	capital = c_pekan
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -7885,37 +7885,37 @@ c_merchant_starting_yue_5cb3_yazhou = {
 }
 c_merchant_starting_mahakam_kutai_3 = {
 	color = { 100 100 100 }
-	capital = c_BOR_kutai_utara # Yusseter: c_sangata
+	capital = c_sangata
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_bharada_sunda = {
 	color = { 100 100 100 }
-	capital = c_JAV_sunda # Yusseter: c_pakuanpajajaran
+	capital = c_pakuanpajajaran
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_ussu_luwu_3 = {
 	color = { 100 100 100 }
-	capital = c_SuMa_luwu # Yusseter: c_burau
+	capital = c_burau
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_musi_palembang_2 = {
 	color = { 100 100 100 }
-	capital = c_SUM_palembang # Yusseter: c_palembang
+	capital = c_palembang
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_komering_lampung = {
 	color = { 100 100 100 }
-	capital = c_SUM_lampung # Yusseter: c_tulang_bawang
+	capital = c_tulang_bawang
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_temiar_johor_2 = {
 	color = { 100 100 100 }
-	capital = c_MAL_johor # Yusseter: c_ujong_tanah
+	capital = c_ujong_tanah
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -8119,7 +8119,7 @@ c_merchant_starting_kunduz_bost = {
 }
 c_merchant_starting_kalag_butuan = {
 	color = { 100 100 100 }
-	capital = c_PHI_butuan # Yusseter: c_butuan
+	capital = c_butuan
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -8203,7 +8203,7 @@ c_merchant_starting_diasamidze_odishi = {
 }
 c_merchant_starting_agusan_panay = {
 	color = { 100 100 100 }
-	capital = c_PHI_panay # Yusseter: c_akean
+	capital = c_akean
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -8257,7 +8257,7 @@ c_merchant_starting_benveniste_tabriz = {
 }
 c_merchant_starting_namwaran_tondo_3 = {
 	color = { 100 100 100 }
-	capital = c_PHI_tondo # Yusseter: c_tondo
+	capital = c_tondo
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -8377,7 +8377,7 @@ c_merchant_starting_min_95f5_zhangzhou = {
 }
 c_merchant_starting_barus_lambri_2 = {
 	color = { 100 100 100 }
-	capital = c_SUM_lambri # Yusseter: c_lamuri
+	capital = c_lamuri
 	
 	ai_primary_priority = { add = @never_primary_score }
 }

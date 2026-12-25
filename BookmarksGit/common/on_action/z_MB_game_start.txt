@@ -1216,11 +1216,11 @@ MB_culture_setup = {
 
 		# Balhae Assimilation
 		
-		if = { # Yusseter: Butuan uses its projected duchy holder and de jure scope.
+		if = {
             limit = {
-                exists = title:d_PHI_butuan.holder
+                exists = title:k_butuan.holder
             }
-            title:d_PHI_butuan.holder ?= {
+            title:k_butuan.holder ?= {
                 every_vassal = {
                     if = {
                         limit = {
@@ -2324,8 +2324,8 @@ MB_set_court_languages = {
 		#Southeast Asia
 
 		if = { #
-            limit = { exists = title:d_arakan.holder }
-            title:d_arakan.holder ?= { set_court_language = language_burmese
+            limit = { exists = title:k_arakan.holder }
+            title:k_arakan.holder ?= { set_court_language = language_burmese
         	if = {
 					limit = { has_royal_court = yes NOT = { knows_court_language_of = this } }
 					learn_court_language_of = this
@@ -2736,8 +2736,8 @@ MB_set_court_languages = {
         }
 
 		if = { # Khmer using Sanskrit until they started to turn to Buddhism
-            limit = { exists = title:k_funan.holder game_start_date < 1250.1.1 }
-            title:k_funan.holder ?= { set_court_language = language_sanskrit
+            limit = { exists = title:k_chenla.holder game_start_date < 1250.1.1 }
+            title:k_chenla.holder ?= { set_court_language = language_sanskrit
         	if = {
 					limit = { has_royal_court = yes NOT = { knows_court_language_of = this } }
 					learn_court_language_of = this
@@ -2850,8 +2850,8 @@ MB_set_court_languages = {
         }
 
 		if = {
-            limit = { exists = title:d_SUM_aceh.holder }
-            title:d_SUM_aceh.holder ?= { set_court_language = language_malay
+            limit = { exists = title:k_samudera.holder }
+            title:k_samudera.holder ?= { set_court_language = language_malay
         	if = {
 					limit = { has_royal_court = yes NOT = { knows_court_language_of = this } }
 					learn_court_language_of = this
@@ -2860,8 +2860,8 @@ MB_set_court_languages = {
         }
 
 		if = {
-            limit = { exists = title:c_JAV_galuh.holder }
-            title:c_JAV_galuh.holder ?= { set_court_language = language_malay
+            limit = { exists = title:k_galuh.holder }
+            title:k_galuh.holder ?= { set_court_language = language_malay
         	if = {
 					limit = { has_royal_court = yes NOT = { knows_court_language_of = this } }
 					learn_court_language_of = this
@@ -20151,7 +20151,7 @@ MB_contracts = {
 				}
 			}
 
-			title:c_muang_fa_daet.holder ?= {
+			title:d_mae_si.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -20163,7 +20163,7 @@ MB_contracts = {
 					}
 				}
 			}
-			title:c_salo_tai.holder ?= {
+			title:d_mahasay.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -20175,7 +20175,7 @@ MB_contracts = {
 					}
 				}
 			}
-			title:c_mukdahan.holder ?= {
+			title:d_nakhon_phanom.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -20373,13 +20373,13 @@ MB_contracts = {
 		#		}
 		#	}
 		#
-		#	title:c_muang_fa_daet.holder ?= {
+		#	title:c_fa_daet.holder ?= {
 		#		vassal_contract_set_obligation_level = {
 		#			type = special_contract
 		#			level = 2
 		#		}
 		#	}
-		#	title:c_salo_tai.holder ?= {
+		#	title:c_mahasay.holder ?= {
 		#		vassal_contract_set_obligation_level = {
 		#			type = special_contract
 		#			level = 2
@@ -20688,7 +20688,7 @@ MB_contracts = {
 				}
 			}
 
-			title:c_muang_fa_daet.holder ?= {
+			title:d_mae_si.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -20700,7 +20700,7 @@ MB_contracts = {
 					}
 				}
 			}
-			title:c_salo_tai.holder ?= {
+			title:d_mahasay.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -20712,7 +20712,7 @@ MB_contracts = {
 					}
 				}
 			}
-			title:c_mukdahan.holder ?= {
+			title:d_nakhon_phanom.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -21046,7 +21046,7 @@ MB_contracts = {
 				}
 			}
 
-			title:c_muang_fa_daet.holder ?= {
+			title:d_mae_si.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -21058,7 +21058,7 @@ MB_contracts = {
 					}
 				}
 			}
-			title:c_salo_tai.holder ?= {
+			title:d_mahasay.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -21070,7 +21070,7 @@ MB_contracts = {
 					}
 				}
 			}
-			title:c_mukdahan.holder ?= {
+			title:d_nakhon_phanom.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -21391,7 +21391,7 @@ MB_contracts = {
 				}
 			}
 
-			title:c_muang_fa_daet.holder ?= {
+			title:d_mae_si.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -21403,7 +21403,7 @@ MB_contracts = {
 					}
 				}
 			}
-			title:c_salo_tai.holder ?= {
+			title:d_mahasay.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -21415,7 +21415,7 @@ MB_contracts = {
 					}
 				}
 			}
-			title:c_mukdahan.holder ?= {
+			title:d_nakhon_phanom.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -21701,7 +21701,7 @@ MB_contracts = {
 				}
 			}
 
-			title:c_muang_fa_daet.holder ?= {
+			title:d_mae_si.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -21713,7 +21713,7 @@ MB_contracts = {
 					}
 				}
 			}
-			title:c_salo_tai.holder ?= {
+			title:d_mahasay.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -21725,7 +21725,7 @@ MB_contracts = {
 					}
 				}
 			}
-			title:c_mukdahan.holder ?= {
+			title:d_nakhon_phanom.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -22034,13 +22034,19 @@ MB_contracts = {
 				}
 			}
 
-			#title:d_battambang.holder ?= { # Yusseter
-			#	vassal_contract_set_obligation_level = {
-			#		type = special_contract
-			#		level = 2
-			#	}
-			#}
-			title:d_ratanakiri.holder ?= {
+			title:d_battambang.holder ?= {
+				if = {
+					limit = {
+						government_has_flag = government_is_feudal
+						vassal_contract_has_modifiable_obligations = yes
+					}
+					vassal_contract_set_obligation_level = {
+						type = special_contract
+						level = 2
+					}
+				}
+			}
+			title:d_sambhupura.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -22288,13 +22294,19 @@ MB_contracts = {
 				}
 			}
 
-			#title:d_battambang.holder ?= { # Yusseter
-			#	vassal_contract_set_obligation_level = {
-			#		type = special_contract
-			#		level = 2
-			#	}
-			#}
-			title:d_ratanakiri.holder ?= {
+			title:d_battambang.holder ?= {
+				if = {
+					limit = {
+						government_has_flag = government_is_feudal
+						vassal_contract_has_modifiable_obligations = yes
+					}
+					vassal_contract_set_obligation_level = {
+						type = special_contract
+						level = 2
+					}
+				}
+			}
+			title:d_sambhupura.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -22542,13 +22554,19 @@ MB_contracts = {
 				}
 			}
 
-			#title:d_battambang.holder ?= { # Yusseter
-			#	vassal_contract_set_obligation_level = {
-			#		type = special_contract
-			#		level = 2
-			#	}
-			#}
-			title:d_ratanakiri.holder ?= {
+			title:d_battambang.holder ?= {
+				if = {
+					limit = {
+						government_has_flag = government_is_feudal
+						vassal_contract_has_modifiable_obligations = yes
+					}
+					vassal_contract_set_obligation_level = {
+						type = special_contract
+						level = 2
+					}
+				}
+			}
+			title:d_sambhupura.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -22796,13 +22814,19 @@ MB_contracts = {
 				}
 			}
 
-			#title:d_battambang.holder ?= { # Yusseter
-			#	vassal_contract_set_obligation_level = {
-			#		type = special_contract
-			#		level = 2
-			#	}
-			#}
-			title:d_ratanakiri.holder ?= {
+			title:d_battambang.holder ?= {
+				if = {
+					limit = {
+						government_has_flag = government_is_feudal
+						vassal_contract_has_modifiable_obligations = yes
+					}
+					vassal_contract_set_obligation_level = {
+						type = special_contract
+						level = 2
+					}
+				}
+			}
+			title:d_sambhupura.holder ?= {
 				if = {
 					limit = {
 						government_has_flag = government_is_feudal
@@ -28241,19 +28265,19 @@ MB_set_de_jure = {
 
 		#Titles that never have a de_jure//other stuff for all Bookmarks
 
-#		if = { # Yusseter
-#			limit = {
-#				game_start_date >= 750.1.1 # Yusseter: 769.1.1
-#			}
+		if = {
+			limit = {
+				game_start_date >= 769.1.1
+			}
 
-#			#title:k_papal_states = { set_de_jure_liege_title = title:e_italy }
+			#title:k_papal_states = { set_de_jure_liege_title = title:e_italy }
 
-#			#title:k_liuqiu = { set_de_jure_liege_title = title:e_kalimantan } # I don't want China conquering it # Yusseter
+			title:k_liuqiu = { set_de_jure_liege_title = title:e_kalimantan } # I don't want China conquering it
 
-#			title:c_yamashiro = { set_de_jure_liege_title = title:d_tenno }
+			#title:c_yamashiro = { set_de_jure_liege_title = title:d_tenno } # Yusseter
 
 
-#		}
+		}
 
 		#769 Setup
 
@@ -28310,14 +28334,12 @@ MB_set_de_jure = {
 				game_start_date <= 1338.1.1
 			}
 
-			# Yusseter 0
-			#title:d_phetchabun = { set_de_jure_liege_title = title:k_sukhothai }
-			#title:d_sukhothai = { set_de_jure_liege_title = title:k_sukhothai }
-			#title:d_tak = { set_de_jure_liege_title = title:k_sukhothai }
-			#title:d_u_thong = { set_de_jure_liege_title = title:k_sukhothai }
-			#title:d_tun_sun = { set_de_jure_liege_title = title:k_sukhothai }
-			#title:d_kra = { set_de_jure_liege_title = title:k_sukhothai }
-			# Yusseter 1
+			title:d_phetchabun = { set_de_jure_liege_title = title:k_sukhothai }
+			title:d_sukhothai = { set_de_jure_liege_title = title:k_sukhothai }
+			title:d_tak = { set_de_jure_liege_title = title:k_sukhothai }
+			title:d_u_thong = { set_de_jure_liege_title = title:k_sukhothai }
+			title:d_pribpri = { set_de_jure_liege_title = title:k_sukhothai }
+			title:d_kra = { set_de_jure_liege_title = title:k_sukhothai }
 
 		}
 

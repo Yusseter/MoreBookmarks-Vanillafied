@@ -366,9 +366,6 @@ RICE_south_asia_region = {
 	regions = {
 		world_india world_burma
 	}
-	counties = { # Yusseter
-		c_THAI_tenasserim c_moeng_laem c_thanbyuzayat c_yongchang_jingmadian
-	}
 }
 
 RICE_east_asia_region = {
@@ -385,7 +382,7 @@ RICE_greater_asia_region = {
 
 RICE_arakan_region = {
 	duchies = {
-		d_arakan
+		d_arakan d_ramu d_sandoway
 	}
 }
 RICE_mini_pamir_region = {
@@ -664,9 +661,6 @@ RICE_indian_ocean = {
 		world_africa_east
 		world_middle_east_arabia
 		world_middle_east_persia
-	}
-	counties = { # Yusseter
-		c_THAI_tenasserim c_moeng_laem c_thanbyuzayat c_yongchang_jingmadian
 	}
 }
 
@@ -1112,7 +1106,7 @@ RICE_north_africa_and_the_middle_east = {
 
 RICE_burma_minus_arakan = {
 	duchies = {
-		d_pagan d_tagaung d_sriksetra d_ramannadesa
+		d_pagan d_minbu d_maingmaw d_binnaka d_taungdwin d_toungoo d_tagaung d_myinmu d_hanlin d_sriksetra d_ramannadesa d_dagon d_krapan d_thaton
 	}
 }
 RICE_malaysia_and_western_indonesia = {
@@ -1131,7 +1125,7 @@ RICE_philippines_and_eastern_indonesia = {
 	}
 	duchies = {
 		#Indonesia
-		d_JAV_mataram d_JAV_taruma d_IDO_bali d_IDO_lesser_sunda d_IDO_timor d_papua
+		d_JAV_mataram d_JAV_taruma d_bali_sea d_lumajang
 	}
 }
 

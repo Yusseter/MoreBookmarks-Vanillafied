@@ -9578,6 +9578,404 @@ c_tokisara = {
 	}
 
 }
+
+c_chuuzan = { # Chūzan
+	249.12.30 = { # Date is fictional. # 250.1.1 in history
+		liege = 0
+		holder = 10147002 # Tenson Tensonshi, 1st Tenson King (son of Amamikyu)
+	}
+	270.1.1 = {
+		holder = 10147007 # Tenson Ryu, 2nd Tenson King (Name is fictional)
+	}
+	310.1.1 = {
+		holder = 10147008 # Tenson Kyu, 3rd Tenson King (Name is fictional)
+	}
+	350.1.1 = {
+		holder = 10147009 # Tenson Gyoku, 4th Tenson King (Name is fictional)
+	}
+	390.1.1 = {
+		holder = 10147010 # Tenson Zui, 5th Tenson King (Name is fictional)
+	}
+	430.1.1 = {
+		holder = 10147011 # Tenson Rei, 6th Tenson King (Name is fictional)
+	}
+	470.1.1 = {
+		holder = 10147012 # Tenson Yo, 7th Tenson King (Name is fictional)
+	}
+	510.1.1 = {
+		holder = 10147013 # Tenson Ro, 8th Tenson King (Name is fictional)
+	}
+	550.1.1 = {
+		holder = 10147014 # Tenson Heki, 9th Tenson King (Name is fictional)
+	}
+	590.1.1 = {
+		holder = 10147015 # Tenson So, 10th Tenson King (Name is fictional)
+	}
+	630.1.1 = {
+		holder = 10147016 # Tenson Sho, 11th Tenson King (Name is fictional)
+	}
+	670.1.1 = {
+		holder = 10147017 # Tenson Kohaku, 12th Tenson King (Name is fictional)
+	}
+	710.1.1 = {
+		holder = 10147018 # Tenson Taimai, 13th Tenson King (Name is fictional)
+		government = tribal_government
+	}
+	750.1.1 = {
+		holder = 10147019 # Tenson Chinju, 14th Tenson King (Name is fictional)
+	}
+	790.1.1 = {
+		holder = 10147020 # Tenson Meno, 15th Tenson King (Name is fictional)
+	}
+	830.1.1 = {
+		holder = 10147021 # Tenson Sango, 16th Tenson King (Name is fictional)
+	}
+	870.1.1 = {
+		holder = 10147022 # Tenson Ruri, 17th Tenson King (Name is fictional)
+	}
+	910.1.1 = {
+		holder = 10147023 # Tenson Harin, 18th Tenson King (Chinsetu Yumihariduki)
+	}
+	945.1.1 = {
+		holder = 10147024 # Tenson Umitaru, 19th Tenson King (Name is fictional)
+	}
+	970.1.1 = {
+		holder = 10147025 # Tenson Umijiru, 20th Tenson King (Name is fictional)
+	}
+	1005.1.1 = {
+		holder = 10147026 # Tenson Masanru, 21st Tenson King (Name is fictional)
+	}
+	1040.1.1 = {
+		holder = 10147027 # Tenson Umiguru, 22nd Tenson King (Name is fictional)
+	}
+	1075.1.1 = {
+		holder = 10142000 # Tenson Umitukutaru, 23rd Tenson King
+	}
+	1110.1.1 = {
+		holder = 10142001 # Tenson Tamagushiku, 24th Tenson King
+	}
+	1140.1.1 = {
+		holder = 10142003 # Tenson Umikanimatsu, 25th Tenson King
+	}
+	1180.1.1 = {
+		holder = 10142100 # Shunten
+	}
+	1195.1.1 = {
+		holder = 10142014 # Tenson Maguru
+	}
+	1228.1.1 = {
+		holder = 10142141 # Shunten Ufusatu
+	}
+	1260.1.1 = {
+		government = feudal_government
+	}
+	1270.1.1 = {
+		holder = 10142205 # Eiso Ufusatu
+	}
+	1310.1.1 = {
+		holder = 10141300 # Ufusatu Ufusatu
+	}
+	1340.1.1 = {
+		holder = 10141305 # Ufusatu Ufusatu
+	}
+	1370.1.1 = {
+		holder = 10141310 # Ufusatu Ufusatu
+	}
+}
+
+c_ucinaa = { # Nanzan
+	249.12.30 = { # Date is fictional. # 250.1.1 in history
+		liege = 0
+		holder = 10147002 # Tenson Tensonshi, 1st Tenson King (son of Amamikyu)
+	}
+	270.1.1 = {
+		holder = 10147007 # Tenson Ryu, 2nd Tenson King (Name is fictional)
+	}
+	310.1.1 = {
+		holder = 10147008 # Tenson Kyu, 3rd Tenson King (Name is fictional)
+	}
+	350.1.1 = {
+		holder = 10147009 # Tenson Gyoku, 4th Tenson King (Name is fictional)
+	}
+	390.1.1 = {
+		holder = 10147010 # Tenson Zui, 5th Tenson King (Name is fictional)
+	}
+	430.1.1 = {
+		holder = 10147011 # Tenson Rei, 6th Tenson King (Name is fictional)
+	}
+	470.1.1 = {
+		holder = 10147012 # Tenson Yo, 7th Tenson King (Name is fictional)
+	}
+	510.1.1 = {
+		holder = 10147013 # Tenson Ro, 8th Tenson King (Name is fictional)
+	}
+	550.1.1 = {
+		holder = 10147014 # Tenson Heki, 9th Tenson King (Name is fictional)
+	}
+	590.1.1 = {
+		holder = 10147015 # Tenson So, 10th Tenson King (Name is fictional)
+	}
+	630.1.1 = {
+		holder = 10147016 # Tenson Sho, 11th Tenson King (Name is fictional)
+	}
+	670.1.1 = {
+		holder = 10147017 # Tenson Kohaku, 12th Tenson King (Name is fictional)
+	}
+	710.1.1 = {
+		holder = 10147018 # Tenson Taimai, 13th Tenson King (Name is fictional)
+		government = tribal_government
+	}
+	750.1.1 = {
+		holder = 10147019 # Tenson Chinju, 14th Tenson King (Name is fictional)
+	}
+	790.1.1 = {
+		holder = 10147020 # Tenson Meno, 15th Tenson King (Name is fictional)
+	}
+	830.1.1 = {
+		holder = 10147021 # Tenson Sango, 16th Tenson King (Name is fictional)
+	}
+	870.1.1 = {
+		holder = 10147022 # Tenson Ruri, 17th Tenson King (Name is fictional)
+	}
+	910.1.1 = {
+		holder = 10147023 # Tenson Harin, 18th Tenson King (Chinsetu Yumihariduki)
+	}
+	945.1.1 = {
+		holder = 10147024 # Tenson Umitaru, 19th Tenson King (Name is fictional)
+	}
+	970.1.1 = {
+		holder = 10147025 # Tenson Umijiru, 20th Tenson King (Name is fictional)
+	}
+	1005.1.1 = {
+		holder = 10147026 # Tenson Masanru, 21st Tenson King (Name is fictional)
+	}
+	1040.1.1 = {
+		holder = 10147027 # Tenson Umiguru, 22nd Tenson King (Name is fictional)
+	}
+	1075.1.1 = {
+		holder = 10142000 # Tenson Umitukutaru, 23rd Tenson King
+	}
+	1110.1.1 = {
+		holder = 10142001 # Tenson Tamagushiku, 24th Tenson King
+	}
+	1140.1.1 = {
+		holder = 10142003 # Tenson Umikanimatsu, 25th Tenson King
+	}
+	1186.1.1 = {
+		holder = 10142090 # Ri Yu
+	}
+	1187.1.1 = {
+		holder = 10142100 # Shunten
+	}
+	1237.1.1 = {
+		holder = 10142110 # Shunbajunki
+	}
+	1248.1.1 = {
+		holder = 10142120 # Gihon
+	}
+	1260.1.1 = {
+		holder = 10142200 # Eiso Eiso
+	}
+	1299.8.31 = {
+		holder = 10142201 # Eiso Taisei
+	}
+	1309.1.19 = {
+		holder = 10142211 # Eiso Eiji
+	}
+	1313.10.10 = {
+		holder = 10142223 # Eiso Tamagushiku
+	}
+	1314.1.1 = {
+		government = feudal_government
+	}
+	1336.4.22 = {
+		holder = 10142230 # Eiso Seii
+	}
+	1349.4.30 = {
+		holder = 10142301 # Satto Satto
+	}
+}
+
+c_hokuzan = { # Fukūzan
+	249.12.30 = { # Date is fictional. # 250.1.1 in history
+		liege = 0
+		holder = 10147002 # Tenson Tensonshi, 1st Tenson King (son of Amamikyu)
+	}
+	270.1.1 = {
+		holder = 10147007 # Tenson Ryu, 2nd Tenson King (Name is fictional)
+	}
+	310.1.1 = {
+		holder = 10147008 # Tenson Kyu, 3rd Tenson King (Name is fictional)
+	}
+	350.1.1 = {
+		holder = 10147009 # Tenson Gyoku, 4th Tenson King (Name is fictional)
+	}
+	390.1.1 = {
+		holder = 10147010 # Tenson Zui, 5th Tenson King (Name is fictional)
+	}
+	430.1.1 = {
+		holder = 10147011 # Tenson Rei, 6th Tenson King (Name is fictional)
+	}
+	470.1.1 = {
+		holder = 10147012 # Tenson Yo, 7th Tenson King (Name is fictional)
+	}
+	510.1.1 = {
+		holder = 10147013 # Tenson Ro, 8th Tenson King (Name is fictional)
+	}
+	550.1.1 = {
+		holder = 10147014 # Tenson Heki, 9th Tenson King (Name is fictional)
+	}
+	590.1.1 = {
+		holder = 10147015 # Tenson So, 10th Tenson King (Name is fictional)
+	}
+	630.1.1 = {
+		holder = 10147016 # Tenson Sho, 11th Tenson King (Name is fictional)
+	}
+	670.1.1 = {
+		holder = 10147017 # Tenson Kohaku, 12th Tenson King (Name is fictional)
+	}
+	710.1.1 = {
+		holder = 10147018 # Tenson Taimai, 13th Tenson King (Name is fictional)
+		government = tribal_government
+	}
+	750.1.1 = {
+		holder = 10147019 # Tenson Chinju, 14th Tenson King (Name is fictional)
+	}
+	790.1.1 = {
+		holder = 10147020 # Tenson Meno, 15th Tenson King (Name is fictional)
+	}
+	830.1.1 = {
+		holder = 10147021 # Tenson Sango, 16th Tenson King (Name is fictional)
+	}
+	870.1.1 = {
+		holder = 10147022 # Tenson Ruri, 17th Tenson King (Name is fictional)
+	}
+	910.1.1 = {
+		holder = 10147023 # Tenson Harin, 18th Tenson King (Chinsetu Yumihariduki)
+	}
+	945.1.1 = {
+		holder = 10147024 # Tenson Umitaru, 19th Tenson King (Name is fictional)
+	}
+	970.1.1 = {
+		holder = 10147025 # Tenson Umijiru, 20th Tenson King (Name is fictional)
+	}
+	1005.1.1 = {
+		holder = 10147026 # Tenson Masanru, 21st Tenson King (Name is fictional)
+	}
+	1040.1.1 = {
+		holder = 10147027 # Tenson Umiguru, 22nd Tenson King (Name is fictional)
+	}
+	1075.1.1 = {
+		holder = 10142000 # Tenson Umitukutaru, 23rd Tenson King
+	}
+	1110.1.1 = {
+		holder = 10142001 # Tenson Tamagushiku, 24th Tenson King
+	}
+	1140.1.1 = {
+		holder = 10142003 # Tenson Umikanimatsu, 25th Tenson King
+	}
+	1180.1.1 = {
+		holder = 10142010 # Tenson Umiduruju
+	}
+	1187.1.1 = {
+		holder = 10142101 # Taishun Taishun
+	}
+	1216.1.1 = {
+		holder = 10142150 # Taishun Nachijin
+	}
+	1226.1.1 = {
+		holder = 10142160 # Taishun Nachijin
+	}
+	1231.1.1 = {
+		holder = 10142121 # Shunten Nachijin
+	}
+	1250.1.1 = {
+		holder = 10142132 # Shunten Nachijin
+	}
+	1270.1.1 = {
+		holder = 10142202 # Eiso Wakugaa
+	}
+	1300.1.1 = {
+		holder = 10141100 # Nachijin Wakugaa
+	}
+	1310.1.1 = {
+		holder = 10141102 # Nachijin Nachijin
+	}
+	1314.1.1 = {
+		government = feudal_government
+	}
+	1322.1.1 = {
+		holder = 10141451 # Mutubu Mutubu
+	}
+	1340.1.1 = {
+		holder = 10141110 # Nachijin Ukuharu
+	}
+	1370.1.1 = {
+		holder = 10141120 # Nachijin Nakazuni
+	}
+}
+
+c_amami = { # Amami
+	769.1.1 = {
+		holder = MB_amami_1 # Satto - chief of Amami
+		government = tribal_government
+	}
+	830.1.1 = {
+		holder = MB_amami_2 # Amawari - chief of Amami
+	}
+	890.1.1 = {
+		holder = japanese_taira_kanmu_4 # Taira Takamochi
+		government = japan_feudal_government
+	}
+	911.6.28 = {
+		holder = japanese_taira_kanmu_15 # Taira Yoshimochi
+	}
+	923.1.1 = {
+		holder = 10110409 # Taira Sadatoki
+	}
+	970.1.1 = {
+		holder = 10110420 # Taira Sadamoto
+	}
+	1010.1.1 = {
+		holder = 10110421 # Taira Suemoto
+	}
+	1040.1.1 = {
+		holder = 10110422 # Taira Kanesuke
+	}
+	1075.1.1 = {
+		holder = 10110424 # Taira Yoshitada
+	}
+	1110.1.1 = {
+		holder = 12810500 # Taira Yoshimichi
+	}
+	1140.1.1 = {
+		holder = 12810501 # Taira Michifusa
+	}
+	1160.1.1 = {
+		holder = 12810506 # Taira Michihira
+	}
+	1180.1.1 = {
+		holder = 12810507 # Kawanabe Michitsuna
+	}
+	1188.6.1 = {
+		holder = 12810513 # Kawanabe Hisamichi
+	}
+	1221.7.6 = {
+		holder = 12812006 # Chikama Rokuro
+	}
+	1280.1.1 = {
+		holder = 12812010 # Chikama Tokiie
+	}
+	1307.1.1 = {
+		holder = 12812011 # Chikama Sadayasu
+	}
+	1340.1.1 = {
+		holder = 12812020 # Chikama Tadaie
+	}
+	1360.1.1 = {
+		holder = 12812021 # Chikama Yukiie
+	}
+}
 ### Yusseter: COMMENTED FOR TESTING
 #c_tagawa = {
 #
@@ -9874,72 +10272,6 @@ c_menas = {
 
 ##Ryukyu Isles
 
-c_amami = {
-
-	769.1.1 = {
-		holder = MB_amami_1 # Satto - chief of Amami
-
-		government = tribal_government
-	}
-	830.1.1 = {
-		holder = MB_amami_2 # Amawari - chief of Amami
-	}
-	890.1.1={
-		holder=japanese_taira_kanmu_4
-
-		government = japan_feudal_government
-	}
-	911.6.28={
-		holder=japanese_taira_kanmu_15
-	}
-	923.1.1={
-		holder=10110409
-	}
-	970.1.1={
-		holder=10110420
-	}
-	1010.1.1={
-		holder=10110421
-	}
-	1040.1.1={
-		holder=10110422
-	}
-	1075.1.1={
-		holder=10110424
-	}
-	1110.1.1={
-		holder=12810500
-	}
-	1140.1.1={
-		holder=12810501
-	}
-	1160.1.1={
-		holder=12810506
-	}
-	1180.1.1={
-		holder=12810507 # Kawanabe Michitsuna
-	}
-	1188.6.1={
-		holder=12810513 # Kawanabe Hisamichi
-	}
-	1221.7.6={
-		holder=12812006 # Chikama Rokuro
-	}
-	1280.1.1={
-		holder=12812010 # Chikama Tokiie
-	}
-	1307.1.1={
-		holder=12812011 # Chikama Sadayasu
-	}
-	1340.1.1={
-		holder=12812020 # Chikama Tadaie
-	}
-	1360.1.1={
-		holder=12812021 # Chikama Yukiie
-	}
-
-}
-
 ### Yusseter: COMMENTED FOR TESTING
 #c_hokuzan = {
 #	249.12.30={ # Date is fictional. # 250.1.1 in history
@@ -10159,124 +10491,6 @@ c_amami = {
 #	}
 #
 #}
-
-
-c_ucinaa = {
-
-	249.12.30={ # Date is fictional. # 250.1.1 in history
-		liege=0
-		holder=10147002 # Tenson Tensonshi, 1st Tenson King (son of Amamikyu)
-	}
-	270.1.1={
-		holder=10147007 # Tenson Ryu, 2nd Tenson King (Name is fictional)
-	}
-	310.1.1={
-		holder=10147008 # Tenson Kyu, 3rd Tenson King (Name is fictional)
-	}
-	350.1.1={
-		holder=10147009 # Tenson Gyoku, 4th Tenson King (Name is fictional)
-	}
-	390.1.1={
-		holder=10147010 # Tenson Zui, 5th Tenson King (Name is fictional)
-	}
-	430.1.1={
-		holder=10147011 # Tenson Rei, 6th Tenson King (Name is fictional)
-	}
-	470.1.1={
-		holder=10147012 # Tenson Yo, 7th Tenson King (Name is fictional)
-	}
-	510.1.1={
-		holder=10147013 # Tenson Ro, 8th Tenson King (Name is fictional)
-	}
-	550.1.1={
-		holder=10147014 # Tenson Heki, 9th Tenson King (Name is fictional)
-	}
-	590.1.1={
-		holder=10147015 # Tenson So, 10th Tenson King (Name is fictional)
-	}
-	630.1.1={
-		holder=10147016 # Tenson Sho, 11th Tenson King (Name is fictional)
-	}
-	670.1.1={
-		holder=10147017 # Tenson Kohaku, 12th Tenson King (Name is fictional)
-	}
-	710.1.1={
-		holder=10147018 # Tenson Taimai, 13th Tenson King (Name is fictional)
-
-		government = tribal_government
-	}
-	750.1.1={
-		holder=10147019 # Tenson Chinju, 14th Tenson King (Name is fictional)
-	}
-	790.1.1={
-		holder=10147020 # Tenson Meno, 15th Tenson King (Name is fictional)
-	}
-	830.1.1={
-		holder=10147021 # Tenson Sango, 16th Tenson King (Name is fictional)
-	}
-	870.1.1={
-		holder=10147022 # Tenson Ruri, 17th Tenson King (Name is fictional)
-	}
-	910.1.1={
-		holder=10147023 # Tenson Harin, 18th Tenson King (Chinsetu Yumihariduki)
-	}
-	945.1.1={
-		holder=10147024 # Tenson Umitaru, 19th Tenson King (Name is fictional)
-	}
-	970.1.1={
-		holder=10147025 # Tenson Umijiru, 20th Tenson King (Name is fictional)
-	}
-	1005.1.1={
-		holder=10147026 # Tenson Masanru, 21st Tenson King (Name is fictional)
-	}
-	1040.1.1={
-		holder=10147027 # Tenson Umiguru, 22nd Tenson King (Name is fictional)
-	}
-	1075.1.1={
-		holder=10142000 # Tenson Umitukutaru, 23rd Tenson King
-	}
-	1110.1.1={
-		holder=10142001 # Tenson Tamagushiku, 24th Tenson King
-	}
-	1140.1.1={
-		holder=10142003 # Tenson Umikanimatsu, 25th Tenson King
-	}
-	1186.1.1={
-		holder=10142090 # Ri Yu
-	}
-	1187.1.1={
-		holder=10142100 # Shunten
-	}
-	1237.1.1={
-		holder=10142110 # Shunbajunki
-	}
-	1248.1.1={
-		holder=10142120 # Gihon
-	}
-	1260.1.1={
-		holder=10142200 # Eiso Eiso
-	}
-	1299.8.31={
-		holder=10142201 # Eiso Taisei
-	}
-	1309.1.19={
-		holder=10142211 # Eiso Eiji
-	}
-	1313.10.10={
-		holder=10142223 # Eiso Tamagushiku
-	}
-	1314.1.1 = {
-		government = feudal_government
-	}
-	1336.4.22={
-		holder=10142230 # Eiso Seii
-	}
-	1349.4.30={
-		holder=10142301 # Satto Satto
-	}
-
-
-}
 
 
 ### Yusseter: COMMENTED FOR TESTING

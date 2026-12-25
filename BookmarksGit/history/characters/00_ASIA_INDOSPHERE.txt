@@ -138,7 +138,7 @@
 		birth = yes
 	}
 	1059.1.1={
-		capital=c_SUM_perlak
+		capital=c_perlak
 	}
 	1078.1.1 = {
 		death = yes
@@ -7148,6 +7148,7 @@ bai006 = {
 	936.1.1 = {
 		add_pressed_claim = title:k_dali
 		add_pressed_claim = title:c_dali
+		add_pressed_claim = title:c_ma_shy # Yusseter: title:c_yunnan
 		effect = {
 			random_character_war = {
 				save_scope_as = starting_dali_war
@@ -42713,7 +42714,7 @@ PyuMB93 = {
 	}
 	1170.1.1 = {
 		add_pressed_claim = title:e_kambuja #To push his historical conquest
-		add_pressed_claim = title:c_angkor
+		add_pressed_claim = title:c_aninditapura
 	}
 	1190.1.1 = {
 		death = yes
@@ -107509,7 +107510,7 @@ mon050 = { # Shin Arahan of Thaton, who won Anawrahta to the Theravada and led t
 			pam_canonize_saint_effect = {
 				CANONIZER = root
 				CANDIDATE = root
-				CONSECRATION_PROVINCE = province:9550 # Yusseter: province:10965 # Myinkaba, for the monasteries of Pagan
+				CONSECRATION_PROVINCE = province:13882 # Myinkaba, for the monasteries of Pagan # Yusseter: province:10965
 				PRESET = yes
 			}
 			religion:buddhism_religion = {
@@ -182524,7 +182525,7 @@ TranMB_NhatDuat = {
 			pam_canonize_saint_effect = {
 				CANONIZER = root
 				CANDIDATE = root
-				CONSECRATION_PROVINCE = province:10845 # Yusseter: province:13144 # Dong Trieu, for his stupa on Mount Yen Tu
+				CONSECRATION_PROVINCE = province:10846 # Dong Trieu, for his stupa on Mount Yen Tu # Yusseter: province:13144
 				PRESET = yes
 			}
 			religion:buddhism_religion = {
@@ -188594,35 +188595,25 @@ YiTribesRende22 = {
 	866.1.1 = {
 		effect = {
 			add_pressed_claim = title:d_lam_tay
-			add_pressed_claim = title:c_sam_nuea
-			add_pressed_claim = title:c_nghe_an
+			add_pressed_claim = title:d_muong
+			add_pressed_claim = title:d_cu_duc
 			add_pressed_claim = title:d_nghe_an
 			add_pressed_claim = title:d_hai_dong
 			add_pressed_claim = title:d_thang_long
-			add_pressed_claim = title:c_lam_tay
-			add_pressed_claim = title:c_binh_nguyen
-			add_pressed_claim = title:c_tonghai
-			add_pressed_claim = title:c_muze
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+			add_pressed_claim = title:d_nong
+			add_pressed_claim = title:c_van_ban
+			add_pressed_claim = title:c_quynh_nhai
+			add_pressed_claim = title:c_muang_so
+			add_pressed_claim = title:c_thuy_vi
+			add_pressed_claim = title:c_tu_long
+			add_pressed_claim = title:c_tuyen_quang
+			add_pressed_claim = title:c_lo
+			add_pressed_claim = title:c_con_linh
+			add_pressed_claim = title:c_bao_lac
+			add_pressed_claim = title:c_muang_thaeng
+			add_pressed_claim = title:c_tung_lang
+			add_pressed_claim = title:c_muang_lay
+			add_pressed_claim = title:c_son_la
 			if = {
 				limit = { character:pyu010 ?= { is_alive = yes } }
 				set_relation_rival = {

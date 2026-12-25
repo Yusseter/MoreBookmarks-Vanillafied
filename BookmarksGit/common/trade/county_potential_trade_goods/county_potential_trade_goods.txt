@@ -111,24 +111,6 @@ trade_good_medicaments = {
 		c_cairo
 		c_tongzhou
 		c_huayin
-		c_BOR_nabawan
-		c_BOR_brunei
-		c_SUM_perlak
-		c_SUM_lambri
-		c_SUM_barus
-		c_SUM_panai
-		c_monyin
-		c_takon
-		c_luang_prabang
-		c_THAI_phetchaburi
-		c_ubon_ratchathani
-		c_ratanakiri
-		c_kracheh_nokor
-		c_prea_vihear
-		c_MAL_semantan
-		c_MAL_johor
-		c_THAI_takua_pa
-		c_thang_long
 		c_tagant
 		c_hodh
 
@@ -222,6 +204,62 @@ trade_good_medicaments = {
 
 
 
+		# Mainland SE Asia
+		c_anh_son
+		c_thanh_long
+		c_lam_thao
+		c_quynh_nhai
+		c_takola
+		c_ujong_tanah
+		c_raub
+		c_mardelong
+		c_lingapura
+		c_pailin
+		c_chum_kiri
+		c_tbong_khmum
+		c_thala_borivat
+		c_mondul_kiri
+		c_shrestapura
+		c_si_thep
+		c_raeng_khoi
+		c_phra_bang
+		c_ban_rai
+		c_kanchanaburi
+		c_pribpri
+		c_luang_prabang
+		c_nam_bak
+		c_takon
+		c_myataung
+		c_homalin
+		c_hkamti
+		c_bhamo
+		c_triang_bang
+		# Maritime SE Asia
+		c_nusalarang
+		c_panumwangan
+		c_jagaraga
+		c_parahyangan
+		c_salakanagara
+		c_panai
+		c_kualuh
+		c_barus
+		c_lamuri
+		c_pedir
+		c_meulaboh
+		c_perlak
+		c_pasai
+		c_pasikaram
+		c_kluet
+		c_BOR_brunei
+		c_kinabalu
+		c_pulo_tigah
+		c_long_seridan
+		c_miri
+		c_bintulu
+		c_koningau
+		# China South
+		c_koksang
+		c_yongchang
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -256,17 +294,6 @@ trade_good_medicaments = {
 		c_BAL_west_hyeondeok
 		c_BAL_west_makhil
 		c_BAL_yeongju
-		c_BOR_banjar
-		c_BOR_kutai_jauh
-		c_BOR_martapura
-		c_BOR_sampit
-		c_BOR_tabalung
-		c_BOR_taiao
-		c_IDO_lombok_and_sumbawa
-		c_JAV_janggala
-		c_JAV_kalingga
-		c_JAV_lumajang
-		c_JAV_mataram
 		c_LIAO_chaoyang
 		c_huangzhou
 		c_shuzhou
@@ -308,13 +335,6 @@ trade_good_medicaments = {
 		c_LIAO_liaozhou
 		c_LIAO_shenyang
 		c_LIAO_xianzhou
-		c_SuMa_banggai
-		c_SuMa_banggai_utara
-		c_SuMa_butun
-		c_SuMa_konawe
-		c_SuMa_luwu
-		c_SuMa_mori
-		c_SuMa_wenang
 		c_bazhou
 		c_binzhou
 		c_changzhou
@@ -367,7 +387,6 @@ trade_good_medicaments = {
 		c_yinsheng
 		c_jianchang_1
 		c_jianchuan
-		c_yongchang_yongchang
 		c_deqen
 		c_nongdong
 		c_shizhou_1
@@ -1194,6 +1213,9 @@ trade_good_horses = {
 		c_BAL_fengzhou
 
 
+		# China South
+		c_yongchang
+		c_yang_wen_dun
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -1238,7 +1260,6 @@ trade_good_horses = {
 		c_luozhou
 		c_luzhou_2
 		c_mizhou
-		c_nghe_an
 		c_qingshan
 		c_qingzhou
 		c_qinzhou_1
@@ -1261,7 +1282,6 @@ trade_good_horses = {
 		c_dongchuan
 		c_shicheng
 		c_shanchan
-		c_yongchang_yongchang
 		c_weichu
 		c_nongdong
 		c_dali
@@ -1328,12 +1348,9 @@ trade_good_amber = {
 
 
 
+		# Mainland SE Asia
+		c_utiri_pale
 
-		# Yusseter 0
-		# Retain native eastern county potentials shadowed by this full-file override.
-		c_BOR_rajang
-		c_BOR_tanah_taman
-		# Yusseter 1
 	}
 }
 
@@ -2580,16 +2597,6 @@ trade_good_honey = {
 		c_kyadya
 		c_kwararafa
 		c_bauchi
-		c_stung_treng
-		c_sambhupura
-		c_ca_mau
-		c_binh_dai
-		c_vyadhapura
-		c_binh_long
-		c_angkor_borey
-		c_prea_vihear
-		c_lam_tay
-		c_quoc_oai
 		c_sakala
 		c_kali_kumaon
 		c_along
@@ -2790,41 +2797,101 @@ trade_good_honey = {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		# Mainland SE Asia
+		c_tra_lan
+		c_lang_son
+		c_phu_hoa
+		c_van_chan
+		c_tam_dai
+		c_nong
+		c_bac_kan
+		c_cingsae_si
+		c_tu_long
+		c_vunsanh
+		c_prey_nokor
+		c_kampong_kdei
+		c_lingapura
+		c_samraong
+		c_bakan
+		c_neang
+		c_chhmar
+		c_dviradapura
+		c_angkor_borei
+		c_prey_rodum
+		c_kiri_vong
+		c_can_tho
+		c_sap
+		c_sadek
+		c_prey_rusey
+		c_sambhupura
+		c_phnom_preah_theat
+		c_tha_khek
+		c_phainam
+		c_nong_bua_lam_phu
+		c_fa_daet
+		c_nong_kong_kaeo
+		c_roi_et
+		c_khon_buri
+		c_vimayapura
+		c_buriram
+		c_lampang
+		c_ban_tak
+		c_chiang_mai
+		c_mang_xie
+		c_nam_tha
+		c_huai_sai
+		c_tanangsi
+		c_vaisali
+		c_sandoway
 		c_hsenwi
+		c_hopang
+		c_hsipaw
 		c_kale
-		c_PHI_panay
-		c_PHI_cagayan_valley
-		c_PHI_igorot
-		c_BOR_tanah_taman
-		c_BOR_tabalung
-		c_BOR_rajang
-		c_BOR_kutai_jauh
-		c_SUM_karang_brahi
-		c_SUM_muara_takus
-		c_SUM_dharmasraya
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+		c_triang_bang
+		# Maritime SE Asia
+		c_empat_lawang
+		c_gayo
+		c_dharmasraya
+		c_darek
+		c_merangin
+		c_serolangun
+		c_belaga
+		c_kapit
+		c_paser
+		c_tawau
+		c_malinau
+		c_seberaung
+		c_lagawe
+		c_bugyas
+		c_bayombong
+		c_oton
+		c_tolitoli
+		c_poso
+		c_kendari
+		c_toraja
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -2842,31 +2909,15 @@ trade_good_honey = {
 		c_BAL_xinzhou
 		c_BAL_yeongju
 		c_BAL_yongcheon
-		c_IDO_galiyao
-		c_IDO_humba
-		c_IDO_wehale
-		c_JAV_sunda
 		c_LIAO_diezhou
 		c_LIAO_jinzhou
 		c_LIAO_liaozhou
-		c_PHI_lanao
-		c_PHI_sarangani
-		c_SUM_pekanbaru
-		c_SuMa_buru-sula
-		c_SuMa_butun
-		c_SuMa_mori
-		c_SuMa_ajatappareng
-		c_SuMa_konawe
-		c_SuMa_siang
-		c_SuMa_tamboeko
 		c_anzhou
 		c_baizhou
 		c_bazhou
-		c_binh_nguyen
 		c_binzhou_1
 		c_cangzhou
 		c_chenzhou_1
-		c_chiang_khaeng
 		c_chizhou
 		c_daizhou
 		c_dali
@@ -2874,7 +2925,6 @@ trade_good_honey = {
 		c_daozhou
 		c_dengzhou
 		c_dengzhou_1
-		c_dong_si_mahosot
 		c_enzhou
 		c_ezhou
 		c_fangzhou
@@ -2893,7 +2943,6 @@ trade_good_honey = {
 		c_haozhou
 		c_hejian
 		c_hengzhou_1
-		c_hoanya
 		c_huaiyang
 		c_huaizhou
 		c_huizhou_1
@@ -2909,7 +2958,6 @@ trade_good_honey = {
 		c_jizhou_3
 		c_junzhou
 		c_kaizhou
-		c_ku_kaeo
 		c_kuizhou
 		c_laizhou
 		c_langya
@@ -2921,7 +2969,6 @@ trade_good_honey = {
 		c_lizhou_2
 		c_longzhou
 		c_longzhou_2
-		c_lop_buri
 		c_lujiang
 		c_luxi
 		c_luyang
@@ -2929,20 +2976,12 @@ trade_good_honey = {
 		c_meizhou_1
 		c_menas
 		c_mizhou
-		c_muang_fa_daet
-		c_sandoway
-		c_vaisali
-		c_THAI_tenasserim
-		c_hlaingbwe
-		c_lampang
 		c_muzhou
 		c_nanan
-		c_nandian
 		c_nankang
 		c_nanping
 		c_nanxi
 		c_nanzhou
-		c_ngoenyang
 		c_ningduzhou
 		c_nongdong
 		c_pingyang
@@ -2957,7 +2996,6 @@ trade_good_honey = {
 		c_rangzhou
 		c_rongshui
 		c_rongzhou_2
-		c_sanasomboon
 		c_shangzhou
 		c_shaozhou_1
 		c_shezhou
@@ -2982,8 +3020,6 @@ trade_good_honey = {
 		c_tanyang
 		c_tanzhou_2
 		c_tongzhou_1
-		c_ubon_ratchathani
-		c_vien_chan
 		c_wanzhou
 		c_weiyuan
 		c_weizhou_1
@@ -3008,7 +3044,6 @@ trade_good_honey = {
 		c_yingzhou_2
 		c_yinzhou_1
 		c_yizhou_1
-		c_yongchang_jingmadian
 		c_yongzhou
 		c_yuanzhou
 		c_yuanzhou_2
@@ -5208,7 +5243,6 @@ trade_good_cattle = {
 		c_opanda
 		c_kwararafa
 		c_keffi
-		c_nam_dinh
 		c_bauchi
 		c_trigarta
 		c_kumaon
@@ -5385,8 +5419,6 @@ trade_good_cattle = {
 
 
 
-		c_kauthara
-		c_panduranga
 
 
 
@@ -5416,16 +5448,6 @@ trade_good_cattle = {
 
 
 
-		c_mongnai
-		c_IDO_bali
-		c_JAV_madura
-		c_JAV_kalingga
-		c_JAV_janggala
-		c_JAV_mataram
-		c_putao
-		c_momauk
-		c_madaya
-		c_sagaing
 
 
 
@@ -5444,6 +5466,113 @@ trade_good_cattle = {
 		c_tamna
 		c_totomi
 
+		# Mainland SE Asia
+		c_tra_lan
+		c_truong_an
+		c_thai_binh
+		c_lang_giang
+		c_ma_nam
+		c_sam_tay
+		c_muang_et
+		c_phu_hoa
+		c_van_chan
+		c_tam_dai
+		c_nong
+		c_cingsae_si
+		c_tu_long
+		c_vunsanh
+		c_con_linh
+		c_bao_lac
+		c_indrapura
+		c_vijaya
+		c_kauthara
+		c_panduranga
+		c_sambor_prei_kuk
+		c_aninditapura
+		c_angkor_borei
+		c_senmonorom
+		c_khamkeut
+		c_nakhon_phanom
+		c_phang_phrao
+		c_chai_buri
+		c_chantabuli
+		c_xaisomboun
+		c_viengthong
+		c_nong_khai
+		c_wang_saphung
+		c_udon_thani
+		c_fa_daet
+		c_ka_long
+		c_nong_kong_kaeo
+		c_singh_tha
+		c_roi_et
+		c_khon_buri
+		c_vimayapura
+		c_buriram
+		c_ayutthaya
+		c_phayuha_khiri
+		c_singhapura
+		c_haripunjaya
+		c_sayaburi
+		c_hong_sa
+		c_mae_ramat
+		c_sukhothai
+		c_don
+		c_phrao
+		c_hot
+		c_mae_la_noi
+		c_chiang_saen
+		c_phayao
+		c_chiang_khong
+		c_wiang_si_sa_ket
+		c_phetchabun
+		c_ken_thao
+		c_dan_sai
+		c_ban_yaeng
+		c_xiangkhouang
+		c_kengtung
+		c_mongyawng
+		c_pho_pha
+		c_launggyet
+		c_ramree
+		c_toungoo
+		c_swa
+		c_namhsan
+		c_hsenwi
+		c_mongsu
+		c_manglon
+		c_hopang
+		c_hsipaw
+		c_mongkung
+		c_laikha
+		c_mongnawng
+		c_loi_long
+		c_hsi_hseng
+		c_lawksawk
+		c_mongnai
+		c_mongpan
+		c_mawkmai
+		c_mong_pai
+		c_karenni
+		c_thaungdut
+		c_myinmu
+		c_madaya
+		c_mongyang
+		c_naga_hills
+		c_putao
+		# Maritime SE Asia
+		c_mataram
+		c_kadiri
+		c_kayuwangi
+		c_pakembangan
+		c_kahuripan
+		c_lwaram
+		c_JAV_madura
+		c_bali_sea
+		c_nagur
+		c_chuuzan
+		c_sopeng
+		c_larompong
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -5451,52 +5580,16 @@ trade_good_cattle = {
 		c_BAL_east_amnok
 		c_BAL_east_hyeondeok
 		c_BAL_makhil
-		c_BOR_lahad_datu
-		c_BOR_sukadana
-		c_BOR_taiao
-		c_IDO_barat_daya
 		c_LIAO_liaozhou
 		c_rouyuan
 		c_LIAO_shenyang
 		c_LIAO_zhenzhou
-		c_PHI_buglas
-		c_PHI_cagayan_valley
-		c_PHI_ibalong
-		c_PHI_tondo
-		c_SuMa_buru-sula
-		c_SuMa_butun
-		c_SuMa_gorontalo
-		c_SuMa_konawe
-		c_SuMa_luwu
-		c_SuMa_sampaga
-		c_SuMa_seram
-		c_SuMa_siang
-		c_SuMa_ternate
-		c_SuMa_tidore
-		c_THAI_phetchaburi
-		c_THAI_tambralinga
-		c_angkor
-		c_ngoenyang
-		c_mae_hong_son
-		c_sukhothai
-		c_haripunjaya
-		c_muang_fa_daet
-		c_ku_kaeo
-		c_mukdahan
-		c_angkor_borey
-		c_binh_nguyen
-		c_vijaya
-		c_indrapura
 		c_binzhou
 		c_bizhou
 		c_bozhou
 		c_buri
 		c_changzhou_1
 		c_chenzhou_1
-		c_chiang_khaeng
-		c_vien_chan
-		c_phetchabun
-		c_chiang_rung
 		c_chizhou
 		c_chupka
 		c_chuzhou
@@ -5506,7 +5599,6 @@ trade_good_cattle = {
 		c_dengzhou
 		c_dezhou
 		c_dingzhou
-		c_dong_si_mahosot
 		c_fangzhou
 		c_fangzhou_1
 		c_fenzhou
@@ -5537,7 +5629,6 @@ trade_good_cattle = {
 		c_jinzhou
 		c_jizhou
 		c_keyimen
-		c_koh_ker
 		c_kuizhou
 		c_lanzhou
 		c_lanzhou_1
@@ -5555,21 +5646,13 @@ trade_good_cattle = {
 		c_meizhou_1
 		c_mianzhou
 		c_mingzhou_1
-		c_moeng_laem
-		c_yongchang_jingmadian
-		c_hsenwi
-		c_toungoo
-		c_moeng_long
 		c_muzhou
 		c_nanjian
 		c_nanping
 		c_nanzhou
 		c_ningduzhou
 		c_nongdong
-		c_nyaungshwe
 		c_pengzhou_2
-		c_pleiku
-		c_prea_vihear
 		c_qianzhou_1
 		c_qingshan
 		c_qingyang
@@ -5586,11 +5669,6 @@ trade_good_cattle = {
 		c_rongzhou_2
 		c_xunzhou_2
 		c_ruzhou
-		c_salo_tai
-		c_sam_nuea
-		c_lam_tay
-		c_quoc_oai
-		c_sanasomboon
 		c_shangzhou
 
 		c_shanzhou_2
@@ -5604,7 +5682,6 @@ trade_good_cattle = {
 		c_shouzhou
 		c_shunzhou
 		c_simenas
-		c_stung_treng
 		c_tangzhou
 		c_tengzhou
 		c_tajima
@@ -5613,7 +5690,6 @@ trade_good_cattle = {
 		c_wulong
 		c_tianzhou
 		c_tongchuan
-		c_ubon_ratchathani
 		c_wanan
 		c_wanzhou
 		c_weichu
@@ -5636,7 +5712,6 @@ trade_good_cattle = {
 		c_yezhou
 		c_yingchuan
 		c_yizhou_1
-		c_yongchang_yongchang
 		c_youzhou
 		c_yuanzhou_2
 		c_yuezhou
@@ -5742,11 +5817,8 @@ trade_good_copper = {
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
-		c_PHI_ibalong
 		c_ezhou
 		c_funing
-		c_prea_vihear
-		c_stung_treng
 		c_tingzhou
 		c_dali
 		c_tongchuan
@@ -6003,12 +6075,6 @@ trade_good_cotton = {
 		c_awkar
 		c_pendjari
 		c_shabe
-		c_khu_bua
-		c_canasha
-		c_vyadhapura
-		c_MAL_kelantan
-		c_panduranga
-		c_vijaya
 		c_bauchi
 		c_keffi
 		c_kwararafa
@@ -6146,47 +6212,70 @@ trade_good_cotton = {
 		c_sebasteia
 		c_mamistra
 		c_iliq
-		c_pegu
-		c_kusumi
-		c_dagon
-		c_sittaung
-		c_pagan
-		c_yamethin
 		c_lianzhou_1
 		c_lidong
 		c_wanan
 		c_zhangzhou
-		c_PHI_taytay
-		c_PHI_ma-i
-		c_SUM_palembang
-		c_IDO_bali
-		c_hinthada
+
+
+
+
+		# Mainland SE Asia
+		c_vijaya
+		c_panduranga
+		c_kelantan
+		c_prey_nokor
+		c_kiri_vong
+		c_det_udom
+		c_canasapura
+		c_lamduan
+		c_khu_bua
+		c_pegu
+		c_sittaung
+		c_phyu
+		c_dagon
+		c_dala
+		c_syriam
+		c_kusima
+		c_myaungmya
+		c_pantanaw
+		c_bogale
+		c_pagan
+		c_salin
+		c_maingmaw
+		c_yamethin
 		c_sriksetra
-
-
-
-
+		c_henzada
+		c_kanaung
+		c_hanlin
+		# Maritime SE Asia
+		c_jagaraga
+		c_wanagiri
+		c_medang
+		c_bali_sea
+		c_palembang
+		c_maynila
+		c_mait_ph
+		c_minolo
+		c_taytay
+		# China South
+		c_tuonan
+		c_mang_shuea
+		c_zhen_xi
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
-		c_JAV_kalingga
-		c_ava
 		c_baizhou
 		c_duanzhou
 		c_gaozhou
-		c_hanlan
 		c_jian_an
 		c_kangzhou
 		c_leizhou
 		c_weiyuan
 		c_buri
-		c_nandian
 		c_yinsheng
 		c_luozhou
-		c_ma_linh
 		c_muze
-		c_nyaungshwe
-		c_sagaing
 		c_shanchan
 		# Yusseter 1
 	}
@@ -6211,14 +6300,6 @@ trade_good_dyes = {
 
 		c_boeotia
 		c_euboea
-		c_canasha
-		c_ubon_ratchathani
-		c_kracheh_nokor
-		c_pursat
-		c_MAL_semantan
-		c_THAI_tambralinga
-		c_ma_linh
-		c_vijaya
 		c_hodh
 		c_bandiagara
 		c_qashtiliya
@@ -6330,12 +6411,66 @@ trade_good_dyes = {
 
 
 
+		# Mainland SE Asia
+		c_vijaya
+		c_visnupura_vn
+		c_tambralinga
+		c_temasik
+		c_raub
+		c_samraong
+		c_chhmar
+		c_pursat
+		c_aoral
+		c_chum_kiri
+		c_tbong_khmum
+		c_thala_borivat
+		c_shrestapura
+		c_khemarat
+		c_canasapura
+		c_chaiyaphum
+		c_khon_buri
+		c_vimayapura
+		c_kuupatai
+		c_buriram
+		c_lavapura
+		c_si_thep
+		c_u_thong
+		c_phra_bang
+		c_ban_rai
+		c_kanchanaburi
+		c_prachinburi
+		c_sriksetra
+		c_hanlin
+		# Maritime SE Asia
+		c_galuh
+		c_patapan
+		c_nusalarang
+		c_panumwangan
+		c_kadiri
+		c_jagaraga
+		c_wanagiri
+		c_kayuwangi
+		c_panaraban
+		c_tumapel
+		c_pakembangan
+		c_lumajang
+		c_medang
+		c_bali_sea
+		c_pakuanpajajaran
+		c_parahyangan
+		c_salakanagara
+		c_banten
+		c_pamanukan
+		c_sundakalapa
+		c_musi_rawas
+		c_prabumulih
+		c_lamuri
+		c_pedir
+		c_perlak
+		c_batanghari
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
-		c_IDO_bali
-		c_IDO_lombok_and_sumbawa
-		c_JAV_cimanuk
 		c_kozuke
 		c_musashi
 		c_shinano
@@ -6349,22 +6484,6 @@ trade_good_dyes = {
 		c_daizhou
 		c_weizhou
 		c_jingzhou
-		c_SUM_perlak
-		c_SUM_lambri
-		c_JAV_galuh
-		c_JAV_janggala
-		c_JAV_kalingga
-		c_JAV_lumajang
-		c_JAV_mataram
-		c_JAV_sunda
-		c_MAL_gelanggi
-		c_MAL_kedah
-		c_MAL_kelantan
-		c_MAL_pahang
-		c_MAL_patani
-		c_THAI_phetchaburi
-		c_THAI_takua_pa
-		c_THAI_tenasserim
 		c_baizhou
 		c_binzhou_1
 		c_chaozhou
@@ -6393,10 +6512,6 @@ trade_good_dyes = {
 		c_lianzhou_1
 		c_lidong
 		c_liuzhou
-		c_lop_buri
-		c_sriksetra
-		c_dong_si_mahosot
-		c_nakhon_pathom
 		c_luozhou
 		c_qingyuan
 		c_qizhou_1
@@ -7471,23 +7586,11 @@ trade_good_fish = {
 		c_jangheung
 		c_boseong
 
-		c_JAV_madura
-		c_aru
-		c_nias
-
-		c_BOR_brunei
-		c_BOR_berau
-
-		c_thaton
-		c_vaisali
-		c_ramu
-		c_thabeik_taung
-		c_sandoway
-		c_pegu
 
 
 
-		c_PHI_sulu
+
+
 
 
 		c_yamashiro
@@ -7536,6 +7639,231 @@ trade_good_fish = {
 		c_izu
 
 
+		# Mainland SE Asia
+		c_xu_nghe
+		c_thai_binh
+		c_tan_an
+		c_kinh_mon
+		c_nam_sac
+		c_bac_ha
+		c_yen_bai
+		c_prey_nokor
+		c_kampong_kdei
+		c_neang
+		c_chhmar
+		c_dviradapura
+		c_nakhon_phanom
+		c_khantabouli
+		c_chantabuli
+		c_say_fong
+		c_udon_thani
+		c_phra_lap
+		c_lamduan
+		c_ayutthaya
+		c_phayuha_khiri
+		c_singhapura
+		c_nakhon_pathom
+		c_pribpri
+		c_prachinburi
+		c_kabin_buri
+		c_haripunjaya
+		c_lampang
+		c_phrae
+		c_chakangrao
+		c_sukhothai
+		c_tha_lo
+		c_phitsanulok
+		c_phrao
+		c_chiang_saen
+		c_phayao
+		c_nan
+		c_phetchabun
+		c_muang_thaeng
+		c_son_la
+		c_mong_hsat
+		c_chiang_hung
+		c_meng_lun
+		c_thaton
+		c_dawei
+		c_launggyet
+		c_vaisali
+		c_ramu
+		c_thabeik_taung
+		c_sandoway
+		c_ramree
+		c_pegu
+		c_kusima
+		c_bogale
+		c_salin
+		c_pakokku
+		c_yawnghwe
+		c_takon
+		c_myataung
+		c_myinmu
+		c_myedu
+		c_madaya
+		# Maritime SE Asia
+		c_kahuripan
+		c_JAV_madura
+		c_bali_sea
+		c_lombok
+		c_bima
+		c_dompo
+		c_samawa
+		c_pakuanpajajaran
+		c_belu
+		c_manggarai
+		c_wetar
+		c_aru
+		c_panai
+		c_toba
+		c_karo
+		c_pakpak
+		c_palembang
+		c_indralaya
+		c_cengal
+		c_banyuasin
+		c_sungai_serut
+		c_selebar
+		c_pagaralam
+		c_tulang_bawang
+		c_sekampung
+		c_sekala_brak
+		c_pasai
+		c_pasikaram
+		c_kluet
+		c_dharmasraya
+		c_darek
+		c_pariaman
+		c_pasaman
+		c_inderapura
+		c_kerinci
+		c_mentawai_islands
+		c_nias
+		c_simeulue
+		c_pagai
+		c_muaro_jambi
+		c_sungai_berbak
+		c_tanjung_bolo
+		c_rokan
+		c_kampar
+		c_siak
+		c_indragiri
+		c_pelalawan
+		c_anambas
+		c_natuna
+		c_BOR_brunei
+		c_sarawak
+		c_melanau
+		c_simanggang
+		c_paser
+		c_banjarmasin
+		c_tanah_bumbu
+		c_baamang
+		c_kapuas
+		c_katingan_kuala
+		c_tarakan
+		c_tawau
+		c_samarenda
+		c_sangata
+		c_BOR_berau
+		c_tayapura
+		c_lemukutan
+		c_pinyuh
+		c_ketungau
+		c_sanggau
+		c_semandang
+		c_putussibau
+		c_seberaung
+		c_sintang
+		c_maynila
+		c_pangil
+		c_masinloc
+		c_hubek
+		c_tondo
+		c_bakulud
+		c_balayan
+		c_tayabas
+		c_albay
+		c_naga_ph
+		c_daet
+		c_laoag
+		c_kandong
+		c_lagawe
+		c_binalatongan
+		c_bugyas
+		c_bayombong
+		c_bolo_ph
+		c_sugbu
+		c_panglao
+		c_oton
+		c_akean
+		c_masbat
+		c_tanghay
+		c_binalbagan
+		c_tiayban
+		c_borongan
+		c_ibabao
+		c_ormok
+		c_abuyog
+		c_butuan
+		c_tandag
+		c_agusan
+		c_dabaw
+		c_nabunturan
+		c_himologan
+		c_ramulog
+		c_kotabatu
+		c_ilianen
+		c_tboli
+		c_sarangani
+		c_masiu
+		c_unayan
+		c_samboangan
+		c_dapitan
+		c_PHI_sulu
+		c_ipolot
+		c_kinabatangan
+		c_tomborungan
+		c_piru
+		c_bula
+		c_sula
+		c_buru
+		c_tobelo
+		c_wasile
+		c_bajan
+		c_sawai
+		c_waigeo
+		c_salawati
+		c_waigama
+		c_palu
+		c_pasangkayu
+		c_tolitoli
+		c_tinombo
+		c_hulondalo
+		c_lolak
+		c_molibagu
+		c_manado
+		c_tondano
+		c_luwuk
+		c_banggai
+		c_poso
+		c_beturube
+		c_malili
+		c_marsaoleh
+		c_lasusua
+		c_muna
+		c_buton
+		c_tinanggea
+		c_bombana
+		c_kendari
+		c_makassar
+		c_sopeng
+		c_burau
+		c_larompong
+		c_topoyo
+		c_mamuju
+		c_toraja
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -7543,37 +7871,6 @@ trade_good_fish = {
 		c_BAL_namhae
 		c_BAL_northyongwon
 		c_BAL_west_makhil
-		c_BOR_banjar
-		c_BOR_iban
-		c_BOR_kudat
-		c_BOR_kutai_jauh
-		c_BOR_kutai_utara
-		c_BOR_lahad_datu
-		c_BOR_martapura
-		c_BOR_menjelutung
-		c_BOR_sambas
-		c_BOR_sampit
-		c_BOR_santubong
-		c_BOR_sukadana
-		c_BOR_tabalung
-		c_BOR_taiao
-		c_BOR_waringin
-		c_PHI_tondo
-		c_BOR_sintang
-		c_BOR_tanah_taman
-		c_IDO_bali
-		c_IDO_nusa_nipa
-		c_IDO_wehale
-		c_JAV_sunda
-		c_IDO_lombok_and_sumbawa
-		c_IDO_barat_daya
-		c_IDO_galiyao
-		c_IDO_sonba_i
-		c_JAV_cimanuk
-		c_JAV_galuh
-		c_JAV_janggala
-		c_JAV_kalingga
-		c_JAV_lumajang
 		c_LIAO_diezhou
 		c_LIAO_jinzhou
 		c_LIAO_shenyang
@@ -7598,80 +7895,7 @@ trade_good_fish = {
 		c_LIAO_taizhou
 		c_LIAO_linhuang
 		c_BAL_west_amnok
-		c_MAL_gangganegara
-		c_MAL_johor
-		c_PHI_bool_and_cebu
-		c_PHI_buglas
-		c_PHI_butuan
-		c_PHI_cagayan_valley
-		c_PHI_calagan
-		c_PHI_ibalong
-		c_PHI_ivatan
-		c_PHI_kalilayan
-		c_PHI_kasiguranin
-		c_PHI_lanao
-		c_PHI_ma-i
-		c_PHI_maguindanao
-		c_PHI_cotabato
-		c_PHI_mandaya
-		c_PHI_masbate
-		c_PHI_panay
-		c_PHI_pangasinan
-		c_PHI_samar
-		c_PHI_samtoy
-		c_PHI_igorot
-		c_PHI_sarangani
-		c_PHI_south_palawan
-		c_PHI_tandaya
-		c_PHI_taytay
-		c_PHI_zamboanga
-		c_SUM_bangka-belitung
-		c_SUM_barus
-		c_SUM_bengkulu
-		c_SUM_dharmasraya
-		c_SUM_east_sumatra
-		c_SUM_indragiri
-		c_SUM_jambi
-		c_SUM_kampar
-		c_SUM_lambri
-		c_SUM_lampung
-		c_SUM_pasemah
-		c_SUM_lingga
-		c_SUM_meranti
-		c_SUM_minangkabau
-		c_SUM_muara_takus
-		c_SUM_palembang
-		c_SUM_panai
-		c_SUM_perlak
-		c_SUM_riak_nan_berbedur
-		c_SUM_rokan
-		c_SUM_pekanbaru
-		c_SuMa_ajatappareng
-		c_SuMa_bacan
-		c_SuMa_banawa
-		c_SuMa_gorontalo
-		c_SuMa_banggai
-		c_SuMa_banggai_utara
-		c_SuMa_buru-sula
-		c_SuMa_konawe
-		c_SuMa_luwu
-		c_SuMa_mori
-		c_SuMa_moronene
-		c_SuMa_raja_ampat
-		c_SuMa_sampaga
-		c_SuMa_seram
-		c_SuMa_siang
-		c_SuMa_tamboeko
-		c_SuMa_butun
-		c_SuMa_ternate
-		c_SuMa_tidore
-		c_SuMa_wenang
-		c_THAI_takua_pa
-		c_THAI_tenasserim
 		c_andamans
-		c_binh_dai
-		c_botum_sakor
-		c_ca_mau
 		c_cangzhou
 		c_yunzhou
 		c_yingzhou
@@ -7679,56 +7903,25 @@ trade_good_fish = {
 		c_dizhou
 		c_fuzhou_1
 		c_gaozhou
-		c_hai_dong
 		c_haizhou
 		c_yangzhou
 		c_rouyuan
-		c_hinthada
-		c_hoanya
 		c_jizhou_1
-		c_kepala_burung
-		c_kusumi
-		c_madaya
-		c_sagaing
-		c_takon
-		c_nyaungshwe
 		c_laizhou
 		c_leizhou
 		c_lianzhou_1
 		c_lnj_liaoxi
-		c_long_hung
-		c_chiang_rung
-		c_phetchabun
-		c_nan_asia
-		c_ngoenyang
-		c_sukhothai
-		c_chakangrao
-		c_lampang
-		c_haripunjaya
-		c_dong_si_mahosot
-		c_THAI_phetchaburi
-		c_nakhon_pathom
-		c_mukdahan
 		c_luozhou
-		c_ma_linh
 		c_menas
 		c_chupka
-		c_mentawai
 		c_mizhou
-		c_mueang_phra_rot
-		c_nam_dinh
-		c_nghe_an
-		c_papua_selatan
 		c_pinzhou
 		c_qingzhou
 		c_qinzhou_2
 		c_quanzhou
-		c_riau
-		c_siraya
 		c_sizhou_2
 		c_soya
 		c_simenas
-		c_sran
 		c_suzhou_2
 		c_taizhou
 		c_taizhou_1
@@ -7743,7 +7936,6 @@ trade_good_fish = {
 		c_yuezhou_1
 		c_chuzhou_2
 		c_tamna
-		c_thanbyuzayat
 		c_uskes
 		c_iskar
 		c_sum
@@ -8985,131 +9177,157 @@ trade_good_fruit = {
 
 
 
-		c_nias
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		# Mainland SE Asia
+		c_yen_bai
+		c_yen_lo
+		c_tuyen_quang
+		c_lo
+		c_sonburi
+		c_nakhon_phanom
+		c_phang_phrao
+		c_chai_buri
+		c_khantabouli
 		c_mukdahan
+		c_tha_khek
+		c_chantabuli
+		c_say_fong
+		c_nong_khai
+		c_loei
+		c_udon_thani
+		c_nong_bua_lam_phu
+		c_singh_tha
+		c_phra_lap
+		c_ayutthaya
+		c_phayuha_khiri
+		c_singhapura
 		c_nakhon_pathom
-
+		c_kabin_buri
 		c_haripunjaya
+		c_ban_tak
+		c_chakangrao
+		c_tha_lo
+		c_chiang_mai
+		c_phrao
+		c_chiang_saen
+		c_nan
 		c_phetchabun
-
+		c_xiangkhouang
+		c_mang_lian
+		c_mong_hsat
+		c_meng_laa
+		c_thaton
+		c_launggyet
+		c_vaisali
+		c_ramu
+		c_matamuhuri
+		c_yawnghwe
 		c_mongnai
-		c_SUM_east_sumatra
-		c_SUM_palembang
-		c_IDO_nusa_nipa
+		c_myinmu
+		c_myedu
 		c_madaya
-		c_sagaing
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+		# Maritime SE Asia
+		c_lombok
+		c_dompo
+		c_samawa
+		c_manggarai
+		c_padang_lawas
+		c_palembang
+		c_cengal
+		c_sekampung
+		c_pasai
+		c_dharmasraya
+		c_pariaman
+		c_merangin
+		c_serolangun
+		c_nias
+		c_muaro_jambi
+		c_kapit
+		c_melanau
+		c_simanggang
+		c_paser
+		c_banjarmasin
+		c_tanah_bumbu
+		c_katingan_kuala
+		c_tarakan
+		c_tawau
+		c_samarenda
+		c_sangata
+		c_tayapura
+		c_pinyuh
+		c_sanggau
+		c_bengkayang
+		c_semandang
+		c_putussibau
+		c_seberaung
+		c_sintang
+		c_maynila
+		c_masinloc
+		c_tondo
+		c_bakulud
+		c_laoag
+		c_kandong
+		c_binalatongan
+		c_bayombong
+		c_bolo_ph
+		c_tanghay
+		c_tiayban
+		c_ramulog
+		c_kotabatu
+		c_tboli
+		c_samboangan
+		c_dapitan
+		c_ipolot
+		c_kinabatangan
+		c_sawai
+		c_palu
+		c_hulondalo
+		c_lolak
+		c_manado
+		c_luwuk
+		c_tinanggea
+		c_makassar
+		c_sopeng
+		c_seko
+		# China South
+		c_yongchang
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
-		c_BOR_iban
-		c_BOR_kudat
-		c_BOR_lahad_datu
-		c_SuMa_gorontalo
-		c_SuMa_tidore
-		c_BOR_rajang
-		c_BOR_sampit
-		c_BOR_sintang
-		c_BOR_tabalung
-		c_BOR_sambas
-		c_BOR_waringin
-		c_BOR_kutai_utara
-		c_BOR_martapura
-		c_BOR_menjelutung
-		c_BOR_taiao
-		c_BOR_banjar
-		c_BOR_tanah_taman
-		c_IDO_bali
-		c_IDO_barat_daya
-		c_IDO_galiyao
-		c_IDO_humba
-		c_IDO_wehale
-		c_JAV_cimanuk
-		c_JAV_kalingga
-		c_JAV_lumajang
-		c_JAV_mataram
-		c_MAL_semantan
-		c_PHI_bool_and_cebu
-		c_PHI_buglas
-		c_PHI_butuan
-		c_PHI_calagan
-		c_PHI_cotabato
-		c_PHI_igorot
-		c_PHI_ivatan
-		c_PHI_kalilayan
-		c_PHI_kasiguranin
-		c_PHI_lanao
-		c_PHI_ma-i
-		c_PHI_maguindanao
-		c_PHI_mandaya
-		c_PHI_masbate
-		c_PHI_panay
-		c_PHI_pangasinan
-		c_PHI_cagayan_valley
-		c_PHI_samar
-		c_PHI_samtoy
-		c_PHI_sarangani
-		c_PHI_south_palawan
-		c_PHI_tandaya
-		c_PHI_taytay
-		c_PHI_tondo
-		c_PHI_zamboanga
-		c_SUM_dharmasraya
-		c_SUM_jambi
-		c_SUM_karang_brahi
-		c_SUM_lampung
-		c_SUM_lingga
-		c_SUM_meranti
-		c_SUM_minangkabau
-		c_SUM_muara_takus
-		c_SUM_rokan
-		c_SuMa_bacan
-		c_SuMa_banggai
-		c_SuMa_banggai_utara
-		c_SuMa_moronene
-		c_SuMa_raja_ampat
-		c_SuMa_sampaga
-		c_SuMa_siang
 		c_yuzhou
-		c_SuMa_ternate
-		c_SuMa_wenang
 		c_andamans
-		c_angkor
-		c_angkor_borey
 		c_bazhou
-		c_binh_long
 		c_binzhou_1
-		c_botum_sakor
 		c_bozhou_1
-		c_canasha
 		c_chaozhou
 		c_huizhou_1
 		c_xunzhou
 		c_chizhou
 		c_dizhou
-		c_dong_si_mahosot
 		c_fuzhou_2
 		c_gongzhou
 		c_guangde
@@ -9120,9 +9338,6 @@ trade_good_fruit = {
 		c_qinzhou_2
 		c_hezhong
 		c_yingchuan
-		c_hlaingbwe
-		c_chakangrao
-		c_hoanya
 		c_hongzhou
 		c_dongguan
 		c_kangzhou
@@ -9131,59 +9346,31 @@ trade_good_fruit = {
 		c_huaizhou
 		c_huazhou
 		c_huzhou
-		c_kepala_burung
-		c_koh_ker
-		c_kracheh_nokor
-		c_ku_kaeo
-		c_lam_tay
 		c_langzhou_1
 		c_lidong
 		c_linjiang
 		c_liuzhou
-		c_long_hung
-		c_lop_buri
 		c_luzhou_2
 		c_lxj_fengzhou
-		c_ma_linh
-		c_mae_hong_son
-		c_mentawai
-		c_moeng_laem
-		c_nan_asia
 		c_nanan
 		c_nankang
-		c_ngoenyang
 		c_pengzhou_2
-		c_pleiku
-		c_prea_vihear
 		c_puzhou
-		c_quoc_oai
 		c_quzhou
 		c_raozhou
-		c_ratanakiri
 		c_rongzhou
 		c_runzhou
-		c_sanasomboon
 		c_shanzhou_2
 		c_shuangzhou
-		c_siraya
-		c_sran
 		c_suining
 		c_suzhou_2
 		c_taizhou
 		c_tamna
 		c_tengzhou
-		c_thang_long
 		c_tiande
 		c_tianzhou
 		c_tongchuan
 		c_tongzhou
-		c_ubon_ratchathani
-		c_vien_chan
-		c_nyaungshwe
-		c_ramu
-		c_vaisali
-		c_thaton
-		c_vyadhapura
 		c_weizhou
 		c_wulong
 		c_wuzhou_1
@@ -9192,7 +9379,6 @@ trade_good_fruit = {
 		c_jiazhou
 		c_yangzhou_1
 
-		c_yongchang_yongchang
 		c_gwangju
 		c_BAL_namhae
 		c_shinano
@@ -9210,7 +9396,6 @@ trade_good_fruit = {
 		c_zhengzhou
 		c_zichuan
 		# Yusseter 1
-		c_aru
 	}
 }
 
@@ -9305,7 +9490,6 @@ trade_good_furs = {
 		c_yuzhou
 		c_lanzhou
 		c_LIAO_chaoyang
-		c_siraya
 		c_wizna
 		c_virovitica
 		c_krizevci
@@ -9681,6 +9865,9 @@ trade_good_furs = {
 
 
 
+		# Maritime SE Asia
+		c_takao
+		c_kabeyawan
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -9749,20 +9936,17 @@ trade_good_gems = {
 		c_racakonda
 
 		c_kandy
-		c_madaya
 		c_karakorum
 		c_sangju
 		c_huichuan
 		c_junzhou
 		c_hongzhou_2
+		# Mainland SE Asia
+		c_madaya
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
-		c_BOR_banjar
-		c_BOR_sambas
-		c_BOR_sintang
 		c_fangzhou_1
-		c_mueang_phra_rot
 		# Yusseter 1
 	}
 }
@@ -9795,14 +9979,6 @@ trade_good_gold = {
 		c_bure
 		c_bambuk
 		c_galam
-		c_putao
-		c_myitkyina
-		c_momauk
-		c_monyin
-		c_vien_chan
-		c_moeng_long
-		c_luang_prabang
-		c_kauthara
 		c_loropeni
 
 
@@ -9820,18 +9996,61 @@ trade_good_gold = {
 		c_shimotsuke
 
 
+		# Mainland SE Asia
+		c_xu_nghe
+		c_hoan_chau
+		c_ai_chau
+		c_nong
+		c_bac_kan
+		c_cao_bang
+		c_bao_lac
+		c_van_ban
+		c_quynh_nhai
+		c_muang_so
+		c_thuy_vi
+		c_mahaparvata
+		c_bahnar
+		c_ayun_pa
+		c_aia_ru
+		c_kraong
+		c_cho_ro
+		c_lach
+		c_pajai
+		c_luang_prabang
+		c_nam_bak
+		c_pak_beng
+		c_muang_thaeng
+		c_tung_lang
+		c_muang_lay
+		c_son_la
+		c_phongsali
+		c_mai
+		c_xiangkhouang
+		c_houaphanh
+		c_utiri_pale
+		c_hkamti
+		c_mongkawng
+		c_mongyang
+		c_myitkyina
+		c_bhamo
+		c_putao
+		# Maritime SE Asia
+		c_mandailing
+		c_barus
+		c_sungai_serut
+		c_darek
+		c_pasaman
+		c_merangin
+		c_kerinci
+		c_butuan
+		c_tandag
+		c_agusan
+		# China South
+		c_yang_wen_dun
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
-		c_MAL_pahang
-		c_PHI_ibalong
-		c_SUM_barus
 		c_hezhou_china
-		c_PHI_calagan
-		c_PHI_butuan
-		c_SUM_karang_brahi
-		c_SUM_muara_takus
-		c_SUM_bengkulu
 		c_henan
 		c_laizhou
 		c_yuezhou_1
@@ -11742,7 +11961,6 @@ trade_good_grain = {
 		c_huayin
 		c_longzhou_2
 		c_fengxiang
-		c_ucinaa
 		c_tichitt
 		c_hodh
 		c_makhir
@@ -11807,6 +12025,13 @@ trade_good_grain = {
 		c_caozhou
 		c_suzhou_mbp # Yusseter: c_suzhou
 
+		# Maritime SE Asia
+		c_ucinaa
+		# China South
+		c_ma_shy
+		c_koksang
+		c_lang_kion
+		c_hohoxe
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -12140,6 +12365,8 @@ trade_good_hemp = {
 
 
 
+		# China South
+		c_ma_shy
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -12157,7 +12384,6 @@ trade_good_hemp = {
 		c_guizhou
 		c_guizhou_2
 		c_guozhou
-		c_hlaingbwe
 		c_hongzhou
 		c_huaining
 		c_huaiyang
@@ -12181,12 +12407,9 @@ trade_good_hemp = {
 		c_linjiang
 		c_linzhou
 		c_lxj_yunneizhou
-		c_mae_hong_son
 		c_meizhou
 		c_mianzhou
 		c_mingzhou
-		c_moeng_laem
-		c_monyin
 		c_mozhou
 		c_nanan
 		c_yangzhou_1
@@ -12204,9 +12427,7 @@ trade_good_hemp = {
 		c_qiongbu
 		c_qiongzhou
 		c_qizhou_1
-		c_quoc_oai
 		c_quzhou
-		c_sagaing
 
 		c_shaozhou
 		c_shenzhou
@@ -12221,7 +12442,6 @@ trade_good_hemp = {
 		c_shuozhou
 		c_sizhou_2
 		c_tanzhou
-		c_thang_long
 		c_tongchuan
 		c_tongzhou_1
 		c_em_dutulun
@@ -12260,8 +12480,6 @@ trade_good_hemp = {
 		c_yanzhou_3
 		c_yingzhou_5
 		c_yinzhou_1
-		c_yongchang_jingmadian
-		c_yongchang_yongchang
 		c_yongxing
 		c_yuezhou_1
 		c_changzhou
@@ -12378,120 +12596,169 @@ trade_good_incense = {
 
 		c_danzhou_1 # Yusseter: c_yazhou
 		c_yazhou_1 # Yusseter: c_yazhou
+
+
+
+
+
+
+
+
+
+
+
+
+
+		# Mainland SE Asia
+		c_anh_son
+		c_hoan_chau
+		c_quynh_nhai
+		c_kon_tum
 		c_vijaya
 		c_kauthara
+		c_kandarpapura
 		c_panduranga
 		c_baigaur
-		c_BOR_berau
+		c_cho_ro
+		c_lach
+		c_takola
+		c_tambralinga
+		c_chaiya
+		c_kedah
+		c_beruas
+		c_setul
+		c_ujong_tanah
+		c_segamat
+		c_melaka
+		c_klang
+		c_pekan
+		c_temerloh
+		c_raub
+		c_mardelong
+		c_singora
+		c_narathiwat
+		c_kelantan
+		c_terengganu
+		c_lingapura
+		c_preah_vihear
+		c_bakan
+		c_pailin
+		c_neang
 		c_pursat
-		c_kracheh_nokor
+		c_aoral
+		c_chum_kiri
+		c_tbong_khmum
+		c_koh_kong
+		c_khemara_phoumin
+		c_sambhupura
+		c_phnom_preah_theat
+		c_thala_borivat
+		c_dagar
+		c_dak_lak
+		c_jarai
+		c_mnong
+		c_blao
+		c_ta_veang
+		c_sekong
+		c_saysetha
+		c_salavan
+		c_mahasay
+		c_seponh
+		c_sonburi
+		c_shrestapura
+		c_lavapura
+		c_si_thep
+		c_raeng_khoi
+		c_phra_bang
 		c_nakhon_pathom
+		c_ban_rai
+		c_kanchanaburi
 		c_khu_bua
-
-
-
-
+		c_chan_kabui
+		c_sra_kaeo
 		c_luang_prabang
+		c_nam_bak
+		c_pak_beng
 		c_thaton
-
-
-
-
-
-
-
-
-
+		c_mawlamyine
+		c_hpa_an
+		c_hpapun
+		c_rew
+		c_kawkareik
+		c_nong_lu
+		c_dawei
+		c_tanangsi
+		c_mindat
+		c_sriksetra
+		c_myede
+		c_toungoo
+		# Maritime SE Asia
+		c_amfoan
+		c_belu
+		c_toba
+		c_karo
+		c_pakpak
+		c_mandailing
+		c_barus
+		c_indralaya
+		c_cengal
+		c_banyuasin
+		c_bangka
+		c_sungai_serut
+		c_selebar
+		c_pagaralam
+		c_musi_rawas
+		c_prabumulih
+		c_tulang_bawang
+		c_sekala_brak
+		c_sungai_berbak
+		c_tanjung_bolo
+		c_batanghari
+		c_tebo
+		c_bungo_sumatra # Yusseter: c_bungo
+		c_rokan
+		c_kunto
+		c_kampar
+		c_gunung
+		c_siak
+		c_senapelan
+		c_indragiri
+		c_pelalawan
+		c_batam
+		c_kinabalu
+		c_pulo_tigah
+		c_long_seridan
+		c_miri
+		c_bintulu
+		c_koningau
+		c_BOR_berau
+		c_tanjungpura
+		c_sukadana
+		c_PHI_sulu
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
-		c_BOR_kutai_jauh
-		c_BOR_kutai_utara
-		c_BOR_martapura
-		c_BOR_sambas
-		c_BOR_santubong
-		c_BOR_sintang
-		c_BOR_sukadana
 		c_xiangshan
 		c_guizhou_1
 		c_daozhou
-		c_PHI_sulu
-		c_BOR_waringin
-		c_JAV_cimanuk
-		c_JAV_galuh
-		c_JAV_sunda
-		c_MAL_gangganegara
-		c_MAL_gelanggi
-		c_MAL_johor
-		c_MAL_kedah
-		c_MAL_kelantan
-		c_prea_vihear
-		c_MAL_pahang
-		c_MAL_patani
-		c_MAL_semantan
-		c_SUM_bangka-belitung
-		c_SUM_bengkulu
-		c_SUM_barus
-		c_SUM_east_sumatra
-		c_SUM_lambri
-		c_SUM_lampung
-		c_SUM_palembang
-		c_SUM_panai
-		c_SUM_pasemah
-		c_BOR_nabawan
-		c_SUM_meranti
-		c_SUM_indragiri
-		c_SUM_kampar
-		c_SUM_pekanbaru
-		c_SUM_rokan
-		c_SUM_perlak
-		c_THAI_phetchaburi
-		c_THAI_takua_pa
-		c_THAI_tambralinga
-		c_THAI_tenasserim
-		c_IDO_wehale
-		c_IDO_sonba_i
-		c_toungoo
-		c_sriksetra
-		c_angkor_borey
 		c_baizhou
-		c_binh_dai
-		c_botum_sakor
-		c_lop_buri
-		c_ubon_ratchathani
-		c_salo_tai
-		c_sanasomboon
-		c_pleiku
-		c_stung_treng
-		c_sambhupura
-		c_ca_mau
 		c_chaozhou
-		c_chiang_khaeng
 		c_chunzhou
 		c_duanzhou
 		c_enzhou
 		c_gaozhou
 		c_huizhou_1
 		c_kangzhou
-		c_kusumi
 		c_leizhou
 		c_lianzhou_1
 		c_lidong
 		c_luozhou
 		c_meizhou_1
-		c_momauk
-		c_monyin
-		c_mueang_phra_rot
-		c_nan_asia
-		c_nandian
-		c_ngoenyang
 		c_qinzhou_2
-		c_riau
 		c_rongzhou_2
 		c_shaozhou_1
 		c_shuangzhou
 		c_tengzhou
-		c_thanbyuzayat
 		c_wanan
 		c_xinzhou_1
 		c_yazhou
@@ -12653,20 +12920,26 @@ trade_good_iron = {
 		c_BAL_jeongni
 		c_chungju
 		c_hoki
+		# Mainland SE Asia
+		c_kedah
+		c_sambor_prei_kuk
+		# Maritime SE Asia
+		c_aru
+		c_sarawak
+		c_nankan
+		c_malili
+		# China South
+		c_lang_kion
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
 		c_BAL_makhil
-		c_BOR_santubong
 		c_tanzhou_2
 		c_youzhou
 		c_qinzhou_1
 		c_fangzhou
 		c_tongzhou
 		c_fengxiang
-		c_MAL_kedah
-		c_SuMa_tamboeko
-		c_canasha
 		c_dali
 		c_ezhou
 		c_daozhou
@@ -12681,10 +12954,7 @@ trade_good_iron = {
 		c_hongzhou_2
 		c_huaian
 		c_jizhou_1
-		c_koh_ker
 		c_mingzhou
-		c_moeng_long
-		c_nam_dinh
 		c_qiongzhou
 		c_jianchuan
 		c_lizhou_2
@@ -12863,58 +13133,143 @@ trade_good_ivory = {
 		c_penugonda
 		c_nallamala
 		c_rohana
+
+		# Mainland SE Asia
+		c_anh_son
+		c_hoan_chau
+		c_quy_chau
+		c_lam_son
+		c_ai_chau
+		c_lang_son
+		c_lam_thao
 		c_indrapura
-		c_sanasomboon
-		c_ratanakiri
-		c_pleiku
-		c_MAL_patani
-		c_THAI_tambralinga
+		c_bahnar
+		c_tambralinga
+		c_narathiwat
+		c_terengganu
+		c_preah_vihear
+		c_dagar
+		c_dak_lak
+		c_jarai
+		c_mnong
+		c_blao
+		c_mondul_kiri
+		c_senmonorom
+		c_ta_veang
+		c_sekong
+		c_saysetha
+		c_salavan
+		c_mahasay
+		c_seponh
+		c_sonburi
+		c_khantabouli
+		c_mukdahan
+		c_tha_khek
+		c_xaisomboun
+		c_say_fong
+		c_phainam
+		c_viengthong
+		c_pakxan
+		c_khemarat
+		c_loei
+		c_wang_saphung
+		c_fa_daet
+		c_ka_long
+		c_chaiyaphum
+		c_lavapura
+		c_u_thong
 		c_nakhon_pathom
 		c_haripunjaya
 		c_lampang
-
-
-		# Yusseter 0
-		# Retain native eastern county potentials shadowed by this full-file override.
-		c_BOR_santubong
-		c_MAL_kelantan
-		c_MAL_semantan
-		c_angkor_borey
-		c_binh_dai
-		c_binh_long
-		c_dong_si_mahosot
-		c_hai_dong
-		c_hanlan
-		c_SUM_perlak
-		c_SUM_lambri
-		c_SUM_panai
-		c_momauk
-		c_kale
-		c_hlaingbwe
-		c_vien_chan
-		c_moeng_long
-		c_nan_asia
-		c_chiang_khaeng
-		c_mae_hong_son
+		c_phrae
+		c_hong_sa
+		c_ban_tak
 		c_chakangrao
-		c_kracheh_nokor
-		c_kusumi
-		c_hsenwi
-		c_toungoo
+		c_phichai
+		c_phitsanulok
+		c_chiang_mai
+		c_don
+		c_phrao
+		c_hot
+		c_mae_la_noi
+		c_phayao
+		c_chiang_khong
+		c_nan
+		c_wiang_si_sa_ket
+		c_ken_thao
+		c_dan_sai
+		c_muang_thaeng
+		c_tung_lang
+		c_muang_lay
+		c_phongsali
+		c_mai
+		c_xiangkhouang
+		c_houaphanh
+		c_mang_lian
+		c_man_kueng
+		c_mang_xie
+		c_kengtung
+		c_mongyawng
+		c_mong_hpyak
+		c_chiang_hung
+		c_meng_lun
+		c_meng_laa
+		c_nam_tha
+		c_kengcheng
+		c_huai_sai
+		c_mawlamyine
+		c_hpa_an
+		c_hpapun
+		c_rew
+		c_kawkareik
+		c_nong_lu
+		c_tanangsi
+		c_kusima
+		c_myaungmya
+		c_mindat
 		c_kyaukse
-		c_muang_fa_daet
-		c_lop_buri
-		c_nyaungshwe
-		c_salo_tai
-		c_mukdahan
-		c_thanbyuzayat
-		c_THAI_tenasserim
-		c_yongchang_jingmadian
-		c_takon
+		c_binnaka
+		c_toungoo
+		c_swa
+		c_mong_mit
+		c_namhsan
+		c_hsenwi
+		c_mongsu
+		c_manglon
+		c_hopang
+		c_hsipaw
+		c_mongkung
+		c_laikha
+		c_mongnawng
+		c_loi_long
+		c_hsi_hseng
+		c_lawksawk
 		c_mongnai
-		c_chiang_rung
-		c_moeng_laem
-		# Yusseter 1
+		c_mongpan
+		c_mawkmai
+		c_mong_pai
+		c_karenni
+		c_takon
+		c_myataung
+		c_maukkadaw
+		c_kale
+		c_thaungdut
+		c_mongyang
+		c_naga_hills
+		c_bhamo
+		c_triang_bang
+		# Maritime SE Asia
+		c_aru
+		c_nagur
+		c_panai
+		c_kualuh
+		c_lamuri
+		c_pedir
+		c_meulaboh
+		c_perlak
+		c_pasikaram
+		c_kluet
+
 	}
 }
 
@@ -12926,8 +13281,11 @@ trade_good_jade = {
 		c_yarkand
 		c_jingzhao
 
-		c_amis
 		c_echigo
+		# Mainland SE Asia
+		c_mongkawng
+		# Maritime SE Asia
+		c_amis
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -13546,19 +13904,6 @@ trade_good_millet = {
 		c_yaozhou
 		c_huayin
 		c_longzhou_2
-		c_ucinaa
-		c_PHI_sulu
-		c_amis
-		c_siraya
-		c_hoanya
-		c_IDO_humba
-		c_IDO_wehale
-		c_IDO_sonba_i
-		c_putao
-		c_magwe
-		c_yamethin
-		c_ava
-		c_pagan
 		c_sripatha
 		c_prayaga
 		c_sonda
@@ -13654,6 +13999,35 @@ trade_good_millet = {
 
 
 
+		# Mainland SE Asia
+		c_pagan
+		c_pakokku
+		c_mindon
+		c_maingmaw
+		c_binnaka
+		c_yamethin
+		c_myede
+		c_beikthano
+		c_magwe
+		c_mingin
+		c_hanlin
+		c_putao
+		# Maritime SE Asia
+		c_dompo
+		c_amfoan
+		c_belu
+		c_kambera
+		c_nankan
+		c_middag
+		c_takao
+		c_atayal
+		c_kabeyawan
+		c_bunun
+		c_amis
+		c_PHI_sulu # with sago as everyday food (Wang Dayuan 1349)
+		c_chuuzan
+		c_ucinaa
+		c_hokuzan
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -14215,9 +14589,6 @@ trade_good_oil = {
 		c_limisol
 		c_nicosia
 		c_yamashiro
-		c_JAV_lumajang
-		c_JAV_janggala
-		c_minbu
 		c_wa
 		c_dyulaso
 		c_loropeni
@@ -14238,6 +14609,13 @@ trade_good_oil = {
 		c_dakajalan
 		c_niani
 		c_kita
+		# Mainland SE Asia
+		c_salin
+		c_minbu
+		c_mindon
+		# Maritime SE Asia
+		c_kadiri
+		c_tumapel
 	}
 }
 
@@ -14423,8 +14801,6 @@ trade_good_rice = {
 		c_dongguan
 		c_shaozhou_1
 		c_tonghai
-		c_baigaur
-		c_THAI_takua_pa
 		c_gaeseong
 		c_haeju
 		c_gwangju
@@ -14451,49 +14827,7 @@ trade_good_rice = {
 		c_boseong
 		c_jeonju
 		c_namwon
-		c_JAV_madura
 		c_bungo
-		c_BOR_brunei
-		c_BOR_rajang
-		c_BOR_kutai_jauh
-		c_pursat
-		c_sambhupura
-		c_ratanakiri
-		c_pleiku
-		c_stung_treng
-		c_mukdahan
-		c_ubon_ratchathani
-		c_nakhon_pathom
-		c_THAI_phetchaburi
-		c_khu_bua
-		c_dong_si_mahosot
-		c_haripunjaya
-		c_lampang
-		c_hlaingbwe
-		c_chakangrao
-		c_sukhothai
-		c_phetchabun
-		c_luang_prabang
-		c_vaisali
-		c_thabeik_taung
-		c_ramu
-		c_sandoway
-		c_pegu
-		c_sittaung
-		c_dagon
-		c_minbu
-		c_kyaukse
-		c_yamethin
-		c_sriksetra
-		c_toungoo
-		c_magwe
-		c_hsenwi
-		c_takon
-		c_madaya
-		c_myitkyina
-		c_momauk
-		c_monyin
-		c_putao
 		c_yamashiro
 		c_bingo
 		c_nagato
@@ -14552,138 +14886,581 @@ trade_good_rice = {
 		c_owari
 		c_ise
 		c_izu
+		# Mainland SE Asia
+		c_viet_thuong
+		c_xu_nghe
+		c_tra_lan
+		c_anh_son
+		c_hoan_chau
+		c_truong_an
+		c_thai_binh
+		c_quy_chau
+		c_lam_son
+		c_ai_chau
+		c_tan_an
+		c_kinh_mon
+		c_nam_sac
+		c_thanh_long
+		c_bac_ha
+		c_lang_giang
+		c_lang_son
+		c_ma_nam
+		c_yen_moc
+		c_da_bac
+		c_hoa_binh
+		c_sam_tay
+		c_muang_et
+		c_phu_hoa
+		c_van_chan
+		c_yen_bai
+		c_tam_dai
+		c_lam_thao
+		c_nong
+		c_bac_kan
+		c_yen_lo
+		c_cao_bang
+		c_cingsae_si
+		c_tu_long
+		c_vunsanh
+		c_tuyen_quang
+		c_lo
+		c_con_linh
+		c_bao_lac
+		c_van_ban
+		c_quynh_nhai
+		c_muang_so
+		c_thuy_vi
+		c_indrapura
+		c_mahaparvata
+		c_kon_tum
+		c_bahnar
+		c_simhapura
+		c_vijaya
+		c_ayun_pa
+		c_aia_ru
+		c_kauthara
+		c_visnupura_vn
+		c_kandarpapura
+		c_melhi
+		c_panduranga
+		c_baigaur
+		c_kraong
+		c_cho_ro
+		c_lach
+		c_pajai
+		c_takola # stand-in for sago and forest produce
+		c_salang # stand-in for sago and forest produce
+		c_tambralinga
+		c_wiang_sa # stand-in for sago and forest produce
+		c_chaiya
+		c_mokhlan # stand-in for sago and forest produce
+		c_kedah
+		c_beruas # stand-in for sago and forest produce
+		c_setul # stand-in for sago and forest produce
+		c_trang # stand-in for sago and forest produce
+		c_ujong_tanah # stand-in for sago and forest produce
+		c_segamat # stand-in for sago and forest produce
+		c_temasik # stand-in for sago and forest produce
+		c_melaka # stand-in for sago and forest produce
+		c_klang # stand-in for sago and forest produce
+		c_pekan
+		c_temerloh # stand-in for sago and forest produce
+		c_raub # stand-in for sago and forest produce
+		c_mardelong
+		c_singora # stand-in for sago and forest produce
+		c_narathiwat # stand-in for sago and forest produce
+		c_kelantan
+		c_terengganu
+		c_sambor_prei_kuk
+		c_prey_nokor
+		c_kampong_kdei
+		c_aninditapura
+		c_lingapura
+		c_samraong
+		c_preah_vihear
+		c_bakan
+		c_pailin
+		c_neang
+		c_chhmar
+		c_dviradapura
+		c_pursat
+		c_aoral
+		c_angkor_borei
+		c_prey_rodum
+		c_chum_kiri
+		c_tbong_khmum
+		c_kiri_vong
+		c_can_tho
+		c_sap
+		c_sadek
+		c_prey_rusey
+		c_koh_kong
+		c_khemara_phoumin
+		c_sambhupura
+		c_phnom_preah_theat
+		c_thala_borivat
+		c_dagar
+		c_dak_lak
+		c_jarai
+		c_mnong
+		c_blao
+		c_mondul_kiri
+		c_senmonorom
+		c_ta_veang
+		c_sekong
+		c_saysetha
+		c_salavan
+		c_mahasay
+		c_seponh
+		c_khamkeut
+		c_sonburi
+		c_nakhon_phanom
+		c_phang_phrao
+		c_chai_buri
+		c_khantabouli
+		c_mukdahan
+		c_tha_khek
+		c_chantabuli
+		c_xaisomboun
+		c_say_fong
+		c_phainam
+		c_viengthong
+		c_pakxan
+		c_shrestapura
+		c_khemarat
+		c_det_udom
+		c_pakse
+		c_nong_khai
+		c_loei
+		c_wang_saphung
+		c_udon_thani
+		c_nong_bua_lam_phu
+		c_fa_daet
+		c_ka_long
+		c_nong_kong_kaeo
+		c_singh_tha
+		c_phra_lap
+		c_roi_et
+		c_canasapura
+		c_chaiyaphum
+		c_khon_buri
+		c_vimayapura
+		c_lamduan
+		c_kuupatai
+		c_buriram
+		c_lavapura
+		c_si_thep
+		c_raeng_khoi
+		c_ayutthaya
+		c_phayuha_khiri
+		c_u_thong
+		c_singhapura
+		c_phra_bang
+		c_nakhon_pathom
+		c_ban_rai
+		c_kanchanaburi
+		c_uthomporn
+		c_kraburi # stand-in for sago and forest produce
+		c_zardan # stand-in for sago and forest produce
+		c_pashu # stand-in for sago and forest produce
+		c_pribpri
+		c_khu_bua
+		c_chan_kabui
+		c_phya_re
+		c_prachinburi
+		c_kabin_buri
+		c_sra_kaeo
+		c_phra_rot
+		c_haripunjaya
+		c_lampang
+		c_phrae
+		c_sayaburi
+		c_hong_sa
+		c_ban_tak
+		c_chakangrao
+		c_mae_ramat
+		c_sukhothai
+		c_tha_lo
+		c_phichai
+		c_phitsanulok
+		c_chiang_mai
+		c_don
+		c_phrao
+		c_hot
+		c_mae_la_noi
+		c_chiang_saen
+		c_phayao
+		c_chiang_khong
+		c_nan
+		c_wiang_si_sa_ket
+		c_phetchabun
+		c_ken_thao
+		c_dan_sai
+		c_ban_yaeng
+		c_luang_prabang
+		c_nam_bak
+		c_pak_beng
+		c_muang_thaeng
+		c_tung_lang
+		c_muang_lay
+		c_son_la
+		c_phongsali
+		c_mai
+		c_xiangkhouang
+		c_houaphanh
+		c_mang_lian
+		c_man_kueng
+		c_mang_xie
+		c_kengtung
+		c_mongyawng
+		c_mong_hpyak
+		c_mong_hsat
+		c_chiang_hung
+		c_meng_lun
+		c_meng_laa
+		c_nam_tha
+		c_kengcheng
+		c_huai_sai
+		c_thaton
+		c_mawlamyine
+		c_hpa_an
+		c_hpapun
+		c_rew # stand-in for sago and forest produce
+		c_kawkareik
+		c_nong_lu
+		c_pho_pha
+		c_dawei
+		c_tanangsi # stand-in for sago and forest produce
+		c_launggyet
+		c_vaisali
+		c_ramu
+		c_thabeik_taung
+		c_matamuhuri
+		c_sandoway
+		c_ramree
+		c_pegu
+		c_sittaung
+		c_phyu
+		c_dagon
+		c_tharrawaddy
+		c_dala
+		c_syriam
+		c_kusima
+		c_myaungmya
+		c_pantanaw
+		c_bogale
+		c_pagan
+		c_salin
+		c_mindat
+		c_pakokku
+		c_minbu
+		c_mindon
+		c_maingmaw
+		c_kyaukse
+		c_binnaka
+		c_yamethin
+		c_sriksetra
+		c_myede
+		c_henzada
+		c_kanaung
+		c_beikthano
+		c_toungoo
+		c_swa
+		c_magwe
+		c_mong_mit
+		c_namhsan
+		c_hsenwi
+		c_mongsu
+		c_manglon
+		c_hopang
+		c_hsipaw
+		c_mongkung
+		c_laikha
+		c_mongnawng
+		c_yawnghwe
+		c_loi_long
+		c_hsi_hseng
+		c_lawksawk
+		c_mongnai
+		c_mongpan
+		c_mawkmai
+		c_mong_pai
+		c_karenni
+		c_takon
+		c_myataung
+		c_homalin
+		c_maukkadaw
+		c_kale
+		c_thaungdut
+		c_myinmu
+		c_myedu
+		c_mingin
+		c_hanlin
+		c_madaya
+		c_utiri_pale
+		c_hkamti
+		c_mongkawng
+		c_mongyang
+		c_naga_hills
+		c_myitkyina
+		c_bhamo
+		c_triang_bang
+		c_putao
+		# Maritime SE Asia
+		c_galuh
+		c_patapan
+		c_nusalarang
+		c_panumwangan
+		c_mataram
+		c_warak
+		c_kadiri
+		c_jagaraga
+		c_wanagiri
+		c_kayuwangi
+		c_panaraban
+		c_tumapel
+		c_pakembangan
+		c_lumajang
+		c_kahuripan
+		c_medang
+		c_lwaram
+		c_JAV_madura
+		c_bali_sea
+		c_lombok
+		c_bima
+		c_dompo
+		c_samawa
+		c_pakuanpajajaran
+		c_parahyangan
+		c_salakanagara
+		c_banten
+		c_pamanukan
+		c_sundakalapa
+		c_amfoan
+		c_belu
+		c_kambera
+		c_manggarai
+		c_wetar
+		c_aru
+		c_nagur
+		c_panai
+		c_kualuh
+		c_padang_lawas
+		c_toba
+		c_karo
+		c_pakpak
+		c_mandailing
+		c_barus
+		c_palembang
+		c_indralaya
+		c_cengal # stand-in for sago and forest produce
+		c_banyuasin
+		c_bangka
+		c_sungai_serut
+		c_selebar
+		c_pagaralam
+		c_musi_rawas
+		c_empat_lawang
+		c_prabumulih
+		c_tulang_bawang
+		c_sekampung
+		c_sekala_brak
+		c_lamuri
+		c_pedir
+		c_meulaboh
+		c_perlak
+		c_pasai
+		c_gayo
+		c_pasikaram
+		c_kluet
+		c_dharmasraya
+		c_darek
+		c_pariaman
+		c_pasaman
+		c_inderapura
+		c_merangin
+		c_serolangun
+		c_kerinci
+		c_mentawai_islands # stand-in for sago and forest produce
+		c_nias
+		c_simeulue # stand-in for sago and forest produce
+		c_pagai # stand-in for sago and forest produce
+		c_muaro_jambi
+		c_sungai_berbak # stand-in for sago and forest produce
+		c_tanjung_bolo
+		c_batanghari
+		c_tebo
+		c_bungo_sumatra # Yusseter: c_bungo
+		c_rokan # stand-in for sago and forest produce
+		c_kunto
+		c_kampar
+		c_gunung
+		c_siak # stand-in for sago and forest produce
+		c_senapelan
+		c_indragiri # stand-in for sago and forest produce
+		c_pelalawan # stand-in for sago and forest produce
+		c_batam # stand-in for sago and forest produce
+		c_lingga # stand-in for sago and forest produce
+		c_anambas # stand-in for sago and forest produce
+		c_natuna # stand-in for sago and forest produce
+		c_BOR_brunei # with sago as everyday food (Zhufan zhi 1225)
+		c_kinabalu
+		c_pulo_tigah
+		c_long_seridan
+		c_belaga
+		c_kapit
+		c_miri # stand-in for sago and forest produce
+		c_sarawak
+		c_bintulu # stand-in for sago and forest produce
+		c_melanau # stand-in for sago and forest produce
+		c_simanggang
+		c_paser
+		c_banjarmasin
+		c_tanah_bumbu
+		c_baamang
+		c_kapuas
+		c_katingan_kuala
+		c_tarakan # stand-in for sago and forest produce
+		c_tawau
+		c_malinau
+		c_koningau
+		c_samarenda
+		c_sangata # stand-in for sago and forest produce
+		c_BOR_berau
+		c_tanjungpura
+		c_tayapura
+		c_lemukutan
+		c_sukadana
+		c_pinyuh
+		c_ketungau
+		c_sanggau
+		c_bengkayang
+		c_semandang
+		c_putussibau
+		c_seberaung
+		c_sintang
+		c_maynila
+		c_pangil
+		c_masinloc
+		c_hubek
+		c_tondo
+		c_binangonan
+		c_bakulud
+		c_balayan
+		c_tayabas
+		c_albay
+		c_naga_ph
+		c_daet
+		c_mait_ph
+		c_paluan
+		c_minolo
+		c_nankan
+		c_middag
+		c_takao
+		c_atayal
+		c_kabeyawan
+		c_bunun
+		c_amis
+		c_laoag
+		c_kandong
+		c_lagawe # stand-in for taro and swidden rice
+		c_binalatongan
+		c_bugyas # stand-in for taro and swidden rice
+		c_bayombong
+		c_bolo_ph
+		c_kasiguran
+		c_sugbu
+		c_panglao
+		c_oton
+		c_akean
+		c_masbat
+		c_tanghay
+		c_binalbagan
+		c_tiayban
+		c_borongan
+		c_ibabao
+		c_ormok
+		c_abuyog
+		c_butuan
+		c_tandag
+		c_agusan # stand-in for sago and forest produce
+		c_dabaw
+		c_nabunturan
+		c_himologan
+		c_ramulog # stand-in for sago and forest produce
+		c_kotabatu
+		c_ilianen
+		c_tboli
+		c_sarangani
+		c_masiu
+		c_unayan
+		c_samboangan
+		c_dapitan
+		c_ipolot
+		c_taytay
+		c_kinabatangan # stand-in for sago and forest produce
+		c_tomborungan # stand-in for sago and forest produce
+		c_chuuzan
+		c_hokuzan
+		c_amami
+		c_piru # stand-in for sago and forest produce
+		c_bula # stand-in for sago and forest produce
+		c_sula # stand-in for sago and forest produce
+		c_buru # stand-in for sago and forest produce
+		c_tidore # stand-in for sago and forest produce
+		c_ternate # stand-in for sago and forest produce
+		c_tobelo # stand-in for sago and forest produce
+		c_wasile # stand-in for sago and forest produce
+		c_bajan # stand-in for sago and forest produce
+		c_sawai # stand-in for sago and forest produce
+		c_waigeo # stand-in for sago and forest produce
+		c_salawati # stand-in for sago and forest produce
+		c_waigama # stand-in for sago and forest produce
+		c_palu
+		c_pasangkayu
+		c_tolitoli
+		c_tinombo
+		c_hulondalo
+		c_lolak
+		c_molibagu
+		c_manado
+		c_tondano
+		c_luwuk
+		c_banggai # stand-in for sago and forest produce
+		c_poso
+		c_beturube
+		c_malili
+		c_marsaoleh
+		c_lasusua
+		c_muna
+		c_buton
+		c_tinanggea
+		c_bombana
+		c_kendari # stand-in for sago and forest produce
+		c_makassar
+		c_sopeng
+		c_burau # stand-in for sago and forest produce
+		c_larompong
+		c_topoyo
+		c_seko
+		c_mamuju
+		c_toraja
+		# China South
+		c_ma_shy
+		c_lang_kion
+		c_yongchang
+		c_tuonan
+		c_mang_shuea
+		c_yang_wen_dun
+		c_zhen_xi
+		c_hohoxe
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
-		c_BOR_banjar
-		c_BOR_iban
-		c_BOR_kudat
-		c_SuMa_banggai
-		c_SuMa_banggai_utara
-		c_SuMa_wenang
-		c_SuMa_gorontalo
-		c_SuMa_banawa
-		c_SuMa_raja_ampat
-		c_SuMa_tidore
-		c_SuMa_bacan
-		c_SuMa_ternate
-		c_SuMa_buru-sula
-		c_SuMa_seram
-		c_amami
-		c_BOR_kutai_utara
-		c_BOR_berau
-		c_BOR_lahad_datu
-		c_BOR_martapura
-		c_BOR_menjelutung
-		c_BOR_nabawan
-		c_BOR_sambas
-		c_BOR_sintang
-		c_BOR_tanah_taman
-		c_BOR_sampit
-		c_BOR_santubong
-		c_BOR_tabalung
-		c_BOR_taiao
-		c_BOR_waringin
-		c_BOR_sukadana
-		c_IDO_bali
-		c_JAV_cimanuk
-		c_JAV_sunda
-		c_IDO_lombok_and_sumbawa
-		c_IDO_sonba_i
-		c_SUM_panai
-		c_IDO_nusa_nipa
-		c_IDO_humba
-		c_IDO_wehale
-		c_JAV_galuh
-		c_JAV_kalingga
-		c_JAV_janggala
-		c_JAV_mataram
-		c_JAV_lumajang
-		c_MAL_gangganegara
-		c_MAL_johor
-		c_MAL_pahang
-		c_MAL_semantan
-		c_MAL_gelanggi
-		c_MAL_patani
-		c_koh_ker
-		c_MAL_kelantan
-		c_PHI_bool_and_cebu
-		c_PHI_butuan
-		c_PHI_south_palawan
-		c_PHI_zamboanga
-		c_PHI_lanao
-		c_PHI_sarangani
-		c_PHI_cotabato
-		c_PHI_maguindanao
-		c_PHI_mandaya
-		c_PHI_calagan
-		c_PHI_igorot
-		c_PHI_kalilayan
-		c_PHI_ibalong
-		c_PHI_ma-i
-		c_amis
-		c_siraya
-		c_hoanya
-		c_PHI_panay
-		c_PHI_tandaya
-		c_PHI_samar
-		c_PHI_buglas
-		c_PHI_masbate
-		c_PHI_pangasinan
-		c_PHI_kasiguranin
-		c_PHI_ivatan
-		c_PHI_cagayan_valley
-		c_PHI_samtoy
-		c_PHI_taytay
-		c_PHI_tondo
-		c_SUM_bangka-belitung
-		c_SUM_bengkulu
-		c_SUM_barus
-		c_SUM_dharmasraya
-		c_SUM_east_sumatra
-		c_SUM_indragiri
-		c_SUM_jambi
-		c_SUM_kampar
-		c_SUM_lambri
-		c_SUM_lampung
-		c_SUM_pasemah
-		c_SUM_lingga
-		c_SUM_meranti
-		c_SUM_muara_takus
-		c_SUM_minangkabau
-		c_SUM_palembang
-		c_SUM_pekanbaru
-		c_SUM_perlak
-		c_SUM_riak_nan_berbedur
-		c_nias
-		c_mentawai
-		c_SUM_karang_brahi
-		c_SUM_rokan
-		c_SuMa_ajatappareng
 		c_yingzhou
 		c_bozhou
 		c_zhengzhou
-		c_SuMa_butun
-		c_SuMa_moronene
-		c_SuMa_konawe
-		c_SuMa_luwu
-		c_SuMa_mori
-		c_SuMa_tamboeko
-		c_SuMa_sampaga
-		c_SuMa_siang
-		c_THAI_tambralinga
-		c_MAL_kedah
-		c_THAI_tenasserim
-		c_angkor
-		c_prea_vihear
-		c_angkor_borey
-		c_ava
 		c_baizhou
-		c_binh_dai
-		c_binh_long
-		c_kracheh_nokor
-		c_botum_sakor
-		c_ca_mau
 		c_changzhou
 		c_chaozhou
 		c_lianzhou_1
@@ -14711,9 +15488,7 @@ trade_good_rice = {
 		c_fuzhou_3
 		c_xiazhou_1
 		c_gaozhou
-		c_nandian
 		c_yinsheng
-		c_yongchang_yongchang
 		c_weichu
 		c_chengji
 		c_nongdong
@@ -14768,8 +15543,6 @@ trade_good_rice = {
 		c_leizhou
 		c_luozhou
 		c_guangde
-		c_hanlan
-		c_kale
 		c_haozhou
 		c_yangzhou
 		c_haizhou
@@ -14778,24 +15551,11 @@ trade_good_rice = {
 		c_daozhou
 		c_lianzhou
 		c_shaozhou
-		c_hinthada
 		c_hongzhou
 		c_yuanzhou
 		c_jizhou_3
 		c_jian_an
 		c_jiangling
-		c_kepala_burung
-		c_ku_kaeo
-		c_canasha
-		c_muang_fa_daet
-		c_kusumi
-		c_pagan
-		c_lam_tay
-		c_kauthara
-		c_vijaya
-		c_simhapura
-		c_indrapura
-		c_binh_nguyen
 		c_langzhou
 		c_rongshui
 		c_shukunzhou
@@ -14808,15 +15568,8 @@ trade_good_rice = {
 		c_liyang
 		c_liyang_2
 		c_shouzhou
-		c_long_hung
-		c_lop_buri
 		c_lujiang
 		c_guangzhou
-		c_ma_linh
-		c_panduranga
-		c_mae_hong_son
-		c_chiang_khaeng
-		c_ngoenyang
 		c_mingzhou_1
 		c_tingzhou
 		c_zhangzhou
@@ -14824,8 +15577,6 @@ trade_good_rice = {
 		c_chuzhou
 		c_taizhou
 		c_wenzhou_2
-		c_moeng_long
-		c_mueang_phra_rot
 		c_muze
 		c_tokisara
 		c_nushiro
@@ -14842,25 +15593,12 @@ trade_good_rice = {
 		c_yanchuan
 		c_yanzhou_3
 		c_luodian
-		c_nam_dinh
-		c_hai_dong
-		c_nan_asia
 		c_nanan
 		c_nankang
-		c_nghe_an
-		c_nyaungshwe
-		c_mongnai
-		c_papua_selatan
 		c_quanzhou
-		c_quoc_oai
 		c_raozhou
 		c_xinhzou
-		c_riau
 		c_runzhou
-		c_sagaing
-		c_sam_nuea
-		c_sanasomboon
-		c_salo_tai
 		c_shanchan
 		c_weiyuan
 		c_buri
@@ -14878,14 +15616,6 @@ trade_good_rice = {
 		c_taizhou_1
 		c_tamna
 		c_tanzhou
-		c_thang_long
-		c_vien_chan
-		c_thanbyuzayat
-		c_thaton
-		c_chiang_rung
-		c_moeng_laem
-		c_yongchang_jingmadian
-		c_vyadhapura
 		c_wuzhou
 		c_xin_an
 		c_xuanzhou
@@ -15101,13 +15831,6 @@ trade_good_salt = {
 
 
 		c_takrur
-		c_panduranga
-		c_ma_linh
-		c_kauthara
-		c_simhapura
-		c_long_hung
-		c_nam_dinh
-		c_nghe_an
 		c_ifonyin
 		c_saalum
 		c_baol
@@ -15165,7 +15888,6 @@ trade_good_salt = {
 
 
 
-		c_baigaur
 
 
 		c_aki
@@ -15202,12 +15924,48 @@ trade_good_salt = {
 		c_kaga
 		c_awaji
 		c_kii
+		# Mainland SE Asia
+		c_viet_thuong
+		c_xu_nghe
+		c_truong_an
+		c_thai_binh
+		c_quy_chau
+		c_kinh_mon
+		c_nam_sac
+		c_mahaparvata
+		c_simhapura
+		c_aia_ru
+		c_kauthara
+		c_visnupura_vn
+		c_kandarpapura
+		c_melhi
+		c_panduranga
+		c_baigaur
+		c_kraong
+		c_pajai
+		c_chum_kiri
+		c_can_tho
+		c_sap
+		c_prey_rusey
+		c_koh_kong
+		c_khemara_phoumin
+		c_myitkyina
+		# Maritime SE Asia
+		c_kayuwangi
+		c_panaraban
+		c_pakembangan
+		c_kahuripan
+		c_lwaram
+		c_JAV_madura
+		c_banten
+		c_pamanukan
+		c_sundakalapa
+		# China South
+		c_koksang
+		c_lang_kion
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
-		c_THAI_phetchaburi
-		c_binh_dai
-		c_ca_mau
 		c_haizhou
 		c_mizhou
 		c_dengzhou
@@ -15220,13 +15978,6 @@ trade_good_salt = {
 		c_lnj_liaoxi
 		c_chengzhou
 		c_weizhou_2
-		c_JAV_cimanuk
-		c_JAV_madura
-		c_JAV_janggala
-		c_JAV_kalingga
-		c_myitkyina
-		c_botum_sakor
-		c_canasha
 		c_changzhou
 		c_chuzhou
 		c_chuzhou_1
@@ -15245,8 +15996,6 @@ trade_good_salt = {
 		c_meizhou
 		c_jiazhou
 		c_zizhou_2
-		c_kracheh_nokor
-		c_ku_kaeo
 		c_lingzhou_1
 		c_tsugaru
 		c_korehari
@@ -15270,12 +16019,10 @@ trade_good_salt = {
 		c_kuizhou
 		c_qiongzhou
 		c_mingzhou_1
-		c_muang_fa_daet
 		c_muzhou
 		c_pengzhou
 		c_rongzhou
 		c_runzhou
-		c_sagaing
 		c_suzhou_2
 		c_taizhou
 		c_leizhou
@@ -15292,8 +16039,6 @@ trade_good_salt = {
 		c_dongguan
 		c_zhangzhou
 		c_taizhou_1
-		c_ubon_ratchathani
-		c_vyadhapura
 		c_wenzhou_2
 		c_wuzhou
 		c_xin_an
@@ -15321,12 +16066,6 @@ trade_good_silk = {
 		c_youzhou
 		c_jingzhao
 		c_huayin
-		c_JAV_janggala
-		c_JAV_mataram
-		c_nakhon_pathom
-		c_thang_long
-		c_long_hung
-		c_nam_dinh
 		c_gabes
 		c_achaia
 		c_boeotia
@@ -15382,6 +16121,23 @@ trade_good_silk = {
 
 
 
+		# Mainland SE Asia
+		c_truong_an
+		c_thai_binh
+		c_lam_son
+		c_ai_chau
+		c_kinh_mon
+		c_nam_sac
+		c_thanh_long
+		c_bac_ha
+		c_u_thong
+		# Maritime SE Asia
+		c_mataram
+		c_kadiri
+		# China South
+		c_ma_shy
+		c_mang_shuea
+		c_zhen_xi
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -15428,7 +16184,6 @@ trade_good_silk = {
 		c_mimasaka
 		c_iwase
 		c_shanchan
-		c_nandian
 		c_langzhou_1
 		c_quzhou
 		c_tongzhou_1
@@ -15517,8 +16272,6 @@ trade_good_silver = {
 
 
 		c_bethen
-		c_luang_prabang
-		c_hai_dong
 		c_tabassa
 		c_draa
 		c_fazaz
@@ -15557,6 +16310,18 @@ trade_good_silver = {
 		c_cheongju
 		c_wonju
 
+		# Mainland SE Asia
+		c_tan_an
+		c_lam_thao
+		c_cao_bang
+		c_van_ban
+		c_quynh_nhai
+		c_muang_so
+		c_thuy_vi
+		c_luang_prabang
+		c_nam_bak
+		c_pak_beng
+		c_son_la
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -15652,72 +16417,56 @@ trade_good_spices = {
 
 
 
-		c_pursat
 		c_derbent
-		c_JAV_lumajang
-		c_JAV_kalingga
-		c_JAV_galuh
-		c_mueang_phra_rot
-		c_dong_si_mahosot
-		c_THAI_phetchaburi
-		c_botum_sakor
+		# Mainland SE Asia
+		c_wiang_sa
+		c_chaiya
+		c_mokhlan
+		c_pailin
+		c_pursat
+		c_aoral
+		c_koh_kong
+		c_khemara_phoumin
+		c_uthomporn
+		c_kraburi
+		c_zardan
+		c_pashu
+		c_pribpri
+		c_chan_kabui
+		c_phya_re
+		c_prachinburi
+		c_sra_kaeo
+		c_phra_rot
+		c_mawlamyine
+		c_dawei
+		# Maritime SE Asia
+		c_galuh
+		c_patapan
+		c_nusalarang
+		c_panumwangan
+		c_warak
+		c_jagaraga
+		c_wanagiri
+		c_kayuwangi
+		c_panaraban
+		c_pakembangan
+		c_lumajang
+		c_lwaram
+		c_pakuanpajajaran
+		c_parahyangan
+		c_salakanagara
+		c_banten
+		c_pamanukan
+		c_sundakalapa
+		c_bula # stand-in for the Banda Islands (no barony on the map)
+		c_tidore
+		c_ternate
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
-		c_BOR_kutai_jauh
-		c_BOR_kutai_utara
-		c_BOR_menjelutung
-		c_BOR_rajang
-		c_BOR_sambas
-		c_BOR_sintang
-		c_BOR_sukadana
-		c_BOR_tabalung
-		c_BOR_tanah_taman
-		c_BOR_waringin
-		c_IDO_barat_daya
-		c_IDO_galiyao
-		c_IDO_humba
-		c_IDO_lombok_and_sumbawa
-		c_IDO_nusa_nipa
-		c_IDO_sonba_i
-		c_IDO_wehale
-		c_JAV_mataram
-		c_JAV_sunda
 		c_rongshui
 		c_shukunzhou
 		c_jiezhou
-		c_JAV_cimanuk
-		c_MAL_gangganegara
-		c_MAL_gelanggi
-		c_MAL_johor
-		c_MAL_kedah
-		c_MAL_kelantan
-		c_MAL_pahang
-		c_MAL_patani
-		c_MAL_semantan
-		c_SUM_east_sumatra
-		c_SUM_jambi
-		c_SUM_kampar
-		c_SUM_karang_brahi
-		c_SUM_lampung
-		c_SUM_lingga
-		c_SUM_meranti
-		c_SUM_minangkabau
-		c_SUM_muara_takus
-		c_SUM_palembang
-		c_SUM_panai
-		c_SUM_riak_nan_berbedur
-		c_SUM_rokan
-		c_SuMa_bacan
-		c_SuMa_banggai_utara
-		c_SuMa_gorontalo
-		c_SuMa_mori
-		c_SuMa_moronene
-		c_SuMa_raja_ampat
-		c_SuMa_seram
-		c_SuMa_tamboeko
-		c_SuMa_ternate
-		c_THAI_tambralinga
 		c_andamans
 		c_binzhou_1
 		c_chunzhou
@@ -15729,23 +16478,16 @@ trade_good_spices = {
 		c_jinzhou_1
 		c_hengzhou_1
 		c_huizhou_1
-		c_kepala_burung
 		c_lianzhou_1
 		c_lidong
 		c_liuzhou
-		c_long_hung
 		c_meizhou
 		c_meizhou_1
-		c_mentawai
-		c_nghe_an
-		c_papua_selatan
 		c_pengzhou
 		c_qinzhou_2
 		c_qiongbu
 		c_qiongzhou
-		c_riau
 		c_rongzhou_2
-		c_sran
 		c_tengzhou
 		c_tianzhou
 		c_wuzhou_1
@@ -15757,7 +16499,6 @@ trade_good_spices = {
 		c_yulin
 		c_zhaozhou_1
 		# Yusseter 1
-		c_aru
 	}
 }
 
@@ -15791,8 +16532,6 @@ trade_good_stone = {
 		c_huzhou
 		c_qingshan
 		c_laizhou
-		c_angkor
-		c_koh_ker
 		c_giza
 		c_tabassa
 		c_marrakesh
@@ -16371,6 +17110,10 @@ trade_good_stone = {
 
 
 
+		# Mainland SE Asia
+		c_ai_chau
+		c_sambor_prei_kuk
+		c_aninditapura
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -16380,39 +17123,6 @@ trade_good_stone = {
 		c_BAL_namhae
 		c_BAL_southyongwon
 		c_BAL_yizhou
-		c_BOR_kudat
-		c_BOR_nabawan
-		c_IDO_humba
-		c_IDO_lombok_and_sumbawa
-		c_IDO_nusa_nipa
-		c_PHI_bool_and_cebu
-		c_PHI_buglas
-		c_PHI_cagayan_valley
-		c_PHI_calagan
-		c_PHI_cotabato
-		c_PHI_igorot
-		c_PHI_kasiguranin
-		c_PHI_lanao
-		c_PHI_maguindanao
-		c_PHI_mandaya
-		c_PHI_panay
-		c_PHI_samar
-		c_PHI_sarangani
-		c_PHI_zamboanga
-		c_SUM_bengkulu
-		c_SUM_lambri
-		c_SUM_minangkabau
-		c_SUM_muara_takus
-		c_SUM_pasemah
-		c_SUM_riak_nan_berbedur
-		c_SuMa_ajatappareng
-		c_SuMa_banawa
-		c_SuMa_gorontalo
-		c_SuMa_konawe
-		c_SuMa_seram
-		c_SuMa_wenang
-		c_THAI_takua_pa
-		c_binh_nguyen
 		c_bizhou
 		c_bochuan
 		c_buri
@@ -16431,7 +17141,6 @@ trade_good_stone = {
 		c_guizhou_1
 		c_guzhou
 		c_hanyuan
-		c_hinthada
 		c_huaian
 		c_huaiyuan
 		c_huangzhou_1
@@ -16448,7 +17157,6 @@ trade_good_stone = {
 		c_kaizhou
 		c_kangzhou
 		c_kuizhou
-		c_lam_tay
 		c_lanzhou
 		c_lanzhou_1
 		c_lianzhou
@@ -16461,20 +17169,15 @@ trade_good_stone = {
 		c_lxj_yunneizhou
 		c_meizhou
 		c_minzhou
-		c_momauk
-		c_monyin
-		c_nandian
 		c_nanjian
 		c_nanping
 		c_pengzhou
-		c_pleiku
 		c_qianzhou_1
 		c_qinzhou_1
 		c_qiongbu
 		c_qiongzhou
 		c_quanzhou
 		c_quanzhou_2
-		c_ratanakiri
 		c_shangxi
 		c_shangzhou
 		c_shaoqing
@@ -16484,16 +17187,13 @@ trade_good_stone = {
 		c_shizhou_1
 		c_shuozhou
 		c_simenas
-		c_siraya
 		c_sizhou
 		c_soya
-		c_stung_treng
 		c_suizhou_1
 		c_sum
 		c_taiyuan
 		c_tanyang
 		c_tanzhou_2
-		c_thanbyuzayat
 		c_tiande
 		c_tingzhou
 		c_tongzhou_1
@@ -16586,98 +17286,54 @@ trade_good_sugar = {
 
 
 
+
+
+
+
+
+
+
+
+
+
+		# Mainland SE Asia
+		c_kampong_kdei
 		c_pursat
-		c_angkor_borey
+		c_angkor_borei
+		c_kiri_vong
+		c_can_tho
+		c_sadek
 		c_sambhupura
-		c_canasha
-
-
-
-
-
+		c_khemarat
+		c_det_udom
+		c_pakse
+		c_canasapura
+		c_lamduan
 		c_pagan
 		c_minbu
 		c_kyaukse
 		c_yamethin
 		c_sriksetra
-
 		c_magwe
-		c_JAV_lumajang
-		c_JAV_mataram
-		c_JAV_galuh
+		c_hanlin
 		c_myitkyina
-
-
-
-
+		# Maritime SE Asia
+		c_galuh
+		c_nusalarang
+		c_mataram
+		c_panaraban
+		c_tumapel
+		c_lumajang
+		c_pakuanpajajaran
+		c_pamanukan
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
-		c_BOR_banjar
-		c_BOR_iban
-		c_BOR_martapura
-		c_BOR_menjelutung
-		c_BOR_taiao
-		c_IDO_bali
-		c_IDO_nusa_nipa
-		c_IDO_sonba_i
-		c_IDO_wehale
-		c_JAV_cimanuk
 		c_suining
-		c_JAV_janggala
-		c_JAV_sunda
-		c_MAL_gelanggi
-		c_PHI_bool_and_cebu
-		c_PHI_butuan
-		c_PHI_cagayan_valley
-		c_PHI_cotabato
-		c_PHI_kalilayan
-		c_PHI_ma-i
-		c_PHI_maguindanao
-		c_PHI_panay
-		c_PHI_samtoy
-		c_PHI_taytay
-		c_SUM_bangka-belitung
-		c_SUM_barus
-		c_SUM_bengkulu
-		c_SUM_dharmasraya
-		c_SUM_indragiri
-		c_SUM_kampar
-		c_SUM_lambri
-		c_SUM_palembang
-		c_SUM_panai
-		c_SUM_pasemah
-		c_SUM_pekanbaru
-		c_SUM_perlak
-		c_SuMa_ajatappareng
-		c_SuMa_bacan
-		c_SuMa_banggai
-		c_SuMa_buru-sula
-		c_SuMa_gorontalo
-		c_SuMa_seram
-		c_SuMa_tamboeko
-		c_SuMa_tidore
-		c_ava
 		c_changzhou
-		c_chiang_rung
-		c_hanlan
-		c_hinthada
 		c_huzhou
-		c_koh_ker
-		c_kracheh_nokor
-		c_lop_buri
 		c_muzhou
-		c_nan_asia
-		c_papua_selatan
-		c_pleiku
-		c_prea_vihear
-		c_sagaing
-		c_salo_tai
-		c_stung_treng
-		c_vien_chan
-		c_vyadhapura
 		c_xinzhou_1
-		c_yongchang_jingmadian
 		# Yusseter 1
 	}
 }
@@ -19496,9 +20152,6 @@ trade_good_wood = {
 
 
 
-		c_nias
-
-		c_BOR_berau
 
 
 
@@ -19507,18 +20160,13 @@ trade_good_wood = {
 
 
 
-		c_vaisali
-		c_ramu
-		c_thabeik_taung
-		c_sandoway
 
 
 
 
 
 
-		c_toungoo
-		c_hsenwi
+
 
 
 
@@ -19554,6 +20202,201 @@ trade_good_wood = {
 
 
 
+		# Mainland SE Asia
+		c_tra_lan
+		c_bac_ha
+		c_lang_giang
+		c_lang_son
+		c_ma_nam
+		c_yen_moc
+		c_da_bac
+		c_hoa_binh
+		c_sam_tay
+		c_muang_et
+		c_phu_hoa
+		c_van_chan
+		c_yen_bai
+		c_tam_dai
+		c_nong
+		c_bac_kan
+		c_yen_lo
+		c_cingsae_si
+		c_tu_long
+		c_vunsanh
+		c_tuyen_quang
+		c_lo
+		c_con_linh
+		c_bao_lac
+		c_dak_lak
+		c_blao
+		c_ta_veang
+		c_sekong
+		c_saysetha
+		c_salavan
+		c_mahasay
+		c_khamkeut
+		c_sonburi
+		c_khantabouli
+		c_tha_khek
+		c_phainam
+		c_pakxan
+		c_ka_long
+		c_lampang
+		c_sayaburi
+		c_ban_tak
+		c_mae_ramat
+		c_chiang_mai
+		c_don
+		c_ban_yaeng
+		c_mang_lian
+		c_man_kueng
+		c_mang_xie
+		c_kengtung
+		c_meng_lun
+		c_meng_laa
+		c_nam_tha
+		c_kengcheng
+		c_huai_sai
+		c_nong_lu
+		c_pho_pha
+		c_tanangsi
+		c_vaisali
+		c_ramu
+		c_thabeik_taung
+		c_matamuhuri
+		c_sandoway
+		c_ramree
+		c_toungoo
+		c_swa
+		c_hsenwi
+		c_mongsu
+		c_hsipaw
+		c_hsi_hseng
+		c_karenni
+		c_maukkadaw
+		c_triang_bang
+		# Maritime SE Asia
+		c_bima
+		c_samawa
+		c_manggarai
+		c_wetar
+		c_padang_lawas
+		c_toba
+		c_pakpak
+		c_indralaya
+		c_banyuasin
+		c_selebar
+		c_musi_rawas
+		c_empat_lawang
+		c_prabumulih
+		c_tulang_bawang
+		c_gayo
+		c_dharmasraya
+		c_darek
+		c_pariaman
+		c_inderapura
+		c_merangin
+		c_serolangun
+		c_mentawai_islands
+		c_nias
+		c_pagai
+		c_muaro_jambi
+		c_tanjung_bolo
+		c_tebo
+		c_bungo_sumatra # Yusseter: c_bungo
+		c_siak
+		c_indragiri
+		c_belaga
+		c_kapit
+		c_sarawak
+		c_melanau
+		c_simanggang
+		c_paser
+		c_banjarmasin
+		c_tanah_bumbu
+		c_tawau
+		c_malinau
+		c_samarenda
+		c_sangata
+		c_BOR_berau
+		c_tayapura
+		c_lemukutan
+		c_pinyuh
+		c_ketungau
+		c_sanggau
+		c_bengkayang
+		c_semandang
+		c_putussibau
+		c_seberaung
+		c_sintang
+		c_pangil
+		c_masinloc
+		c_hubek
+		c_balayan
+		c_tayabas
+		c_albay
+		c_naga_ph
+		c_daet
+		c_lagawe
+		c_bayombong
+		c_bolo_ph
+		c_sugbu
+		c_panglao
+		c_oton
+		c_akean
+		c_masbat
+		c_tanghay
+		c_binalbagan
+		c_tiayban
+		c_borongan
+		c_ibabao
+		c_ormok
+		c_abuyog
+		c_dabaw
+		c_nabunturan
+		c_himologan
+		c_ilianen
+		c_tboli
+		c_sarangani
+		c_masiu
+		c_unayan
+		c_samboangan
+		c_dapitan
+		c_ipolot
+		c_kinabatangan
+		c_tomborungan
+		c_piru
+		c_sula
+		c_buru
+		c_tobelo
+		c_wasile
+		c_bajan
+		c_sawai
+		c_palu
+		c_pasangkayu
+		c_tolitoli
+		c_tinombo
+		c_hulondalo
+		c_lolak
+		c_molibagu
+		c_manado
+		c_tondano
+		c_luwuk
+		c_banggai
+		c_poso
+		c_beturube
+		c_marsaoleh
+		c_lasusua
+		c_muna
+		c_buton
+		c_bombana
+		c_kendari
+		c_burau
+		c_larompong
+		c_topoyo
+		c_seko
+		c_mamuju
+		c_toraja
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -19577,34 +20420,6 @@ trade_good_wood = {
 		c_BAL_yeongju
 		c_BAL_yizhou
 		c_BAL_yongcheon
-		c_BOR_kudat
-		c_SuMa_seram
-		c_BOR_kutai_jauh
-		c_BOR_kutai_utara
-		c_BOR_lahad_datu
-		c_BOR_menjelutung
-		c_BOR_nabawan
-		c_BOR_rajang
-		c_BOR_martapura
-		c_BOR_taiao
-		c_BOR_banjar
-		c_BOR_tabalung
-		c_BOR_iban
-		c_BOR_santubong
-		c_BOR_sampit
-		c_BOR_sintang
-		c_BOR_sukadana
-		c_BOR_tanah_taman
-		c_BOR_waringin
-		c_BOR_sambas
-		c_IDO_barat_daya
-		c_IDO_galiyao
-		c_IDO_humba
-		c_IDO_lombok_and_sumbawa
-		c_IDO_nusa_nipa
-		c_SUM_lampung
-		c_IDO_sonba_i
-		c_IDO_wehale
 		c_LIAO_chaoyang
 		c_LIAO_guidezhou
 		c_LIAO_jinzhou
@@ -19612,101 +20427,21 @@ trade_good_wood = {
 		c_LIAO_liaozhou
 		c_LIAO_yinzhou
 		c_LIAO_zhenzhou
-		c_MAL_gangganegara
-		c_MAL_gelanggi
-		c_MAL_johor
-		c_MAL_kedah
-		c_MAL_kelantan
-		c_MAL_patani
-		c_MAL_semantan
-		c_PHI_butuan
-		c_PHI_cagayan_valley
-		c_PHI_calagan
-		c_PHI_cotabato
-		c_PHI_ibalong
-		c_PHI_igorot
-		c_PHI_ivatan
-		c_PHI_panay
-		c_PHI_bool_and_cebu
-		c_PHI_kalilayan
-		c_PHI_kasiguranin
-		c_PHI_lanao
-		c_PHI_ma-i
-		c_PHI_maguindanao
-		c_PHI_mandaya
-		c_PHI_masbate
-		c_PHI_buglas
-		c_PHI_pangasinan
-		c_PHI_samar
-		c_PHI_samtoy
-		c_PHI_sarangani
-		c_PHI_south_palawan
-		c_PHI_tandaya
-		c_PHI_taytay
-		c_PHI_tondo
-		c_PHI_zamboanga
-		c_SUM_bangka-belitung
-		c_SUM_bengkulu
-		c_SUM_dharmasraya
-		c_SUM_muara_takus
-		c_SUM_indragiri
-		c_SUM_jambi
-		c_SUM_kampar
-		c_SUM_karang_brahi
-		c_SUM_lingga
-		c_SUM_minangkabau
-		c_SUM_panai
-		c_SUM_pasemah
-		c_SUM_pekanbaru
-		c_SUM_perlak
-		c_SUM_riak_nan_berbedur
-		c_SuMa_bacan
-		c_SuMa_banawa
-		c_SuMa_gorontalo
-		c_SuMa_banggai
-		c_SuMa_tamboeko
-		c_SuMa_mori
-		c_SuMa_banggai_utara
-		c_SuMa_buru-sula
-		c_SuMa_butun
-		c_SuMa_luwu
 		c_shanzhou_mbp
 		c_fengxiang
-		c_SuMa_ajatappareng
-		c_SuMa_sampaga
-		c_SuMa_moronene
-		c_SuMa_konawe
-		c_SuMa_raja_ampat
-		c_SuMa_ternate
-		c_SuMa_tidore
-		c_SuMa_wenang
-		c_THAI_phetchaburi
-		c_THAI_takua_pa
-		c_THAI_tambralinga
-		c_THAI_tenasserim
 		c_andamans
-		c_angkor
-		c_angkor_borey
 		c_anzhou
-		c_ava
 		c_bazhou
 		c_beizhou
-		c_binh_long
-		c_binh_nguyen
 		c_binzhou_1
 		c_bizhou
 		c_bochuan
-		c_botum_sakor
 		c_buri
-		c_ca_mau
 		c_caizhou
-		c_canasha
 		c_cangzhou
 		c_chengji
 		c_chengzhou
 		c_chenzhou_1
-		c_chiang_khaeng
-		c_chiang_rung
 		c_chizhou
 		c_chunzhou
 		c_chupka
@@ -19717,7 +20452,6 @@ trade_good_wood = {
 		c_datong_2
 		c_dengzhou
 		c_dengzhou_1
-		c_dong_si_mahosot
 		c_enzhou
 		c_fangzhou
 		c_fangzhou_1
@@ -19737,19 +20471,13 @@ trade_good_wood = {
 		c_guizhou_2
 		c_guozhou_1
 		c_guzhou
-		c_hai_dong
 		c_haizhou
-		c_hanlan
 		c_hanyuan
 		c_haozhou
 		c_hejian
 		c_hengzhou
 		c_hengzhou_1
 		c_hezhong
-		c_hinthada
-		c_hlaingbwe
-		c_yongchang_jingmadian
-		c_hoanya
 		c_hongzhou
 		c_huaian
 		c_huaiyang
@@ -19776,11 +20504,6 @@ trade_good_wood = {
 		c_juzhou
 		c_kaizhou
 		c_kangzhou
-		c_kepala_burung
-		c_koh_ker
-		c_kracheh_nokor
-		c_ku_kaeo
-		c_kusumi
 		c_langya
 		c_langzhou
 		c_langzhou_1
@@ -19799,36 +20522,21 @@ trade_good_wood = {
 		c_luyang
 		c_lxj_fengzhou
 		c_lxj_yunneizhou
-		c_ma_linh
-		c_mae_hong_son
 		c_meizhou_1
 		c_menas
-		c_mentawai
 		c_mianzhou
 		c_minzhou
 		c_LIAO_xianzhou
 		c_mizhou
-		c_moeng_laem
-		c_moeng_long
-		c_momauk
-		c_monyin
-		c_muang_fa_daet
-		c_mueang_phra_rot
 		c_muze
 		c_muzhou
-		c_nandian
 		c_nanxi
 		c_nanzhou
-		c_ngoenyang
 		c_ningduzhou
 		c_nongdong
-		c_nyaungshwe
-		c_papua_selatan
 		c_pengzhou_2
 		c_pingyang
 		c_pinzhou
-		c_pleiku
-		c_prea_vihear
 		c_qianzhou
 		c_qingyang
 		c_qingyuan
@@ -19837,18 +20545,10 @@ trade_good_wood = {
 		c_quzhou
 		c_quzhou_1
 		c_rangzhou
-		c_ratanakiri
-		c_riau
 		c_rongshui
 		c_rongzhou_2
 		c_rouyuan
 		c_ruzhou
-		c_salo_tai
-		c_lampang
-		c_sam_nuea
-		c_lam_tay
-		c_quoc_oai
-		c_sanasomboon
 		c_shanchan
 		c_shangxi
 		c_shaozhou_1
@@ -19860,14 +20560,11 @@ trade_good_wood = {
 		c_shunzhou
 		c_shuzhou
 		c_sie
-		c_siraya
 		c_siyuan
 		c_sizhou
 		c_sizhou_2
 		c_songzhou
 		c_soya
-		c_sran
-		c_stung_treng
 		c_suizhou
 		c_suizhou_1
 		c_sum
@@ -19877,15 +20574,11 @@ trade_good_wood = {
 		c_tangzhou
 		c_tanyang
 		c_tanzhou
-		c_thanbyuzayat
 		c_tiande
 		c_tianzhou
 		c_ioci
 		c_tongzhou_1
-		c_ubon_ratchathani
 		c_uskes
-		c_vien_chan
-		c_vyadhapura
 		c_wanzhou
 		c_weichu
 		c_weiyuan
@@ -19923,7 +20616,6 @@ trade_good_wood = {
 		c_yinzhou
 		c_yinzhou_1
 		c_yizhou_3
-		c_yongchang_yongchang
 		c_yongxing
 		c_yongzhou
 		c_yongzhou_1
@@ -19939,7 +20631,6 @@ trade_good_wood = {
 		c_zuining
 		# Yusseter 1
 		c_jianchang
-		c_aru
 		c_baishan
 	}
 }
@@ -22218,11 +22909,6 @@ trade_good_wool = {
 		c_BAL_fengzhou
 		c_BAL_namhae
 		c_BAL_southyongwon
-		c_BOR_nabawan
-		c_IDO_nusa_nipa
-		c_SUM_bengkulu
-		c_SuMa_banawa
-		c_SuMa_gorontalo
 		c_beizhou
 		c_binzhou
 		c_bochuan
@@ -22398,16 +23084,18 @@ trade_good_tea = {
 
 
 
+		# Mainland SE Asia
+		c_mang_lian
+		c_mang_xie
+		c_chiang_hung
+		c_meng_lun
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
 		c_anzhou
-		c_binh_nguyen
 		c_buri
 		c_changzhou_1
 		c_chengji
-		c_chiang_khaeng
-		c_chiang_rung
 		c_lujiang
 		c_shouzhou
 		c_chizhou
@@ -22419,7 +23107,6 @@ trade_good_tea = {
 		c_guangde
 		c_guile
 		c_guzhou
-		c_hai_dong
 		c_hanyuan
 		c_hanzhou
 		c_hongzhou
@@ -22436,20 +23123,13 @@ trade_good_tea = {
 		c_jiazhou
 		c_jingzhou_2
 		c_juzhou
-		c_lam_tay
 		c_lingzhou_1
 		c_linjiang
 		c_longzhou
 		c_luzhou_2
 		c_meizhou
 		c_mianzhou
-		c_moeng_laem
-		c_moeng_long
-		c_monyin
 		c_muze
-		c_nam_dinh
-		c_nan_asia
-		c_nandian
 		c_nanjian
 		c_langzhou
 		c_liyang
@@ -22458,8 +23138,6 @@ trade_good_tea = {
 		c_xiazhou_1
 		c_jiangling
 		c_nanping
-		c_nghe_an
-		c_ngoenyang
 		c_nongdong
 		c_pengzhou
 		c_puzhou
@@ -22474,10 +23152,8 @@ trade_good_tea = {
 		c_guizhou
 		c_kuizhou
 		c_qizhou_1
-		c_quoc_oai
 		c_quzhou_1
 		c_raozhou
-		c_sam_nuea
 		c_shanchan
 		c_shaoqing
 		c_shaowu
@@ -22485,7 +23161,6 @@ trade_good_tea = {
 		c_shunzhou
 		c_siyuan
 		c_suining
-		c_thang_long
 		c_tingzhou
 		c_tongchuan
 		c_weichu
@@ -22499,8 +23174,6 @@ trade_good_tea = {
 		c_yazhou_2
 		c_yingzhou_4
 		c_yinzhou_1
-		c_yongchang_jingmadian
-		c_yongchang_yongchang
 		c_yuezhou_1
 		c_taizhou
 		c_mingzhou_1
@@ -22599,9 +23272,7 @@ trade_good_ceramics = {
 		c_LIAO_linhuang
 		c_LIAO_shenyang
 
-		c_sukhothai
 
-		c_pagan
 		c_bizen
 		c_bitchu
 		c_tanba
@@ -22619,20 +23290,20 @@ trade_good_ceramics = {
 		c_yangju
 		c_gwangju
 		c_gaeseong
+		# Mainland SE Asia
+		c_thanh_long
+		c_aninditapura
+		c_dviradapura
+		c_kuupatai
+		c_sukhothai
+		c_pagan
+		# Maritime SE Asia
+		c_mataram
+		c_amami
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
-		c_JAV_galuh
-		c_JAV_janggala
-		c_JAV_mataram
 		c_yaozhou
-		c_amami
-		c_PHI_buglas
-		c_PHI_igorot
-		c_PHI_pangasinan
-		c_PHI_tondo
-		c_angkor
-		c_canasha
 		c_chuzhou
 		c_harima
 		c_settsu
@@ -22649,15 +23320,11 @@ trade_good_ceramics = {
 		c_jian_an
 		c_jizhou
 		c_jizhou_3
-		c_long_hung
 		c_mingzhou
 		c_mingzhou_1
-		c_muang_fa_daet
-		c_nam_dinh
 		c_quanzhou
 		c_raozhou
 		c_shenzhou_1
-		c_thang_long
 		c_xin_an
 		c_xinghua
 		c_yingchuan
@@ -22690,12 +23357,24 @@ trade_good_tin = {
 		c_duanzhou
 		c_lianzhou
 		c_guozhou
-		c_nakhon_pathom
-		c_MAL_gangganegara
-		c_MAL_kedah
-		c_THAI_tambralinga
-		c_THAI_takua_pa
 		c_bilina
+		# Mainland SE Asia
+		c_takola
+		c_salang
+		c_tambralinga
+		c_wiang_sa
+		c_chaiya
+		c_mokhlan
+		c_kedah
+		c_beruas
+		c_setul
+		c_trang
+		c_klang
+		c_u_thong
+		c_uthomporn
+		c_kraburi
+		c_zardan
+		c_pashu
 
 	}
 }
@@ -22766,8 +23445,9 @@ trade_good_sulfur = {
 		c_napoli
 		c_shimotsuke
 		c_satsuma
-		c_JAV_lumajang
 		c_rayy
+		# Maritime SE Asia
+		c_lumajang
 	}
 }
 
@@ -23033,20 +23713,6 @@ trade_good_pearls = {
 		c_massawa
 		c_dahlak
 		c_bur
-		c_PHI_kasiguranin
-		c_PHI_ma-i
-		c_PHI_kalilayan
-		c_BOR_sukadana
-		c_BOR_brunei
-		c_SUM_lingga
-		c_SUM_bangka-belitung
-		c_MAL_patani
-		c_MAL_pahang
-		c_baigaur
-		c_ma_linh
-		c_kauthara
-		c_simhapura
-		c_hai_dong
 		c_maldives
 		c_madurai
 		c_tirunelveli
@@ -23056,15 +23722,8 @@ trade_good_pearls = {
 		c_yazhou_1 # Yusseter: c_yazhou
 		c_lianzhou_1 # Yusseter: c_lianzhou_gui_china
 		c_tsushima
-		c_thanbyuzayat # Yusseter: c_dawei
-		c_PHI_bool_and_cebu # Yusseter: c_sugbu
-		c_PHI_butuan
-		c_PHI_sulu
 		c_dongguan
 		c_zhangzhou
-		c_amami
-		c_ucinaa
-		c_PHI_taytay
 		c_ise
 		c_EM_ononum
 		c_SW_puyuzhou
@@ -23078,6 +23737,43 @@ trade_good_pearls = {
 		c_BAL_delizhen
 		c_tamna
 		c_yazhou
+		# Mainland SE Asia
+		c_tan_an
+		c_mahaparvata
+		c_simhapura
+		c_aia_ru
+		c_kauthara
+		c_visnupura_vn
+		c_kandarpapura
+		c_melhi
+		c_baigaur
+		c_kraong
+		c_pajai
+		c_pekan
+		c_mardelong
+		c_singora
+		c_narathiwat
+		c_terengganu
+		c_dawei
+		# Maritime SE Asia
+		c_aru
+		c_bangka
+		c_batam
+		c_lingga
+		c_BOR_brunei
+		c_tanjungpura
+		c_sukadana
+		c_binangonan
+		c_tayabas
+		c_mait_ph
+		c_paluan
+		c_kasiguran
+		c_sugbu
+		c_butuan
+		c_PHI_sulu
+		c_taytay
+		c_ucinaa
+		c_amami
 	}
 }
 
@@ -23086,39 +23782,6 @@ trade_good_betel = {
 		# Other regions
 		c_worodugu
 		c_begho
-		c_nandian
-		c_yongchang_yongchang
-		c_PHI_ma-i
-		c_SUM_jambi
-		c_SUM_palembang
-		c_magwe
-		c_hinthada
-		c_kyaukse
-		c_ava
-		c_minbu
-		c_kusumi
-		c_dagon
-		c_sittaung
-		c_pegu
-		c_thanbyuzayat
-		c_thaton
-		c_sukhothai
-		c_canasha
-		c_stung_treng
-		c_sambhupura
-		c_ca_mau
-		c_binh_dai
-		c_vyadhapura
-		c_binh_long
-		c_angkor_borey
-		c_prea_vihear
-		c_angkor
-		c_koh_ker
-		c_simhapura
-		c_indrapura
-		c_thang_long
-		c_nam_dinh
-		c_nghe_an
 	
 		c_gola
 		c_sherbro
@@ -23134,6 +23797,88 @@ trade_good_betel = {
 		c_wenyon
 		c_kisi
 		c_kuranko
+		# Mainland SE Asia
+		c_viet_thuong
+		c_truong_an
+		c_kinh_mon
+		c_thanh_long
+		c_bac_ha
+		c_yen_moc
+		c_da_bac
+		c_hoa_binh
+		c_indrapura
+		c_simhapura
+		c_sambor_prei_kuk
+		c_prey_nokor
+		c_kampong_kdei
+		c_aninditapura
+		c_lingapura
+		c_samraong
+		c_bakan
+		c_neang
+		c_chhmar
+		c_dviradapura
+		c_angkor_borei
+		c_prey_rodum
+		c_kiri_vong
+		c_can_tho
+		c_sap
+		c_sadek
+		c_prey_rusey
+		c_sambhupura
+		c_phnom_preah_theat
+		c_det_udom
+		c_pakse
+		c_canasapura
+		c_lamduan
+		c_sukhothai
+		c_tha_lo
+		c_phichai
+		c_phitsanulok
+		c_thaton
+		c_mawlamyine
+		c_hpa_an
+		c_rew
+		c_kawkareik
+		c_pegu
+		c_sittaung
+		c_phyu
+		c_dagon
+		c_tharrawaddy
+		c_dala
+		c_syriam
+		c_kusima
+		c_myaungmya
+		c_pantanaw
+		c_bogale
+		c_salin
+		c_pakokku
+		c_minbu
+		c_mindon
+		c_maingmaw
+		c_kyaukse
+		c_binnaka
+		c_myede
+		c_henzada
+		c_kanaung
+		c_beikthano
+		c_magwe
+		c_mong_mit
+		c_mingin
+		# Maritime SE Asia
+		c_warak
+		c_wanagiri
+		c_lwaram
+		c_nagur
+		c_palembang
+		c_pasai
+		c_muaro_jambi
+		c_mait_ph
+		# China South
+		c_yongchang
+		c_tuonan
+		c_mang_shuea
+		c_zhen_xi
 		c_ifat}
 }
 
@@ -23215,18 +23960,6 @@ trade_good_fine_woods = {
 		c_abkhazia
 		c_tyrus
 		c_tadla
-		c_mueang_phra_rot
-		c_THAI_phetchaburi
-		c_MAL_semantan
-		c_MAL_gelanggi
-		c_MAL_pahang
-		c_MAL_johor
-		c_MAL_gangganegara
-		c_MAL_kedah
-		c_THAI_takua_pa
-		c_baigaur
-		c_simhapura
-		c_indrapura
 		c_galam
 		c_konko
 		c_gangaran
@@ -23241,9 +23974,48 @@ trade_good_fine_woods = {
 		c_kerala
 		c_venadu
 		c_kotte
-		c_pegu
 		c_tosa
 		#c_tharrawaddy # Yusseter: Already represented by its native county above.
+		# Mainland SE Asia
+		c_indrapura
+		c_simhapura
+		c_ayun_pa
+		c_kandarpapura
+		c_baigaur
+		c_cho_ro
+		c_lach
+		c_takola
+		c_wiang_sa
+		c_chaiya
+		c_mokhlan
+		c_kedah
+		c_beruas
+		c_setul
+		c_trang
+		c_ujong_tanah
+		c_segamat
+		c_melaka
+		c_klang
+		c_pekan
+		c_temerloh
+		c_raub
+		c_mardelong
+		c_singora
+		c_si_thep
+		c_raeng_khoi
+		c_phra_bang
+		c_ban_rai
+		c_kanchanaburi
+		c_uthomporn
+		c_kraburi
+		c_pashu
+		c_pribpri
+		c_chan_kabui
+		c_phya_re
+		c_sra_kaeo
+		c_phra_rot
+		c_pegu
+		c_tharrawaddy
 	}
 }
 
@@ -23331,32 +24103,68 @@ trade_good_beeswax = {
 		c_binzhou
 		c_jingzhao
 		c_fengxiang
-		c_PHI_taytay
-		c_PHI_sulu
-		c_PHI_kasiguranin
-		c_hoanya
-		c_PHI_ma-i
-		c_PHI_kalilayan
-		c_BOR_sukadana
-		c_BOR_nabawan
-		c_SUM_meranti
-		c_SUM_indragiri
-		c_SUM_kampar
-		c_SUM_pekanbaru
-		c_SUM_rokan
-		c_SUM_pasemah
-		c_SUM_lampung
-		c_SUM_bengkulu
-		c_SUM_bangka-belitung
-		c_SUM_east_sumatra
-		c_kale
-		c_dong_si_mahosot
-		c_khu_bua
-		c_lop_buri
-		c_ubon_ratchathani
-		c_ratanakiri
-		c_botum_sakor
-		c_MAL_kelantan
 		c_barqa
+		# Mainland SE Asia
+		c_kon_tum
+		c_ayun_pa
+		c_kelantan
+		c_terengganu
+		c_samraong
+		c_preah_vihear
+		c_koh_kong
+		c_mondul_kiri
+		c_shrestapura
+		c_khemarat
+		c_chaiyaphum
+		c_kuupatai
+		c_lavapura
+		c_khu_bua
+		c_prachinburi
+		c_kale
+		c_naga_hills
+		# Maritime SE Asia
+		c_indralaya
+		c_cengal
+		c_banyuasin
+		c_bangka
+		c_sungai_serut
+		c_selebar
+		c_pagaralam
+		c_musi_rawas
+		c_prabumulih
+		c_tulang_bawang
+		c_sekala_brak
+		c_sungai_berbak
+		c_tanjung_bolo
+		c_batanghari
+		c_tebo
+		c_bungo_sumatra # Yusseter: c_bungo
+		c_rokan
+		c_kunto
+		c_kampar
+		c_gunung
+		c_siak
+		c_senapelan
+		c_indragiri
+		c_pelalawan
+		c_batam
+		c_pulo_tigah
+		c_long_seridan
+		c_miri
+		c_bintulu
+		c_koningau
+		c_tanjungpura
+		c_sukadana
+		c_binangonan
+		c_tayabas
+		c_mait_ph
+		c_paluan
+		c_minolo
+		c_middag
+		c_atayal
+		c_bunun
+		c_kasiguran
+		c_PHI_sulu
+		c_taytay
 	}
 }

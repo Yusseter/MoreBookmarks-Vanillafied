@@ -662,19 +662,18 @@ world_himalaya = {
 world_burma = {
 	duchies = {
 		# k_pagan
-		d_pagan d_sriksetra
+		d_pagan d_minbu d_maingmaw d_binnaka d_sriksetra d_toungoo d_taungdwin
 
 		# k_shan
-		d_tengchong d_mongnai
-		# Yusseter: No current title counterpart: d_north_shan d_mongmit d_hsipaw d_mongpai
+		d_north_shan d_mongmit d_hsipaw d_yawnghwe d_mongnai d_mongpai
 
 		# k_tagaung
-		d_tagaung
+		d_tagaung d_kale d_myitkyina d_myinmu d_hanlin d_hkamti d_mongkawng
 
 		# k_thaton
-		d_ramannadesa
+		d_thaton d_ramannadesa d_dagon d_krapan d_yebyu d_tanintharyi
 		# Arakan
-		d_chattogram d_arakan
+		d_chattogram d_ramu d_sandoway d_arakan
 	}
 }
 
@@ -740,29 +739,25 @@ world_asia_southeast = {
 world_asia_southeast_mainland = {
 	duchies = {
 		# k_haripunjaya
-		d_haripunjaya d_sukhothai
+		d_haripunjaya d_sayaburi d_tak d_chiang_mai d_chiang_saen d_nan d_phetchabun d_sukhothai
 
 		# k_lavo
-		d_lop_buri d_mukdahan d_tun_sun
+		d_tambralinga d_takola d_kra d_lop_buri d_u_thong d_chan_kabui d_pribpri
 
 		# k_isana
-		d_phonsavan d_canasapura
+		d_nakhon_phanom d_mahasay d_sekong d_shrestapura d_nong_khai d_mae_si d_canasapura
 
 		# k_champa
-		d_indrapura d_vijaya d_panduranga
+		d_indrapura d_vijaya d_tribhuvanadevi d_panduranga d_dagar
 
 		# k_laos
-		d_muang_sua d_sipsongpanna
+		d_muang_sua d_monglem d_luang_nam_tha d_phongsali d_xiangkhouang d_chantabuli d_kengtung d_chiang_hung d_muang_thaeng
 
 		# k_chenla
-		d_angkor d_vyadhapura d_baigaur d_angkor_borey d_ratanakiri
-		
+		d_aninditapura d_battambang d_vyadhapura d_baigaur d_ban_lung d_koh_kong d_isanapura d_dviradapura d_sambhupura d_kok_khan
+
 		# Malay Peninsula
-		d_MAL_pahang d_MAL_langkasuka
-	}
-	counties = {
-		c_moeng_laem
-		c_yongchang_jingmadian # Yusseter
+		d_ujong_tanah d_pahang d_kelantan d_langkasuka d_kedah
 	}
 	regions = {
  		world_burma
@@ -771,24 +766,18 @@ world_asia_southeast_mainland = {
 
 world_asia_vietnam = {
 	duchies = {
-		d_hai_dong d_thang_long d_nghe_an d_lam_tay
+		d_hai_dong d_thang_long d_nghe_an d_cu_duc d_lam_tay d_muong d_nong d_lo d_lao_nhai
 	}
-	# Yusseter: No current title counterpart: d_nong d_lao_nhai
 }
 
 world_asia_thailand = {
 	kingdoms = {
-		k_dvaravati k_chenla
-		k_isana # Yusseter
-	}
-	counties = { # Yusseter
-		c_nan_asia
-		c_chiang_khaeng c_ngoenyang
+		k_lavapura k_haripunjaya k_isana
 	}
 }
 world_asia_malaysia = {
 	kingdoms = {
-		k_hujung_medini
+		k_pahang k_langkasuka k_kedah
 	}
 }
 
@@ -800,56 +789,50 @@ world_asia_southeast_islands = {
 
 world_asia_philippines = {
 	duchies = {
-		#Philippines
-		d_PHI_tondo d_PHI_ilocana d_PHI_cagayan d_PHI_sandao d_PHI_visayas d_PHI_maguindanao d_PHI_butuan
+		d_maynila d_sambal d_tondo d_kumintang d_bicol d_mait d_iluek d_pangasinan d_cagayan_valley d_sugbu d_panay d_buglas d_east_bisaya d_kalagan d_dabaw d_himologan d_kotabatu d_lanao d_samboangan d_lupah_sug d_PHI_sandao d_tiruray
 		#Taiwan
-		d_liuqiu
+		d_liuqiu d_kiray
 	}
 }
 
 world_asia_borneo = {
 	duchies = {
-		#Borneo
-		d_BOR_tanjungpura d_BOR_barune d_BOR_santubong d_BOR_nan_sarunai d_BOR_kutai
+		# Kalimantan
+		d_burune d_iban d_BOR_santubong d_katingan d_tidung d_wijayapura d_ketungau d_kapuas_hulu d_BOR_barune d_BOR_nan_sarunai d_BOR_kutai d_BOR_tanjungpura
 	}
 }
 
 world_asia_sulawesi_maluku = {
-	duchies = {
-		#Sulawesi
-		d_SuMa_minahasa d_SuMa_tompotika d_SuMa_konawe d_SuMa_luwu
-		# Moluccas
-		d_SuMa_maluku d_SuMa_halmahera
-	}
-	counties = { # Yusseter
-		c_kepala_burung c_papua_selatan c_sran
+	duchies = { # Yusseter
+		d_kaili d_tolitoli d_gorontalo d_mongondow d_SuMa_tompotika d_pamona d_bungku d_butungmuna
+		d_SuMa_konawe d_SuMa_luwu d_mandar d_mamuju d_makassar d_sula d_buru d_seram
+		d_halmahera d_raja_ampat
 	}
 }
 
 world_asia_indonesia = {
-	duchies = {
-		#Sumatra
-		d_SUM_palembang d_SUM_jambi d_SUM_riau d_SUM_aceh d_SUM_minangkabau d_nias
-		# Java
-		d_JAV_mataram d_JAV_taruma d_IDO_bali
-		#Timor and eastern Indonesia
-		d_IDO_lesser_sunda d_IDO_timor d_papua d_handumans
+	duchies = { # Yusseter
+		d_handumans d_SUM_palembang d_bangkahulu d_basemah d_lampung d_aru d_batak d_kerinci
+		d_SUM_riau d_bintan d_SUM_minangkabau d_gayo d_SUM_jambi d_mentawai d_SUM_aceh d_perlak
+		d_panjalu d_JAV_mataram d_kalingga d_lumajang d_janggala d_bali_sea d_bima d_galuh
+		d_buni d_JAV_taruma d_madura d_sumba d_nipa d_atoni
 	}
 }
 
 world_asia_china = {
-	kingdoms = {
-		k_youji k_qingxu k_henan k_hebei k_hedong k_shannan k_xingyuan k_guannei k_longxi_china k_xia_china k_xia k_guishi k_xichuan k_qianzhong k_hunan k_huainan k_liangzhe k_fujian k_lingnan k_dali k_viet
-		k_dongchuan k_lingxi k_jiangdong k_jiangxi k_kuizhou # Yusseter
+	kingdoms = { # Yusseter
+		k_youji k_qingxu k_henan k_hebei k_hedong k_shannan k_xingyuan k_guannei
+		k_longxi_china k_xia_china k_xia k_guishi k_xichuan k_qianzhong k_hunan k_huainan
+		k_liangzhe k_fujian k_lingnan k_dali k_dongchuan k_lingxi k_jiangdong k_jiangxi
+		k_kuizhou k_viet k_tay_bac
 	}
 	duchies = { # Yusseter
 		d_liaoxi d_yunshuo
 	}
 	counties = { # Yusseter
-		c_fuzhou c_linzhou c_shengzhou c_yongchang_yongchang c_yongxing
-		c_huaian
+		c_fuzhou c_linzhou c_shengzhou c_yongxing c_huaian
 	}
-	# Yusseter: No current title counterpart: k_weichu k_dian k_tay_bac
+	# Yusseter: No current title counterpart: k_weichu k_dian
 }
 
 world_asia_and_india = {
@@ -860,10 +843,10 @@ world_asia_and_india = {
 
 custom_brunei_region = {
 	duchies = {
-		d_BOR_santubong
+		d_burune d_BOR_santubong
 	}
 	counties = {
-		c_BOR_brunei c_BOR_berau
+		c_BOR_berau
 	}
 }
 
@@ -875,13 +858,13 @@ custom_panda_region = {
 
 custom_tai_migration_origin = {
 	counties = {
-		c_hsenwi c_mongnai c_chiang_rung c_ngoenyang c_luang_prabang c_nan_asia c_madaya c_nyaungshwe c_moeng_laem c_chiang_khaeng
+		c_hsenwi c_lashio c_mongnai c_mang_lian c_chiang_hung c_chiang_saen c_mong_hsat c_luang_prabang c_nan c_hsipaw c_kyaukme
 	}
 }
 
 custom_tai_migration_target = {
-	counties = { # Yusseter: Source counties split across these current-projection counties.
-		c_sukhothai c_chakangrao c_lop_buri c_nakhon_pathom c_khu_bua c_haripunjaya c_lampang c_hlaingbwe c_thaton c_phetchabun c_THAI_phetchaburi c_dong_si_mahosot c_canasha c_muang_fa_daet c_mukdahan c_pursat c_mueang_phra_rot c_ku_kaeo c_vien_chan
+	counties = {
+		c_sukhothai c_chakangrao c_lavapura c_nakhon_pathom c_khu_bua c_haripunjaya c_lampang c_hpa_an c_phetchabun c_pribpri c_prachinburi c_canasapura c_fa_daet c_nakhon_phanom c_mukdahan c_sra_kaeo c_ayutthaya c_chantabuli c_chiang_mai
 	}
 }
 
@@ -897,7 +880,7 @@ custom_arakan_mountains = {
 		#Thabeik Taung
 		c_thabeik_taung
 		#Kale
-		c_kale
+		c_kale c_hakha
 		#Hanlan
 	}
 }
@@ -2216,10 +2199,7 @@ custom_viet_lands = {
 
 custom_majapahit = {
 	duchies = {
-		d_SUM_palembang d_JAV_taruma d_JAV_mataram
-	}
-	counties = {
-		c_JAV_madura
+		d_SUM_palembang d_madura d_JAV_mataram d_panjalu
 	}
 }
 
@@ -3309,9 +3289,6 @@ special_mongol_empire_great_yuan_region = {
 	#	#k_pagan
 	#	d_muang_sua d_sipsongpanna d_yongchang d_mongnai d_tengchong
 	#}
-	counties = { # Yusseter
-		c_nandian
-	}
 }
 
 great_yuan_de_jure_region = {
@@ -3337,15 +3314,11 @@ special_mongol_empire_omnod_dalai_khanate_region = {
 	regions = {
 		world_asia_southeast_islands
 	}
-	counties = { # Yusseter
-		c_riau
-	}
 }
 
 omnod_dalai_khanate_de_jure_region = {
 	kingdoms = {
-		k_funan k_chenla k_champa k_dvaravati
-		k_isana # Yusseter
+		k_chenla k_isana k_loeu k_champa k_lavapura
 	}
 }
 
@@ -5319,6 +5292,7 @@ tgp_silk_road_china_region = {
 		k_hunan k_xichuan k_xingyuan k_dongchuan k_kuizhou k_qianzhong
 		k_lingnan k_lingxi k_dali k_viet
 		#k_goryeo # Yusseter: Keep the vanilla eastern Silk Road boundary.
+		k_tay_bac k_laos # Yusseter
 	}
 	duchies = { # Yusseter: Vanilla k_guannei split.
 		d_fengxiang d_qincheng d_xingfeng
@@ -6189,10 +6163,8 @@ dlc_tgp_silk_road_route_mideast = {
 
 dlc_tgp_mainland_southeast_asia_region = { #This region isn't referenced by anything
 	kingdoms = {
-		k_viet k_champa k_funan k_chenla k_mongnai k_pagan k_pegu k_dvaravati
-		k_chiang_hung k_isana # Yusseter
+		k_viet k_tay_bac k_champa k_loeu k_chenla k_isana k_laos k_haripunjaya k_shan k_mongnai k_tagaung k_pagan k_pong k_pegu k_thaton k_arakan k_lavapura
 	}
-	# Yusseter: No current title counterpart: k_tay_bac k_loeu k_tagaung
 }
 
 dlc_tgp_great_wall_shanhai = {
@@ -7221,50 +7193,18 @@ river_valley_nomad_area = {
 
 ####TBD
 tgp_china_tributary_region = {
-	kingdoms = {
-		k_champa
-		k_viet
-		k_lingnan
-		k_hunan
-		k_fujian
-		k_liangzhe
-		k_huainan
-		k_qianzhong
-		k_xichuan
-		k_xingyuan
-		k_longxi_china
-		k_guannei
-		k_shannan
-		k_henan
-		k_qingxu
-		k_hedong
-		k_youji
-		k_xia_china
-		k_xia
-		k_guishi
-		k_gyalrong
-		k_kham
-		k_amdo
-		k_u
-		k_tsang
-		k_guge
-		k_maryul
-		k_daibei
-		k_khitan
-		k_goguryeo
-		k_balhae
-		k_goryeo
-		k_dali
-		k_hebei
-		k_jiangdong k_jiangxi k_lingxi k_dongchuan k_kuizhou k_raole # Yusseter
+	kingdoms = { # Yusseter
+		k_lingnan k_hunan k_fujian k_liangzhe k_huainan k_qianzhong k_xichuan k_xingyuan
+		k_longxi_china k_guannei k_shannan k_henan k_qingxu k_hedong k_youji k_xia_china
+		k_xia k_guishi k_gyalrong k_kham k_amdo k_u k_tsang k_guge
+		k_maryul k_daibei k_khitan k_goguryeo k_balhae k_goryeo k_dali k_hebei
+		k_jiangdong k_jiangxi k_lingxi k_dongchuan k_kuizhou k_raole k_champa k_viet
+		k_tay_bac k_laos
 	}
 	duchies = {
 		d_tamna
 	}
-	# Yusseter: No current title counterpart: k_tay_bac k_weichu k_dian k_laos
-	counties = { # Yusseter
-		c_nandian
-	}
+	# Yusseter: No current title counterpart: k_weichu k_dian
 }
 
 #These regions are used to define name choices when declaring a new dynasty
@@ -9726,14 +9666,15 @@ custom_southern_subsahara = {
 }
 
 custom_southeast_asia_plague = {
-	duchies = {
-		d_phonsavan d_jianchuan d_tengchong d_yongchang d_yinsheng d_shimen d_sipsongpanna d_sutiya d_muang_sua d_tagaung d_para_lauhitya d_kamarupanagara d_tripura d_jaintia d_manipur d_canasapura
-	
-		d_haruppeswara d_ahom d_kalanga d_dimasa d_kamata d_srihatta # Yusseter
+	duchies = { # Yusseter
+		d_jianchuan d_yinsheng d_shimen d_sutiya d_para_lauhitya d_kamarupanagara d_tripura d_jaintia
+		d_manipur d_haruppeswara d_ahom d_kalanga d_dimasa d_kamata d_srihatta d_dagar
+		d_ban_lung d_sekong d_mahasay d_koksang d_myitkyina d_mang_shuea d_hkamti d_mongkawng
+		d_yongchang d_monglem d_chiang_hung d_kengtung d_north_shan d_mongmit d_luang_nam_tha d_muang_sua
+		d_phongsali d_muang_thaeng d_tagaung d_kale d_xiangkhouang d_chantabuli
 	}
-	counties = {
-		c_ratanakiri c_stung_treng c_binh_long c_kracheh_nokor c_pleiku c_hsenwi c_mongnai
-		c_deqen c_jianchang_1 # Yusseter
+	counties = { # Yusseter
+		c_deqen c_jianchang_1
 	}
 }
 
@@ -9914,15 +9855,12 @@ custom_gutnish = {
 }
 
 custom_meritocratic_lands = {
-	kingdoms = {
-		k_dali k_viet k_goryeo k_xia k_xia_china k_guishi
+	kingdoms = { # Yusseter
+		k_dali k_goryeo k_xia k_xia_china k_guishi k_viet k_tay_bac
 	}
-	duchies = {
-		d_tengchong
-	}
-	# Yusseter: No current title counterpart: k_weichu k_dian k_tay_bac
+	# Yusseter: No current title counterpart: k_weichu k_dian
 	counties = { # Yusseter
-		c_deqen c_jingzhou_2 c_linzhou c_quzhou_1 c_yongchang_yongchang
+		c_deqen c_jingzhou_2 c_linzhou c_quzhou_1
 	}
 }
 
@@ -10546,15 +10484,12 @@ gdp_monsoon_traders_region = {
 		k_makran
 		k_arabia
 		k_yemen
-
-	
-		k_hadramawt # Yusseter
+		k_hadramawt
 	}
 	duchies = {
 		d_eastern_desert
-	
-		d_isfahan d_rayy d_hamadan d_kermanshah d_lur_kuchik d_khuzestan c_jabal_kufs c_riqan # Yusseter
-	}
+		d_isfahan d_rayy d_hamadan d_kermanshah d_lur_kuchik d_khuzestan
+	 c_jabal_kufs c_riqan }
 	provinces = {
 		# Bay of Somalia, Gulf of Aden, Swahili Coast
 		8677 8676
@@ -10568,9 +10503,10 @@ gdp_monsoon_traders_region = {
 		world_asia_southeast_islands
 		world_asia_malaysia
 	}
-	counties = { # Yusseter
-		c_luristan c_ahvaz c_huwayza c_idhaj c_askar_mukram c_narmashir
-		c_THAI_tenasserim c_thanbyuzayat
+	counties = {
+		c_luristan c_ahvaz
+		c_huwayza
+		c_idhaj c_askar_mukram c_narmashir
 	}
 }
 
@@ -10698,9 +10634,7 @@ monkey_region = { # Yusseter: Native eastern membership follows vanilla 1.21.
 
 		# Sumatra + Java
 		d_SUM_palembang d_SUM_jambi d_SUM_riau d_SUM_aceh d_SUM_minangkabau d_JAV_mataram d_JAV_taruma
-	}
-	counties = { # Yusseter
-		c_yongchang_yongchang
+		d_koksang d_mang_shuea d_yon_zon_mi d_yongchang # Yusseter
 	}
 }
 
@@ -10763,12 +10697,10 @@ world_africa_sahara_west = {
 	}
 }
 
-world_asia_cambodia = { # Yusseter: Native eastern membership follows vanilla 1.21.
+world_asia_cambodia = {
 	duchies = {
-		d_angkor d_vyadhapura d_ratanakiri d_angkor_borey
-	}
-	counties = { # Yusseter
-		c_prea_vihear
+		# k_chenla
+		d_aninditapura d_battambang d_vyadhapura d_baigaur d_ban_lung d_koh_kong d_isanapura d_dviradapura d_sambhupura d_kok_khan
 	}
 }
 

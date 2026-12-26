@@ -75408,6 +75408,21 @@
 	holding = city_holding
 }
 
+14255 = { # Yǒngqīng - Bàzhōu # Yusseter: 12148
+	culture = jilu
+	rite = dhyana
+	holding = castle_holding # Yijin Pass, a prefecture from 959
+	1000.1.1 = {
+		rite = avatamsaka
+	}
+	1153.1.1 = { # Jin capital Zhongdu; Su learning among the northern literati
+		rite = shuxue
+	}
+	1271.1.1 = { # Xu Heng heads the Imperial College at Dadu
+		rite = daoxue
+	}
+}
+
 7079 = {	#Koizak
 	holding = none
 }
@@ -86974,6 +86989,13 @@
 	# History
 }
 
+14248 = { # Jǔxiàn - Rìzhàoxiàn # Yusseter: 25821
+	holding = none
+	1184.1.1 = { # county set up by the Jin
+		holding = city_holding
+	}
+}
+
 8857 = { # Yusseter: 12911 # Jǔxiàn - Jǔxiàn
 	culture = qi
 	rite = pundarika
@@ -87021,6 +87043,10 @@
 
 8866 = { # Yusseter: 12944 # Jǔxiàn - Mùlíngguān
 	holding = none
+}
+
+14247 = { # Jǔxiàn - Yíshuǐxiàn # Yusseter: 25773
+	holding = city_holding
 }
 
 8867 = {	# XINTAI
@@ -87547,8 +87573,10 @@
 	holding = castle_holding
 }
 
-8939 = {	# HANSHAN
-	holding = city_holding
+8939 = { # Rúxū - Rúxū # Yusseter: 12501
+	culture = jianghuai
+	rite = dhyana
+	holding = castle_holding
 }
 
 8940 = {	# LUJIANG
@@ -98646,7 +98674,9 @@
 	holding = city_holding
 }
 
-10401 = {	# YONGXING
+10401 = { # Yǒngxīng - Yǒngxīng # Yusseter: 12290
+	culture = jianghuai
+	rite = dhyana
 	holding = castle_holding
 	special_building = chihu_mines_01
 }
@@ -98922,6 +98952,13 @@
 	culture = sichuan
 	rite = mantrayana
 	holding = castle_holding
+}
+
+14240 = { # Hézhōu - Diàoyúchéng # Yusseter: 25783
+	holding = none
+	1243.1.1 = {
+		holding = castle_holding # 釣魚城, the seat of Hezhou from 1243
+	}
 }
 
 10448 = {	# SHIZONG
@@ -100255,6 +100292,10 @@
 	}
 }
 
+14244 = { # Shiwa - Waga # Yusseter: 25690
+	holding = none
+}
+
 10694 = {
 	holding = none
 }
@@ -100337,7 +100378,15 @@
 	}
 }
 
+14241 = { # Hinai - Yatate # Yusseter: 25702
+	holding = none
+}
+
 10701 = { # USORI / KITA
+	holding = none
+}
+
+14243 = { # Nukanobu - Shichinohe # Yusseter: 25693
 	holding = none
 }
 
@@ -100390,10 +100439,21 @@
 	holding = none
 }
 
+14245 = { # Shiwa - Shiroki # Yusseter: 25701
+	holding = none
+}
+
 10708 = { # YURI / AKUMI
 	holding = city_holding # Yusseter: none
 	1178.1.1 = {
 		holding = city_holding
+	}
+}
+
+14239 = { # Tagawa - Akumi # Yusseter: 25697
+	holding = none
+	820.1.1 = { # The stockade of Kinowa, seat of the governors of Dewa from the 9th century
+		holding = castle_holding
 	}
 }
 
@@ -100432,10 +100492,25 @@
 	}
 }
 
+14237 = { # Mogami - Murayama # Yusseter: 25698
+	holding = none
+	1108.1.1 = { # Jion-ji, rebuilt in 1108, beside the Sagae estate
+		holding = church_holding
+	}
+}
+
+14238 = { # Mogami - Karuizawa # Yusseter: 25700
+	holding = none
+}
+
 10712 = { # Aizu - Aizu # Yusseter: 13667
 	culture = oshu
 	rite = shinto
 	holding = castle_holding
+}
+
+14242 = { # Aizu - Minamiyama # Yusseter: 25689
+	holding = none
 }
 
 10713 = {	# XUPU
@@ -100509,18 +100584,20 @@
 	holding = none
 }
 
-10727 = { # IRUMA
-	holding = none
+10727 = { # Chichibu - Kawagoe # Yusseter: 13796
+	holding = church_holding # Muryōju-ji at Senba, founded by Ennin in 830; later Jōraku-ji in the hall of the Kawagoe
 }
 
 10728 = { # b_Goryeo_Donggye_Ganseong
 	holding = church_holding
 }
 
-10729 = { # CHICHIBU
-	holding = none
-	1178.1.1 = {
-		holding = castle_holding
+10729 = { # Chichibu - Chichibu # Yusseter: 13798
+	culture = japanese
+	rite = shinto
+	holding = castle_holding
+	1185.1.1 = {
+		culture = togoku
 	}
 }
 
@@ -100530,6 +100607,10 @@
 
 10731 = { # ADACHI
 	holding = church_holding
+}
+
+14256 = { # Chichibu - Saitama # Yusseter: 13823
+	holding = church_holding # The shrines of Washinomiya and Hikawa; Shōgan-ji, founded by Ryōchū in 1264
 }
 
 10732 = { # TAMA
@@ -101275,6 +101356,16 @@
 	holding = castle_holding
 }
 
+14250 = { # Héyáng - Héyáng # Yusseter: 13103
+	culture = yi
+	rite = bimo
+	holding = castle_holding
+}
+
+14252 = { # Héyáng - Bùxióng # Yusseter: 11159
+	holding = city_holding
+}
+
 10874 = { #b_shanju_chengji
 	culture = bai
 	rite = benzhu
@@ -101434,6 +101525,18 @@
 	holding = church_holding
 }
 
+14249 = { # Luópán - Yuánjiāng # Yusseter: 10681
+	culture = yi
+	rite = bimo
+	holding = castle_holding
+	1253.1.1 = {
+		holding = castle_holding
+	}
+	935.1.1 = {
+		holding = tribal_holding
+	}
+}
+
 10906 = {	# FENGYI
 	holding = none
 }
@@ -101495,6 +101598,10 @@
 
 11474 = {	# ANNING
 	holding = city_holding
+}
+
+14251 = { # Héyáng - Xīnxīng # Yusseter: 11615
+	holding = none
 }
 
 11475 = {	# SHICHENG 1
@@ -105606,6 +105713,12 @@
 	holding = church_holding
 }
 
+14253 = { # Jiāzhōu - Jiālú # Yusseter: 23896
+	culture = tangut
+	rite = melieism
+	holding = castle_holding # Jialu zhai, Song Jinning jun 1099, Jin Jiazhou 1184
+}
+
 12142 = { # Yusseter	# TAIYUAN
 	culture = han
 	rite = sukhavati
@@ -106229,7 +106342,20 @@
 
 12219 = {	# LANTIAN
 	holding = church_holding
+	#special_building_slot = lantian_mines_01 # Yusseter: The mine stands in 14254, the barony of the source.
+}
+
+14254 = { # Lántián - Lántiánxiàn # Yusseter: 12762
+	culture = han
+	rite = jingxue
+	holding = castle_holding
 	special_building_slot = lantian_mines_01
+	900.1.1 = {
+		culture = qin
+	}
+	1313.1.1 = { # Yuan examinations on Zhu Xi's commentaries
+		rite = daoxue
+	}
 }
 
 12220 = {	# JINGYANG
@@ -106912,6 +107038,12 @@
 	# History
 }
 
+14236 = { # Yīquè - Miǎnchíxiàn # Yusseter: 12854
+	rite = tianshi_dao
+	culture = han
+	holding = city_holding
+}
+
 12327 = { # Yusseter	# SHAOWU
 	culture = min
 	rite = vinaya
@@ -107092,6 +107224,13 @@
 	culture = liang
 	rite = sukhavati
 	holding = castle_holding
+}
+
+14246 = { # Déshùnzhōu - Lǒnggānxiàn # Yusseter: 25778
+	holding = none
+	1043.1.1 = {
+		holding = castle_holding # 隴干城, the seat of Deshun jun
+	}
 }
 
 12356 = {	# QINGSHUAI
@@ -119985,6 +120124,18 @@
 	rite = mu
 	holding = castle_holding
 	1000.1.1 = {
+		culture = goryeo
+	}
+}
+
+12785 = { # Hwaju - Hwaju # Yusseter: 14207
+	culture = balhae
+	rite = mu
+	holding = castle_holding
+	927.1.1 = {
+		culture = jurchen
+	}
+	973.1.1 = { # Goryeo walls Hwaju
 		culture = goryeo
 	}
 }

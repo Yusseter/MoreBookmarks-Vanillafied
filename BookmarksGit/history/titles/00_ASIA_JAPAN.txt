@@ -2576,6 +2576,87 @@ c_musashi = {
 
 
 }
+
+c_chichibu = { # Chichibu
+	701.1.1 = {
+		liege = "e_japan"
+	}
+	737.5.21 = {
+		holder = japanese_fujiwara_91 # Fujiwara Hokke Uona
+	}
+	783.8.27 = {
+		holder = japanese_fujiwara_212 # Fujiwara Hokke Fujinari
+	}
+	822.5.27 = {
+		holder = japanese_fujiwara_325 # Fujiwara Hokke Toyosawa
+	}
+	850.1.1 = {
+		holder = japanese_minamoto_saga_23 # Minamoto Makoto
+	}
+	869.2.13 = {
+		holder = japanese_ono_15 # Ono Tadanori
+	}
+	903.1.1 = {
+		holder = 10242131 # Ono Kanesada
+	}
+	936.1.1 = {
+		government = japan_feudal_government
+	}
+	945.1.1 = {
+		holder = 10242134 # Ono Tokinaka
+	}
+	970.1.1 = {
+		holder = 10242138 # Ono Tokisue
+	}
+	995.1.1 = {
+		holder = 12205003 # Ono Munehito
+	}
+	1010.1.1 = { # 1018.3.18 in history
+		holder = japanese_fujiwara_1575 # Fujiwara Hokke Kanemitsu
+	}
+	1037.1.1 = {
+		holder = 11004689 # Fujiwara Hokke Yukinori
+	}
+	1061.1.1 = {
+		holder = 10130353 # Ota Yukitaka
+	}
+	1121.1.1 = {
+		holder = 10130354 # Ota Yukimasa
+	}
+	1151.1.1 = {
+		holder = 12127800 # Shimokobe Yukiyoshi
+	}
+	1185.1.1 = {
+		holder = 12127801 # Shimokobe Yukihira
+	}
+	1215.1.1 = {
+		holder = japanese_nomoto_3 # Nomoto Tokikazu
+	}
+	1238.1.1 = {
+		holder = 10130385 # Nomoto Yukitoki
+	}
+	1258.1.1 = {
+		holder = 10130386 # Nomoto Tokimitsu
+	}
+	1278.1.1 = {
+		holder = 12135020 # Oyama Munenaga
+	}
+	1315.1.1 = {
+		holder = 12135025 # Oyama Sadatomo
+	}
+	1330.1.1 = {
+		holder = 12135030 # Oyama Hidetomo
+	}
+	1335.8.2 = {
+		holder = 12135035 # Oyama Tomosato
+	}
+	1346.5.4 = {
+		holder = 12135036 # Oyama Ujimasa
+	}
+	1355.8.31 = {
+		holder = 10011209 # Oyama Yoshimasa
+	}
+}
 c_kozuke = {
 	#867.1.1 = { change_development_level = 6 }
 	#1066.1.1 = { change_development_level = 9 }

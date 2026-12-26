@@ -23,6 +23,7 @@ trade_good_alum = {
 		c_tarum
 		c_maybud
 		c_mafaza
+		c_wuwei_china
 
 		# Yusseter 0
 		# Retain native eastern county potentials shadowed by this full-file override.
@@ -301,6 +302,8 @@ trade_good_medicaments = {
 		c_tmutarakan
 		c_korchev
 		c_qirat
+		c_lantian_china
+		c_wuwei_china
 		c_nankang
 		c_watukura
 
@@ -5144,6 +5147,7 @@ trade_good_cattle = {
 		c_tamran
 		c_huszt
 		c_kharagdiha
+		c_xingguo_china
 		c_kien_xuong
 		c_ly_nhan
 		c_julah
@@ -14390,6 +14394,7 @@ trade_good_grain = {
 		c_waramin
 		c_ujan
 		c_ghuta
+		c_lantian_china
 
 		c_chah
 		c_banakath
@@ -16609,6 +16614,7 @@ trade_good_iron = {
 		c_mchukwi
 		c_mandesh
 		c_tamran
+		c_xingguo_china
 		c_linjiang
 		c_shaowu
 
@@ -16753,6 +16759,7 @@ trade_good_iron = {
 		c_beshbalik
 		c_yinzhou
 		c_suizhou
+		c_jiazhou_ordos_china
 		c_otrar
 		c_oshrusana
 		c_khawas
@@ -17391,6 +17398,7 @@ trade_good_jade = {
 		c_urungqash
 		c_keriya
 		c_cherchen
+		c_lantian_china
 		c_yarkand
 		c_jingzhao
 
@@ -18710,6 +18718,7 @@ trade_good_millet = {
 		c_yuzhou
 		c_suining
 		c_suizhou
+		c_jiazhou_ordos_china
 		c_xiongzhou
 		c_weizhou
 		c_chanzhou_china
@@ -19359,6 +19368,8 @@ trade_good_rice = {
 		c_tib
 		c_nasibin
 		c_kharagdiha
+		c_wuwei_china
+		c_xingguo_china
 
 
 
@@ -21478,6 +21489,8 @@ trade_good_silk = {
 		c_yazd
 		c_maybud
 		c_kharagdiha
+		c_lantian_china
+		c_wuwei_china
 		c_kien_xuong
 		c_hong
 		c_quoc_oai
@@ -21740,6 +21753,7 @@ trade_good_silver = {
 		c_nuqan
 		c_walashgird
 		c_andarab
+		c_xingguo_china
 		c_shaowu
 		c_kangzhou
 		c_gemer
@@ -25634,6 +25648,7 @@ trade_good_wood = {
 		c_barkul
 		c_kollug
 		c_urumqi
+		c_jiazhou_ordos_china
 		c_SW_huangtouguo
 		c_SW_xinghuangtou
 
@@ -28974,6 +28989,8 @@ trade_good_tea = {
 		c_jinju
 		c_namhsan
 		c_hopang
+		c_wuwei_china
+		c_xingguo_china
 		c_nankang
 
 
@@ -30580,6 +30597,7 @@ trade_good_beeswax = {
 		c_yov
 		c_tuluchezeva
 		c_sura
+		c_lantian_china
 		c_murom
 		c_bejaia
 		c_eman_boli

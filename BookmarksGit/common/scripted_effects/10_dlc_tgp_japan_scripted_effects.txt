@@ -1395,18 +1395,18 @@ assign_japanese_house_name_options_effect = {
 		}
 		### MUSASHI
 		1 = { # ADACHI
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Adachi TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Adachi TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Adachi }
 		}
 		1 = { # ASAMI
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Asami TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Asami TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Asami }
 		}
 		1 = { # CHICHIBU
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Chichibu TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Chichibu TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Chichibu }
 		}
 		1 = { # INAGE
@@ -1415,13 +1415,13 @@ assign_japanese_house_name_options_effect = {
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Inage }
 		}
 		1 = { # INOMATA
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Inomata TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Inomata TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Inomata }
 		}
 		1 = { # KANEKO
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Kaneko TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Kaneko TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Kaneko }
 		}
 		1 = { # KASAI
@@ -1430,13 +1430,13 @@ assign_japanese_house_name_options_effect = {
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Kasai }
 		}
 		1 = { # KASUKABE
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Kasukabe TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Kasukabe TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Kasukabe }
 		}
 		1 = { # KAWAGOE
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Kawagoe TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Kawagoe TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Kawagoe }
 		}
 		1 = { # KAWASAKI
@@ -1445,33 +1445,33 @@ assign_japanese_house_name_options_effect = {
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Kawasaki }
 		}
 		1 = { # KUMAGAI
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Kumagai TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Kumagai TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Kumagai }
 		}
 		1 = { # HATAKEYAMA
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Hatakeyama TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Hatakeyama TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Hatakeyama }
 		}
 		1 = { # HIKI
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Hiki TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Hiki TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Hiki }
 		}
 		1 = { # HIRUKAWA
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Hirukawa TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Hirukawa TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Hirukawa }
 		}
 		1 = { # INAZAWA
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Inazawa TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Inazawa TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Inazawa }
 		}
 		1 = { # MOKUSAI
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Mokusai TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Mokusai TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Mokusai }
 		}
 		1 = { # MURAYAMA
@@ -1480,18 +1480,18 @@ assign_japanese_house_name_options_effect = {
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Murayama }
 		}
 		1 = { # NARITA
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Narita TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Narita TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Narita }
 		}
 		1 = { # NOMOTO
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Nomoto TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Nomoto TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Nomoto }
 		}
 		1 = { # NOYO
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Noyo TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Noyo TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Noyo }
 		}
 		1 = { # OI
@@ -1525,8 +1525,8 @@ assign_japanese_house_name_options_effect = {
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Yokoyama }
 		}
 		1 = { # YOMODA
-			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Yomoda TITLE = title:c_musashi } }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			trigger = { japan_house_name_county_trigger = { FLAG = flag:dynn_Yomoda TITLE = title:c_chichibu } }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Yomoda }
 		}
 		### NAGATO
@@ -2270,11 +2270,11 @@ assign_japanese_house_name_options_effect = {
 			trigger = {
 				OR = {
 					japan_house_name_county_trigger = { FLAG = flag:dynn_Furuichi TITLE = title:c_echigo }
-					japan_house_name_county_trigger = { FLAG = flag:dynn_Furuichi TITLE = title:c_musashi }
+					japan_house_name_county_trigger = { FLAG = flag:dynn_Furuichi TITLE = title:c_chichibu }
 				}
 			}
 			japanese_new_house_name_modifiers = { TITLE = title:c_echigo }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_HonjO_ }
 		}
 		1 = { # HIRAGA
@@ -2303,11 +2303,11 @@ assign_japanese_house_name_options_effect = {
 			trigger = {
 				OR = {
 					japan_house_name_county_trigger = { FLAG = flag:dynn_Kodama TITLE = title:c_hoki }
-					japan_house_name_county_trigger = { FLAG = flag:dynn_Kodama TITLE = title:c_musashi }
+					japan_house_name_county_trigger = { FLAG = flag:dynn_Kodama TITLE = title:c_chichibu }
 				}
 			}
 			japanese_new_house_name_modifiers = { TITLE = title:c_hoki }
-			japanese_new_house_name_modifiers = { TITLE = title:c_musashi }
+			japanese_new_house_name_modifiers = { TITLE = title:c_chichibu }
 			add_to_variable_list = { name = japanese_house_names target = flag:dynn_Kodama }
 		}
 		1 = { # NAKAMURA

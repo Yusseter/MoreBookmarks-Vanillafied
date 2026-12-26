@@ -11325,6 +11325,755 @@ c_jingzhao = {
 	}
 }
 
+c_lantian_china = { # Lántián
+	#Cao Wei
+	222.1.1 = { #Yan Fei - administrator
+		holder = 1406123 # Langya Yan Fei
+	}
+	#
+	249.1.1 = { #Chen Tai - made inspector
+		holder = 1406789 # Tai
+	}
+	#
+	#Northern Wei
+	433.3.3 = { #Tuoba Fan - made garrison Chang'an
+		holder = 1415324 # Fan Tuoba
+	}
+	447.8.27 = { #Tuoba Liang - made prefect
+		holder = 1415325 # Heliang Tuoba
+	}
+	#
+	480.1.1 = { #Yuan Huai - prefect
+		holder = 1416281 # Sili Yuan
+	}
+	#
+	498.1.1 = { #Yuan Huai - prefect
+		holder = 1416281 # Sili Yuan
+	}
+	#
+	512.1.1 = { #Yuan Chang - prefect around this time
+		holder = 1415718 # Chang Tuoba
+	}
+	515.8.6 = { #Lu Chang - prefect until death
+		holder = 1409772 # Lu Chang
+	}
+	515.12.1 = { #Li Shao - made prefect
+		holder = longxi_li_0050 # Shao
+	}
+	517.1.1 = { #Yuan Shao - prefect during Empress Ling regency
+		holder = 1415351 # Ani Tuoba
+	}
+	519.1.1 = { #Yuan Zhi - prefect at some point
+		holder = 1416386 # Zhi Tuoba
+	}
+	#
+	#Western Wei
+	537.11.1 = { #Cui Shuo - made prefect
+		holder = 1407724 # Cuī Shiyue
+	}
+	#
+	#Sui
+	581.3.4 = {
+		holder = 247725 liege = d_yongxing # Yusseter: d_xijing_china
+	}
+	604.8.13 = {
+		holder = 247726 # Hongnong Yang Ying
+	}
+	617.12.18 = {
+		holder = 247728 # Hongnong Yang You
+	}
+	#Tang
+	618.6.18 = {
+		holder = longxi_li_0635 # Longxi Li Yuan
+	}
+	626.9.4 = {
+		holder = longxi_li_0646 # Longxi Li Shimin
+	}
+	649.7.10 = {
+		holder = longxi_li_0781 # Longxi Li Zhi
+	}
+	683.12.27 = { # Zhongzong
+		holder = longxi_li_0850 # Longxi Li Xian
+	}
+	684.2.27 = {
+		holder = longxi_li_0856 # Longxi Li Xulun
+	}
+	690.10.16 = {
+		holder = 217704 # Wu Zhao
+	}
+	705.12.16 = { # again
+		holder = longxi_li_0850 # Longxi Li Xian
+	}
+	710.7.3 = {
+		holder = longxi_li_0855 # Longxi Li Chongmao
+	}
+	710.7.8 = {
+		holder = longxi_li_0856 # Longxi Li Xulun
+	}
+	712.9.8 = {
+		holder = longxi_li_0952 # Longxi Li Longji
+	}
+	750.1.28 = {
+		government = celestial_government
+	}
+	756.8.12 = {
+		holder = longxi_li_0963 # Longxi Li Sisheng
+	}
+	762.5.16 = {
+		holder = longxi_li_0964 # Longxi Li Chu
+	}
+	766.1.1 = {
+		change_development_level = 20
+	}
+	779.5.23 = {
+		holder = longxi_li_0965 # Longxi Li Kuo
+	}
+	805.2.25 = {
+		holder = longxi_li_0966 # Longxi Li Song
+	}
+	805.9.5 = {
+		holder = longxi_li_0967 # Longxi Li Chun
+	}
+	820.2.14 = {
+		holder = longxi_li_0973 # Longxi Li You
+	}
+	824.2.25 = {
+		holder = longxi_li_0974 # Longxi Li Zhan
+	}
+	827.1.9 = {
+		holder = longxi_li_0984 # Longxi Li Han
+	}
+	840.2.10 = {
+		holder = longxi_li_0993 # Longxi Li Chan
+	}
+	846.4.22 = {
+		holder = longxi_li_1035 # Longxi Li Yi
+	}
+	859.9.7 = {
+		holder = longxi_li_1036 # Longxi Li Wen
+	}
+	873.8.15 = {
+		holder = longxi_li_1041 # Longxi Li Yan
+	}
+	#Qi
+	881.1.8 = { #Huang Chao
+		holder = bookmark_huang_chao liege = e_huang_qi
+	}
+	#Tang
+	881.5.6 = { #control over capital briefly restored
+		holder = longxi_li_1041 liege = d_yongxing # Yusseter: d_xijing_china
+	}
+	#Qi
+	881.5.11 = { #Huang Chao
+		holder = bookmark_huang_chao liege = e_huang_qi
+	}
+	#Tang
+	883.5.18 = { #Li Keyong retakes the capital
+		holder = longxi_li_1041 liege = d_yongxing # Yusseter: d_xijing_china
+	}
+	888.4.20 = {
+		holder = longxi_li_1047 # Longxi Li Jie
+	}
+	900.12.1 = { #Li You
+		holder = longxi_li_1048 # Longxi Li You
+	}
+	901.1.24 = {
+		holder = longxi_li_1047 # Longxi Li Jie
+	}
+	#Later Liang
+	904.4.8 = { #Han Jian
+		holder = 1401060 # Han Jian
+	}
+	905.1.1 = {
+		change_development_level = 14
+	}
+	906.6.26 = { #Wang Chongshi
+		holder = 1404414 # Changdu Wang Chongshi
+	}
+	909.5.26 = { #Liu Zhijun
+		holder = 1401175 # Peixian Liu Zhijun
+	}
+	914.3.6 = { #Kang Huaiying
+		holder = 1401441 # Kang Huaizhen
+	}
+	918.1.1 = { #Zhang Jun # 918.7.25 in history
+		holder = 1404256 # Zhang Jun
+	}
+	#Later Tang
+	926.1.1 = { #Zhang Cunhui
+		holder = 1404420 # Zhang Zunhui
+	}
+	927.11.20 = { #Zhang Jun
+		holder = 1404256 # Zhang Jun
+	}
+	928.3.9 = { #Zhang Cunhui
+		holder = 1404420 # Zhang Zunhui
+	}
+	929.6.20 = { #Suo Baitong
+		holder = qingyuan_suo_003 # Zitong
+	}
+	930.5.23 = { #Wang Sitong
+		holder = 1401183 # Wang Sitong
+	}
+	931.7.26 = { #Li Congke
+		holder = 1412361 # Congke Wang
+	}
+	932.8.24 = { #Wang Sitong
+		holder = 1401183 # Wang Sitong
+	}
+	934.5.9 = { #An Chongba
+		holder = 1401223 # An Chongba
+	}
+	935.3.7 = { #Li Jingzhou - prefect until 936.8.22
+		holder = 1401791 # An Jingzhou
+	}
+	936.1.1 = {
+		change_development_level = 10
+	}
+	936.8.22 = {
+		holder = 1412361 # Congke Wang
+	}
+	#Later Jin
+	937.1.11 = {
+		holder = 1412375 # Jingtang Shi
+	}
+	938.11.5 = { #An Shenqi
+		holder = 1412427 # Shenqi An
+	}
+	942.2.8 = { #Seng Weihan
+		holder = 1401919 # Sang Weihan
+	}
+	943.4.8 = { #Zhao Ying
+		holder = 1401082 # Zhao Ying
+	}
+	944.5.16 = { #An Yanwei
+		holder = guoxian_an_001 # Guoxian An Yanwei
+	}
+	946.2.23 = { #Zhao Zaili
+		holder = 1401219 # Zaili
+	}
+	947.1.11 = {
+		government = steppe_admin_government
+	}
+	#Liao
+	947.2.20 = { #Zhang Yanchao
+		holder = 1412505 # Yanchao Zhang
+	}
+	947.7.1 = {
+		government = celestial_government
+	}
+	#Later Han
+	947.8.2 = { #Zhao Kuangzan
+		holder = 1400363 # Zhao Mei
+	}
+	947.11.16 = { #Zhang Jun
+		holder = 1406092 # Wang Jun
+	}
+	#Rebellion
+	948.5.5 = { #Zhao Siwan
+		holder = 1404415 # Zhao Siwan
+	}
+	#Later Han
+	949.8.7 = { #Guo Congyi
+		holder = 1412465 # Congyi Guo
+	}
+	#Later Zhou
+	951.9.26 = { #Li Hongxin
+		holder = 1400979 # Li Hongxin
+	}
+	952.4.9 = { #Huo Guangye
+		holder = 1404418 # Zhai Guangye
+	}
+	952.11.2 = { #Yuan Yi
+		holder = 1404390 # Xiayi Yuan Yi
+	}
+	954.2.22 = { #Wang Renqiao
+		holder = 1400459 # Taiyuan Wang Renhao
+	}
+	954.8.4 = { #Liu Ci
+		holder = yuancheng_liu_001 # Ci
+	}
+	956.1.27 = { #no jiedushi known
+		holder = 1401283 # Chai Rong
+	}
+	956.7.15 = { #Wang Yanchao
+		holder = 1400343 # Wang Yanchao
+	}
+	959.7.21 = { #Li Hongyi
+		holder = 1400982 # Li Hongwei
+	}
+	#Song
+	961.1.1 = { #Wang Yanchao
+		holder = 1400343 # Wang Yanchao
+	}
+	964.1.1 = { #Wu Tingzuo
+		holder = 1401026 # Taiyuan Wu Tingzuo
+	}
+	971.5.20 = { #Zhao Guangmei
+		holder = zhuojun_zhao_008 # Zhuojun Zhao Kuangmei
+	}
+	976.11.21 = { #Xu Zhongxuan
+		holder = yidu_xu_001 # Zhongxuan
+	}
+	977.1.1 = {
+		holder = 217722 # Zhuojun Zhao Kuangyi
+	}
+	980.1.1 = { #Wei Yu - made prefect
+		holder = julu_wei_245 # Yu
+	}
+	981.1.9 = { #Li Zhun - prefect in 982.7.18
+		holder = song_li_007 # Lǐ Rui
+	}
+	984.8.29 = {
+		holder = 217722 # Zhuojun Zhao Kuangyi
+	}
+	994.7.1 = { #Zhang Qixian - prefect around this time
+		holder = yuanqu_zhang_004 # Qixian
+	}
+	994.9.1 = {
+		holder = 217722 # Zhuojun Zhao Kuangyi
+	}
+	997.5.8 = {
+		holder = xiaoyi_zhao_002 # Changyan
+	}
+	1000.1.1 = {
+		holder = 217723 # Zhuojun Zhao Dechang
+	}
+	1001.5.13 = { #Lei Youzhong - made prefect
+		holder = heyang_lei_003 # Youzhong
+	}
+	1002.3.13 = { #Zhang Qixian - made prefect
+		holder = yuanqu_zhang_004 # Qixian
+	}
+	1002.11.28 = {
+		holder = 217723 # Zhuojun Zhao Dechang
+	}
+	1003.5.28 = { #Xiang Minzhong - prefect until 1005.10.7
+		holder = kaifeng_xiang_004 # Minzhong
+	}
+	1005.10.7 = {
+		holder = 217723 # Zhuojun Zhao Dechang
+	}
+	1011.4.1 = { #Chen Ruozhuo - prefect around this time
+		holder = 1401664 # Lulong Chen Ruozhuo
+	}
+	1011.6.1 = {
+		holder = 217723 # Zhuojun Zhao Dechang
+	}
+	1012.1.1 = { #Zhou Qi - prefect in 1014.1.27
+		holder = 1801690 # Zuoping Zhou Qi
+	}
+	1013.9.17 = { #Chen Yaozi - made prefect
+		holder = langzhong_chen_065 # Yaozi
+	}
+	1015.3.21 = {
+		holder = 217723 # Zhuojun Zhao Dechang
+	}
+	1015.9.8 = { #Li Di - made prefect
+		holder = juancheng_li_004 # Di
+	}
+	1016.3.18 = { #Kou Zhun - made prefect
+		holder = shanggu_kou_223 # Zhun
+	}
+	1019.7.3 = { #Zhu Xuan - prefect until 1020.10.3
+		holder = tianchang_zhu_004 # Xun
+	}
+	1020.10.3 = {
+		holder = 217723 # Zhuojun Zhao Dechang
+	}
+	1022.3.23 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1024.1.1 = { #Zhao Zhen - prefect around this time
+		holder = shanfu_zhao_004 # Zhen
+	}
+	1026.1.1 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1026.7.1 = { #Cao Wei - prefect around this time
+		holder = 1401307 # Wei
+	}
+	1026.10.1 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1028.7.1 = { #Wang Shu - made prefect
+		holder = henan_wang_004 # Shu
+	}
+	1029.3.3 = { #He Ze - prefect in 1029.3.4
+		holder = yongkang_hu_004 # Ze
+	}
+	1029.11.9 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1031.8.13 = { #Zhao He - prefect around this time
+		holder = fengqiu_zhao_03 # He
+	}
+	1031.11.19 = { #Wang Bowen - prefect until 1032.8.13
+		holder = jiyin_wang_003 # Bowen
+	}
+	1032.1.1 = {
+		change_development_level = 14
+	}
+	1033.5.25 = { #Chen Yaozuo - made prefect
+		holder = langzhong_chen_032 # Yaozuo
+	}
+	1033.8.17 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1033.8.20 = { #Fan Yong - made pre
+		holder = taiyuan_fan_005 # Yong
+	}
+	1035.4.8 = { #Chen Yaozuo - prefect in 1035.9.24
+		holder = langzhong_chen_032 # Yaozuo
+	}
+	1036.4.18 = { #Du Yan - made prefect
+		holder = shanyin_du_004 # Yan
+	}
+	1037.1.1 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1037.6.16 = { #Chen Zhizhong - prefect until 1038.4.8
+		holder = nanchang_chen_005 # Zhizhong
+	}
+	1038.4.8 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1039.1.8 = { #Xia Song - made prefect
+		holder = dean_xia_004 # Song
+	}
+	1039.8.21 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1039.8.27 = { #Du Yan - made prefect
+		holder = shanyin_du_004 # Yan
+	}
+	1040.4.25 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1040.5.7 = { #Fan Zhongyan - made prefect
+		holder = wuxian_fan_007 # Zhongyan
+	}
+	1040.6.11 = { #Gao Ruona - made prefect
+		holder = 1800796 # Yuji Wang Ruona
+	}
+	1040.7.6 = { #Xia Song - made prefect
+		holder = dean_xia_004 # Song
+	}
+	1041.7.5 = { #Fan Yong - made prefect
+		holder = taiyuan_fan_005 # Yong
+	}
+	1041.12.30 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1042.6.25 = { #Zhang Kai - made prefect
+		holder = linpu_zhang_040 # Kui
+	}
+	1043.5.18 = { #Wu Zunlu - made prefect
+		holder = danyang_wu_005 # Zunlu
+	}
+	1043.10.2 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1044.3.23 = { #Zheng Jian - made prefect
+		holder = xingyang_zheng_285 # Jian
+	}
+	1046.3.12 = { #Cheng Lin - made prefect
+		holder = zhongshan_cheng_064 # Lin
+	}
+	1047.6.4 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1048.6.7 = { #Xia Anqi - prefect around this time
+		holder = dean_xia_005 # Anqi
+	}
+	1049.2.15 = { #Cheng Kan - prefect around this time
+		holder = yangdi_cheng_004 # Kan
+	}
+	1049.6.3 = { #Wang Gongchen - made prefect
+		holder = 1801835 # Gongshou
+	}
+	1049.8.13 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1050.5.1 = { #Lü Gongchuo - prefect around this time
+		holder = henan_lv_034 # Gongchuo
+	}
+	1050.9.1 = { #Wu Yu - prefect until father's death
+		holder = pucheng_wu_004 # Yu
+	}
+	1050.11.19 = { #Yan Shu - prefect around this time
+		holder = gaoan_yan_005 # Shu
+	}
+	1053.9.26 = { #Wen Yanbo - made prefect
+		holder = pingyang_jing_108 # Yanbo
+	}
+	1055.7.8 = { #Wang Gongchen - made prefect
+		holder = 1801835 # Gongshou
+	}
+	1057.1.1 = { #Liang Shi - prefect around this time
+		holder = 1803407 # Liáng Shi
+	}
+	1059.1.1 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1060.9.28 = { #Liu Chang - made prefect
+		holder = xinyu_liu_015 # Chang
+	}
+	1063.8.27 = {
+		holder = han_8052 # Zhuojun Zhao Zongshi
+	}
+	1063.8.27 = { #He Tan - prefect around this time
+		holder = lingzhou_he_001 # Hé Tan
+	}
+	1065.1.1 = { #Wen Yanbo - prefect around this time
+		holder = pingyang_jing_108 # Yanbo
+	}
+	1065.6.1 = { #Wang Tao - prefect around this time
+		holder = wannian_wang_004 # Wáng Tao
+	}
+	1066.10.26 = { #Wang Juyuan - prefect around this time
+		holder = 1802030 # Zhending Wang Juyuan
+	}
+	1070.8.25 = { #Sima Guang - made prefect # 1070.11.1 in history
+		holder = han_7308 # Guang
+	}
+	1071.3.9 = { #Wang Guangyuan - made prefect
+		holder = chengan_wang_006 # Guangyuan
+	}
+	1071.4.9 = { #Guo Kui - made prefect
+		holder = julu_guo_005 # Kui
+	}
+	1071.5.28 = { #Zeng Gongliang - made prefect
+		holder = jinjiang_zeng_006 # Gongliang
+	}
+	1072.4.19 = { #Li Suzhi - made prefect
+		holder = juancheng_li_036 # Suzhi
+	}
+	1073.9.2 = { #Wen Yanbo - made prefect
+		holder = pingyang_jing_108 # Yanbo
+	}
+	1077.10.22 = { #Lü Gongru - made prefect
+		holder = henan_lv_037 # Lǚ Gongru
+	}
+	1082.3.16 = { #Deng Wan - prefect until 1082.6.7
+		holder = zhongjiang_deng_009 # Wan
+	}
+	1085.5.20 = { #Deng Wan - made prefect
+		holder = zhongjiang_deng_009 # Wan
+	}
+	1085.7.10 = {
+		holder = 217727 # Zhuojun Zhao Yong
+	}
+	1086.1.6 = { #Chen Anshi - made prefect
+		holder = heyang_chen_005 # Anshi
+	}
+	1087.1.25 = { #Zeng Xiaokuan - made prefect
+		holder = jinjiang_zeng_007 # Xiaokuan
+	}
+	1087.6.5 = { #Han Zhen - made prefect
+		holder = lingshou_han_057 # Zhen
+	}
+	1089.10.28 = { #Li Qingchen - made prefect
+		holder = anyang_li_004 # Qingchen
+	}
+	1091.9.23 = { #Cai Jing - made prefect
+		holder = 1801425 # Cài Jing
+	}
+	1092.5.9 = {
+		holder = 217727 # Zhuojun Zhao Yong
+	}
+	1092.10.9 = { #Deng Runfu - made prefect
+		holder = nancheng_deng_017 # Runfu
+	}
+	1093.6.14 = { #Wang Zhen - made prefect
+		holder = 1803198 # Wáng Zhen
+	}
+	1094.3.24 = { #Wang Anli - made prefect
+		holder = linchuan_wang_009 # Anli
+	}
+	1095.1.1 = {
+		holder = 217727 # Zhuojun Zhao Yong
+	}
+	1096.2.17 = { #Xie Jingwen - prefect until 1097.6.20
+		holder = fuyang_xie_014 # Jingwen
+	}
+	1097.6.20 = {
+		holder = 217727 # Zhuojun Zhao Yong
+	}
+	1098.2.20 = { #Lü Jiawen - made prefect
+		holder = henan_lv_049 # Jiawen
+	}
+	1098.4.30 = { #Hu Zonghui - made prefect
+		holder = jinling_hu_048 # Zonghui
+	}
+	1098.7.13 = { #Yu Ce - made prefect
+		holder = qiantang_yu_002 # Ce
+	}
+	1099.10.20 = { #Lu Shimin - prefect in 1099.10.23
+		holder = yuhang_lu_006 # Lù Shimin
+	}
+	1100.1.1 = {
+		holder = 217727 # Zhuojun Zhao Yong
+	}
+	1100.2.23 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1100.11.6 = { #Cai Jing - made prefect
+		holder = 1801425 # Cài Jing
+	}
+	1100.12.3 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1101.4.17 = { #Yu Ce - prefect around this time
+		holder = qiantang_yu_002 # Ce
+	}
+	1101.5.30 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1104.1.1 = { #Hu Zonghui - prefect around this time
+		holder = jinling_hu_048 # Zonghui
+	}
+	1105.1.1 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1107.7.1 = { #Wang Xiang - prefect around this time
+		holder = wannian_wang_008 # Ning
+	}
+	1108.1.1 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1109.1.1 = { #Qiang Yuanming - made prefect
+		holder = qiantang_qiang_004 # Yuanming
+	}
+	1110.1.1 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1110.6.9 = { #Xu Churen - prefect in 1110
+		holder = gure_xu_001 # Churen
+	}
+	1111.1.1 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1111.9.1 = { #Jia Yan - prefect in Zhenghe era
+		holder = luoyang_jia_149 # Yan
+	}
+	1112.1.1 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1112.11.1 = { #He Shu - prefect around this time
+		holder = pucheng_he_001 # Shu
+	}
+	1113.1.1 = { #Xi Dan - made prefect
+		holder = henan_xi_004 # Dan
+	}
+	1118.1.1 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1120.1.1 = { #Ren Liang - prefect around this time
+		holder = ruyang_ren_001 # Liang
+	}
+	1126.3.1 = { #郭琰
+		holder = zhuojun_zhao_284 # Zhuojun Zhao Dan
+	}
+	#Jin
+	1129.11.12 = { #娄室攻取
+		holder = jurchen471 # Losi
+	}
+	1130.5.16 = { #张浚 recovered # 1130.9.17 in history
+		holder = song_general_024 # Zhāng Jun
+	}
+	1130.10.21 = { #富平之战
+		holder = jurchen119 # Erido
+		government = meritocratic_government
+	}
+	1131.1.26 = { #兀朮
+		holder = jurchen112 # Uju
+	}
+	1131.11.1 = {
+		government = celestial_government
+	}
+	#Qi
+	1132.5.15 = { #Liu Yi - made prefect
+		holder = fucheng_liu_005 # Yi
+	}
+	#Jin
+	1135.2.9 = { # Jin Xizong Wanyan Dan
+		holder = jurchen97 # Shosu
+		government = meritocratic_government
+	}
+	1146.1.1 = { # Wendihan Puri - made prefect
+		holder = yilimin_wendihan_001 # Pulite
+	}
+	1149.1.1 = {
+		holder = jurchen113 # Bote
+	}
+	1150.1.9 = { # Hailing Shuren Wanyan Liang
+		holder = jurchen79 # Digunai
+	}
+	1153.1.1 = { # Wanyan Zongyin - prefect at some point
+		holder = jurchen340 # Alihan
+	}
+	1156.1.1 = {
+		holder = jurchen79 # Digunai
+	}
+	1156.6.1 = { # Zhang Zhongyan
+		holder = jurchen1457 # 張5 Zhongyan
+	}
+	1158.1.1 = {
+		holder = jurchen1321 # Puliha
+	}
+	1162.1.1 = {
+		holder = jurchen1248 # Seyi
+	}
+	1165.1.1 = {
+		holder = jurchen1238 # Hahi
+	}
+	1169.1.1 = {
+		holder = jurchen163 # Sungge
+	}
+	1170.1.1 = {
+		holder = jurchen1300 # Abusha
+	}
+	1189.1.1 = {
+		holder = jurchen346 # Bahi
+	}
+	1200.1.1 = {
+		holder = jurchen175 # Xingsheng
+	}
+	1204.1.1 = {
+		holder = jurchen37 # Dagibu
+	}
+	1224.1.14 = { #Jin Aizong Wanyan Shouxu
+		holder = jurchen129 # Ninggasu
+	}
+	#Yuan
+	1225.6.20 = {
+		liege = d_yongxing # Yusseter: d_xijing_china
+	}
+	1225.6.20 = {
+		holder = 1413469 # Chucai Yelü
+		government = feudal_government
+	}
+	1230.1.1 = {
+		government = steppe_admin_government
+	}
+	1244.6.20 = {
+		holder = Chucai1 # Yelü Zhu succeeds his father Chucai
+	}
+	1271.1.1 = {
+		government = celestial_government
+	}
+	1276.3.17 = {
+		holder = Chucai3 # Yelü Jingqing succeeds his father Zhu
+	}
+	1298.8.22 = {
+		holder = Chucai5 # Yelü Ruan succeeds his father Jingqing
+	}
+	1329.9.18 = {
+		holder = Chucai7 # Yelü Abaoji succeeds his father Ruan
+	}
+}
+
 c_xianyang_china = { # Qiánzhōu
 	#武功
 	#乾州 (-1072.11.13) 續資治通鑑長編/卷239
@@ -13372,6 +14121,130 @@ c_shizhou = {
 	}
 	1336.8.16 = {
 		holder = JurchenYangHanMB17  # Zhiwen (son of Jifu)
+	}
+}
+
+c_jiazhou_ordos_china = { # Jiāzhōu
+	#Tang
+	750.1.1 = { #Tuoba Chenglan
+		holder = 1415024 # Chenglan Tuoba
+	}
+	750.1.28 = {
+		government = celestial_government
+	}
+	765.1.1 = { #Tuoba Chaoguang
+		holder = 1415025 liege = h_china
+	}
+	766.1.1 = {
+		change_development_level = 10
+	}
+	780.1.1 = { #Tuoba Qianhui
+		holder = 1415026 # Qianhui Tuoba
+	}
+	#
+	865.1.1 = { #Li Yanyuan
+		holder = 1401450 liege = d_xiasui # Yusseter: d_xiazhou_china
+	}
+	867.1.1 = { #Cai Xun - prefect at some point
+		holder = 1801334 # Cài Xun
+	}
+	869.1.1 = { #Hu Mou
+		holder = 1401451 # Hu Rangwo
+	}
+	874.1.1 = { #Li Xuanli
+		holder = longxi_li_0877 # Longxi Li Xuanli
+	}
+	880.11.6 = { #Zhuge Shuang
+		holder = 1400617 # Zhuge Shuang
+	}
+	881.1.1 = { #Li Sigong
+		holder = 1415030 # Sigong Tuoba
+	}
+	881.8.29 = { #Li Renyan - prefect since 882.8.29 until death.
+		holder = 1415040 # Renyan Tuoba
+	}
+	900.7.25 = {
+		government = meritocratic_government
+	}
+	936.1.1 = {
+		change_development_level = 14
+	}
+	#Later Liang, Later Tang, Later Jin, Later Han
+	939.1.1 = { #Li Yijing - prefect since his father's death until death
+		holder = 1415041 # Yijing Tuoba
+	}
+	#Later Zhou
+	955.1.1 = { #Li Guangyan
+		holder = 206642 liege = k_xia_china
+	}
+	#Xi Xia
+	977.12.28 = {
+		holder = TangutClans10 # Pilu
+	}
+	#Song
+	981.1.1 = { #Li Jipeng
+		liege = d_xiasui # Yusseter: d_xiazhou_china
+	}
+	1005.6.7 = {
+		holder = TangutClans11 # Deming
+	}
+	1032.1.1 = {
+		change_development_level = 16
+	}
+	1033.9.14 = {
+		holder = TangutClans12 # Yaogu
+	}
+	1039.1.1 = {
+		liege = d_xiasui # Yusseter: d_xiazhou_china
+	}
+	1062.4.25 = {
+		holder = TangutClans13 # Bingchang
+	}
+	1093.7.8 = {
+		holder = TangutClans14 # Qianshun
+	}
+	1097.1.1 = { # Jialu retaken by the Song, Jinning jun 1099 under Hedong
+		#de_jure_liege = d_xihe # Yusseter
+	}
+	1123.2.19 = {
+		holder = TangutClans15 # Dewang
+	}
+	1150.8.11 = {
+		holder = TangutClans16 # Zhongsun
+	}
+	1179.12.3 = {
+		holder = TangutClans17 # Rensong
+	}
+	1206.5.27 = {
+		holder = TangutClans18 # Guangyan
+	}
+	1218.5.1 = { # Jiazhou moved from Hedong North to Yan'an fu
+		#de_jure_liege = d_fufang_yanzhou_china # Yusseter
+	}
+	1220.1.28 = {
+		government = feudal_government
+	}
+	1225.1.1 = {
+		government = meritocratic_government
+		liege = d_yongxing # Yusseter: d_xijing_china
+	}
+	1230.1.1 = {
+		government = steppe_admin_government
+	}
+	1231.10.15 = {
+		holder = TangutClans19 # Zunxu
+	}
+	1258.3.22 = {
+		holder = TangutClans20 # Tingjian
+	}
+	1271.1.1 = {
+		government = celestial_government
+	}
+	1285.8.4 = {
+		holder = TangutClans21 # Sachen
+	}
+	1311.11.29 = {
+		holder = TangutClans22 # Yungching (alive past 1337)
 	}
 }
 
@@ -25379,6 +26252,436 @@ c_lujiang = {
 	}
 	1317.2.9 = {
 		holder = DeqingDingHanMB30  # Yuanzong (son of Guangfu)
+	}
+}
+
+c_wuwei_china = { # Rúxū
+	#Eastern Han
+	180.1.1 = { #Lu Zhi - administrator at some point
+		holder = 1409675 # Lu Zhi
+	}
+	#
+	#Cao Wei
+	255.1.1 = { #Li Ying - administrator at some point
+		holder = 1406302 # Liaodong Li Yin
+	}
+	#
+	#Western Jin
+	275.1.1 = { #Yan Mo - administrator around this time
+		holder = 1406128 # Langya Yan Mo
+	}
+	#
+	#Eastern Jin
+	326.1.1 = { #Tao Zhan - administrator until 328.2.27
+		holder = 1800615 # Xunyang Tao Zhan
+	}
+	#
+	#Southern Liang
+	548.2.17 = { #Xiao Fan - made inspector
+		holder = 1402732 # Fan
+	}
+	#
+	#Northern Qi
+	556.1.1 = { #Fei Zihui - made prefect
+		holder = 1800261 # Bohai Feng Sao
+	}
+	#
+	#Southern Chen
+	576.7.17 = { #Chen Shujian - made inspector
+		holder = 1406897 # Shujian
+	}
+	#
+	577.8.3 = { #Chen Boyi - made inspector
+		holder = 1406878 # Boyi
+	}
+	#
+	#Sui
+	#
+	602.1.1 = { #Yang Ju - made prefect
+		holder = 1400774 # Ju
+	}
+	#
+	#Tang
+	690.1.1 = { #Shen Chengfu - prefect around this time
+		holder = 1802268 # Chengfu
+	}
+	693.1.1 = { #Li Qianli - prefect around this time
+		holder = longxi_li_0698 # Longxi Li Ren
+	}
+	696.1.1 = { #Bi Jing - prefect at some point
+		holder = dongping_bi_011 # Jing
+	}
+	#
+	701.1.1 = { #Gao Yi - prefect at some point
+		holder = bohai_gao_220 # Bohai Gao Yi
+	}
+	704.3.17 = { #Li Jiongxiu - made prefect
+		holder = longxi_li_0224 # Wuyang fang Longxi Li Jiongxiu
+	}
+	#
+	711.9.1 = { #Yuan Chong - prefect around this time
+		holder = 1802583 # Xianshi Yao Yuanchong
+	}
+	750.1.28 = {
+		government = celestial_government
+	}
+	766.1.1 = {
+		change_development_level = 16
+	}
+	#
+	769.1.1 = {
+		holder = bohai_ouyang_037 # Jia
+	}
+	#
+	775.1.1 = { #Sun Hui - prefect around this time
+		holder = 1800453 # Hui
+	}
+	#
+	789.1.1 = { #Pei Jing - prefect around this time
+		holder = 1407308 # Jing
+	}
+	#
+	810.1.1 = { #Sun Gong'ai - made prefect # 843.10.11 in history
+		holder = 1800456 # Gong'ai
+	}
+	#
+	851.5.29 = { #Lu Fan - prefect in 859.11.13
+		holder = 1404398 # Lu Fan
+	}
+	#
+	862.1.1 = { #Linghu Tao
+		holder = 1404168 liege = d_huainan # Yusseter: d_huainan_china
+	}
+	869.2.19 = { #Ma Ju
+		holder = 1406388 # Ma Ju
+	}
+	870.1.1 = { #Li Yu
+		holder = longxi_li_1457 # Wei
+	}
+	875.3.12 = { #Zhang Tuan - made prefect
+		holder = 1409581 # Zhang Tuan
+	}
+	876.1.1 = { #Li Yu
+		holder = longxi_li_1457 # Wei
+	}
+	877.11.13 = { #Liu Ye
+		holder = 1407181 # Danyang Liu Ye
+	}
+	879.10.19 = { #Gao Pian
+		holder = han_3310 # Pian
+	}
+	883.4.28 = { #Yang Xingmin - made prefect
+		holder = 1407163 # Hefei Yang Xingmin
+	}
+	887.5.1 = {
+		liege = h_china
+	}
+	887.11.18 = {
+		liege = d_huainan # Yusseter: d_huainan_china
+	}
+	888.5.19 = { #Sun Ru
+		holder = 1400619 # Sun Ru
+	}
+	892.7.3 = { #Liu Wei - made prefect
+		holder = 1408008 # Shenxian Liu Wei
+	}
+	#Wu
+	907.7.5 = { #Yang Wo
+		holder = 1407164 # Hefei Yang Wo
+	}
+	908.1.1 = { #Zhang Chong
+		holder = 1408010 liege = d_huaixi # Yusseter: d_huaixi_china
+	}
+	932.1.1 = { #Chai Zaiyong
+		holder = 1408011 # Ruyang Chai Cun
+	}
+	935.7.4 = { #Zhou Ben
+		holder = 1408013 # Susong Zhou Ben
+	}
+	936.1.1 = {
+		change_development_level = 20
+	}
+	#Southern Tang
+	938.2.3 = { #Li Zhang
+		holder = 1408031 # Lujiang Li or Dingyuan Li Zhang
+	}
+	940.9.5 = { #Ma Renyu
+		holder = fufeng_ma_241 # Hefei Ma Renyu
+	}
+	942.3.28 = { #Zhou Ye
+		holder = 1408014 # Susong Zhou Ye
+	}
+	948.5.12 = { #No Jiedushi
+		holder = 1406216 # Xu Jingtong
+	}
+	949.8.27 = { #Wang Chongwen
+		holder = lujiang_wang_003 # Chongwen
+	}
+	954.1.1 = { #Sun Hanwei
+		holder = 1408022 # Sun Hanwei
+	}
+	#Later Zhou
+	958.4.8 = { #No Jiedushi
+		holder = 1401283 liege = h_china
+	}
+	958.4.14 = { #Zhao Zan
+		holder = 1400363 liege = d_huaixi # Yusseter: d_huaixi_china
+	}
+	#Song
+	960.8.1 = { #Song Yanwo
+		holder = 1401098 # Yanwo
+	}
+	963.1.1 = { #Chen Derang
+		holder = 1401660 # Lulong Chen Sirang
+	}
+	969.1.1 = { #No Jiedushi
+		holder = 217721 # Zhuojun Zhao Kuangyin
+	}
+	973.7.9 = {
+		holder = 217721 # Zhuojun Zhao Kuangyin
+	}
+	975.11.4 = { #Qian Wenmin - made prefect
+		holder = xinan_qian_003 # Wenmin
+	}
+	978.1.1 = {
+		name = CN_WUWEI_JUN
+	}
+	980.1.1 = { #Yang Jingming - prefect at some point
+		holder = song_yang_003 # Yáng Jingming
+	}
+	984.1.1 = {
+		holder = 217722 # Zhuojun Zhao Kuangyi
+	}
+	986.1.1 = { #Liu Mengsou - prefect at some point
+		holder = weishi_liu_086 # Mengsou
+	}
+	988.1.1 = {
+		holder = 217722 # Zhuojun Zhao Kuangyi
+	}
+	996.1.1 = { #Diao Kan - prefect around this time
+		holder = 1407161 # Diāo Yan
+	}
+	997.5.8 = { #Zhao Anyi - prefect around this time
+		holder = 1803067 # Jixian Zhao Anyi
+	}
+	999.1.1 = {
+		holder = 217723 # Zhuojun Zhao Dechang
+	}
+	1004.9.22 = { #Chen Yaozuo - prefect in 1005
+		holder = langzhong_chen_032 # Yaozuo
+	}
+	1006.6.4 = {
+		holder = 217723 # Zhuojun Zhao Dechang
+	}
+	1013.1.1 = { #Liang Wei - prefect at some point
+		holder = changting_liang_001 # Wei
+	}
+	1014.4.15 = { #Liu Zong - made prefect
+		holder = yuxiang_liu_013 # Zong
+	}
+	1015.1.1 = {
+		holder = 217723 # Zhuojun Zhao Dechang
+	}
+	1016.10.1 = { #Diao Zhan - prefect around this time
+		holder = 1801753 # Diāo Zhan
+	}
+	1017.1.1 = { #Ma Liang - made prefect
+		holder = fufeng_ma_172 # Hefei Ma Liang
+	}
+	1021.3.7 = {
+		holder = 217723 # Zhuojun Zhao Dechang
+	}
+	#1022.3.23 = { holder = 217724 }
+	1023.1.25 = { #Ma Liang - made prefect
+		holder = fufeng_ma_172 # Hefei Ma Liang
+	}
+	1025.1.1 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1027.3.1 = { #Yan Riyan - prefect at some point
+		holder = fengyi_yang_008 # Riyan
+	}
+	1027.6.1 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1031.5.1 = { #Li Shuang - prefect in 1031.8.9
+		holder = fanyang_liu_003 # Shuang
+	}
+	1032.1.1 = {
+		change_development_level = 22
+	}
+	1033.8.17 = { #Chen Yaozuo - made prefect
+		holder = langzhong_chen_032 # Yaozuo
+	}
+	1034.1.1 = { #Wang Li - prefect around this time
+		holder = beihai_wang_001 # Li
+	}
+	1036.1.1 = { #Zhao He - prefect around this time
+		holder = fengqiu_zhao_03 # He
+	}
+	1036.9.7 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1039.4.21 = { #Wang Zhi - prefect until 1040.1.1
+		holder = 1803131 # Wáng Zhi
+	}
+	1040.1.1 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1041.1.1 = { #Li Jianzhi - prefect around this time
+		holder = juancheng_li_005 # Jianzhi
+	}
+	1045.1.1 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1048.1.1 = { #Lü Gongru - prefect at some point
+		holder = henan_lv_037 # Lǚ Gongru
+	}
+	1050.1.1 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1053.9.1 = { #Bao Zheng - made prefect
+		holder = hefei_bao_004 # Zheng
+	}
+	1055.12.27 = { #Zhao Lianggui - made prefect
+		holder = luoyang_zhao_06 # Lianggui
+	}
+	1057.9.2 = { #Li Duanyuan - prefect in 1057
+		holder = 1803252 # Shangdang Li Duanyuan
+	}
+	1058.6.1 = { #Zhang Zixian - prefect around this time
+		holder = yuanqu_zhang_009 # Zixian
+	}
+	1059.5.2 = { #Feng Jing - made prefect
+		holder = jiangxia_feng_006 # Jing
+	}
+	1060.5.28 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1063.3.30 = {
+		holder = han_8052 # Zhuojun Zhao Zongshi
+	}
+	1064.1.1 = { #Zhang Tian - made prefect
+		holder = chanyuan_zhang_002 # Tian
+	}
+	#1066.9.15 - prefect unknown
+	1066.5.2 = { #Fu Bi
+		holder = huayin_zhou_029 # Zhu
+	}
+	1085.4.1 = {
+		holder = 217727 # Zhuojun Zhao Yong
+	}
+	1085.5.4 = { #Wu Juhou - made prefect
+		holder = linchuan_wu_004 # Jushi
+	}
+	1086.5.7 = {
+		holder = 217727 # Zhuojun Zhao Yong
+	}
+	1091.9.2 = { #Zhu Fu - made prefect
+		holder = wucheng_zhu_003 # Fu
+	}
+	1093.5.29 = {
+		holder = 217727 # Zhuojun Zhao Yong
+	}
+	1097.8.28 = { #Zhang Heng - prefect around this time
+		holder = 1801635 # Pucheng Zhang Heng
+	}
+	1098.7.5 = {
+		holder = 217727 # Zhuojun Zhao Yong
+	}
+	1099.1.1 = {
+		holder = 1803597 # Qiantang Tang Jiong
+	}
+	1100.2.23 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1100.6.2 = { #Zhu Fu - made prefect
+		holder = wucheng_zhu_003 # Fu
+	}
+	1100.8.1 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1109.6.30 = { #Zhou Tao - prefect in 1111.4.24
+		holder = yingdao_zhou_015 # Tao
+	}
+	1113.12.10 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1120.1.1 = { #Liu Yanqing - not actual post
+		holder = baoan_liu_004 # Yanqing
+	}
+	#1121.3.7 - prefect unknown
+	1127.1.1 = { #Feng Xun - prefect in 1127.5.9
+		holder = jiangxia_feng_030 # Xun
+	}
+	#
+	1131.1.1 = { #Liu Guangshi # 1133.10.7 in history
+		holder = baoan_liu_006 # Guangshi
+	}
+	1137.10.15 = { #Liu Qi - made prefect
+		holder = chengji_liu_006 # Qi
+	}
+	#
+	1139.9.3 = { #Li Zhongru - made prefect
+		holder = kaifeng_xiang_115 # Jun
+	}
+	1152.1.1 = { #Zeng Zao - made prefect
+		holder = jinjiang_zeng_013 # Zao
+	}
+	#
+	1155.3.11 = { #Liu Gang - made prefect # 1159.3.18 in history
+		holder = zhaoxin_liu_002 # Gang
+	}
+	1160.7.14 = {
+		holder = zhuojun_zhao_292 # Zhuojun Zhao Gou
+	}
+	1166.1.1 = {
+		holder = yongjia_liu_016 # Gao
+	}
+	1171.1.1 = {
+		holder = deqing_ding_006 # Shifei
+	}
+	1174.1.5 = { #Huang Jun - made prefect
+		holder = shaowu_huang_049 # Jun
+	}
+	#
+	1187.1.1 = {
+		holder = huayang_fan_106 # Zhongkai
+	}
+	1198.1.1 = {
+		holder = huayang_fan_108 # Zixiu
+	}
+	1207.1.1 = { #Wang Nan - made prefect
+		holder = 1803175 # Wáng Nan
+	}
+	#
+	1225.1.1 = { #Du Gao - made prefect
+		holder = jinling_du_016 # Gao
+	}
+	#
+	1248.7.19 = { #Du Shu - made prefect
+		holder = jinling_du_022 # Shu
+	}
+	1258.1.1 = {
+		holder = juancheng_li_034 # Yu
+	}
+	#Yuan
+	1263.1.1 = { # 1279.3.18 in history
+		holder = DeqingDingHanMB17 # Dīng Hongwu
+		government = steppe_admin_government
+		liege = d_biansong
+	}
+	1271.1.1 = {
+		government = celestial_government
+	}
+	1277.1.1 = {
+		name = CN_WUWEI
+	}
+	1288.3.18 = {
+		holder = DeqingDingHanMB25 # Dīng Xianlong
+	}
+	1317.2.9 = {
+		holder = DeqingDingHanMB30 # Dīng Weixian
 	}
 }
 
@@ -57165,6 +58468,511 @@ c_ezhou = {
 	1310.1.1 = { holder = SEAsiaMMBMongol2	}
 }
 
+c_xingguo_china = { # Yǒngxīng
+	#Eastern Wu
+	229.1.1 = { #Sun Deng - made administrator
+		holder = 1407887 # Deng
+	}
+	#
+	#Western Jin
+	306.1.1 = { #Tao Kun - made administrator
+		holder = 1800613 # Xunyang Tao Kan
+	}
+	#
+	#Eastern Jin
+	325.1.1 = { #Tao Zhan - administrator around this time
+		holder = 1800615 # Xunyang Tao Zhan
+	}
+	#
+	339.1.1 = { #Tao Cheng - made administrator
+		holder = 1800627 # Xunyang Tao Cheng
+	}
+	#
+	343.1.1 = { #Tao Mao - administrator at some point
+		holder = 1800630 # Xunyang Tao Mao
+	}
+	#
+	#Liu Song
+	450.1.1 = { #Cai Xingzong - administrator at some point
+		holder = 1801272 # Cài Xingzong
+	}
+	#
+	460.4.11 = { #Li Zisui - made administrator
+		holder = 1800974 # Zisui
+	}
+	#Rebellion
+	466.1.27 = {
+		liege = 0
+	}
+	#Liu Song
+	#
+	466.10.11 = { #Shen Youzhi - made inspector
+		holder = 1802177 # Youzhi
+	}
+	#
+	466.11.23 = { #Liu Xi - made inspector
+		holder = 1801134 # Xi
+	}
+	467.5.14 = { #Cai Xingzong - made inspector
+		holder = 1801272 # Cài Xingzong
+	}
+	#
+	469.6.29 = { #Shen Youzhi - made inspector
+		holder = 1802177 # Youzhi
+	}
+	472.9.12 = { #Liu Bin - made inspector
+		holder = 1801151 # Bing
+	}
+	#
+	473.4.11 = { #Liu Xie - made inspector
+		holder = 1801014 # Xie
+	}
+	#
+	477.8.9 = { #Liu Hui - made inspector
+		holder = 1801018 # Hui
+	}
+	477.8.19 = { #Liu Zan - made inspector
+		holder = 1801017 # Zhisui
+	}
+	#
+	#Southern Qi
+	480.3.27 = { #Xiao Luan - made inspector
+		holder = 1402413 # Luan
+	}
+	482.7.3 = { #Xiao Ziqing - made inspector
+		holder = 1402476 # Ziqing
+	}
+	483.10.20 = { #Xiao Mian - made inspector
+		holder = 1402414 # Mian
+	}
+	487.2.10 = { #Shen Wenji - made inspector
+		holder = 1802169 # Wenji
+	}
+	490.2.5 = { #Xiao Zizhen - made inspector
+		holder = 1402482 # Zizhen
+	}
+	494.1.23 = { #Xiao Qiu - made inspector
+		holder = 1402469 # Qiu
+	}
+	#
+	494.11.15 = { #Xiao Yaochang - made inspector
+		holder = 1402433 # Yaochang
+	}
+	#
+	495.1.3 = { #Xiao Baoxuan - made inspector
+		holder = 1402440 # Baoxuan
+	}
+	# #劉暄Liu Xuan - made inspector
+	499.9.7 = { #Xiao Baoyin - made inspector
+		holder = 1402442 # Baoyin
+	}
+	# #張沖Zhang Chong - made inspector
+	# #薛元嗣Xue Yuansi - succeded Zhang Chong
+	# #程茂Cheng Mao - made inspector
+	# #曹景宗Cao Jingzong - made inspector
+	#Southern Liang
+	505.1.21 = { #Xiao Hui - made inspector
+		holder = 1402543 # Hui
+	}
+	#
+	511.2.20 = { #Xiao Zong - made inspector
+		holder = 1402591 # Zong
+	}
+	514.2.26 = { #Xiao Xiu - made inspector
+		holder = 1402541 # Xiu
+	}
+	#
+	520.2.8 = { #Xiao Jing - made inspector
+		holder = 1402548 # Bing
+	}
+	#
+	525.1.1 = { #Yuan Shu - made inspector
+		holder = 1415591 # Shu Tuoba
+	}
+	#
+	533.1.31 = { #Yuan Faseng - made inspector
+		holder = 1415225 # Faseng Tuoba
+	}
+	#
+	540.3.21 = { #Xiao Lun - made inspector
+		holder = 1402595 # Lun
+	}
+	#
+	547.1.1 = { #Xiao Ke - prefect until 550.3.28
+		holder = 1402725 # Ke
+	}
+	550.3.28 = { #Xiao Lun - made inspector
+		holder = 1402595 # Lun
+	}
+	550.10.10 = { #Xiao Fangzhu - made inspector
+		holder = 1403512 # Fangzhu
+	}
+	#Hou Jing
+	# #宋子仙
+	#Southern Liang
+	#
+	# #陸法和Lu Fahe - made inspector
+	#Northern Qi
+	#555.2.19 = { liege = 0 }
+	# #宋蒞Song Wei - made prefect
+	#Southern Liang
+	555.7.5 = { #Xiao Xun - made inspector
+		holder = 1402735 # Xun
+	}
+	# #徐度Xu Du - inspector until 556.11.3
+	556.11.3 = { #Xiao Tai - made inspector
+		holder = 1402736 # Tai
+	}
+	557.1.17 = { #Xiao Qiao - made inspector
+		holder = lanling_xiao_494 # Qiao
+	}
+	# #王琳Wang Lin - made inspector
+	#558.8.7 = { bohai_ouyang_013 } #Ouyang Wei - made prefect around this time #孫瑒Sun Chang - inspector until 560.4.15
+	#Southern Chen
+	# #章昭達Zhang Zhaoda - inspector until 563.3.7
+	563.3.7 = { #Shen Ke - inspector until 566.1.15
+		holder = 1802346 # Ke
+	}
+	576.1.22 = { #Chen Shuqing - made inspector
+		holder = 1406898 # Shuqing
+	}
+	# #程靈洗Cheng Lingxian - made inspector #黃法矴/黃法𣰋Huang Fating - made inspector
+	#
+	#570.9.7 = { wuxing_qian_005 } #Qian Daoji - made inspector
+	# #李綜 Li Cong - inspector until 573.7.20
+	#
+	#574.4.2 = { holder = } #淳于量Chun Yuliao - made inspector
+	576.11.16 = { #Chen Shujian - inspector until 576.1.22
+		holder = 1406897 # Shujian
+	}
+	576.12.16 = { #Chen Shujian - made inspector
+		holder = 1406897 # Shujian
+	}
+	# #孫瑒Sun Chang - made inspector
+	582.1.1 = { #Chuan Huiji - inspector around this time
+		holder = yingchuan_chen_268 # Huiji
+	}
+	# #荀法尚Xun Fashang - inspector in 禎明 era
+	588.11.30 = { #Chen Yi - made inspector
+		holder = 1406997 # Ni
+	}
+	#Sui
+	#
+	#Tang
+	692.1.1 = { #Wang Meichang - prefect around this time
+		holder = 1801934 # Meichang
+	}
+	#
+	731.1.1 = { #Lu Yi - made prefect
+		holder = 1403199 # Lu Yi
+	}
+	750.1.28 = {
+		government = celestial_government
+	}
+	#
+	#757.1.1 = { liege = d_eyue_china } #Wei Liangzai
+	# #Mr. Li
+	# #Wang Zheng
+	# #Mu Ning
+	769.1.1 = { #Dugu Wensu
+		holder = 1415883 # Wensu Dugu
+	}
+	# #Wu Zhongru
+	# #Li Qian
+	# #Lu Yuanqing
+	# #Li Song
+	# #He Shihan
+	# #Zheng Shen
+	# #Han Gao
+	# #Chi Shimei
+	# #Lu Yuanying
+	785.1.1 = { #Liu Gongchuo # 813.11.7 in history
+		holder = 1402353 # Liu Gongchuo
+	}
+	# #Li Daogu
+	817.7.18 = { #Li Cheng
+		holder = longxi_li_1944 # Longxi Li Cheng
+	}
+	823.2.11 = { #Cui Yuanlüe
+		holder = 1403447 # Cuī Yuanlüe
+	}
+	# #Cui Zhi
+	825.2.2 = { #Niu Sengru
+		holder = 1402977 # Niu Sengru
+	}
+	# #Yuan Zhen
+	831.9.22 = { #Cui Yan
+		holder = 1408376 # Xiaofang Yan
+	}
+	# #Gao Zhong
+	# #Gao Kai
+	836.12.26 = { #Cui Li # 840.10.29 in history
+		holder = 1400716 # Cui Li
+	}
+	# #No Jiedushi
+	846.1.1 = { #Zheng Lang
+		holder = 1400592 # Zhèng Lang
+	}
+	847.2.19 = { #Lu Shang
+		holder = 1403215 # Lu Shang
+	}
+	# #Wei Sun
+	# #Wei Que
+	# #No Jiedushi
+	855.1.1 = { #Cui Yao
+		holder = 1408385 # Xiaofang Yao
+	}
+	# #Zhang Yifu
+	859.1.1 = { #Yu Desun
+		holder = 1416220 # Desun Yu
+	}
+	# #No Jiedushi
+	865.1.1 = { #Cui Liao
+		holder = 1403075 # Cuī Liao
+	}
+	868.1.1 = { #Liu Junzhang
+		holder = 1405008 # Yunzhang
+	}
+	870.1.1 = { #Chen Yong
+		holder = 1408198 # Chen Yong
+	}
+	874.1.1 = { #Wei Chan
+		holder = 1408200 # Wei Chan
+	}
+	877.1.1 = { #Cui Shao
+		holder = 1408201 # Cui Shao
+	}
+	884.4.2 = { #Lu Shenzhong
+		holder = 1408202 # Lu Shenzhong
+	}
+	886.1.1 = { #Du Hong
+		holder = 1408203 # Du Hong
+	}
+	#Southern Wu
+	905.3.17 = { #Liu Cun
+		holder = 1408062 # Xiyang Liu Cun
+	}
+	907.7.13 = { #Qin Pei
+		holder = 1408175 # Qin Pei
+	}
+	909.1.1 = { #Li Jian # 912.5.30 in history
+		holder = 1408052 # Shangcai Li Jian
+	}
+	929.9.6 = { #No Jiedushi
+		holder = 1407169 # Hefei Yang Pu
+	}
+	929.9.22 = { #Chai Zaiyong
+		holder = 1408011 # Ruyang Chai Cun
+	}
+	932.1.1 = { #Zhang Xuan
+		holder = 1408204 # Zhang Xuan
+	}
+	#Southern Tang
+	939.9.16 = { #Wang Yu
+		holder = lujiang_wang_005 # Yu
+	}
+	944.7.23 = { #Wei Jian
+		holder = 1408205 # Wei Jian
+	}
+	947.1.1 = { #Liu Renshan
+		holder = 1406074 # Pengcheng Liu Renshan
+	}
+	953.8.12 = { #He Jingzhu
+		holder = 1408051 # Guangling He Jingzhu
+	}
+	959.12.12 = { #Wang Chongwen
+		holder = lujiang_wang_003 # Chongwen
+	}
+	961.9.13 = { #Huang Yanqian
+		holder = 1408206 # Huang Yanqian
+	}
+	964.4.15 = { #Lin Renzhao
+		holder = 1407643 # Jianyang Lin Renzhao
+	}
+	965.9.8 = { #Yang Shouzhong
+		holder = 1408207 # Yang Shouzhong
+	}
+	#Song
+	976.1.1 = {
+		holder = 217721 liege = d_jingnan # Yusseter: d_jingnan_china
+	}
+	976.11.14 = { #Zhu Ang - made prefect
+		holder = jingzhao_zhu_006 # Ang
+	}
+	977.1.1 = {
+		name = CN_XINGGUO_JUN
+	}
+	980.1.1 = {
+		holder = 217722 # Zhuojun Zhao Kuangyi
+	}
+	997.5.8 = {
+		holder = henan_wang_004 # Shu
+	}
+	997.11.29 = {
+		liege = d_jingnan # Yusseter: d_jingnan_china
+	}
+	1009.1.1 = {
+		holder = 217723 # Zhuojun Zhao Dechang
+	}
+	1012.1.1 = { #Ouyang Ying - prefect at some point
+		holder = bohai_ouyang_114 # Ying
+	}
+	1014.1.1 = {
+		holder = fenning_huang_006 # Zhu
+	}
+	1022.3.23 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	#1032.10.26 - prefect unknown
+	1031.4.17 = { #Ren Bu
+		holder = sanyuan_ren_017 # Bu
+	}
+	1033.5.25 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1039.12.30 = { #Wang Su - made prefect
+		holder = 1402042 # Wáng Su
+	}
+	1041.1.1 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1047.8.13 = { #Wei Guan - made prefect
+		holder = julu_wei_247 # Guan
+	}
+	1049.1.1 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1053.2.14 = { #Wang Zhengmin - prefect around this time
+		holder = song_wang_003 # Wáng Zhengmin
+	}
+	1055.1.1 = { #Zhang Zixian -prefect around this time
+		holder = yuanqu_zhang_009 # Zixian
+	}
+	1057.2.28 = {
+		holder = 217724 # Zhuojun Zhao Shouyi
+	}
+	1063.3.30 = {
+		holder = han_8052 # Zhuojun Zhao Zongshi
+	}
+	#1066.9.15 - prefect unknown
+	1064.1.1 = { #Zhen Xie
+		holder = fucheng_liu_001 # Zhong
+	}
+	1069.1.26 = {
+		holder = 217726 # Zhuojun Zhao Zhongzhen
+	}
+	1073.6.8 = { #Luo Kai - made prefect
+		holder = nanchang_luo_004 # Kai
+	}
+	1075.1.1 = { #Pan Su - prefect until 1076.1.12
+		holder = 1403839 # Su
+	}
+	1076.1.12 = {
+		holder = 217726 # Zhuojun Zhao Zhongzhen
+	}
+	1077.10.24 = { #Wang Shao - made prefect
+		holder = de_an_wang_008 # Shao
+	}
+	1079.6.13 = {
+		holder = 217726 # Zhuojun Zhao Zhongzhen
+	}
+	1079.10.11 = { #Zhu Shouchang - prefect around this time
+		holder = xingyang_zheng_323 # Minzhan
+	}
+	1082.1.1 = {
+		holder = 217726 # Zhuojun Zhao Zhongzhen
+	}
+	1085.4.1 = {
+		holder = 217727 # Zhuojun Zhao Yong
+	}
+	1094.7.30 = { #Liang Tao - made prefect
+		holder = xiangyang_liang_005 # Tao
+	}
+	1096.9.8 = {
+		holder = 217727 # Zhuojun Zhao Yong
+	}
+	1099.1.1 = {
+		holder = henan_lv_049 # Jiawen
+	}
+	1100.2.23 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1109.10.26 = { #Zhan Shi - prefect around this time
+		holder = jinyun_zhan_006 # Shi
+	}
+	1112.1.1 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1113.4.25 = { #Zhou Zhi - made prefect
+		holder = huayin_zhou_022 # Fu
+	}
+	1114.1.1 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	#1121.3.7 - prefect unknown
+	1120.4.5 = { #Huang Shu'ao
+		holder = fenning_huang_042 # Shu'ao
+	}
+	1122.1.1 = { #Li Mida - prefect around this time
+		holder = lianjiang_li_015 # Mida
+	}
+	1125.1.1 = {
+		holder = 217728 # Zhuojun Zhao Ji
+	}
+	1126.1.18 = { #欽宗
+		holder = zhuojun_zhao_284 # Zhuojun Zhao Dan
+	}
+	1127.6.12 = { #髙宗
+		holder = zhuojun_zhao_292 # Zhuojun Zhao Gou
+	}
+	1131.2.13 = { #Xiang Ziyin - made prefect
+		holder = kaifeng_xiang_082 # Ziyin
+	}
+	1132.3.16 = {
+		holder = zhuojun_zhao_292 # Zhuojun Zhao Gou
+	}
+	1134.5.10 = { #Yue Fei
+		holder = tangyin_yue_014 # Fei
+	}
+	1136.1.12 = { #Liu Ziyu - made prefect
+		holder = chongan_jliu_012 # Ziyu
+	}
+	1144.1.1 = {
+		holder = chengji_liu_006 # Qi
+	}
+	1162.2.25 = {
+		holder = 1803581 # Jiangling Tang Cheng
+	}
+	1171.9.20 = { #Han Yanzhi - prefect around this time
+		holder = yanan_han_005 # Yanzhi
+	}
+	1187.1.1 = {
+		holder = xianyou_ye_040 # Yuanlin
+	}
+	1201.1.1 = {
+		holder = henan_xi_005M3 # Yifu
+	}
+	1210.1.1 = {
+		holder = henan_xi_005M4 # Gong
+	}
+	1215.1.1 = {
+		holder = weishi_liu_149 # Zhensun
+	}
+	1268.1.1 = {
+		holder = SEAsiaMMBMongol1 # Morokha
+		government = feudal_government
+	}
+	1277.1.1 = {
+		name = CN_XINGGUO
+	}
+	1285.1.1 = {
+		government = celestial_government
+	}
+	1310.1.1 = {
+		holder = SEAsiaMMBMongol2 # Ochirbolad
+	}
+}
+
 c_anzhou = {
 	#Southern Liang
 	545.1.1 = { holder = 1802284 } #Shen Xie - prefect until 549.12.8
@@ -75639,6 +77447,419 @@ c_zhuozhou = {
 		holder = 217266 # Kublai Khan
 	}
 	
+	1271.1.1 = {
+		government = celestial_government
+	}
+	1294.2.18 = {
+		holder = 217269 # Temür Khan
+	}
+	1307.2.10 = {
+		holder = 217271 # Külüg Khan
+	}
+	1311.1.27 = {
+		holder = 217272 # Buyantu Khan
+	}
+	1320.3.1 = {
+		holder = 217274 # Gegeen Khan
+	}
+	1323.9.4 = {
+		holder = 217279 # Yesün Temür Khan
+	}
+	1328.8.15 = {
+		holder = 217280 # Ragibagh Khan
+	}
+	1328.11.14 = {
+		holder = 217281 # Jayaatu Khan
+	}
+	1329.4.3 = {
+		holder = 217282 # Khutughtu Khan Kusala
+	}
+	1329.8.30 = { # 1329.9.8 in history
+		holder = 217281 # Jayaatu Khan (again)
+	}
+	1332.9.2 = {
+		holder = 217283 # Rinchinbal Khan
+	}
+	1332.12.14 = {
+		holder = 217284 # Toghon Temür Khan
+	}
+}
+
+c_bazhou_china = { # Yǒngqīng
+	#Eastern Han
+	191.1.1 = { #Wang Mao - inspector at some point
+		holder = 1801891 # Mao
+	}
+	#
+	#Cao Wei
+	222.1.1 = { #Cui Lin - inspector around this time
+		holder = 1409688 # Cuī Lin
+	}
+	#
+	260.1.1 = { #Sun Li - inspector around this time
+		holder = 1407917 # Li
+	}
+	#Western Jin
+	#
+	305.1.1 = { #Xin Yi - inspector at some point
+		holder = 1409093 # Longxi Xin Yi
+	}
+	#
+	311.1.1 = { #Chen Zhen - made inspector
+		holder = 1406805 # Zhen
+	}
+	#
+	#Former Yan
+	354.1.1 = { #Sun Yue - inspector at some point
+		holder = 1407923 # Changli Sun Yue
+	}
+	#
+	#Later Yan
+	385.1.1 = { #Cui Di - administrator at some point
+		holder = 1408293 # Cuī Shi
+	}
+	388.1.1 = { #Lu Miao - administrator at some point
+		holder = 1409703 # Beizu Miao
+	}
+	#
+	396.6.21 = { #Gao Hu - made administrator
+		holder = bohai_gao_020 # Bohai Gao Hu
+	}
+	#
+	#Northern Wei
+	508.1.1 = { #Lu Daojiang - administrator at some point
+		holder = 1409731 # Lu Daojiang
+	}
+	510.1.1 = { #Cui Xiu - prefect at some point
+		holder = 1408325 # Cuī  name
+	}
+	513.1.1 = { #Li Qian - prefect around this time
+		holder = longxi_li_0095 # Qian
+	}
+	515.1.1 = { #Lu Shangzhi - prefect at some point
+		holder = 1409782 # Lu Shangzhi
+	}
+	518.1.1 = { #Cui Xiu - prefect at some point
+		holder = 1408325 # Cuī  name
+	}
+	#
+	525.1.1 = { #Cui Bin - prefect in 526.6.5
+		holder = 1408422 # Cuī Bing
+	}
+	#
+	534.1.1 = { #Lu Daoqian - made prefect
+		holder = 1409742 # Lu Daoqian
+	}
+	#
+	#Tang
+	636.1.1 = { #Li Lingkui - prefect
+		holder = longxi_li_1857 # Longxi Li Lingkui
+	}
+	#
+	670.1.1 = { #Gao Zhenxing - made prefect
+		holder = bohai_gao_181 # Bohai Gao Zhenxing
+	}
+	#
+	696.1.1 = { #Li Kun - prefect at some point
+		holder = longxi_li_0714 # Longxi Li Kun
+	}
+	697.1.1 = { #Di Renjie - made prefect
+		holder = tianshui_di_015 # Renjie
+	}
+	#
+	703.1.1 = { #Yao Ting - made prefect
+		holder = 1802513 # Wannian Yao Ting
+	}
+	704.9.10 = { #Tang Xiujing - made prefect
+		holder = 1803906 # Jingzhao Tang Xiujing
+	}
+	#
+	742.11.20 = { #Pei Kuan
+		holder = 1407281 # Kuan
+	}
+	750.1.28 = {
+		government = celestial_government
+	}
+	755.1.1 = {
+		holder = 1407310 # Jing
+	}
+	766.1.1 = {
+		change_development_level = 16
+	}
+	769.1.1 = {
+		holder = 1401421 # Changping Zhu Ci
+	}
+	841.1.1 = { #Zhang Zhongwu
+		holder = 1401889 liege = d_youzhou # Yusseter: d_youzhou_china
+	}
+	849.1.1 = { #Zhang Zhifang
+		holder = 1401891 # Zhang Zhifang
+	}
+	850.1.1 = { #Zhang Yunshen
+		holder = 1401882 # Zhang Yunshen
+	}
+	872.2.13 = { #Zhang Jianhui
+		holder = 1401886 # Zhang Jianhui
+	}
+	872.5.11 = { #Zhang Gongsu
+		holder = 1401893 # Zhang Gongsu
+	}
+	875.7.26 = { #Li Maoxun
+		holder = 1410728 # Maoxun Li
+	}
+	876.3.30 = { #Li Keju
+		holder = 1410729 # Keju Li
+	}
+	885.7.16 = { #Li Quanzhong
+		holder = 1401895 # Li Quanzhong
+	}
+	886.9.2 = { #Li Kuangwei
+		holder = 1401896 # Li Kuangwei
+	}
+	893.3.22 = { #Li Kuangchou
+		holder = 1401899 # Li Kuangchou
+	}
+	#Prince of Jin/Later Tang
+	894.11.26 = { #Liu Rengong
+		holder = leshou_liu_002 # Rengong
+	}
+	#Later Liang
+	907.5.12 = { #Liu Shouguang
+		holder = leshou_liu_005 # Shouguang
+	}
+	#Yan
+	#Prince of Jin/Later Tang
+	913.12.24 = { #Zhou Dewei
+		holder = mayi_zhou_001 # Dewei
+	}
+	919.1.28 = { #Li Sizhao
+		holder = taigu_han_001 # Jintong
+	}
+	919.4.23 = { #Li Shaohong
+		holder = 1401902 # Ma Shaohong
+	}
+	923.3.24 = { #Li Cunshen
+		holder = wanqiu_fu_002 # Wanqiu Fu Cun
+	}
+	924.4.14 = { #Li Cunxian
+		holder = 1401905 # Wang Xian
+	}
+	925.1.24 = { #Li Shaobin
+		holder = 1402055 # Zhao Xingshi
+	}
+	936.1.1 = {
+		change_development_level = 20
+	}
+	#Liao
+	937.1.2 = { #Zhao Siwen
+		holder = 1400364 
+	}
+	937.1.2 = {
+		government = steppe_admin_government
+	}
+	938.1.1 = { #Zhao Yanshou
+		holder = 1400362 # Liu Yanshou
+	}
+	947.1.1 = { #Xiao Haizhen
+		holder = 1413582 # Migud Shulü
+	}
+	948.1.1 = { #Zhao Yanshou
+		holder = 1400362 # Liu Yanshou
+	}
+	948.11.10 = { #Yelü Dieliege
+		holder = 1413159 # Dilaq Yelü
+	}
+	951.10.10 = { #Xiao Siwen
+		holder = 1413614 # Yangu Bali
+	}
+	959.1.1 = {
+		#de_jure_liege = d_henghai_china # Yusseter
+		name = CN_BAZHOU_B
+	}
+	961.1.1 = { #Gao Xun
+		holder = 1800034 # Gao Xun
+	}
+	969.3.12 = { #Ma Tingxu - deputy at some point
+		holder = 1800039 # Tingxu
+	}
+	974.1.1 = { #Han Derang
+		holder = 1401692 # Derang
+	}
+	980.1.7 = { #Yelü Daoyin
+		holder = 1413047 # Daoyin Yelü
+	}
+	983.3.4 = { #No Deputy
+		holder = 194331 # Wenshunu Liao Dynasty
+	}
+	983.3.6 = { #Yelü Xiuge
+		holder = 1413132 # Xiuge Yarüd
+	}
+	998.12.22 = { #Yelü Longqing
+		holder = 1413062 # Puxiannu Yelü
+	}
+	#1012.12.16 = { name = "Xijin" }
+	1017.1.15 = { #Ma Tingxu
+		holder = 1800040 # Yuan
+	}
+	1019.1.1 = { #Yang Ji
+		holder = 1800037 # Youdu Yang Ji
+	}
+	1020.11.27 = { #Han Zhixin
+		holder = 1401762 # Suizhen
+	}
+	1023.12.16 = { #Xiao Xiaomu
+		holder = 1413516 # Moji Shulü
+	}
+	1030.11.30 = { #Ma Baozhong
+		holder = 1800035 # Yingzhou Ma Baozhong
+	}
+	1031.8.2 = { #Xiao Xiaomu
+		holder = 1413516 # Moji Shulü
+	}
+	1032.1.1 = {
+		change_development_level = 22
+	}
+	1037.3.24 = { #Xiao Xiaoxian
+		holder = 1413530 # Hail Shulü
+	}
+	1043.9.29 = { #Xiao Taliege
+		holder = 1413905 # Taleg Guojiu Siau
+	}
+	1048.4.20 = { #Yelü Wuge
+		holder = 1413085 # Wuge Yelü
+	}
+	1055.8.28 = { #Yelü Chongyuan
+		holder = 1413082 # Begichi Yelü
+	}
+	1055.10.13 = { #Yelü Chenliu
+		holder = 1413416 # Chenliu Yelü
+	}
+	1055.10.25 = { #Yelü Renxian
+		holder = 1413250 # Chala Yelü
+	}
+	1056.8.10 = { #Yelü Zongfan - deputy at some point
+		holder = 1413136 # Helu Yarüd
+	}
+	1057.1.1 = { #Yelü Heluwo
+		holder = 1413108 # Heluwo Yelü
+	}
+	1063.4.19 = { #Xiao Huaixin
+		holder = 1413912 # Esen Chulude 初魯德部/楮特部
+	}
+	1066.1.7 = { #Yelü Renxian
+		holder = 1413250 # Chala Yelü
+	}
+	1072.1.1 = { #Yelü Duoluwo
+		holder = 1413230 # Duoluwo Yelü
+	}
+	1075.1.1 = { #No deputy
+		holder = 194333 # Chala Liao Dynasty
+	}
+	1080.1.1 = { #Yelü Pode
+		holder = 1413447 # Pudy Yelü
+	}
+	1084.1.1 = { #Yelü Naye
+		holder = 1413925 # Naye Yelü 六院夷離菫房
+	}
+	1086.7.31 = { #Yelü Dilie
+		holder = 1413308 # Diled Yelü
+	}
+	1087.12.13 = { #Yelü Tan
+		holder = 1413927 # Tan Yelü
+	}
+	1093.10.31 = { #Yelü Temo
+		holder = 1413928 # Temer Yelü
+	}
+	1094.11.1 = { #No Deputy
+		holder = 194333 # Chala Liao Dynasty
+	}
+	1096.1.1 = { #Xiao Dilidi
+		holder = 1413930 # Delid Shulü
+	}
+	1099.12.12 = { #Yelü Heluwo
+		holder = 1413108 # Heluwo Yelü
+	}
+	1110.10.11 = { #Yelü Chun
+		holder = 1413109 # Ñar Yelü
+	}
+	#Northern Liao
+	1122.7.6 = { #Yelü Ding
+		holder = 1413121 # Ding Yelü
+		government = celestial_government
+	}
+	#Jin
+	1123.1.5 = { #斡魯 Captured by Jin (三朝北盟會編/卷012)
+		holder = jurchen42 liege = e_andong 
+	}
+	#Song Yanshanfu
+	1123.1.5 = {
+		government = meritocratic_government
+	}
+	1123.5.7 = { #Wang Anzhong, Transfered to Song (宋史/卷022)
+		holder = yangqu_wang_001 liege = h_china
+		government = celestial_government
+	}
+	#Jin
+	1123.9.19 = {
+		holder = jurchen232 # Ucimai
+		government = meritocratic_government
+	}
+	1123.12.7 = { #Cai Jing - made prefect
+		holder = yuhang_cai_001 # Jing
+		government = celestial_government
+	}
+	1124.1.1 = { #Guo Yaoshi - defects to Song, made prefect
+		holder = tiezhou_guo_001 liege = h_china
+	}
+	1126.1.4 = {
+		government = meritocratic_government
+	}
+	1135.2.9 = {
+		holder = jurchen103 # 金熙宗完顏亶
+	}
+	1150.1.9 = {
+		holder = jurchen79 # 海陵庶人完顏亮
+	}
+	1154.1.1 = {
+		#de_jure_liege = d_youzhou_china # Yusseter
+	}
+	1161.12.15 = {
+		holder = jurchen120 # 金世宗完顏雍
+	}
+	1189.1.20 = {
+		holder = jurchen132 # 金章宗完顏璟
+	}
+	1208.12.29 = {
+		holder = jurchen175 # 衛紹王完顏永濟
+	}
+	1213.9.11 = {
+		holder = jurchen122 # 金宣宗完顏珣
+	}
+	1220.1.2 = {
+		holder = Qasar10 # Belgütei Borjigin
+		government = nomad_government
+		liege = e_mongol_empire
+	}
+	1224.1.14 = {
+		holder = jurchen129 # 金哀宗完顏守緒
+		government = meritocratic_government
+	}
+	1234.2.9 = {
+		holder = 172005 # Ögedei Khan
+		government = steppe_admin_government
+	}
+	1241.12.11 = {
+		holder = 172007 # Güyük Khan
+	}
+	1248.1.1 = {
+		holder = 217265 # Möngke Khan
+	}
+	1248.11.7 = {
+		holder = Qasar12 # Yesugei Borjigin
+	}
+	1268.1.1 = {
+		holder = 217266 # Kublai Khan
+	}
 	1271.1.1 = {
 		government = celestial_government
 	}

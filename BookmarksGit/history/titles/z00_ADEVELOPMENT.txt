@@ -20912,6 +20912,30 @@
 	}
 
 	# Yusseter 0
+	# Yusseter: The levels of the source for the counties seated on 2026-12-26, whose duchies and kingdoms have another series here.
+	c_yuanjiang = {
+	867.1.1 = { change_development_level = 2 }
+	1066.1.1 = { change_development_level = 5 }
+	}
+
+	c_xingguo_china = {
+	850.1.1 = { change_development_level = 8 }
+	900.1.1 = { change_development_level = 8 }
+	}
+
+	c_jiazhou_ordos_china = {
+	769.1.1 = { change_development_level = 9 }
+	865.1.1 = { change_development_level = 12 }
+	1000.1.1 = { change_development_level = 12 }
+	1124.1.1 = { change_development_level = 15 }
+	1166.1.1 = { change_development_level = 19 }
+	1204.1.1 = { change_development_level = 24 }
+	1241.1.1 = { change_development_level = 28 }
+	1310.1.1 = { change_development_level = 34 }
+	}
+	# Yusseter 1
+
+	# Yusseter 0
 	# Yusseter: The levels of the source. The duchies and kingdoms of these counties have another series here.
 	c_tengzhou_xu_china = {
 	900.1.1 = { change_development_level = 15 }

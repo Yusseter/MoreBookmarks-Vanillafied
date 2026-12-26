@@ -76226,6 +76226,213 @@ c_deungju = { #高丽安边都护府
 
 }
 
+c_hwaju = { # Hwaju - 和州防禦使/雙城總管府
+	#Silla
+	#Gyeongju Bak
+	1.1.1 = { #Hyeokgeose
+		holder = gyeongju_bak_001 # Gyeongju Bak Hyeokgeose
+		government = meritocratic_government
+	}
+	4.1.1 = { #Namhae
+		holder = 1900005 # Gyeongju Bak Namhae
+	}
+	24.1.1 = { #Yuri
+		holder = 1900010 # Gyeongju Bak Yuri
+	}
+	#Gyeongju Seok
+	57.1.1 = { #Talhae
+		holder = 1900088 # Gyeongju Seok Talhae
+	}
+	#Gyeongju Bak
+	80.1.1 = { #Pasa
+		holder = 1900013 # Gyeongju Bak Pasa
+	}
+	112.1.1 = { #Jima
+		holder = 1900014 # Gyeongju Bak Jima
+	}
+	134.1.1 = { #Ilseong
+		holder = 1900017 # Gyeongju Bak Ilseong
+	}
+	154.1.1 = { #Adalla
+		holder = 1900018 # Gyeongju Bak Adalla
+	}
+	#Gyeongju Seok
+	184.1.1 = { #Beolhyu
+		holder = 1900090 # Gyeongju Seok Beolhyu
+	}
+	196.1.1 = { #Naehae
+		holder = 1900093 # Gyeongju Seok Naehae
+	}
+	230.1.1 = { #Jobun
+		holder = 1900097 # Gyeongju Seok Jobun
+	}
+	247.1.1 = { #Cheomhae
+		holder = 1900098 # Gyeongju Seok Cheomhae
+	}
+	#Gyeongju Gim
+	261.11.17 = { #Michu
+		holder = 1900205 # Gyeongju Gim Michu
+	}
+	#Gyeongju Seok
+	284.1.1 = { #Yuri II
+		holder = 1900100 # Gyeongju Seok Yuri
+	}
+	298.1.1 = { #Girim
+		holder = 1900103 # Gyeongju Seok Girim
+	}
+	310.1.1 = { #Heulhae
+		holder = 1900104 # Gyeongju Seok Heulhae
+	}
+	#Gyeongju Gim
+	356.1.1 = { #Naemul
+		holder = 1900210 # Gyeongju Gim Naemul
+	}
+	402.1.1 = { #Silseong
+		holder = 1900213 # Gyeongju Gim Silseong
+	}
+	417.1.1 = { #Nulji
+		holder = 1900214 # Gyeongju Gim Nulji
+	}
+	443.1.1 = { #Jabi
+		holder = 1900222 # Gyeongju Gim Jabi
+	}
+	479.3.22 = { #Joji
+		holder = 1900226 # Gyeongju Gim Joji
+	}
+	500.1.1 = { #Jijeung
+		holder = 1900228 # Gyeongju Gim Jidaero
+	}
+	514.1.1 = { #Beopheung
+		holder = 1900229 # Gyeongju Gim Wonjong
+	}
+	540.1.1 = { #Jinheung
+		holder = 1900234 # Gyeongju Gim Sammaekjong
+	}
+	576.1.1 = { #Jinji
+		holder = 1900238 # Gyeongju Gim Saryun
+	}
+	579.8.21 = { #Jinpyeong
+		holder = 1900239 # Gyeongju Gim Baejeong
+	}
+	632.1.1 = { #Seondeok
+		holder = 1900243 # Gyeongju Gim Deokman
+	}
+	647.1.1 = { #Jindeok
+		holder = 1900244 # Gyeongju Gim Sŭngman
+	}
+	654.1.1 = { #Muryeol
+		holder = 1900247 # Gyeongju Gim Chunchu
+	}
+	661.1.1 = { #Munmu
+		holder = 1900248 # Gyeongju Gim Beopmin
+	}
+	681.7.21 = { #Sinmun
+		holder = 1900283 # Gyeongju Gim Jeongmyeong
+	}
+	692.1.1 = { #Hyojo
+		holder = 1900284 # Gyeongju Gim Rihong
+	}
+	702.8.24 = { #Seongdeok
+		holder = 1900285 # Gyeongju Gim Ryunggi
+	}
+	737.1.1 = { #Hyeseong
+		holder = 1900288 # Gyeongju Gim Seunggyeong
+	}
+	742.1.1 = { #Gyeongdeok
+		holder = 1900293 # Gyeongju Gim Heonyeong
+	}
+	765.1.1 = { #Hyegong
+		holder = 1900295 # Gyeongju Gim Ganun
+	}
+	766.1.1 = {
+		change_development_level = 8
+	}
+	#
+	769.1.1 = {
+		holder = 1900307 liege = d_donggye
+	}
+	791.1.1 = {
+		holder = 1900314 # Gyeongju Gim Junggong
+	}
+	821.1.1 = {
+		holder = 1900315 # Gyeongju Gim Je ong
+	}
+	840.1.1 = {
+		holder = 1900360 # Gyeongju Gim Gyemyeong
+	}
+	860.1.1 = {
+		holder = 1900380 # Yeongdong Gim Ikgwang
+	}
+	#
+	#Taebong
+	880.1.1 = { #Gung Ye # 895.8.24 in history
+		holder = 1900549 liege = 0
+	}
+	#Goryeo
+	918.7.24 = { #Taejo, Wang Geon
+		holder = 1900573 liege = d_donggye
+	}
+	930.1.1 = {
+		holder = GoryeoKorea538 # Gyeong_sun
+	}
+	936.1.1 = {
+		change_development_level = 10
+	}
+	958.11.23 = {
+		holder = GoryeoKorea539 # Won_gyeong
+	}
+	985.9.17 = {
+		holder = GoryeoKorea540 # Mun_seong (oldest son)
+	}
+	1013.2.5 = {
+		holder = GoryeoKorea542 # Gwang_jong
+	}
+	1032.1.1 = {
+		change_development_level = 15
+	}
+	1042.6.14 = {
+		holder = GoryeoKorea544 # Yeong_gyu
+	}
+	1071.5.9 = {
+		holder = GoryeoKorea545 # In_jong (oldest son)
+	}
+	1099.12.18 = {
+		holder = GoryeoKorea547 # Ui_jong
+	}
+	1128.11.4 = {
+		holder = GoryeoKorea548 # Myeong_jong
+	}
+	1157.3.16 = {
+		holder = GoryeoKorea549 # Ja_gyeom (oldest son)
+	}
+	1185.9.7 = {
+		holder = GoryeoKorea551 # Chung_heon
+	}
+	1214.8.11 = {
+		holder = GoryeoKorea552 # Sin_jong (oldest son)
+	}
+	1243.1.5 = {
+		holder = GoryeoKorea554 # Won_jong
+	}
+	1258.12.1 = {
+		#de_jure_liege = d_BAL_namhae # Ssangseong Commandery of the Yuan # Yusseter
+		name = "YUAN_SSANGSEONG"
+	}
+	1271.10.27 = {
+		holder = GoryeoKorea555 # Chung_gyeong
+	}
+	1300.3.8 = {
+		holder = GoryeoKorea556 # Chung_su
+	}
+	1329.11.12 = {
+		holder = GoryeoKorea557 # Chung_hyeon (extends beyond 1337)
+	}
+	1356.7.1 = {
+		#de_jure_liege = d_donggye # retaken by Goryeo # Yusseter
+		reset_name = yes
+	}
+}
+
 c_goseong = { #高丽安边都护府
 	766.1.1 = { change_development_level = 8 }
 	880.1.1 = {

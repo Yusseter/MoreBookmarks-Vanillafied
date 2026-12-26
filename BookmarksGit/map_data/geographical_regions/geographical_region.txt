@@ -5555,6 +5555,7 @@ dlc_tgp_silk_road_route_china = {
 		c_LIAO_diezhou
 		c_youzhou # Beijing
 		c_zhuozhou
+		c_bazhou_china
 		c_mozhou
 		c_hejian
 		c_jizhou
@@ -6365,6 +6366,7 @@ dlc_tgp_grand_canal_4_region = {
 		c_cangzhou
 		c_qingzhou_hebei_china # Yusseter
 		c_zhuozhou
+		c_bazhou_china # Yusseter
 		c_yizhou_1
 		c_mozhou
 		c_youzhou
@@ -9421,20 +9423,20 @@ et_1187_kashgar_region = {
 
 et_769_china_region = {
 	counties = { # Yusseter: Use the projected county identities for the source church region.
-		c_jingzhao c_henan
+		c_jingzhao c_lantian_china c_henan
 	}
 }
 
 et_1282_tangut_region = {
 	counties = { # Yusseter: Use the curated county counterparts, including same-name collisions.
 		c_iliq c_ilibaliq c_ghulja c_kash c_tekes c_quyash c_huaiyuan c_lingzhou c_xiazhou c_yinzhou c_suizhou c_xiongzhou c_wuyuan c_weizhou_3 c_quye c_linzhou c_fuzhou c_youzhou_2 c_langshan c_keyimen c_ganzhou c_shandan c_linze c_gaotai c_jinta c_suzhou_mbp c_fulu c_yumen c_zhenfan c_tengger c_alxa c_liangzhou c_changsong c_jialin c_fanhe c_baishan c_zhanyin c_guangwu c_qilin c_yalong c_guazhou c_changle c_changma c_hongliuyuan c_shazhou c_yumenguan c_subei c_yijinai c_wentugaole c_heihe c_mazongshan c_aksay c_haltang 
-		c_hequ c_lxj_fengzhou
+		c_hequ c_jiazhou_ordos_china c_lxj_fengzhou
 	}
 }
 
 et_1282_katai_ong_region = {
 	counties = { # Yusseter: Use curated county counterparts; omit source-only counties marked none.
-		c_youzhou c_tanzhou_2 c_guizhou_2 c_yongxing c_LIAO_xianzhou c_LIAO_jinzhou c_LIAO_chaoyang c_lnj_liaoxibei c_lnj_liaoxi c_LIAO_liaozhou c_pinzhou c_jizhou_1 c_hejian c_mozhou c_zhuozhou c_cangzhou c_dezhou c_dizhou c_taiyuan c_liaozhou c_yangcheng c_fenzhou c_daizhou c_xinzhou c_lanzhou c_fuzhou c_shizhou c_shengzhou c_datong_2 c_hongzhou_2 c_shuozhou c_yuzhou c_huaian c_yingzhou_5 c_jiangzhou_2 c_xizhou c_cizhou c_hezhong c_pingyang c_jiushijiuquan c_qingshan c_rouyuan c_tiande c_lxj_yunneizhou c_jingzhao c_henan c_yizhou_1 c_dingzhou c_zhenzhou c_shenzhou_1 c_zhaozhou c_xingzhou c_mingzhou c_beizhou c_longde c_bozhou_1 c_weizhou c_xiangzhou c_weizhou_1 c_zezhou c_huaizhou c_jizhou c_mengzhou_china c_binzhou_china c_chengtianjun_china c_xianzhou_china c_jingzhou_wei_china c_qingzhou_hebei_china c_xiezhou_china c_chanzhou_china c_qizhou_hebei_china c_lizhou_hebei_china
+		c_youzhou c_tanzhou_2 c_guizhou_2 c_yongxing c_LIAO_xianzhou c_LIAO_jinzhou c_LIAO_chaoyang c_lnj_liaoxibei c_lnj_liaoxi c_LIAO_liaozhou c_pinzhou c_jizhou_1 c_hejian c_mozhou c_zhuozhou c_bazhou_china c_cangzhou c_dezhou c_dizhou c_taiyuan c_liaozhou c_yangcheng c_fenzhou c_daizhou c_xinzhou c_lanzhou c_fuzhou c_shizhou c_shengzhou c_datong_2 c_hongzhou_2 c_shuozhou c_yuzhou c_huaian c_yingzhou_5 c_jiangzhou_2 c_xizhou c_cizhou c_hezhong c_pingyang c_jiushijiuquan c_qingshan c_rouyuan c_tiande c_lxj_yunneizhou c_jingzhao c_lantian_china c_henan c_yizhou_1 c_dingzhou c_zhenzhou c_shenzhou_1 c_zhaozhou c_xingzhou c_mingzhou c_beizhou c_longde c_bozhou_1 c_weizhou c_xiangzhou c_weizhou_1 c_zezhou c_huaizhou c_jizhou c_mengzhou_china c_binzhou_china c_chengtianjun_china c_xianzhou_china c_jingzhou_wei_china c_qingzhou_hebei_china c_xiezhou_china c_chanzhou_china c_qizhou_hebei_china c_lizhou_hebei_china
 	}
 }
 
@@ -10004,7 +10006,7 @@ dlc_mpo_steppe_southern_steppe = {
 		c_karran c_shughnan c_khuttal c_wakhsh c_chaghaniyan c_herat c_badghis c_bakharz c_cuonaco c_gegyai c_gar c_gerze
 	
 		c_darwaz c_rushan c_parghar c_qubadhiyan c_tirmidh c_karukh c_obeh c_kanj c_khwaf c_bushanj c_west-tokharestan # Yusseter
-		c_lanzhou c_shizhou # Yusseter
+		c_lanzhou c_shizhou c_jiazhou_ordos_china # Yusseter
 	}
 }
 

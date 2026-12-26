@@ -129326,6 +129326,87 @@ c_shanchan = { # Yusseter: c_tuodong
 		holder = YiTribesLuowu22  # Lu_Zhe (extends beyond 1337)
 	}
 }
+
+c_heyang = { # Héyáng
+	730.1.1 = {
+		holder = YiTribesLuowu1 # Niyan
+	}
+	741.5.23 = {
+		holder = YiTribesLuowu2 # Tawo
+	}
+	760.1.1 = {
+		government = meritocratic_government
+	}
+	768.11.19 = {
+		holder = YiTribesLuowu3 # Wuer
+	}
+	799.4.14 = {
+		holder = YiTribesLuowu4 # Fengshi
+	}
+	800.1.1 = {
+		change_development_level = 14
+	}
+	828.7.30 = {
+		holder = YiTribesLuowu5 # Azui
+	}
+	857.10.5 = {
+		holder = YiTribesLuowu6 # Ayu
+	}
+	887.3.27 = {
+		holder = YiTribesLuowu7 # Abei
+	}
+	916.8.21 = {
+		holder = YiTribesLuowu8 # Puwan
+	}
+	945.1.8 = {
+		holder = YiTribesLuowu9 # Mieluopi
+	}
+	974.5.17 = {
+		holder = YiTribesLuowu10 # Zhenu
+	}
+	1003.9.11 = {
+		holder = YiTribesLuowu11 # Fawa
+	}
+	1033.2.24 = {
+		holder = YiTribesLuowu12 # Shaogai
+	}
+	1062.6.30 = {
+		holder = YiTribesLuowu13 # Beire
+	}
+	1066.1.1 = {
+		change_development_level = 20
+	}
+	1091.10.7 = {
+		holder = YiTribesLuowu14 # Junashi
+	}
+	1120.4.15 = {
+		holder = YiTribesLuowu15 # Luomo
+	}
+	1150.12.3 = {
+		holder = YiTribesLuowu16 # Longcha
+	}
+	1179.7.22 = {
+		holder = YiTribesLuowu17 # Azong
+	}
+	1208.3.9 = {
+		holder = YiTribesLuowu18 # Mouhei
+	}
+	1237.8.18 = {
+		holder = YiTribesLuowu19 # Waying
+	}
+	1265.11.4 = {
+		holder = YiTribesLuowu20 # Zuoyu
+	}
+	1279.1.1 = {
+		name = YN_CHENGJIANG
+	}
+	1294.5.28 = {
+		holder = YiTribesLuowu21 # Punu
+	}
+	1323.2.14 = {
+		holder = YiTribesLuowu22 # Luogui
+	}
+}
 ### Yusseter: COMMENTED FOR TESTING
 #c_anning_yn = {
 #	# 867.1.1 = { change_development_level = 8 }
@@ -129420,6 +129501,111 @@ c_yinsheng = {
 	}
 	1331.1.1 = {
 		name = YN_JINGDONG
+	}
+}
+
+c_yuanjiang = { # Luópán
+	# Duan family held Tonghai Dudu
+	700.1.1 = {
+		name = YN_HUILONG
+	}
+	728.1.1 = {
+		government = clan_government
+	}
+	748.1.1 = {
+		holder = 1417068 # Jianwei Duan
+		government = meritocratic_government
+	}
+	774.1.1 = {
+		holder = 1417069 # Fuchao Duan
+	}
+	814.1.1 = {
+		holder = 1417070 # Zongbang Duan
+	}
+	864.1.1 = {
+		holder = 1417200 # Qiuqian Duan
+	}
+	866.1.1 = {
+		holder = 1417071 # Weiyi Duan
+	}
+	# Da Chang He
+	902.1.1 = {
+		holder = 421200 # Zheng Maisi - founder of Dachanghe
+	}
+	909.1.1 = {
+		holder = zheng0007 # Zheng Renmin - r. 910-926
+	}
+	926.1.1 = {
+		holder = zheng0008 # Longdan
+	}
+	#Da Tianxing
+	928.1.1 = { #Zhao Shanzheng
+		holder = 1417020 # Shanzheng Zhao
+	}
+	#Da Yining
+	929.1.1 = { #Yang Hanzhen
+		holder = 1417023 # Ganzhen
+	}
+	930.1.1 = { #Yang Zhao
+		holder = 1417022 # Zhao
+	}
+	#Dali
+	935.1.1 = {
+		holder = SEAsiaMB690 liege = d_tonghai
+		government = tribal_government
+	}
+	955.1.1 = {
+		holder = SEAsiaMB691 # Zsyungh
+	}
+	980.1.1 = {
+		holder = SEAsiaMB692 # Pyox
+	}
+	1005.1.1 = {
+		holder = SEAsiaMB693 # Tasuonh
+	}
+	1040.1.1 = {
+		holder = SEAsiaMB694 # Hyoh
+	}
+	1054.1.1 = {
+		reset_name = yes
+	}
+	1070.1.1 = {
+		holder = SEAsiaMB695 # Ginh
+	}
+	1100.1.1 = {
+		holder = SEAsiaMB696 # Cuungdaux
+	}
+	1115.1.1 = {
+		holder = SEAsiaMB697 # Youfei
+	}
+	1140.1.1 = {
+		holder = SEAsiaMB698 # Midanger
+	}
+	1180.1.1 = {
+		holder = SEAsiaMB699 # Quhulaiwang
+	}
+	1210.1.1 = {
+		holder = SEAsiaMB700 # Shaodang
+	}
+	1250.1.1 = {
+		holder = SEAsiaMB701 # Xing
+	}
+	1253.1.1 = {
+		holder = 166969M # Son of Kublai Khan
+		government = meritocratic_government
+	}
+	1271.1.1 = {
+		government = feudal_government
+	}
+	1276.1.1 = {
+		name = YN_YUANJIANG
+	}
+	1284.1.1 = {
+		holder = 166969M2 # Son of Kublai Khan
+		government = meritocratic_government
+	}
+	1310.1.1 = {
+		holder = 80000034Son # Kumara Pagan
 	}
 }
 

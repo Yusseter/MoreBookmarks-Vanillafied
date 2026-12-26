@@ -22,7 +22,7 @@ yellow_river_region = { # Yellow River
 }
 yangtze_river_region = { # Yangtze River
 	counties = {
-		c_taizhou_1 c_yangzhou c_chuzhou_2 c_chuzhou_1 c_liyang_2 c_lujiang c_shouzhou c_shuzhou c_qizhou_1 c_huangzhou c_hanyang c_fuzhou_3 c_jiangling c_xiangyang c_xiazhou_1 c_liyang c_langzhou c_yuezhou_1 c_ezhou c_yunyang c_chizhou c_jiangning c_runzhou c_changzhou c_suzhou_2
+		c_taizhou_1 c_yangzhou c_chuzhou_2 c_chuzhou_1 c_liyang_2 c_lujiang c_wuwei_china c_shouzhou c_shuzhou c_qizhou_1 c_huangzhou c_hanyang c_fuzhou_3 c_jiangling c_xiangyang c_xiazhou_1 c_liyang c_langzhou c_yuezhou_1 c_ezhou c_xingguo_china c_yunyang c_chizhou c_jiangning c_runzhou c_changzhou c_suzhou_2 # Yusseter
 		c_nantong_china c_jingmen c_taiping # Yusseter
 		c_nankang # Yusseter
 	}

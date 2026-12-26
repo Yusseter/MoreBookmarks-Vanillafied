@@ -7299,9 +7299,8 @@ echizen_to_nushiro_road = {
 		10650 #IWAFUNE
 		10709 #TOKISARA
 		14208 #TAGAWA
+		14239 #MB_JP7_AKUMI
 		10708 #YURI
-		10705 #AGITA
-		14214 #HINAI
 		10705 #AGITA
 	}
 }
@@ -14271,6 +14270,7 @@ korehari_to_echizen_road = {
 		14214 #HINAI # Yusseter
 		10705 #AGITA
 		10708 #YURI
+		14239 #MB_JP7_AKUMI # Yusseter
 		14208 #TAGAWA # Yusseter
 		10709 #TOKISARA
 		10650 #IWAFUNE
@@ -19622,6 +19622,7 @@ qianzhou_1_to_suining_road = {
 		12078 #WULONG
 		12079 #LEWEN
 		10446 #BA
+		14240 #DIAOYUCHENG # Yusseter
 		8760 #NANCHONG
 		8755 #FANGYI
 	}
@@ -21178,6 +21179,7 @@ shimosa_to_musashi_road = {
 	provinces = {
 		10768 #CHIBA
 		10731 #ADACHI_MUSASHI
+		14256 #SAITAMA # Yusseter
 		10727 #IRUMA
 		10732 #TAMA_MUSASHI
 		10765 #KAMAKURA
@@ -22648,6 +22650,7 @@ taiyuan_to_xiazhou_road = {
 		12240 #PINGYAO
 		12239 #XIHE
 		12138 #LISHI
+		14253 #MB_XIA2_JIALU
 		12141 #DINGHU
 		13071 #YANFU
 		12181 #LONGQUAN
@@ -23564,6 +23567,8 @@ tonghai_to_shanchan_road = {
 	tier = 0
 	provinces = {
 		10891 #TONGHAI
+		14251 #XINXING # Yusseter
+		14250 #LAPHU LUNG # Yusseter
 		10873 #TUODONG
 	}
 }
@@ -25239,6 +25244,7 @@ yanzhou_to_qingzhou_road = {
 		8879 #QIANFENG
 		8867 #XINTAI
 		8866 #YISHUI
+		14247 #MB_CCHINA1_YISHUI # Yusseter
 		8858 #ANQIU
 		8855 #GAOMI
 		10385 #JIAOSHUI
